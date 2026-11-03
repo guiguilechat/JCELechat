@@ -358,6 +358,15 @@ public class Markets {
 	}
 
 	/**
+	 * highest empire hub BO price, discarding {@value #DISCARD_BO_MAX}
+	 */
+	@Getter(lazy = true)
+	private final GroupedPrices empireHubsLowestBoPrice =
+			new GroupedPrices(getEmpireHubs(),
+					(market, typeId) -> market.listBuyOrdersDiscarding(typeId, DISCARD_BO_MAX),
+					this::min);
+
+	/**
 	 * list of type ids that are seeded (sold by NPC) in empire
 	 */
 	@Getter(lazy = true)
