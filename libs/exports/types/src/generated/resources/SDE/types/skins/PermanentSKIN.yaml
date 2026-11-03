@@ -41125,7 +41125,8 @@ types:
     volume: 0.01
   97424:
     id: 97424
-    name: Leshak Blood Raiders Crimson Mark SKIN
+    marketGroup: 2482
+    name: Leshak Tetrimon Crimson Mark SKIN
     portionSize: 1
     published: true
     volume: 0.01
@@ -41169,7 +41170,8 @@ types:
     volume: 0.01
   97431:
     id: 97431
-    name: Leshak Tetrimon Crimson Mark SKIN
+    marketGroup: 2482
+    name: Leshak Blood Raiders Crimson Mark SKIN
     portionSize: 1
     published: true
     volume: 0.01
@@ -41277,6 +41279,13 @@ types:
   98268:
     id: 98268
     name: Akoman Sanguinary Savant SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  98484:
+    id: 98484
+    marketGroup: 2119
+    name: Amarr Victory SKIN
     portionSize: 1
     published: true
     volume: 0.01

@@ -4,6 +4,7 @@ types:
     canfitshipgroup01: 833
     canfitshipgroup02: 898
     canfitshipgroup03: 894
+    canfitshiptype1: 97904
     consumptionquantity: 500
     consumptiontype: 16273
     cpu: 50.0

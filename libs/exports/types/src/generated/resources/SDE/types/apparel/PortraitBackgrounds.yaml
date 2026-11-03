@@ -91,7 +91,47 @@ types:
     id: 97897
     marketGroup: 3846
     mass: 0.5
-    name: Blood Raider Background
+    name: Bloody Sunset Background
     portionSize: 1
     published: true
     volume: 0.1
+  98147:
+    id: 98147
+    marketGroup: 3846
+    mass: 0.5
+    name: Crimson Totality Background
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98270:
+    id: 98270
+    marketGroup: 3846
+    name: CSM 21 Voter Background
+    portionSize: 1
+    published: true
+  98521:
+    id: 98521
+    marketGroup: 3846
+    name: Alliance Tournament XXII Background
+    portionSize: 1
+    published: true
+  98522:
+    id: 98522
+    marketGroup: 3846
+    name: Alliance Tournament XXII Bronze Background
+    portionSize: 1
+    published: true
+  98523:
+    id: 98523
+    marketGroup: 3846
+    name: Alliance Tournament XXII Silver Background
+    portionSize: 1
+    published: true
+  98524:
+    id: 98524
+    marketGroup: 3846
+    mass: 1.0
+    name: Alliance Tournament XXII Gold Background
+    portionSize: 1
+    published: true
+    volume: 1.0

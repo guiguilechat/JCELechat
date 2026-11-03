@@ -4149,3 +4149,23 @@ types:
     name: Akoman Corporation Emblem
     portionSize: 1
     published: true
+  98138:
+    id: 98138
+    name: Herald Corporation Emblem
+    portionSize: 1
+    published: true
+  98139:
+    id: 98139
+    name: Herald Alliance Emblem
+    portionSize: 1
+    published: true
+  98140:
+    id: 98140
+    name: Penitence Corporation Emblem
+    portionSize: 1
+    published: true
+  98141:
+    id: 98141
+    name: Penitence Alliance Emblem
+    portionSize: 1
+    published: true

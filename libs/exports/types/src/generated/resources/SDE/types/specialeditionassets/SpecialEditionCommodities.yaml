@@ -4950,3 +4950,11 @@ types:
     portionSize: 1
     published: true
     volume: 1.0
+  98145:
+    cpumultiplier: 1.0
+    id: 98145
+    marketGroup: 3836
+    name: Blood Raider Blueprint Crate
+    portionSize: 1
+    published: true
+    volume: 1.0

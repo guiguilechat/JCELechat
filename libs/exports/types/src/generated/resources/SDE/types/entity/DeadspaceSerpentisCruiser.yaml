@@ -2234,7 +2234,7 @@ types:
     maxvelocity: 320.0
     missileentityflighttimemultiplier: 1.0
     missileentityvelocitymultiplier: 1.0
-    name: Corelum Guardian Chief SafeGuard
+    name: Corelum Guardian Chief Safeguard
     optimalsigradius: 125
     portionSize: 1
     propulsiongraphicid: 394

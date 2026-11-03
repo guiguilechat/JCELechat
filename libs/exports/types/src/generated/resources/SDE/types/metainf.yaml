@@ -34151,8 +34151,23 @@ id2group:
   97731: specialeditionassets/SpecialEditionCommodities
   97732: specialeditionassets/SpecialEditionCommodities
   97733: specialeditionassets/SpecialEditionCommodities
+  97793: ship/ElectronicAttackShip
   97897: apparel/PortraitBackgrounds
+  97904: ship/CombatReconShip
+  97992: entity/LargeCollidableStructure
+  98138: personalization/ShipEmblems
+  98139: personalization/ShipEmblems
+  98140: personalization/ShipEmblems
+  98141: personalization/ShipEmblems
+  98145: specialeditionassets/SpecialEditionCommodities
+  98147: apparel/PortraitBackgrounds
   98268: skins/PermanentSKIN
+  98270: apparel/PortraitBackgrounds
+  98484: skins/PermanentSKIN
+  98521: apparel/PortraitBackgrounds
+  98522: apparel/PortraitBackgrounds
+  98523: apparel/PortraitBackgrounds
+  98524: apparel/PortraitBackgrounds
   350916: infantry/InfantryWeapons
   351063: infantry/InfantryWeapons
   351071: infantry/InfantryDropsuits

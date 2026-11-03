@@ -698,6 +698,7 @@ types:
     armorthermaldamageresonance: 0.925
     canfitshipgroup01: 358
     canfitshipgroup02: 324
+    canfitshiptype1: 97793
     capacitorneed: 32.0
     cpu: 28.0
     disallowrepeatingactivation: 1
@@ -732,6 +733,7 @@ types:
     armorthermaldamageresonance: 0.925
     canfitshipgroup01: 358
     canfitshipgroup02: 324
+    canfitshiptype1: 97793
     capacitorneed: 32.0
     cpu: 24.0
     disallowrepeatingactivation: 1
@@ -767,6 +769,7 @@ types:
     armorthermaldamageresonance: 0.925
     canfitshipgroup01: 358
     canfitshipgroup02: 324
+    canfitshiptype1: 97793
     capacitorneed: 26.0
     cpu: 28.0
     disallowrepeatingactivation: 1
@@ -802,6 +805,7 @@ types:
     armorthermaldamageresonance: 0.9
     canfitshipgroup01: 358
     canfitshipgroup02: 324
+    canfitshiptype1: 97793
     capacitorneed: 35.0
     cpu: 35.0
     disallowrepeatingactivation: 1
@@ -837,6 +841,7 @@ types:
     armorthermaldamageresonance: 0.9
     canfitshipgroup01: 358
     canfitshipgroup02: 324
+    canfitshiptype1: 97793
     capacitorneed: 30.0
     cpu: 24.0
     disallowrepeatingactivation: 1
@@ -895,6 +900,7 @@ types:
     armorthermaldamageresonance: 1.0
     canfitshipgroup01: 324
     canfitshipgroup02: 358
+    canfitshiptype1: 97793
     hullemdamageresonance: 1.0
     hullexplosivedamageresonance: 1.0
     hullkineticdamageresonance: 1.0
@@ -919,6 +925,7 @@ types:
     armorthermaldamageresonance: 0.875
     canfitshipgroup01: 358
     canfitshipgroup02: 324
+    canfitshiptype1: 97793
     capacitorneed: 35.0
     cpu: 40.0
     disallowrepeatingactivation: 1
