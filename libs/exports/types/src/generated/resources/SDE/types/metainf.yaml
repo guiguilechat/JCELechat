@@ -32488,7 +32488,7 @@ id2group:
   89966: entity/IrregularBattleship
   89991: entity/LargeCollidableStructure
   90004: entity/NPCFrigate
-  90005: entity/NPCIndustrialCommandShip
+  90005: entity/IndustrialCommandShip
   90006: entity/NPCMiningBarge
   90007: entity/NPCFrigate
   90008: skins/PermanentSKIN

@@ -55,7 +55,7 @@ import fr.guiguilechat.jcelechat.model.sde.types.Entity;
 import org.yaml.snakeyaml.LoaderOptions;
 import org.yaml.snakeyaml.Yaml;
 
-public class NPCIndustrialCommandShip
+public class IndustrialCommandShip
     extends Entity
 {
     /**
@@ -311,7 +311,7 @@ public class NPCIndustrialCommandShip
     @DefaultRealValue(1.0)
     public double structureuniformity;
     public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {MaxLockedTargets.INSTANCE, Agility.INSTANCE, ShieldCapacity.INSTANCE, Hp.INSTANCE, Duration.INSTANCE, ArmorHP.INSTANCE, ArmorEmDamageResonance.INSTANCE, MaxTargetRange.INSTANCE, ArmorExplosiveDamageResonance.INSTANCE, ArmorKineticDamageResonance.INSTANCE, StructureUniformity.INSTANCE, ArmorThermalDamageResonance.INSTANCE, ScanSpeed.INSTANCE, ShieldEmDamageResonance.INSTANCE, ScanRadarStrength.INSTANCE, ShieldExplosiveDamageResonance.INSTANCE, ScanLadarStrength.INSTANCE, ShieldKineticDamageResonance.INSTANCE, ScanMagnetometricStrength.INSTANCE, ShieldThermalDamageResonance.INSTANCE, BehaviorCommandBurstDuration.INSTANCE, ScanGravimetricStrength.INSTANCE, BehaviorCommandBurstRange.INSTANCE, BehaviorCommandBurstDischarge.INSTANCE, DisallowAssistance.INSTANCE, EntityBracketColour.INSTANCE, ShieldRechargeRate.INSTANCE, EntityKillBounty.INSTANCE, CapacitorCapacity.INSTANCE, ShieldUniformity.INSTANCE, MaxVelocity.INSTANCE, EntityOverviewShipGroupId.INSTANCE, SignatureRadius.INSTANCE, EntityFactionLoss.INSTANCE, ScanResolution.INSTANCE, GfxBoosterID.INSTANCE, RechargeRate.INSTANCE })));
-    public static final NPCIndustrialCommandShip.MetaGroup METAGROUP = new NPCIndustrialCommandShip.MetaGroup();
+    public static final IndustrialCommandShip.MetaGroup METAGROUP = new IndustrialCommandShip.MetaGroup();
 
     @Override
     public Number valueSet(Attribute attribute) {
@@ -477,18 +477,18 @@ public class NPCIndustrialCommandShip
     }
 
     @Override
-    public IMetaGroup<NPCIndustrialCommandShip> getGroup() {
+    public IMetaGroup<IndustrialCommandShip> getGroup() {
         return METAGROUP;
     }
 
     public static class MetaGroup
-        implements IMetaGroup<NPCIndustrialCommandShip>
+        implements IMetaGroup<IndustrialCommandShip>
     {
-        public static final String RESOURCE_PATH = "SDE/types/entity/NPCIndustrialCommandShip.yaml";
-        private Map<Integer, NPCIndustrialCommandShip> cache = (null);
+        public static final String RESOURCE_PATH = "SDE/types/entity/IndustrialCommandShip.yaml";
+        private Map<Integer, IndustrialCommandShip> cache = (null);
 
         @Override
-        public IMetaCategory<? super NPCIndustrialCommandShip> category() {
+        public IMetaCategory<? super IndustrialCommandShip> category() {
             return Entity.METACAT;
         }
 
@@ -499,13 +499,13 @@ public class NPCIndustrialCommandShip
 
         @Override
         public String getName() {
-            return "NPCIndustrialCommandShip";
+            return "IndustrialCommandShip";
         }
 
         @Override
-        public synchronized Map<Integer, NPCIndustrialCommandShip> load() {
+        public synchronized Map<Integer, IndustrialCommandShip> load() {
             if (cache == null) {
-                try(final InputStreamReader reader = new InputStreamReader(NPCIndustrialCommandShip.MetaGroup.class.getClassLoader().getResourceAsStream((RESOURCE_PATH)))) {
+                try(final InputStreamReader reader = new InputStreamReader(IndustrialCommandShip.MetaGroup.class.getClassLoader().getResourceAsStream((RESOURCE_PATH)))) {
                     LoaderOptions options = new LoaderOptions();
                     options.setCodePointLimit(Integer.MAX_VALUE);
                     cache = new Yaml(options).loadAs(reader, (Container.class)).types;
@@ -517,7 +517,7 @@ public class NPCIndustrialCommandShip
         }
 
         private static class Container {
-            public LinkedHashMap<Integer, NPCIndustrialCommandShip> types;
+            public LinkedHashMap<Integer, IndustrialCommandShip> types;
         }
     }
 }
