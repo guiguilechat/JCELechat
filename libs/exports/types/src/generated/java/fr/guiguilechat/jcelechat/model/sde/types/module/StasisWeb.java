@@ -31,6 +31,15 @@ import fr.guiguilechat.jcelechat.model.sde.attributes.RemoteResistanceID;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1Level;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredThermoDynamicsSkill;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetAmarrNavyModule;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetCaldariNavyModule;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetDarkBloodModule;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetDominationAngelModule;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetDreadGuristasModule;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetGallenteNavyModule;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetMinmatarFleetModule;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetShadowSerpentisModule;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetTrueSanshaModule;
 import fr.guiguilechat.jcelechat.model.sde.attributes.SpeedFactor;
 import fr.guiguilechat.jcelechat.model.sde.attributes.TechLevel;
 import fr.guiguilechat.jcelechat.model.sde.types.Module;
@@ -153,6 +162,42 @@ public class StasisWeb
     @Stackable(true)
     @DefaultIntValue(0)
     public int requiredthermodynamicsskill;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetamarrnavymodule;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetcaldarinavymodule;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetdarkbloodmodule;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetdominationangelmodule;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetdreadguristasmodule;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetgallentenavymodule;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetminmatarfleetmodule;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetshadowserpentismodule;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsettruesanshamodule;
     /**
      * Factor by which topspeed increases.
      */
@@ -160,7 +205,7 @@ public class StasisWeb
     @Stackable(false)
     @DefaultRealValue(1.0)
     public double speedfactor;
-    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {CapacitorNeed.INSTANCE, OverloadRangeBonus.INSTANCE, TechLevel.INSTANCE, Duration.INSTANCE, Hp.INSTANCE, Cpu.INSTANCE, SpeedFactor.INSTANCE, RequiredSkill1Level.INSTANCE, MaxRange.INSTANCE, RequiredSkill1 .INSTANCE, MetaLevelOld.INSTANCE, RemoteResistanceID.INSTANCE, HeatDamage.INSTANCE, HeatAbsorbtionRateModifier.INSTANCE, RequiredThermoDynamicsSkill.INSTANCE, MetaGroupID.INSTANCE, FalloffEffectiveness.INSTANCE, Power.INSTANCE, Falloff.INSTANCE })));
+    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {CapacitorNeed.INSTANCE, OverloadRangeBonus.INSTANCE, Duration.INSTANCE, Hp.INSTANCE, SpeedFactor.INSTANCE, RequiredSkill1Level.INSTANCE, RemoteResistanceID.INSTANCE, HeatAbsorbtionRateModifier.INSTANCE, MetaGroupID.INSTANCE, Power.INSTANCE, Falloff.INSTANCE, RigSetDarkBloodModule.INSTANCE, RigSetTrueSanshaModule.INSTANCE, RigSetDreadGuristasModule.INSTANCE, TechLevel.INSTANCE, RigSetShadowSerpentisModule.INSTANCE, RigSetAmarrNavyModule.INSTANCE, RigSetDominationAngelModule.INSTANCE, RigSetCaldariNavyModule.INSTANCE, RigSetGallenteNavyModule.INSTANCE, RigSetMinmatarFleetModule.INSTANCE, Cpu.INSTANCE, MaxRange.INSTANCE, RequiredSkill1 .INSTANCE, MetaLevelOld.INSTANCE, HeatDamage.INSTANCE, RequiredThermoDynamicsSkill.INSTANCE, FalloffEffectiveness.INSTANCE })));
     public static final StasisWeb.MetaGroup METAGROUP = new StasisWeb.MetaGroup();
 
     @Override
@@ -225,6 +270,42 @@ public class StasisWeb
             case  1212 :
             {
                 return requiredthermodynamicsskill;
+            }
+            case  6312 :
+            {
+                return rigsetamarrnavymodule;
+            }
+            case  6313 :
+            {
+                return rigsetcaldarinavymodule;
+            }
+            case  6372 :
+            {
+                return rigsetdarkbloodmodule;
+            }
+            case  6376 :
+            {
+                return rigsetdominationangelmodule;
+            }
+            case  6374 :
+            {
+                return rigsetdreadguristasmodule;
+            }
+            case  6314 :
+            {
+                return rigsetgallentenavymodule;
+            }
+            case  6315 :
+            {
+                return rigsetminmatarfleetmodule;
+            }
+            case  6375 :
+            {
+                return rigsetshadowserpentismodule;
+            }
+            case  6373 :
+            {
+                return rigsettruesanshamodule;
             }
             case  20 :
             {

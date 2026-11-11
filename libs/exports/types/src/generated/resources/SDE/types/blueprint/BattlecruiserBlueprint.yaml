@@ -341,6 +341,46 @@ types:
     published: true
     techlevel: 1
     volume: 0.01
+  95634:
+    id: 95634
+    industryblueprintrank: 50.0
+    industryjobcostmultiplier: 1
+    name: Oracle Navy Issue Blueprint
+    portionSize: 1
+    price: 625000000.0
+    published: true
+    techlevel: 1
+    volume: 0.01
+  95635:
+    id: 95635
+    industryblueprintrank: 50.0
+    industryjobcostmultiplier: 1
+    name: Naga Navy Issue Blueprint
+    portionSize: 1
+    price: 625000000.0
+    published: true
+    techlevel: 1
+    volume: 0.01
+  95636:
+    id: 95636
+    industryblueprintrank: 50.0
+    industryjobcostmultiplier: 1
+    name: Talos Navy Issue Blueprint
+    portionSize: 1
+    price: 625000000.0
+    published: true
+    techlevel: 1
+    volume: 0.01
+  95637:
+    id: 95637
+    industryblueprintrank: 50.0
+    industryjobcostmultiplier: 1
+    name: Tornado Fleet Issue Blueprint
+    portionSize: 1
+    price: 625000000.0
+    published: true
+    techlevel: 1
+    volume: 0.01
   95742:
     id: 95742
     industryblueprintrank: 50.0

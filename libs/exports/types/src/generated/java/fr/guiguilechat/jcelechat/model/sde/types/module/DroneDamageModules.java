@@ -14,8 +14,10 @@ import fr.guiguilechat.jcelechat.model.sde.annotations.DefaultIntValue;
 import fr.guiguilechat.jcelechat.model.sde.annotations.DefaultRealValue;
 import fr.guiguilechat.jcelechat.model.sde.annotations.HighIsGood;
 import fr.guiguilechat.jcelechat.model.sde.annotations.Stackable;
+import fr.guiguilechat.jcelechat.model.sde.attributes.AcademyItem;
 import fr.guiguilechat.jcelechat.model.sde.attributes.Cpu;
 import fr.guiguilechat.jcelechat.model.sde.attributes.DroneDamageBonus;
+import fr.guiguilechat.jcelechat.model.sde.attributes.EquivalentStandardItem;
 import fr.guiguilechat.jcelechat.model.sde.attributes.Hp;
 import fr.guiguilechat.jcelechat.model.sde.attributes.MetaGroupID;
 import fr.guiguilechat.jcelechat.model.sde.attributes.MetaLevelOld;
@@ -24,6 +26,9 @@ import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1Level;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill2;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill2Level;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetAmarrNavyModule;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetDreadGuristasModule;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetGallenteNavyModule;
 import fr.guiguilechat.jcelechat.model.sde.attributes.TechLevel;
 import fr.guiguilechat.jcelechat.model.sde.types.Module;
 import org.yaml.snakeyaml.LoaderOptions;
@@ -32,6 +37,10 @@ import org.yaml.snakeyaml.Yaml;
 public class DroneDamageModules
     extends Module
 {
+    @HighIsGood(false)
+    @Stackable(false)
+    @DefaultIntValue(0)
+    public int academyitem;
     /**
      * CPU need of module
      */
@@ -46,6 +55,13 @@ public class DroneDamageModules
     @Stackable(false)
     @DefaultRealValue(0.0)
     public double dronedamagebonus;
+    /**
+     * Used by AIR Academy types to indicate which T1 item they are equivalent to
+     */
+    @HighIsGood(false)
+    @Stackable(false)
+    @DefaultIntValue(0)
+    public int equivalentstandarditem;
     /**
      * Authoring has been moved to FSD.
      * meta group of type
@@ -96,12 +112,28 @@ public class DroneDamageModules
     @Stackable(true)
     @DefaultIntValue(0)
     public int requiredskill2level;
-    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {Cpu.INSTANCE, RequiredSkill1Level.INSTANCE, RequiredSkill1 .INSTANCE, RequiredSkill2Level.INSTANCE, TechLevel.INSTANCE, RequiredSkill2 .INSTANCE, DroneDamageBonus.INSTANCE, Hp.INSTANCE, MetaLevelOld.INSTANCE, MetaGroupID.INSTANCE, Power.INSTANCE })));
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetamarrnavymodule;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetdreadguristasmodule;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetgallentenavymodule;
+    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {RigSetDreadGuristasModule.INSTANCE, TechLevel.INSTANCE, DroneDamageBonus.INSTANCE, RigSetAmarrNavyModule.INSTANCE, Hp.INSTANCE, RigSetGallenteNavyModule.INSTANCE, Cpu.INSTANCE, RequiredSkill1Level.INSTANCE, AcademyItem.INSTANCE, RequiredSkill1 .INSTANCE, RequiredSkill2Level.INSTANCE, EquivalentStandardItem.INSTANCE, RequiredSkill2 .INSTANCE, MetaLevelOld.INSTANCE, MetaGroupID.INSTANCE, Power.INSTANCE })));
     public static final DroneDamageModules.MetaGroup METAGROUP = new DroneDamageModules.MetaGroup();
 
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
+            case  6325 :
+            {
+                return academyitem;
+            }
             case  50 :
             {
                 return cpu;
@@ -109,6 +141,10 @@ public class DroneDamageModules
             case  1255 :
             {
                 return dronedamagebonus;
+            }
+            case  6326 :
+            {
+                return equivalentstandarditem;
             }
             case  1692 :
             {
@@ -133,6 +169,18 @@ public class DroneDamageModules
             case  278 :
             {
                 return requiredskill2level;
+            }
+            case  6312 :
+            {
+                return rigsetamarrnavymodule;
+            }
+            case  6374 :
+            {
+                return rigsetdreadguristasmodule;
+            }
+            case  6314 :
+            {
+                return rigsetgallentenavymodule;
             }
             default:
             {

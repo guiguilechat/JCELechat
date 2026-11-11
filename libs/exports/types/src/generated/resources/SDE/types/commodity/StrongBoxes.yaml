@@ -300,7 +300,7 @@ types:
     id: 63783
     marketGroup: 2317
     mass: 1.0
-    name: Soldier of Fortune - Frigate Skill Crate
+    name: Soldier - Frigate Skill Crate
     portionSize: 1
     published: true
     volume: 1.0
@@ -308,7 +308,7 @@ types:
     id: 63784
     marketGroup: 2317
     mass: 1.0
-    name: Soldier of Fortune - Combat Frigate Crate
+    name: Soldier - Combat Frigate Crate
     portionSize: 1
     published: true
     volume: 2500.0
@@ -316,7 +316,7 @@ types:
     id: 63785
     marketGroup: 2317
     mass: 1.0
-    name: Soldier of Fortune - Support Frigate Crate
+    name: Soldier - Support Frigate Crate
     portionSize: 1
     published: true
     volume: 2500.0

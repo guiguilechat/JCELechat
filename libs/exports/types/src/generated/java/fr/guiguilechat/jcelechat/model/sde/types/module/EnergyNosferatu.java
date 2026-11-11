@@ -32,6 +32,9 @@ import fr.guiguilechat.jcelechat.model.sde.attributes.RemoteResistanceID;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1Level;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredThermoDynamicsSkill;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetAmarrNavyModule;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetDarkBloodModule;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetTrueSanshaModule;
 import fr.guiguilechat.jcelechat.model.sde.attributes.TechLevel;
 import fr.guiguilechat.jcelechat.model.sde.types.Module;
 import org.yaml.snakeyaml.LoaderOptions;
@@ -160,7 +163,19 @@ public class EnergyNosferatu
     @Stackable(true)
     @DefaultIntValue(0)
     public int requiredthermodynamicsskill;
-    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {CapacitorNeed.INSTANCE, TechLevel.INSTANCE, Duration.INSTANCE, Hp.INSTANCE, Cpu.INSTANCE, EnergyNeutralizerSignatureResolution.INSTANCE, RequiredSkill1Level.INSTANCE, MaxRange.INSTANCE, RequiredSkill1 .INSTANCE, OverloadSelfDurationBonus.INSTANCE, MetaLevelOld.INSTANCE, PowerTransferAmount.INSTANCE, RemoteResistanceID.INSTANCE, HeatDamage.INSTANCE, HeatAbsorbtionRateModifier.INSTANCE, RequiredThermoDynamicsSkill.INSTANCE, FalloffEffectiveness.INSTANCE, MetaGroupID.INSTANCE, Power.INSTANCE })));
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetamarrnavymodule;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetdarkbloodmodule;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsettruesanshamodule;
+    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {RigSetDarkBloodModule.INSTANCE, RigSetTrueSanshaModule.INSTANCE, CapacitorNeed.INSTANCE, TechLevel.INSTANCE, RigSetAmarrNavyModule.INSTANCE, Duration.INSTANCE, Hp.INSTANCE, Cpu.INSTANCE, EnergyNeutralizerSignatureResolution.INSTANCE, RequiredSkill1Level.INSTANCE, MaxRange.INSTANCE, RequiredSkill1 .INSTANCE, OverloadSelfDurationBonus.INSTANCE, MetaLevelOld.INSTANCE, PowerTransferAmount.INSTANCE, RemoteResistanceID.INSTANCE, HeatDamage.INSTANCE, HeatAbsorbtionRateModifier.INSTANCE, RequiredThermoDynamicsSkill.INSTANCE, FalloffEffectiveness.INSTANCE, MetaGroupID.INSTANCE, Power.INSTANCE })));
     public static final EnergyNosferatu.MetaGroup METAGROUP = new EnergyNosferatu.MetaGroup();
 
     @Override
@@ -229,6 +244,18 @@ public class EnergyNosferatu
             case  1212 :
             {
                 return requiredthermodynamicsskill;
+            }
+            case  6312 :
+            {
+                return rigsetamarrnavymodule;
+            }
+            case  6372 :
+            {
+                return rigsetdarkbloodmodule;
+            }
+            case  6373 :
+            {
+                return rigsettruesanshamodule;
             }
             default:
             {

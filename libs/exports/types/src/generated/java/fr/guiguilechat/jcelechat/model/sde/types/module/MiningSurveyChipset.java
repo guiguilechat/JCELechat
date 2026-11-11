@@ -29,6 +29,7 @@ import fr.guiguilechat.jcelechat.model.sde.attributes.MiningWasteProbabilityBonu
 import fr.guiguilechat.jcelechat.model.sde.attributes.Power;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1Level;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetMinmatarFleetModule;
 import fr.guiguilechat.jcelechat.model.sde.attributes.SurveyScanRange;
 import fr.guiguilechat.jcelechat.model.sde.attributes.TechLevel;
 import fr.guiguilechat.jcelechat.model.sde.types.Module;
@@ -117,6 +118,10 @@ public class MiningSurveyChipset
     @Stackable(true)
     @DefaultIntValue(0)
     public int requiredskill1level;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetminmatarfleetmodule;
     /**
      * Distance from thing to survey.
      */
@@ -124,7 +129,7 @@ public class MiningSurveyChipset
     @Stackable(true)
     @DefaultIntValue(0)
     public int surveyscanrange;
-    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {MiningCritChanceBonus.INSTANCE, MiningCritBonusYieldBonus.INSTANCE, MiningWasteProbabilityBonus.INSTANCE, SurveyScanRange.INSTANCE, CapacitorNeed.INSTANCE, TechLevel.INSTANCE, MaxGroupFitted.INSTANCE, Duration.INSTANCE, Hp.INSTANCE, Cpu.INSTANCE, MaxGroupOnline.INSTANCE, RequiredSkill1Level.INSTANCE, RequiredSkill1 .INSTANCE, DisallowRepeatingActivation.INSTANCE, MetaLevelOld.INSTANCE, MiningScannerUpgrade.INSTANCE, Power.INSTANCE })));
+    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {MiningCritChanceBonus.INSTANCE, MiningCritBonusYieldBonus.INSTANCE, MiningWasteProbabilityBonus.INSTANCE, SurveyScanRange.INSTANCE, CapacitorNeed.INSTANCE, TechLevel.INSTANCE, MaxGroupFitted.INSTANCE, Duration.INSTANCE, Hp.INSTANCE, RigSetMinmatarFleetModule.INSTANCE, Cpu.INSTANCE, MaxGroupOnline.INSTANCE, RequiredSkill1Level.INSTANCE, RequiredSkill1 .INSTANCE, DisallowRepeatingActivation.INSTANCE, MetaLevelOld.INSTANCE, MiningScannerUpgrade.INSTANCE, Power.INSTANCE })));
     public static final MiningSurveyChipset.MetaGroup METAGROUP = new MiningSurveyChipset.MetaGroup();
 
     @Override
@@ -181,6 +186,10 @@ public class MiningSurveyChipset
             case  277 :
             {
                 return requiredskill1level;
+            }
+            case  6315 :
+            {
+                return rigsetminmatarfleetmodule;
             }
             case  197 :
             {

@@ -6323,14 +6323,14 @@ types:
   95396:
     id: 95396
     marketGroup: 3632
-    name: Defiant Latten Metallic - Limited
+    name: Defiant Ochre Metallic - Limited
     portionSize: 1
     published: true
     volume: 0.1
   95397:
     id: 95397
     marketGroup: 3632
-    name: Defiant Latten Metallic - Unlimited
+    name: Defiant Ochre Metallic - Unlimited
     portionSize: 1
     published: true
     volume: 0.1
@@ -7444,6 +7444,244 @@ types:
     id: 96844
     marketGroup: 3632
     name: Entropic Rose Metallic - Unlimited
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98296:
+    id: 98296
+    marketGroup: 3633
+    name: Gradated Sunrise - Unlimited
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98297:
+    id: 98297
+    marketGroup: 3633
+    name: Gradated Sunrise - Limited
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98298:
+    id: 98298
+    marketGroup: 3633
+    name: Savage Palms - Unlimited
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98299:
+    id: 98299
+    marketGroup: 3633
+    name: Savage Palms - Limited
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98300:
+    id: 98300
+    marketGroup: 3633
+    name: Amarr Empire Emblem - Unlimited
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98301:
+    id: 98301
+    marketGroup: 3633
+    name: Amarr Empire Emblem - Limited
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98302:
+    id: 98302
+    marketGroup: 3633
+    name: Caldari State Emblem - Unlimited
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98303:
+    id: 98303
+    marketGroup: 3633
+    name: Caldari State Emblem - Limited
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98304:
+    id: 98304
+    marketGroup: 3633
+    name: Gallente Federation Emblem - Unlimited
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98305:
+    id: 98305
+    marketGroup: 3633
+    name: Gallente Federation Emblem - Limited
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98306:
+    id: 98306
+    marketGroup: 3633
+    name: Minmatar Republic Emblem - Unlimited
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98307:
+    id: 98307
+    marketGroup: 3633
+    name: Minmatar Republic Emblem - Limited
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98313:
+    id: 98313
+    marketGroup: 3632
+    name: Caliginous Glaze Metallic - Unlimited
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98314:
+    id: 98314
+    marketGroup: 3632
+    name: Caliginous Glaze Metallic - Limited
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98315:
+    id: 98315
+    marketGroup: 3632
+    name: Polished Skies Metallic - Unlimited
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98316:
+    id: 98316
+    marketGroup: 3632
+    name: Polished Skies Metallic - Limited
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98317:
+    id: 98317
+    marketGroup: 3632
+    name: Carmine Chrome Metallic - Unlimited
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98318:
+    id: 98318
+    marketGroup: 3632
+    name: Carmine Chrome Metallic - Limited
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98319:
+    id: 98319
+    marketGroup: 3632
+    name: Deep-Space Crimson Metallic - Unlimited
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98320:
+    id: 98320
+    marketGroup: 3632
+    name: Deep-Space Crimson Metallic - Limited
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98321:
+    id: 98321
+    marketGroup: 3632
+    name: Amber Comet Metallic - Unlimited
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98322:
+    id: 98322
+    marketGroup: 3632
+    name: Amber Comet Metallic - Limited
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98330:
+    id: 98330
+    marketGroup: 3655
+    name: Amber Comet Gloss - Unlimited
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98331:
+    id: 98331
+    marketGroup: 3655
+    name: Amber Comet Gloss - Limited
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98332:
+    id: 98332
+    marketGroup: 3654
+    name: Terracotta Core Satin - Unlimited
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98333:
+    id: 98333
+    marketGroup: 3654
+    name: Terracotta Core Satin - Limited
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98334:
+    id: 98334
+    marketGroup: 3654
+    name: Silken Vapors Satin - Unlimited
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98335:
+    id: 98335
+    marketGroup: 3654
+    name: Silken Vapors Satin - Limited
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98336:
+    id: 98336
+    marketGroup: 3654
+    name: Boosted Nightshade Satin - Unlimited
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98337:
+    id: 98337
+    marketGroup: 3654
+    name: Boosted Nightshade Satin - Limited
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98338:
+    id: 98338
+    marketGroup: 3653
+    name: Ultra-Indigo Matte - Unlimited
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98339:
+    id: 98339
+    marketGroup: 3653
+    name: Ultra-Indigo Matte - Limited
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98340:
+    id: 98340
+    marketGroup: 3654
+    name: Oceanic Coral Satin - Unlimited
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98341:
+    id: 98341
+    marketGroup: 3654
+    name: Oceanic Coral Satin - Limited
     portionSize: 1
     published: true
     volume: 0.1

@@ -116,6 +116,7 @@ types:
     radius: 500.0
     requiredskill1: 3424
     requiredskill1level: 2
+    rigsetdreadguristasmodule: 1
     shieldcapacitymultiplier: 0.85
     shieldrechargeratemultiplier: 0.69
     techlevel: 1

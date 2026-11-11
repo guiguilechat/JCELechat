@@ -80,7 +80,8 @@ types:
     requiredskill1: 30548
     requiredskill1level: 1
     subsystembonuscaldaricore: 15
-    subsystembonuscaldaricore2: 5
+    subsystembonuscaldaricore2: 5.0
+    subsystembonuscaldaricore3: -3
     subsystemslot: 125
     techlevel: 3
     volume: 40.0
@@ -101,11 +102,12 @@ types:
     requiredskill1: 30548
     requiredskill1level: 1
     subsystembonuscaldaricore: 5
-    subsystembonuscaldaricore2: -3
+    subsystembonuscaldaricore2: -3.0
     subsystemslot: 125
     techlevel: 3
     volume: 40.0
   45627:
+    armorhpbonusadd: 500
     fitstoshiptype: 29984
     hp: 40.0
     id: 45627
@@ -120,7 +122,7 @@ types:
     requiredskill1: 30548
     requiredskill1level: 1
     subsystembonuscaldaricore: -5
-    subsystembonuscaldaricore2: 10
+    subsystembonuscaldaricore2: 12.5
     subsystembonuscaldaricore3: 15
     subsystemslot: 125
     techlevel: 3
@@ -143,6 +145,7 @@ types:
     requiredskill1level: 1
     subsystembonusgallentecore: 15.0
     subsystembonusgallentecore2: 5.0
+    subsystembonusgallentecore3: -3
     subsystemslot: 125
     techlevel: 3
     volume: 40.0

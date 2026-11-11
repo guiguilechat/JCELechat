@@ -16,6 +16,7 @@ import fr.guiguilechat.jcelechat.model.sde.annotations.HighIsGood;
 import fr.guiguilechat.jcelechat.model.sde.annotations.Stackable;
 import fr.guiguilechat.jcelechat.model.sde.attributes.AIIgnoreDronesBelowSignatureRadius;
 import fr.guiguilechat.jcelechat.model.sde.attributes.AITankingModifierDrone;
+import fr.guiguilechat.jcelechat.model.sde.attributes.AcademyItem;
 import fr.guiguilechat.jcelechat.model.sde.attributes.AmmoLoaded;
 import fr.guiguilechat.jcelechat.model.sde.attributes.CanFitShipGroup01;
 import fr.guiguilechat.jcelechat.model.sde.attributes.CanFitShipGroup02;
@@ -26,6 +27,7 @@ import fr.guiguilechat.jcelechat.model.sde.attributes.ChargeSize;
 import fr.guiguilechat.jcelechat.model.sde.attributes.Cpu;
 import fr.guiguilechat.jcelechat.model.sde.attributes.DamageMultiplier;
 import fr.guiguilechat.jcelechat.model.sde.attributes.EmDamage;
+import fr.guiguilechat.jcelechat.model.sde.attributes.EquivalentStandardItem;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ExplosiveDamage;
 import fr.guiguilechat.jcelechat.model.sde.attributes.Falloff;
 import fr.guiguilechat.jcelechat.model.sde.attributes.HeatAbsorbtionRateModifier;
@@ -51,6 +53,9 @@ import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill4Level;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredThermoDynamicsSkill;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ResistanceKiller;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ResistanceKillerHull;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetAmarrNavyModule;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetDarkBloodModule;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetTrueSanshaModule;
 import fr.guiguilechat.jcelechat.model.sde.attributes.Slots;
 import fr.guiguilechat.jcelechat.model.sde.attributes.Speed;
 import fr.guiguilechat.jcelechat.model.sde.attributes.TargetModule;
@@ -79,6 +84,10 @@ public class EnergyWeapon
     @Stackable(true)
     @DefaultRealValue(0.7)
     public double aitankingmodifierdrone;
+    @HighIsGood(false)
+    @Stackable(false)
+    @DefaultIntValue(0)
+    public int academyitem;
     /**
      * A temporary attribute for projectile/hybrid weapons to indicate which charges they have loaded when created in newbie ships ala ammo.
      */
@@ -149,6 +158,13 @@ public class EnergyWeapon
     @Stackable(true)
     @DefaultRealValue(0.0)
     public double emdamage;
+    /**
+     * Used by AIR Academy types to indicate which T1 item they are equivalent to
+     */
+    @HighIsGood(false)
+    @Stackable(false)
+    @DefaultIntValue(0)
+    public int equivalentstandarditem;
     /**
      * Explosive damage done.
      */
@@ -318,6 +334,18 @@ public class EnergyWeapon
     @Stackable(true)
     @DefaultIntValue(0)
     public int resistancekillerhull;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetamarrnavymodule;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetdarkbloodmodule;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsettruesanshamodule;
     /**
      * The number of slots this module requires.  Only used for launchers, bays and turrets.
      */
@@ -360,7 +388,7 @@ public class EnergyWeapon
     @Stackable(false)
     @DefaultIntValue(0)
     public int typecolorscheme;
-    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {DamageMultiplier.INSTANCE, ChargeSize.INSTANCE, ReloadTime.INSTANCE, RequiredSkill4 .INSTANCE, CapacitorNeed.INSTANCE, RequiredSkill4Level.INSTANCE, Hp.INSTANCE, CanFitShipGroup01 .INSTANCE, CanFitShipGroup02 .INSTANCE, RequiredSkill1Level.INSTANCE, RequiredSkill2Level.INSTANCE, RequiredSkill3Level.INSTANCE, ChargeGroup1 .INSTANCE, HeatAbsorbtionRateModifier.INSTANCE, MetaGroupID.INSTANCE, ChargeGroup2 .INSTANCE, Power.INSTANCE, Falloff.INSTANCE, TrackingSpeed.INSTANCE, TechLevel.INSTANCE, TypeColorScheme.INSTANCE, OptimalSigRadius.INSTANCE, Slots.INSTANCE, Cpu.INSTANCE, EmDamage.INSTANCE, Speed.INSTANCE, ExplosiveDamage.INSTANCE, OverloadRofBonus.INSTANCE, KineticDamage.INSTANCE, MaxRange.INSTANCE, RequiredSkill1 .INSTANCE, ThermalDamage.INSTANCE, RequiredSkill2 .INSTANCE, RequiredSkill3 .INSTANCE, AITankingModifierDrone.INSTANCE, MetaLevelOld.INSTANCE, OverloadDamageModifier.INSTANCE, ResistanceKiller.INSTANCE, HeatDamage.INSTANCE, ResistanceKillerHull.INSTANCE, RequiredThermoDynamicsSkill.INSTANCE, TargetModule.INSTANCE, AmmoLoaded.INSTANCE, AIIgnoreDronesBelowSignatureRadius.INSTANCE })));
+    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {ChargeSize.INSTANCE, ReloadTime.INSTANCE, RequiredSkill4 .INSTANCE, CapacitorNeed.INSTANCE, RequiredSkill4Level.INSTANCE, Hp.INSTANCE, CanFitShipGroup01 .INSTANCE, CanFitShipGroup02 .INSTANCE, RequiredSkill1Level.INSTANCE, RequiredSkill2Level.INSTANCE, RequiredSkill3Level.INSTANCE, HeatAbsorbtionRateModifier.INSTANCE, MetaGroupID.INSTANCE, Power.INSTANCE, Falloff.INSTANCE, TrackingSpeed.INSTANCE, TechLevel.INSTANCE, RigSetAmarrNavyModule.INSTANCE, Slots.INSTANCE, Cpu.INSTANCE, Speed.INSTANCE, OverloadRofBonus.INSTANCE, AcademyItem.INSTANCE, MaxRange.INSTANCE, RequiredSkill1 .INSTANCE, EquivalentStandardItem.INSTANCE, RequiredSkill2 .INSTANCE, RequiredSkill3 .INSTANCE, OverloadDamageModifier.INSTANCE, ResistanceKiller.INSTANCE, HeatDamage.INSTANCE, ResistanceKillerHull.INSTANCE, RequiredThermoDynamicsSkill.INSTANCE, TargetModule.INSTANCE, AIIgnoreDronesBelowSignatureRadius.INSTANCE, DamageMultiplier.INSTANCE, ChargeGroup1 .INSTANCE, ChargeGroup2 .INSTANCE, RigSetDarkBloodModule.INSTANCE, RigSetTrueSanshaModule.INSTANCE, TypeColorScheme.INSTANCE, OptimalSigRadius.INSTANCE, EmDamage.INSTANCE, ExplosiveDamage.INSTANCE, KineticDamage.INSTANCE, ThermalDamage.INSTANCE, AITankingModifierDrone.INSTANCE, MetaLevelOld.INSTANCE, AmmoLoaded.INSTANCE })));
     public static final EnergyWeapon.MetaGroup METAGROUP = new EnergyWeapon.MetaGroup();
 
     @Override
@@ -373,6 +401,10 @@ public class EnergyWeapon
             case  1656 :
             {
                 return aitankingmodifierdrone;
+            }
+            case  6325 :
+            {
+                return academyitem;
             }
             case  127 :
             {
@@ -413,6 +445,10 @@ public class EnergyWeapon
             case  114 :
             {
                 return emdamage;
+            }
+            case  6326 :
+            {
+                return equivalentstandarditem;
             }
             case  116 :
             {
@@ -505,6 +541,18 @@ public class EnergyWeapon
             case  1979 :
             {
                 return resistancekillerhull;
+            }
+            case  6312 :
+            {
+                return rigsetamarrnavymodule;
+            }
+            case  6372 :
+            {
+                return rigsetdarkbloodmodule;
+            }
+            case  6373 :
+            {
+                return rigsettruesanshamodule;
             }
             case  47 :
             {

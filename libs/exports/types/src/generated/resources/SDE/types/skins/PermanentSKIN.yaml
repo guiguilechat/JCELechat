@@ -41276,6 +41276,160 @@ types:
     portionSize: 1
     published: true
     volume: 0.01
+  97769:
+    id: 97769
+    name: Tormentor Penumbral Shadows SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  97770:
+    id: 97770
+    name: Maller Penumbral Shadows SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  97771:
+    id: 97771
+    name: Oracle Penumbral Shadows SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  97772:
+    id: 97772
+    name: Oracle Navy Issue Penumbral Shadows SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  97773:
+    id: 97773
+    name: Abaddon Penumbral Shadows SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  97774:
+    id: 97774
+    name: Kestrel Penumbral Shadows SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  97775:
+    id: 97775
+    name: Moa Penumbral Shadows SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  97776:
+    id: 97776
+    name: Naga Penumbral Shadows SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  97777:
+    id: 97777
+    name: Naga Navy Issue Penumbral Shadows SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  97778:
+    id: 97778
+    name: Rokh Penumbral Shadows SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  97779:
+    id: 97779
+    name: Rifter Penumbral Shadows SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  97780:
+    id: 97780
+    name: Rupture Penumbral Shadows SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  97781:
+    id: 97781
+    name: Tornado Penumbral Shadows SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  97782:
+    id: 97782
+    name: Tornado Fleet Issue Penumbral Shadows SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  97783:
+    id: 97783
+    name: Maelstrom Penumbral Shadows SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  97784:
+    id: 97784
+    name: Tristan Penumbral Shadows SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  97785:
+    id: 97785
+    name: Thorax Penumbral Shadows SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  97786:
+    id: 97786
+    name: Hyperion Penumbral Shadows SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  97787:
+    id: 97787
+    name: Talos Penumbral Shadows SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  97788:
+    id: 97788
+    name: Talos Navy Issue Penumbral Shadows SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  97899:
+    id: 97899
+    marketGroup: 2030
+    name: Gila Penumbral Shadows SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  97900:
+    id: 97900
+    name: Alligator Penumbral Shadows SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  97901:
+    id: 97901
+    marketGroup: 2030
+    name: Vigilant Penumbral Shadows SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  97902:
+    id: 97902
+    marketGroup: 1963
+    name: Vindicator Penumbral Shadows SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  97903:
+    id: 97903
+    marketGroup: 1963
+    name: Bhaalgorn Penumbral Shadows SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
   98268:
     id: 98268
     name: Akoman Sanguinary Savant SKIN
@@ -41286,6 +41440,30 @@ types:
     id: 98484
     marketGroup: 2119
     name: Amarr Victory SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  98650:
+    id: 98650
+    name: Oracle Navy Issue Mandate of Faith SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  98651:
+    id: 98651
+    name: Naga Navy Issue State Regulator SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  98652:
+    id: 98652
+    name: Talos Navy Issue Presidential Agent SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  98653:
+    id: 98653
+    name: Tornado Fleet Issue Stark Strategist SKIN
     portionSize: 1
     published: true
     volume: 0.01

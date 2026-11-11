@@ -216,8 +216,8 @@ public class IrregularStructure
     public double signatureradius;
     @HighIsGood(false)
     @Stackable(true)
-    @DefaultIntValue(1)
-    public int smartbombdamageresistance;
+    @DefaultRealValue(1.0)
+    public double smartbombdamageresistance;
     /**
      * damage multiplier vs. thermal.
      */

@@ -342,6 +342,7 @@ types:
     radius: 10.0
     requiredskill1: 3394
     requiredskill1level: 3
+    rigsetdarkbloodmodule: 1
     techlevel: 1
     thermaldamageresistancebonus: -22.5
     volume: 5.0
@@ -364,6 +365,7 @@ types:
     radius: 10.0
     requiredskill1: 3394
     requiredskill1level: 3
+    rigsettruesanshamodule: 1
     techlevel: 1
     thermaldamageresistancebonus: -22.5
     volume: 5.0
@@ -386,6 +388,7 @@ types:
     radius: 10.0
     requiredskill1: 3394
     requiredskill1level: 3
+    rigsetshadowserpentismodule: 1
     techlevel: 1
     thermaldamageresistancebonus: -20.0
     volume: 5.0
@@ -406,6 +409,7 @@ types:
     radius: 10.0
     requiredskill1: 3394
     requiredskill1level: 3
+    rigsetdarkbloodmodule: 1
     techlevel: 1
     volume: 5.0
   14078:
@@ -425,6 +429,7 @@ types:
     radius: 10.0
     requiredskill1: 3394
     requiredskill1level: 3
+    rigsettruesanshamodule: 1
     techlevel: 1
     volume: 5.0
   14080:
@@ -444,6 +449,7 @@ types:
     radius: 10.0
     requiredskill1: 3394
     requiredskill1level: 3
+    rigsetshadowserpentismodule: 1
     techlevel: 1
     volume: 5.0
   14082:
@@ -463,6 +469,7 @@ types:
     radius: 10.0
     requiredskill1: 3394
     requiredskill1level: 3
+    rigsetdarkbloodmodule: 1
     techlevel: 1
     volume: 5.0
   14084:
@@ -482,6 +489,7 @@ types:
     radius: 10.0
     requiredskill1: 3394
     requiredskill1level: 3
+    rigsettruesanshamodule: 1
     techlevel: 1
     volume: 5.0
   14086:
@@ -501,6 +509,7 @@ types:
     radius: 10.0
     requiredskill1: 3394
     requiredskill1level: 3
+    rigsetshadowserpentismodule: 1
     techlevel: 1
     volume: 5.0
   14088:
@@ -520,6 +529,7 @@ types:
     radius: 10.0
     requiredskill1: 3394
     requiredskill1level: 3
+    rigsetdarkbloodmodule: 1
     techlevel: 1
     volume: 5.0
   14090:
@@ -539,6 +549,7 @@ types:
     radius: 10.0
     requiredskill1: 3394
     requiredskill1level: 3
+    rigsettruesanshamodule: 1
     techlevel: 1
     volume: 5.0
   14092:
@@ -558,6 +569,7 @@ types:
     radius: 10.0
     requiredskill1: 3394
     requiredskill1level: 3
+    rigsetshadowserpentismodule: 1
     techlevel: 1
     volume: 5.0
   14094:
@@ -576,6 +588,7 @@ types:
     radius: 10.0
     requiredskill1: 3394
     requiredskill1level: 3
+    rigsetdarkbloodmodule: 1
     techlevel: 1
     thermaldamageresistancebonus: -40.88
     volume: 5.0
@@ -595,6 +608,7 @@ types:
     radius: 10.0
     requiredskill1: 3394
     requiredskill1level: 3
+    rigsettruesanshamodule: 1
     techlevel: 1
     thermaldamageresistancebonus: -40.88
     volume: 5.0
@@ -614,6 +628,7 @@ types:
     radius: 10.0
     requiredskill1: 3394
     requiredskill1level: 3
+    rigsetshadowserpentismodule: 1
     techlevel: 1
     thermaldamageresistancebonus: -38.82
     volume: 5.0
@@ -1809,6 +1824,7 @@ types:
     radius: 10.0
     requiredskill1: 3394
     requiredskill1level: 3
+    rigsetamarrnavymodule: 1
     techlevel: 1
     thermaldamageresistancebonus: -40.88
     volume: 5.0
@@ -1829,6 +1845,7 @@ types:
     radius: 10.0
     requiredskill1: 3394
     requiredskill1level: 3
+    rigsetamarrnavymodule: 1
     techlevel: 1
     volume: 5.0
   15725:
@@ -1848,6 +1865,7 @@ types:
     radius: 10.0
     requiredskill1: 3394
     requiredskill1level: 3
+    rigsetamarrnavymodule: 1
     techlevel: 1
     volume: 5.0
   15727:
@@ -1867,6 +1885,7 @@ types:
     radius: 10.0
     requiredskill1: 3394
     requiredskill1level: 3
+    rigsetamarrnavymodule: 1
     techlevel: 1
     volume: 5.0
   15729:
@@ -1888,6 +1907,7 @@ types:
     radius: 10.0
     requiredskill1: 3394
     requiredskill1level: 3
+    rigsetamarrnavymodule: 1
     techlevel: 1
     thermaldamageresistancebonus: -22.5
     volume: 5.0
@@ -1907,6 +1927,7 @@ types:
     radius: 10.0
     requiredskill1: 3394
     requiredskill1level: 3
+    rigsetgallentenavymodule: 1
     techlevel: 1
     thermaldamageresistancebonus: -38.82
     volume: 5.0
@@ -1927,6 +1948,7 @@ types:
     radius: 10.0
     requiredskill1: 3394
     requiredskill1level: 3
+    rigsetgallentenavymodule: 1
     techlevel: 1
     volume: 5.0
   15735:
@@ -1946,6 +1968,7 @@ types:
     radius: 10.0
     requiredskill1: 3394
     requiredskill1level: 3
+    rigsetgallentenavymodule: 1
     techlevel: 1
     volume: 5.0
   15737:
@@ -1965,6 +1988,7 @@ types:
     radius: 10.0
     requiredskill1: 3394
     requiredskill1level: 3
+    rigsetgallentenavymodule: 1
     techlevel: 1
     volume: 5.0
   15739:
@@ -1986,6 +2010,7 @@ types:
     radius: 10.0
     requiredskill1: 3394
     requiredskill1level: 3
+    rigsetgallentenavymodule: 1
     techlevel: 1
     thermaldamageresistancebonus: -20.0
     volume: 5.0

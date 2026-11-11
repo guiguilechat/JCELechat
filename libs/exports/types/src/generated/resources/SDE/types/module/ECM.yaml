@@ -717,6 +717,7 @@ types:
     requiredskill1: 3427
     requiredskill1level: 1
     requiredthermodynamicsskill: 1
+    rigsetdreadguristasmodule: 1
     scangravimetricstrengthbonus: 2.9
     scanladarstrengthbonus: 2.9
     scanmagnetometricstrengthbonus: 2.9

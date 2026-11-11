@@ -30,6 +30,13 @@ import fr.guiguilechat.jcelechat.model.sde.attributes.Power;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1Level;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredThermoDynamicsSkill;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetAmarrNavyModule;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetDarkBloodModule;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetDominationAngelModule;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetGallenteNavyModule;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetMinmatarFleetModule;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetShadowSerpentisModule;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetTrueSanshaModule;
 import fr.guiguilechat.jcelechat.model.sde.attributes.TechLevel;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ThermalDamageResistanceBonus;
 import fr.guiguilechat.jcelechat.model.sde.types.Module;
@@ -145,6 +152,34 @@ public class ArmorHardener
     @Stackable(true)
     @DefaultIntValue(0)
     public int requiredthermodynamicsskill;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetamarrnavymodule;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetdarkbloodmodule;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetdominationangelmodule;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetgallentenavymodule;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetminmatarfleetmodule;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetshadowserpentismodule;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsettruesanshamodule;
     /**
      * 
      */
@@ -152,7 +187,7 @@ public class ArmorHardener
     @Stackable(false)
     @DefaultRealValue(0.0)
     public double thermaldamageresistancebonus;
-    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {CapacitorNeed.INSTANCE, TechLevel.INSTANCE, Duration.INSTANCE, Hp.INSTANCE, Cpu.INSTANCE, RequiredSkill1Level.INSTANCE, RequiredSkill1 .INSTANCE, EmDamageResistanceBonus.INSTANCE, OverloadHardeningBonus.INSTANCE, ExplosiveDamageResistanceBonus.INSTANCE, MetaLevelOld.INSTANCE, KineticDamageResistanceBonus.INSTANCE, ThermalDamageResistanceBonus.INSTANCE, HeatDamage.INSTANCE, HeatAbsorbtionRateModifier.INSTANCE, RequiredThermoDynamicsSkill.INSTANCE, MetaGroupID.INSTANCE, Power.INSTANCE })));
+    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {CapacitorNeed.INSTANCE, Duration.INSTANCE, Hp.INSTANCE, RequiredSkill1Level.INSTANCE, EmDamageResistanceBonus.INSTANCE, ExplosiveDamageResistanceBonus.INSTANCE, KineticDamageResistanceBonus.INSTANCE, ThermalDamageResistanceBonus.INSTANCE, HeatAbsorbtionRateModifier.INSTANCE, MetaGroupID.INSTANCE, Power.INSTANCE, RigSetDarkBloodModule.INSTANCE, RigSetTrueSanshaModule.INSTANCE, TechLevel.INSTANCE, RigSetShadowSerpentisModule.INSTANCE, RigSetAmarrNavyModule.INSTANCE, RigSetDominationAngelModule.INSTANCE, RigSetGallenteNavyModule.INSTANCE, RigSetMinmatarFleetModule.INSTANCE, Cpu.INSTANCE, RequiredSkill1 .INSTANCE, OverloadHardeningBonus.INSTANCE, MetaLevelOld.INSTANCE, HeatDamage.INSTANCE, RequiredThermoDynamicsSkill.INSTANCE })));
     public static final ArmorHardener.MetaGroup METAGROUP = new ArmorHardener.MetaGroup();
 
     @Override
@@ -213,6 +248,34 @@ public class ArmorHardener
             case  1212 :
             {
                 return requiredthermodynamicsskill;
+            }
+            case  6312 :
+            {
+                return rigsetamarrnavymodule;
+            }
+            case  6372 :
+            {
+                return rigsetdarkbloodmodule;
+            }
+            case  6376 :
+            {
+                return rigsetdominationangelmodule;
+            }
+            case  6314 :
+            {
+                return rigsetgallentenavymodule;
+            }
+            case  6315 :
+            {
+                return rigsetminmatarfleetmodule;
+            }
+            case  6375 :
+            {
+                return rigsetshadowserpentismodule;
+            }
+            case  6373 :
+            {
+                return rigsettruesanshamodule;
             }
             case  987 :
             {

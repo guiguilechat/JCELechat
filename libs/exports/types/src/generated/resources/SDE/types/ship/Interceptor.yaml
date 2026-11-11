@@ -76,7 +76,7 @@ types:
     shieldthermaldamageresonance: 0.7
     shielduniformity: 0.75
     shipbonus2af: 5.0
-    shipbonuscf: 10.0
+    shipbonuscf: 10
     shipbonuscf2: 10.0
     shipbonusrole1: -80.0
     shipbonusrole2: 100
@@ -173,7 +173,7 @@ types:
     shieldthermaldamageresonance: 0.7
     shielduniformity: 0.75
     shipbonus2af: 5.0
-    shipbonuscf: 10.0
+    shipbonuscf: 10
     shipbonuscf2: 10.0
     shiprolebonuswarpspeed: 60
     signatureradius: 34.0
@@ -844,7 +844,7 @@ types:
     shieldthermaldamageresonance: 0.7
     shielduniformity: 0.75
     shipbonus2af: 5.0
-    shipbonuscf: -4.0
+    shipbonuscf: -4
     shipbonusgf: 10.0
     shipbonusrole1: -80.0
     shipbonusrole2: 100

@@ -30,6 +30,7 @@ types:
     radius: 500.0
     requiredskill1: 3419
     requiredskill1level: 1
+    rigsetdominationangelmodule: 1
     shieldboostmultiplier: 36.0
     techlevel: 1
     volume: 5.0
@@ -48,6 +49,7 @@ types:
     radius: 500.0
     requiredskill1: 3419
     requiredskill1level: 1
+    rigsetdreadguristasmodule: 1
     shieldboostmultiplier: 37.5
     techlevel: 1
     volume: 5.0
@@ -174,6 +176,7 @@ types:
     radius: 500.0
     requiredskill1: 3419
     requiredskill1level: 1
+    rigsetcaldarinavymodule: 1
     shieldboostmultiplier: 37.5
     techlevel: 1
     volume: 5.0
@@ -192,6 +195,7 @@ types:
     radius: 500.0
     requiredskill1: 3419
     requiredskill1level: 1
+    rigsetminmatarfleetmodule: 1
     shieldboostmultiplier: 36.0
     techlevel: 1
     volume: 5.0
@@ -407,4 +411,26 @@ types:
     requiredskill1level: 5
     shieldboostmultiplier: 36.0
     techlevel: 2
+    volume: 5.0
+  97975:
+    capacitorneed: 24.0
+    cpu: 50.0
+    disallowrepeatingactivation: 1
+    duration: 20000.0
+    heatdamagebonus: 100
+    hp: 40.0
+    id: 97975
+    marketGroup: 613
+    maxtypefitted: 1
+    moduleaberrantshieldboostamplifiershieldboosterbonuseffect: 43.2
+    modulereactivationdelay: 120000
+    name: '''Vigilant'' Vital Shield Boost Amplifier'
+    portionSize: 1
+    power: 1
+    published: true
+    radius: 500.0
+    requiredskill1: 3419
+    requiredskill1level: 5
+    shieldboostmultiplier: 24.0
+    techlevel: 1
     volume: 5.0

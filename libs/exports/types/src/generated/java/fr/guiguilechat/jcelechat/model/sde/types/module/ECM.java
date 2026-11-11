@@ -31,6 +31,7 @@ import fr.guiguilechat.jcelechat.model.sde.attributes.RemoteResistanceID;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1Level;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredThermoDynamicsSkill;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetDreadGuristasModule;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ScanGravimetricStrengthBonus;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ScanLadarStrengthBonus;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ScanMagnetometricStrengthBonus;
@@ -156,6 +157,10 @@ public class ECM
     @Stackable(true)
     @DefaultIntValue(0)
     public int requiredthermodynamicsskill;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetdreadguristasmodule;
     /**
      * +/- modifier to the gravimetric strength of an electronic system.
      */
@@ -184,7 +189,7 @@ public class ECM
     @Stackable(false)
     @DefaultRealValue(0.0)
     public double scanradarstrengthbonus;
-    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {CapacitorNeed.INSTANCE, TechLevel.INSTANCE, Duration.INSTANCE, OverloadECMStrengthBonus.INSTANCE, Hp.INSTANCE, ScanGravimetricStrengthBonus.INSTANCE, ScanLadarStrengthBonus.INSTANCE, ScanMagnetometricStrengthBonus.INSTANCE, ScanRadarStrengthBonus.INSTANCE, Cpu.INSTANCE, RequiredSkill1Level.INSTANCE, MaxRange.INSTANCE, RequiredSkill1 .INSTANCE, MetaLevelOld.INSTANCE, RemoteResistanceID.INSTANCE, HeatDamage.INSTANCE, HeatAbsorbtionRateModifier.INSTANCE, RequiredThermoDynamicsSkill.INSTANCE, MetaGroupID.INSTANCE, FalloffEffectiveness.INSTANCE, Power.INSTANCE, EwTargetJam.INSTANCE })));
+    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {CapacitorNeed.INSTANCE, RigSetDreadGuristasModule.INSTANCE, TechLevel.INSTANCE, Duration.INSTANCE, OverloadECMStrengthBonus.INSTANCE, Hp.INSTANCE, ScanGravimetricStrengthBonus.INSTANCE, ScanLadarStrengthBonus.INSTANCE, ScanMagnetometricStrengthBonus.INSTANCE, ScanRadarStrengthBonus.INSTANCE, Cpu.INSTANCE, RequiredSkill1Level.INSTANCE, MaxRange.INSTANCE, RequiredSkill1 .INSTANCE, MetaLevelOld.INSTANCE, RemoteResistanceID.INSTANCE, HeatDamage.INSTANCE, HeatAbsorbtionRateModifier.INSTANCE, RequiredThermoDynamicsSkill.INSTANCE, MetaGroupID.INSTANCE, FalloffEffectiveness.INSTANCE, Power.INSTANCE, EwTargetJam.INSTANCE })));
     public static final ECM.MetaGroup METAGROUP = new ECM.MetaGroup();
 
     @Override
@@ -249,6 +254,10 @@ public class ECM
             case  1212 :
             {
                 return requiredthermodynamicsskill;
+            }
+            case  6374 :
+            {
+                return rigsetdreadguristasmodule;
             }
             case  238 :
             {

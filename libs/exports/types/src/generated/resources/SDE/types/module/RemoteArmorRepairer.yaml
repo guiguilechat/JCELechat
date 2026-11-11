@@ -1038,6 +1038,7 @@ types:
     requiredskill1: 24568
     requiredskill1level: 1
     requiredthermodynamicsskill: 1
+    rigsetdarkbloodmodule: 1
     techlevel: 1
     volume: 4000.0
   41468:
@@ -1067,6 +1068,7 @@ types:
     requiredskill1: 24568
     requiredskill1level: 1
     requiredthermodynamicsskill: 1
+    rigsetshadowserpentismodule: 1
     techlevel: 1
     volume: 4000.0
   84985:
@@ -1202,6 +1204,7 @@ types:
     requiredskill1: 16069
     requiredskill1level: 3
     requiredthermodynamicsskill: 1
+    rigsetamarrnavymodule: 1
     techlevel: 1
     volume: 25.0
   93841:
@@ -1229,6 +1232,7 @@ types:
     requiredskill1: 16069
     requiredskill1level: 3
     requiredthermodynamicsskill: 1
+    rigsetgallentenavymodule: 1
     techlevel: 1
     volume: 25.0
   97648:

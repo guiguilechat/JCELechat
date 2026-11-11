@@ -151,7 +151,7 @@ types:
     fighterabilitymissilesdamagemultiplier: 1
     fighterabilitymissilesdamagereductionfactor: 5.0
     fighterabilitymissilesdamagereductionsensitivity: 5.5
-    fighterabilitymissilesdamagetherm: 207.0
+    fighterabilitymissilesdamagetherm: 207
     fighterabilitymissilesduration: 14000
     fighterabilitymissilesexplosionradius: 400
     fighterabilitymissilesexplosionvelocity: 70
@@ -197,7 +197,7 @@ types:
   23061:
     agility: 700.0
     fighterabilityantifightermissileresistance: 1
-    fighterabilityattackmissiledamageexp: 93.0
+    fighterabilityattackmissiledamageexp: 93
     fighterabilityattackmissiledamagemultiplier: 1
     fighterabilityattackmissileduration: 5000
     fighterabilityattackmissileexplosionradius: 185
@@ -392,7 +392,7 @@ types:
     fighterabilitymissilesdamagemultiplier: 1
     fighterabilitymissilesdamagereductionfactor: 2.0
     fighterabilitymissilesdamagereductionsensitivity: 5.5
-    fighterabilitymissilesdamagetherm: 42.0
+    fighterabilitymissilesdamagetherm: 42
     fighterabilitymissilesduration: 3500
     fighterabilitymissilesexplosionradius: 15
     fighterabilitymissilesexplosionvelocity: 300
@@ -701,7 +701,7 @@ types:
     fighterabilitymissilesdamagemultiplier: 1
     fighterabilitymissilesdamagereductionfactor: 2.0
     fighterabilitymissilesdamagereductionsensitivity: 5.5
-    fighterabilitymissilesdamagetherm: 46.0
+    fighterabilitymissilesdamagetherm: 46
     fighterabilitymissilesduration: 3500
     fighterabilitymissilesexplosionradius: 15
     fighterabilitymissilesexplosionvelocity: 300
@@ -907,7 +907,7 @@ types:
     fighterabilitymissilesdamagemultiplier: 1
     fighterabilitymissilesdamagereductionfactor: 5.0
     fighterabilitymissilesdamagereductionsensitivity: 5.5
-    fighterabilitymissilesdamagetherm: 228.0
+    fighterabilitymissilesdamagetherm: 228
     fighterabilitymissilesduration: 14000
     fighterabilitymissilesexplosionradius: 400
     fighterabilitymissilesexplosionvelocity: 70
@@ -955,7 +955,7 @@ types:
   40559:
     agility: 700.0
     fighterabilityantifightermissileresistance: 1
-    fighterabilityattackmissiledamageexp: 102.0
+    fighterabilityattackmissiledamageexp: 102
     fighterabilityattackmissiledamagemultiplier: 1
     fighterabilityattackmissileduration: 5000
     fighterabilityattackmissileexplosionradius: 185
@@ -1022,7 +1022,7 @@ types:
   83579:
     agility: 700.0
     fighterabilityantifightermissileresistance: 1
-    fighterabilityattackmissiledamageem: 103.0
+    fighterabilityattackmissiledamageem: 108.0
     fighterabilityattackmissiledamagemultiplier: 1
     fighterabilityattackmissileduration: 5000
     fighterabilityattackmissileexplosionradius: 185
@@ -1038,7 +1038,7 @@ types:
     fighterabilitymicrowarpdriveduration: 20000
     fighterabilitymicrowarpdrivesignatureradiusbonus: 500
     fighterabilitymicrowarpdrivespeedbonus: 500
-    fighterabilitymissilesdamageem: 187.5
+    fighterabilitymissilesdamageem: 196.5
     fighterabilitymissilesdamagemultiplier: 1
     fighterabilitymissilesdamagereductionfactor: 5.0
     fighterabilitymissilesdamagereductionsensitivity: 5.5
@@ -1057,7 +1057,7 @@ types:
     mass: 1000.0
     maxlockedtargets: 6
     maxtargetrange: 70000.0
-    maxvelocity: 867.0
+    maxvelocity: 910.0
     metagroupid: 4
     metalevelold: 8.0
     name: Imperial Navy Templar
@@ -1071,9 +1071,9 @@ types:
     requiredskill1level: 1
     requiredskill2: 23069
     requiredskill2level: 1
-    scanradarstrength: 7.0
+    scanradarstrength: 10.0
     scanresolution: 800.0
-    shieldcapacity: 5445.0
+    shieldcapacity: 7260.0
     shieldemdamageresonance: 1.0
     shieldexplosivedamageresonance: 1.0
     shieldkineticdamageresonance: 1.0
@@ -1088,7 +1088,7 @@ types:
   83582:
     agility: 700.0
     fighterabilityantifightermissileresistance: 1
-    fighterabilityattackmissiledamagekin: 113.5
+    fighterabilityattackmissiledamagekin: 118.5
     fighterabilityattackmissiledamagemultiplier: 1
     fighterabilityattackmissileduration: 5000
     fighterabilityattackmissileexplosionradius: 185
@@ -1104,7 +1104,7 @@ types:
     fighterabilitymicrowarpdriveduration: 20000
     fighterabilitymicrowarpdrivesignatureradiusbonus: 500
     fighterabilitymicrowarpdrivespeedbonus: 500
-    fighterabilitymissilesdamagekin: 208.0
+    fighterabilitymissilesdamagekin: 219.0
     fighterabilitymissilesdamagemultiplier: 1
     fighterabilitymissilesdamagereductionfactor: 5.0
     fighterabilitymissilesdamagereductionsensitivity: 5.5
@@ -1123,7 +1123,7 @@ types:
     mass: 1000.0
     maxlockedtargets: 6
     maxtargetrange: 70000.0
-    maxvelocity: 785.0
+    maxvelocity: 824.0
     metagroupid: 4
     metalevelold: 8.0
     name: Caldari Navy Dragonfly
@@ -1137,9 +1137,9 @@ types:
     requiredskill1level: 1
     requiredskill2: 23069
     requiredskill2level: 1
-    scangravimetricstrength: 7.0
+    scangravimetricstrength: 10.0
     scanresolution: 800.0
-    shieldcapacity: 5445.0
+    shieldcapacity: 7260.0
     shieldemdamageresonance: 1.0
     shieldexplosivedamageresonance: 1.0
     shieldkineticdamageresonance: 1.0
@@ -1155,7 +1155,7 @@ types:
     agility: 700.0
     fighterabilityantifightermissileresistance: 1
     fighterabilityattackmissiledamagemultiplier: 1
-    fighterabilityattackmissiledamagetherm: 118.5
+    fighterabilityattackmissiledamagetherm: 124.5
     fighterabilityattackmissileduration: 5000
     fighterabilityattackmissileexplosionradius: 185
     fighterabilityattackmissileexplosionvelocity: 105
@@ -1173,7 +1173,7 @@ types:
     fighterabilitymissilesdamagemultiplier: 1
     fighterabilitymissilesdamagereductionfactor: 5.0
     fighterabilitymissilesdamagereductionsensitivity: 5.5
-    fighterabilitymissilesdamagetherm: 217.5
+    fighterabilitymissilesdamagetherm: 228
     fighterabilitymissilesduration: 14000
     fighterabilitymissilesexplosionradius: 400
     fighterabilitymissilesexplosionvelocity: 70
@@ -1189,7 +1189,7 @@ types:
     mass: 1000.0
     maxlockedtargets: 6
     maxtargetrange: 70000.0
-    maxvelocity: 743.0
+    maxvelocity: 780.0
     metagroupid: 4
     metalevelold: 8.0
     name: Federation Navy Firbolg
@@ -1203,9 +1203,9 @@ types:
     requiredskill1level: 1
     requiredskill2: 23069
     requiredskill2level: 1
-    scanmagnetometricstrength: 7.0
+    scanmagnetometricstrength: 10.0
     scanresolution: 800.0
-    shieldcapacity: 5445.0
+    shieldcapacity: 7260.0
     shieldemdamageresonance: 1.0
     shieldexplosivedamageresonance: 1.0
     shieldkineticdamageresonance: 1.0
@@ -1220,7 +1220,7 @@ types:
   83584:
     agility: 700.0
     fighterabilityantifightermissileresistance: 1
-    fighterabilityattackmissiledamageexp: 97.5
+    fighterabilityattackmissiledamageexp: 102
     fighterabilityattackmissiledamagemultiplier: 1
     fighterabilityattackmissileduration: 5000
     fighterabilityattackmissileexplosionradius: 185
@@ -1236,7 +1236,7 @@ types:
     fighterabilitymicrowarpdriveduration: 20000
     fighterabilitymicrowarpdrivesignatureradiusbonus: 500
     fighterabilitymicrowarpdrivespeedbonus: 500
-    fighterabilitymissilesdamageexp: 178.0
+    fighterabilitymissilesdamageexp: 186.0
     fighterabilitymissilesdamagemultiplier: 1
     fighterabilitymissilesdamagereductionfactor: 5.0
     fighterabilitymissilesdamagereductionsensitivity: 5.5
@@ -1255,7 +1255,7 @@ types:
     mass: 1000.0
     maxlockedtargets: 6
     maxtargetrange: 70000.0
-    maxvelocity: 908.0
+    maxvelocity: 953.0
     metagroupid: 4
     metalevelold: 8.0
     name: Republic Fleet Einherji
@@ -1269,9 +1269,9 @@ types:
     requiredskill1level: 1
     requiredskill2: 23069
     requiredskill2level: 1
-    scanladarstrength: 7.0
+    scanladarstrength: 10.0
     scanresolution: 800.0
-    shieldcapacity: 5445.0
+    shieldcapacity: 7260.0
     shieldemdamageresonance: 1.0
     shieldexplosivedamageresonance: 1.0
     shieldkineticdamageresonance: 1.0
@@ -1293,7 +1293,7 @@ types:
     fighterabilityevasivemaneuverssignatureradiusbonus: -80
     fighterabilityevasivemaneuversspeedbonus: 200
     fighterabilityevasivemaneuversthermresonance: 0.5
-    fighterabilitymissilesdamageem: 40.0
+    fighterabilitymissilesdamageem: 42.0
     fighterabilitymissilesdamagemultiplier: 1
     fighterabilitymissilesdamagereductionfactor: 2.0
     fighterabilitymissilesdamagereductionsensitivity: 5.5
@@ -1317,7 +1317,7 @@ types:
     mass: 1000.0
     maxlockedtargets: 6
     maxtargetrange: 60000.0
-    maxvelocity: 1040.0
+    maxvelocity: 1092.0
     metagroupid: 4
     metalevelold: 8.0
     name: Imperial Navy Equite
@@ -1331,9 +1331,9 @@ types:
     requiredskill1level: 1
     requiredskill2: 23069
     requiredskill2level: 1
-    scanradarstrength: 8.0
+    scanradarstrength: 12.0
     scanresolution: 950.0
-    shieldcapacity: 2640.0
+    shieldcapacity: 3520.0
     shieldemdamageresonance: 1.0
     shieldexplosivedamageresonance: 1.0
     shieldkineticdamageresonance: 1.0
@@ -1355,7 +1355,7 @@ types:
     fighterabilityevasivemaneuverssignatureradiusbonus: -80
     fighterabilityevasivemaneuversspeedbonus: 200
     fighterabilityevasivemaneuversthermresonance: 0.5
-    fighterabilitymissilesdamagekin: 42.0
+    fighterabilitymissilesdamagekin: 44.0
     fighterabilitymissilesdamagemultiplier: 1
     fighterabilitymissilesdamagereductionfactor: 2.0
     fighterabilitymissilesdamagereductionsensitivity: 5.5
@@ -1379,7 +1379,7 @@ types:
     mass: 1000.0
     maxlockedtargets: 6
     maxtargetrange: 60000.0
-    maxvelocity: 941.0
+    maxvelocity: 988.0
     metagroupid: 4
     metalevelold: 8.0
     name: Caldari Navy Locust
@@ -1393,9 +1393,9 @@ types:
     requiredskill1level: 1
     requiredskill2: 23069
     requiredskill2level: 1
-    scangravimetricstrength: 8.0
+    scangravimetricstrength: 12.0
     scanresolution: 950.0
-    shieldcapacity: 2640.0
+    shieldcapacity: 3520.0
     shieldemdamageresonance: 1.0
     shieldexplosivedamageresonance: 1.0
     shieldkineticdamageresonance: 1.0
@@ -1420,7 +1420,7 @@ types:
     fighterabilitymissilesdamagemultiplier: 1
     fighterabilitymissilesdamagereductionfactor: 2.0
     fighterabilitymissilesdamagereductionsensitivity: 5.5
-    fighterabilitymissilesdamagetherm: 44.0
+    fighterabilitymissilesdamagetherm: 46
     fighterabilitymissilesduration: 3500
     fighterabilitymissilesexplosionradius: 15
     fighterabilitymissilesexplosionvelocity: 300
@@ -1441,7 +1441,7 @@ types:
     mass: 1000.0
     maxlockedtargets: 6
     maxtargetrange: 60000.0
-    maxvelocity: 892.0
+    maxvelocity: 937.0
     metagroupid: 4
     metalevelold: 8.0
     name: Federation Navy Satyr
@@ -1455,9 +1455,9 @@ types:
     requiredskill1level: 1
     requiredskill2: 23069
     requiredskill2level: 1
-    scanmagnetometricstrength: 8.0
+    scanmagnetometricstrength: 12.0
     scanresolution: 950.0
-    shieldcapacity: 2640.0
+    shieldcapacity: 3520.0
     shieldemdamageresonance: 1.0
     shieldexplosivedamageresonance: 1.0
     shieldkineticdamageresonance: 1.0
@@ -1479,7 +1479,7 @@ types:
     fighterabilityevasivemaneuverssignatureradiusbonus: -80
     fighterabilityevasivemaneuversspeedbonus: 200
     fighterabilityevasivemaneuversthermresonance: 0.5
-    fighterabilitymissilesdamageexp: 38.0
+    fighterabilitymissilesdamageexp: 40.0
     fighterabilitymissilesdamagemultiplier: 1
     fighterabilitymissilesdamagereductionfactor: 2.0
     fighterabilitymissilesdamagereductionsensitivity: 5.5
@@ -1503,7 +1503,7 @@ types:
     mass: 1000.0
     maxlockedtargets: 6
     maxtargetrange: 60000.0
-    maxvelocity: 1090.0
+    maxvelocity: 1145.0
     metagroupid: 4
     metalevelold: 8.0
     name: Republic Fleet Gram
@@ -1517,9 +1517,9 @@ types:
     requiredskill1level: 1
     requiredskill2: 23069
     requiredskill2level: 1
-    scanladarstrength: 8.0
+    scanladarstrength: 12.0
     scanresolution: 950.0
-    shieldcapacity: 2640.0
+    shieldcapacity: 3520.0
     shieldemdamageresonance: 1.0
     shieldexplosivedamageresonance: 1.0
     shieldkineticdamageresonance: 1.0

@@ -249,6 +249,7 @@ types:
     published: true
     requiredskill1: 3425
     requiredskill1level: 1
+    rigsetdominationangelmodule: 1
     techlevel: 1
     volume: 5.0
   14031:
@@ -265,6 +266,7 @@ types:
     published: true
     requiredskill1: 3425
     requiredskill1level: 1
+    rigsetdreadguristasmodule: 1
     techlevel: 1
     volume: 5.0
   14033:
@@ -280,6 +282,7 @@ types:
     published: true
     requiredskill1: 3425
     requiredskill1level: 1
+    rigsetdominationangelmodule: 1
     techlevel: 1
     thermaldamageresistancebonus: -37.5
     volume: 5.0
@@ -296,6 +299,7 @@ types:
     published: true
     requiredskill1: 3425
     requiredskill1level: 1
+    rigsetdreadguristasmodule: 1
     techlevel: 1
     thermaldamageresistancebonus: -39.4
     volume: 5.0
@@ -313,6 +317,7 @@ types:
     published: true
     requiredskill1: 3425
     requiredskill1level: 1
+    rigsetdominationangelmodule: 1
     techlevel: 1
     volume: 5.0
   14039:
@@ -329,6 +334,7 @@ types:
     published: true
     requiredskill1: 3425
     requiredskill1level: 1
+    rigsetdreadguristasmodule: 1
     techlevel: 1
     volume: 5.0
   14041:
@@ -345,6 +351,7 @@ types:
     published: true
     requiredskill1: 3425
     requiredskill1level: 1
+    rigsetdominationangelmodule: 1
     techlevel: 1
     volume: 5.0
   14043:
@@ -361,6 +368,7 @@ types:
     published: true
     requiredskill1: 3425
     requiredskill1level: 1
+    rigsetdreadguristasmodule: 1
     techlevel: 1
     volume: 5.0
   14606:
@@ -761,6 +769,7 @@ types:
     published: true
     requiredskill1: 3425
     requiredskill1level: 1
+    rigsetcaldarinavymodule: 1
     techlevel: 1
     volume: 5.0
   15911:
@@ -777,6 +786,7 @@ types:
     published: true
     requiredskill1: 3425
     requiredskill1level: 1
+    rigsetcaldarinavymodule: 1
     techlevel: 1
     volume: 5.0
   15913:
@@ -792,6 +802,7 @@ types:
     published: true
     requiredskill1: 3425
     requiredskill1level: 1
+    rigsetcaldarinavymodule: 1
     techlevel: 1
     thermaldamageresistancebonus: -39.4
     volume: 5.0
@@ -809,6 +820,7 @@ types:
     published: true
     requiredskill1: 3425
     requiredskill1level: 1
+    rigsetcaldarinavymodule: 1
     techlevel: 1
     volume: 5.0
   15917:
@@ -825,6 +837,7 @@ types:
     published: true
     requiredskill1: 3425
     requiredskill1level: 1
+    rigsetminmatarfleetmodule: 1
     techlevel: 1
     volume: 5.0
   15919:
@@ -841,6 +854,7 @@ types:
     published: true
     requiredskill1: 3425
     requiredskill1level: 1
+    rigsetminmatarfleetmodule: 1
     techlevel: 1
     volume: 5.0
   15921:
@@ -856,6 +870,7 @@ types:
     published: true
     requiredskill1: 3425
     requiredskill1level: 1
+    rigsetminmatarfleetmodule: 1
     techlevel: 1
     thermaldamageresistancebonus: -37.5
     volume: 5.0
@@ -873,6 +888,7 @@ types:
     published: true
     requiredskill1: 3425
     requiredskill1level: 1
+    rigsetminmatarfleetmodule: 1
     techlevel: 1
     volume: 5.0
   19209:

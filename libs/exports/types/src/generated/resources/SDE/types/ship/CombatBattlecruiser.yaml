@@ -838,7 +838,7 @@ types:
     kineticdamageresonance: 0.67
     lowslots: 7
     maincolor: 16777215
-    marketGroup: 1704
+    marketGroup: 3867
     mass: 11800000.0
     maxdirectionalscanrange: 2.147483647E12
     maxdirectionalvelocity: 2000
@@ -930,7 +930,7 @@ types:
     launcherslotsleft: 7
     lowslots: 4
     maincolor: 16777215
-    marketGroup: 1704
+    marketGroup: 3866
     mass: 13500000.0
     maxdirectionalscanrange: 2.147483647E12
     maxdirectionalvelocity: 2000
@@ -1020,7 +1020,7 @@ types:
     kineticdamageresonance: 0.67
     lowslots: 6
     maincolor: 16777215
-    marketGroup: 1704
+    marketGroup: 3865
     mass: 15500000.0
     maxdirectionalscanrange: 2.147483647E12
     maxdirectionalvelocity: 2000
@@ -1113,7 +1113,7 @@ types:
     launcherslotsleft: 3
     lowslots: 6
     maincolor: 16777215
-    marketGroup: 1704
+    marketGroup: 3868
     mass: 12800000.0
     maxdirectionalscanrange: 2.147483647E12
     maxdirectionalvelocity: 2000
@@ -1296,7 +1296,7 @@ types:
     launcherslotsleft: 6
     lowslots: 5
     maincolor: 16777215
-    marketGroup: 1704
+    marketGroup: 3868
     mass: 12400000.0
     maxdirectionalscanrange: 2.147483647E12
     maxdirectionalvelocity: 2000
@@ -1386,7 +1386,7 @@ types:
     kineticdamageresonance: 0.67
     lowslots: 4
     maincolor: 16777215
-    marketGroup: 1704
+    marketGroup: 3866
     mass: 14250000.0
     maxdirectionalscanrange: 2.147483647E12
     maxdirectionalvelocity: 2000
@@ -1451,7 +1451,7 @@ types:
     armoruniformity: 0.75
     basejumpbridgecapacitorcost: 14500
     basewarpspeed: 1
-    capacitorcapacity: 2900.0
+    capacitorcapacity: 3000.0
     covertopsandreconopscloakmoduledelay: 30000
     cpuoutput: 400
     dronebandwidth: 100
@@ -1477,7 +1477,7 @@ types:
     kineticdamageresonance: 0.67
     lowslots: 6
     maincolor: 16777215
-    marketGroup: 1704
+    marketGroup: 3867
     mass: 12700000.0
     maxdirectionalscanrange: 2.147483647E12
     maxdirectionalvelocity: 2000
@@ -1569,7 +1569,7 @@ types:
     launcherslotsleft: 1
     lowslots: 7
     maincolor: 16777215
-    marketGroup: 1704
+    marketGroup: 3865
     mass: 15300000.0
     maxdirectionalscanrange: 2.147483647E12
     maxdirectionalvelocity: 2000

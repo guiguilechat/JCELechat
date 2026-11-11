@@ -7,7 +7,7 @@ types:
     id: 92565
     marketGroup: 3849
     mass: 1.0E+35
-    name: Raspite X-Grade
+    name: Flawed Raspite
     orebasictype: 1228
     portionSize: 100
     price: 23.0
@@ -23,6 +23,78 @@ types:
     asteroidradiusgrowthfactor: 0.011
     asteroidradiusunitsize: 600
     id: 92818
+    marketGroup: 3849
+    mass: 1.0E+35
+    name: Compressed Flawed Raspite
+    orebasictype: 1228
+    portionSize: 100
+    price: 23.0
+    published: true
+    reprocessingskilltype: 60377
+    requiredskill1: 3386
+    requiredskill1level: 1
+    stasiswebifierresistance: 1.0
+    volume: 0.01
+  96286:
+    asteroidmaxradius: 16255
+    asteroidmetalevel: 4
+    asteroidradiusgrowthfactor: 0.35
+    asteroidradiusunitsize: 600
+    id: 96286
+    marketGroup: 3849
+    mass: 1.0E+35
+    name: Raspite Z-Grade
+    orebasictype: 1228
+    portionSize: 100
+    price: 23.0
+    published: true
+    reprocessingskilltype: 60377
+    requiredskill1: 3386
+    requiredskill1level: 1
+    stasiswebifierresistance: 1.0
+    volume: 1.0
+  96291:
+    asteroidmaxradius: 16255
+    asteroidmetalevel: 4
+    asteroidradiusgrowthfactor: 0.35
+    asteroidradiusunitsize: 600
+    id: 96291
+    marketGroup: 3849
+    mass: 1.0E+35
+    name: Compressed Raspite Z-Grade
+    orebasictype: 1228
+    portionSize: 100
+    price: 23.0
+    published: true
+    reprocessingskilltype: 60377
+    requiredskill1: 3386
+    requiredskill1level: 1
+    stasiswebifierresistance: 1.0
+    volume: 0.01
+  97559:
+    asteroidmaxradius: 16255
+    asteroidmetalevel: 4
+    asteroidradiusgrowthfactor: 0.35
+    asteroidradiusunitsize: 600
+    id: 97559
+    marketGroup: 3849
+    mass: 1.0E+35
+    name: Raspite X-Grade
+    orebasictype: 1228
+    portionSize: 100
+    price: 23.0
+    published: true
+    reprocessingskilltype: 60377
+    requiredskill1: 3386
+    requiredskill1level: 1
+    stasiswebifierresistance: 1.0
+    volume: 1.0
+  97564:
+    asteroidmaxradius: 16255
+    asteroidmetalevel: 4
+    asteroidradiusgrowthfactor: 0.35
+    asteroidradiusunitsize: 600
+    id: 97564
     marketGroup: 3849
     mass: 1.0E+35
     name: Compressed Raspite X-Grade

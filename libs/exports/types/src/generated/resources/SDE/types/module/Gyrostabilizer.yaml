@@ -77,6 +77,7 @@ types:
     published: true
     requiredskill1: 3318
     requiredskill1level: 1
+    rigsetdominationangelmodule: 1
     speedmultiplier: 0.89
     techlevel: 1
     volume: 5.0
@@ -179,6 +180,7 @@ types:
     published: true
     requiredskill1: 3318
     requiredskill1level: 1
+    rigsetminmatarfleetmodule: 1
     speedmultiplier: 0.89
     techlevel: 1
     volume: 5.0

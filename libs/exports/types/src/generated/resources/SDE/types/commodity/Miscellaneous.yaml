@@ -734,7 +734,7 @@ types:
     portionSize: 1
     published: true
     stasiswebifierresistance: 1.0
-    volume: 60.0
+    volume: 30.0
   2653:
     aspectratioheight: 1
     aspectratiowidth: 1

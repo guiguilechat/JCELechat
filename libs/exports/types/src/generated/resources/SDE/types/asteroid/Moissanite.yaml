@@ -7,7 +7,7 @@ types:
     id: 92567
     marketGroup: 3849
     mass: 1.0E+35
-    name: Moissanite X-Grade
+    name: Flawed Moissanite
     orebasictype: 1228
     portionSize: 100
     price: 23.0
@@ -23,6 +23,78 @@ types:
     asteroidradiusgrowthfactor: 0.011
     asteroidradiusunitsize: 600
     id: 92820
+    marketGroup: 3849
+    mass: 1.0E+35
+    name: Compressed Flawed Moissanite
+    orebasictype: 1228
+    portionSize: 100
+    price: 23.0
+    published: true
+    reprocessingskilltype: 60377
+    requiredskill1: 3386
+    requiredskill1level: 1
+    stasiswebifierresistance: 1.0
+    volume: 0.01
+  96289:
+    asteroidmaxradius: 16255
+    asteroidmetalevel: 4
+    asteroidradiusgrowthfactor: 0.35
+    asteroidradiusunitsize: 600
+    id: 96289
+    marketGroup: 3849
+    mass: 1.0E+35
+    name: Moissanite Z-Grade
+    orebasictype: 1228
+    portionSize: 100
+    price: 23.0
+    published: true
+    reprocessingskilltype: 60377
+    requiredskill1: 3386
+    requiredskill1level: 1
+    stasiswebifierresistance: 1.0
+    volume: 1.0
+  96293:
+    asteroidmaxradius: 16255
+    asteroidmetalevel: 4
+    asteroidradiusgrowthfactor: 0.35
+    asteroidradiusunitsize: 600
+    id: 96293
+    marketGroup: 3849
+    mass: 1.0E+35
+    name: Compressed Moissanite Z-Grade
+    orebasictype: 1228
+    portionSize: 100
+    price: 23.0
+    published: true
+    reprocessingskilltype: 60377
+    requiredskill1: 3386
+    requiredskill1level: 1
+    stasiswebifierresistance: 1.0
+    volume: 0.01
+  97561:
+    asteroidmaxradius: 16255
+    asteroidmetalevel: 4
+    asteroidradiusgrowthfactor: 0.35
+    asteroidradiusunitsize: 600
+    id: 97561
+    marketGroup: 3849
+    mass: 1.0E+35
+    name: Moissanite X-Grade
+    orebasictype: 1228
+    portionSize: 100
+    price: 23.0
+    published: true
+    reprocessingskilltype: 60377
+    requiredskill1: 3386
+    requiredskill1level: 1
+    stasiswebifierresistance: 1.0
+    volume: 1.0
+  97569:
+    asteroidmaxradius: 16255
+    asteroidmetalevel: 4
+    asteroidradiusgrowthfactor: 0.35
+    asteroidradiusunitsize: 600
+    id: 97569
     marketGroup: 3849
     mass: 1.0E+35
     name: Compressed Moissanite X-Grade

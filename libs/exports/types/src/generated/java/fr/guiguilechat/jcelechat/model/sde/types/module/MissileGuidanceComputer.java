@@ -33,6 +33,8 @@ import fr.guiguilechat.jcelechat.model.sde.attributes.ReloadTime;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1Level;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredThermoDynamicsSkill;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetCaldariNavyModule;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetMinmatarFleetModule;
 import fr.guiguilechat.jcelechat.model.sde.attributes.TechLevel;
 import fr.guiguilechat.jcelechat.model.sde.types.Module;
 import org.yaml.snakeyaml.LoaderOptions;
@@ -160,7 +162,15 @@ public class MissileGuidanceComputer
     @Stackable(true)
     @DefaultIntValue(0)
     public int requiredthermodynamicsskill;
-    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {ChargeSize.INSTANCE, MissileVelocityBonus.INSTANCE, ReloadTime.INSTANCE, CapacitorNeed.INSTANCE, TechLevel.INSTANCE, Duration.INSTANCE, Hp.INSTANCE, AoeVelocityBonus.INSTANCE, OverloadTrackingModuleStrengthBonus.INSTANCE, AoeCloudSizeBonus.INSTANCE, Cpu.INSTANCE, ExplosionDelayBonus.INSTANCE, RequiredSkill1Level.INSTANCE, RequiredSkill1 .INSTANCE, MetaLevelOld.INSTANCE, HeatDamage.INSTANCE, ChargeGroup1 .INSTANCE, HeatAbsorbtionRateModifier.INSTANCE, RequiredThermoDynamicsSkill.INSTANCE, Power.INSTANCE })));
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetcaldarinavymodule;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetminmatarfleetmodule;
+    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {ChargeSize.INSTANCE, MissileVelocityBonus.INSTANCE, ReloadTime.INSTANCE, CapacitorNeed.INSTANCE, TechLevel.INSTANCE, Duration.INSTANCE, RigSetCaldariNavyModule.INSTANCE, Hp.INSTANCE, RigSetMinmatarFleetModule.INSTANCE, AoeVelocityBonus.INSTANCE, OverloadTrackingModuleStrengthBonus.INSTANCE, AoeCloudSizeBonus.INSTANCE, Cpu.INSTANCE, ExplosionDelayBonus.INSTANCE, RequiredSkill1Level.INSTANCE, RequiredSkill1 .INSTANCE, MetaLevelOld.INSTANCE, HeatDamage.INSTANCE, ChargeGroup1 .INSTANCE, HeatAbsorbtionRateModifier.INSTANCE, RequiredThermoDynamicsSkill.INSTANCE, Power.INSTANCE })));
     public static final MissileGuidanceComputer.MetaGroup METAGROUP = new MissileGuidanceComputer.MetaGroup();
 
     @Override
@@ -233,6 +243,14 @@ public class MissileGuidanceComputer
             case  1212 :
             {
                 return requiredthermodynamicsskill;
+            }
+            case  6313 :
+            {
+                return rigsetcaldarinavymodule;
+            }
+            case  6315 :
+            {
+                return rigsetminmatarfleetmodule;
             }
             default:
             {

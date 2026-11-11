@@ -24,6 +24,8 @@ import fr.guiguilechat.jcelechat.model.sde.attributes.MissileVelocityBonus;
 import fr.guiguilechat.jcelechat.model.sde.attributes.Power;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1Level;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetCaldariNavyModule;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetMinmatarFleetModule;
 import fr.guiguilechat.jcelechat.model.sde.attributes.TechLevel;
 import fr.guiguilechat.jcelechat.model.sde.types.Module;
 import org.yaml.snakeyaml.LoaderOptions;
@@ -88,7 +90,15 @@ public class MissileGuidanceEnhancer
     @Stackable(true)
     @DefaultIntValue(0)
     public int requiredskill1level;
-    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {AoeCloudSizeBonus.INSTANCE, Cpu.INSTANCE, MissileVelocityBonus.INSTANCE, ExplosionDelayBonus.INSTANCE, RequiredSkill1Level.INSTANCE, RequiredSkill1 .INSTANCE, TechLevel.INSTANCE, Hp.INSTANCE, MetaLevelOld.INSTANCE, Power.INSTANCE, AoeVelocityBonus.INSTANCE })));
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetcaldarinavymodule;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetminmatarfleetmodule;
+    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {MissileVelocityBonus.INSTANCE, TechLevel.INSTANCE, RigSetCaldariNavyModule.INSTANCE, Hp.INSTANCE, RigSetMinmatarFleetModule.INSTANCE, AoeVelocityBonus.INSTANCE, AoeCloudSizeBonus.INSTANCE, Cpu.INSTANCE, ExplosionDelayBonus.INSTANCE, RequiredSkill1Level.INSTANCE, RequiredSkill1 .INSTANCE, MetaLevelOld.INSTANCE, Power.INSTANCE })));
     public static final MissileGuidanceEnhancer.MetaGroup METAGROUP = new MissileGuidanceEnhancer.MetaGroup();
 
     @Override
@@ -125,6 +135,14 @@ public class MissileGuidanceEnhancer
             case  277 :
             {
                 return requiredskill1level;
+            }
+            case  6313 :
+            {
+                return rigsetcaldarinavymodule;
+            }
+            case  6315 :
+            {
+                return rigsetminmatarfleetmodule;
             }
             default:
             {

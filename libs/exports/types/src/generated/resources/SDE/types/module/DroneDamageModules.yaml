@@ -123,6 +123,7 @@ types:
     requiredskill1level: 1
     requiredskill2: 3436
     requiredskill2level: 1
+    rigsetgallentenavymodule: 1
     techlevel: 1
     volume: 5.0
   33844:
@@ -142,6 +143,7 @@ types:
     requiredskill1level: 1
     requiredskill2: 3436
     requiredskill2level: 1
+    rigsetamarrnavymodule: 1
     techlevel: 1
     volume: 5.0
   33846:
@@ -161,6 +163,7 @@ types:
     requiredskill1level: 1
     requiredskill2: 3436
     requiredskill2level: 1
+    rigsetdreadguristasmodule: 1
     techlevel: 1
     volume: 5.0
   33848:

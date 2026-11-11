@@ -96,6 +96,7 @@ types:
     radius: 500.0
     requiredskill1: 3424
     requiredskill1level: 2
+    rigsetdarkbloodmodule: 1
     shieldcapacitymultiplier: 1.0
     shieldrechargeratemultiplier: 1.0
     techlevel: 1
@@ -117,6 +118,7 @@ types:
     radius: 500.0
     requiredskill1: 3424
     requiredskill1level: 2
+    rigsettruesanshamodule: 1
     shieldcapacitymultiplier: 1.0
     shieldrechargeratemultiplier: 1.0
     techlevel: 1
@@ -138,6 +140,7 @@ types:
     radius: 500.0
     requiredskill1: 3424
     requiredskill1level: 2
+    rigsetshadowserpentismodule: 1
     shieldcapacitymultiplier: 1.0
     shieldrechargeratemultiplier: 1.0
     techlevel: 1

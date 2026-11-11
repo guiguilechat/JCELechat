@@ -25,6 +25,11 @@ import fr.guiguilechat.jcelechat.model.sde.attributes.MetaLevelOld;
 import fr.guiguilechat.jcelechat.model.sde.attributes.Power;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1Level;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetAmarrNavyModule;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetDarkBloodModule;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetGallenteNavyModule;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetShadowSerpentisModule;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetTrueSanshaModule;
 import fr.guiguilechat.jcelechat.model.sde.attributes.TechLevel;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ThermalDamageResistanceBonus;
 import fr.guiguilechat.jcelechat.model.sde.types.Module;
@@ -105,6 +110,26 @@ public class EnergizedArmorMembrane
     @Stackable(true)
     @DefaultIntValue(0)
     public int requiredskill1level;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetamarrnavymodule;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetdarkbloodmodule;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetgallentenavymodule;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetshadowserpentismodule;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsettruesanshamodule;
     /**
      * 
      */
@@ -112,7 +137,7 @@ public class EnergizedArmorMembrane
     @Stackable(false)
     @DefaultRealValue(0.0)
     public double thermaldamageresistancebonus;
-    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {TechLevel.INSTANCE, Hp.INSTANCE, Cpu.INSTANCE, ArmorHPMultiplier.INSTANCE, RequiredSkill1Level.INSTANCE, RequiredSkill1 .INSTANCE, EmDamageResistanceBonus.INSTANCE, ExplosiveDamageResistanceBonus.INSTANCE, MetaLevelOld.INSTANCE, KineticDamageResistanceBonus.INSTANCE, ThermalDamageResistanceBonus.INSTANCE, MetaGroupID.INSTANCE, Power.INSTANCE })));
+    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {RigSetDarkBloodModule.INSTANCE, RigSetTrueSanshaModule.INSTANCE, TechLevel.INSTANCE, RigSetShadowSerpentisModule.INSTANCE, RigSetAmarrNavyModule.INSTANCE, Hp.INSTANCE, RigSetGallenteNavyModule.INSTANCE, Cpu.INSTANCE, ArmorHPMultiplier.INSTANCE, RequiredSkill1Level.INSTANCE, RequiredSkill1 .INSTANCE, EmDamageResistanceBonus.INSTANCE, ExplosiveDamageResistanceBonus.INSTANCE, MetaLevelOld.INSTANCE, KineticDamageResistanceBonus.INSTANCE, ThermalDamageResistanceBonus.INSTANCE, MetaGroupID.INSTANCE, Power.INSTANCE })));
     public static final EnergizedArmorMembrane.MetaGroup METAGROUP = new EnergizedArmorMembrane.MetaGroup();
 
     @Override
@@ -153,6 +178,26 @@ public class EnergizedArmorMembrane
             case  277 :
             {
                 return requiredskill1level;
+            }
+            case  6312 :
+            {
+                return rigsetamarrnavymodule;
+            }
+            case  6372 :
+            {
+                return rigsetdarkbloodmodule;
+            }
+            case  6314 :
+            {
+                return rigsetgallentenavymodule;
+            }
+            case  6375 :
+            {
+                return rigsetshadowserpentismodule;
+            }
+            case  6373 :
+            {
+                return rigsettruesanshamodule;
             }
             case  987 :
             {

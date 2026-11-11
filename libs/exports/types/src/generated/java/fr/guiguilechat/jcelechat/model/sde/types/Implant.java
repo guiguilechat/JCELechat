@@ -27,6 +27,7 @@ import fr.guiguilechat.jcelechat.model.sde.types.implant.CyberMissile;
 import fr.guiguilechat.jcelechat.model.sde.types.implant.CyberNavigation;
 import fr.guiguilechat.jcelechat.model.sde.types.implant.CyberProduction;
 import fr.guiguilechat.jcelechat.model.sde.types.implant.CyberResourceProcessing;
+import fr.guiguilechat.jcelechat.model.sde.types.implant.CyberRigging;
 import fr.guiguilechat.jcelechat.model.sde.types.implant.CyberScanning;
 import fr.guiguilechat.jcelechat.model.sde.types.implant.CyberScience;
 import fr.guiguilechat.jcelechat.model.sde.types.implant.CyberShields;
@@ -99,7 +100,7 @@ public abstract class Implant
 
         @Override
         public Collection<IMetaGroup<? extends Implant>> groups() {
-            return Arrays.asList(Cyberimplant.METAGROUP, Booster.METAGROUP, CyberArmor.METAGROUP, CyberDrones.METAGROUP, CyberElectronicSystems.METAGROUP, CyberEngineering.METAGROUP, CyberGunnery.METAGROUP, CyberProduction.METAGROUP, CyberLeadership.METAGROUP, CyberLearning.METAGROUP, CyberMissile.METAGROUP, CyberNavigation.METAGROUP, CyberScience.METAGROUP, CyberShields.METAGROUP, CyberXSpecials.METAGROUP, CyberTargeting.METAGROUP, CyberResourceProcessing.METAGROUP, CyberScanning.METAGROUP, CyberBiology.METAGROUP, SpecialEditionImplant.METAGROUP);
+            return Arrays.asList(Cyberimplant.METAGROUP, Booster.METAGROUP, CyberArmor.METAGROUP, CyberDrones.METAGROUP, CyberElectronicSystems.METAGROUP, CyberEngineering.METAGROUP, CyberGunnery.METAGROUP, CyberProduction.METAGROUP, CyberLeadership.METAGROUP, CyberLearning.METAGROUP, CyberMissile.METAGROUP, CyberNavigation.METAGROUP, CyberScience.METAGROUP, CyberShields.METAGROUP, CyberXSpecials.METAGROUP, CyberRigging.METAGROUP, CyberTargeting.METAGROUP, CyberResourceProcessing.METAGROUP, CyberScanning.METAGROUP, CyberBiology.METAGROUP, SpecialEditionImplant.METAGROUP);
         }
     }
 }

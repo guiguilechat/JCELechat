@@ -95,6 +95,7 @@ types:
     requiredskill2: 32797
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsetdarkbloodmodule: 1
     techlevel: 1
     thermaldamageresistancebonus: -20.0
     volume: 4000.0
@@ -129,6 +130,7 @@ types:
     requiredskill2: 32797
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsetshadowserpentismodule: 1
     techlevel: 1
     thermaldamageresistancebonus: -20.0
     volume: 4000.0

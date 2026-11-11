@@ -759,6 +759,7 @@ types:
     requiredskill1level: 5
     requiredskill2: 3424
     requiredskill2level: 5
+    rigsetamarrnavymodule: 1
     scangravimetricstrengthpercent: 100
     scanladarstrengthpercent: 100
     scanmagnetometricstrengthpercent: 100
@@ -819,6 +820,7 @@ types:
     requiredskill1level: 5
     requiredskill2: 3424
     requiredskill2level: 5
+    rigsetminmatarfleetmodule: 1
     scangravimetricstrengthpercent: 100
     scanladarstrengthpercent: 100
     scanmagnetometricstrengthpercent: 100
@@ -879,6 +881,7 @@ types:
     requiredskill1level: 5
     requiredskill2: 3424
     requiredskill2level: 5
+    rigsetgallentenavymodule: 1
     scangravimetricstrengthpercent: 100
     scanladarstrengthpercent: 100
     scanmagnetometricstrengthpercent: 100
@@ -939,6 +942,7 @@ types:
     requiredskill1level: 5
     requiredskill2: 3424
     requiredskill2level: 5
+    rigsetcaldarinavymodule: 1
     scangravimetricstrengthpercent: 100
     scanladarstrengthpercent: 100
     scanmagnetometricstrengthpercent: 100

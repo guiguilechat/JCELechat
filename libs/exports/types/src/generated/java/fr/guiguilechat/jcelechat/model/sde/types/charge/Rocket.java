@@ -14,6 +14,7 @@ import fr.guiguilechat.jcelechat.model.sde.annotations.DefaultIntValue;
 import fr.guiguilechat.jcelechat.model.sde.annotations.DefaultRealValue;
 import fr.guiguilechat.jcelechat.model.sde.annotations.HighIsGood;
 import fr.guiguilechat.jcelechat.model.sde.annotations.Stackable;
+import fr.guiguilechat.jcelechat.model.sde.attributes.AcademyItem;
 import fr.guiguilechat.jcelechat.model.sde.attributes.Agility;
 import fr.guiguilechat.jcelechat.model.sde.attributes.AimedLaunch;
 import fr.guiguilechat.jcelechat.model.sde.attributes.AoeCloudSize;
@@ -24,6 +25,7 @@ import fr.guiguilechat.jcelechat.model.sde.attributes.ArmorPiercingChance;
 import fr.guiguilechat.jcelechat.model.sde.attributes.DetonationRange;
 import fr.guiguilechat.jcelechat.model.sde.attributes.EmDamage;
 import fr.guiguilechat.jcelechat.model.sde.attributes.EmDamageResonance;
+import fr.guiguilechat.jcelechat.model.sde.attributes.EquivalentStandardItem;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ExplosionDelay;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ExplosiveDamage;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ExplosiveDamageResonance;
@@ -49,6 +51,10 @@ import org.yaml.snakeyaml.Yaml;
 public class Rocket
     extends Charge
 {
+    @HighIsGood(false)
+    @Stackable(false)
+    @DefaultIntValue(0)
+    public int academyitem;
     /**
      * The agility of the object.
      */
@@ -119,6 +125,13 @@ public class Rocket
     @Stackable(false)
     @DefaultRealValue(1.0)
     public double emdamageresonance;
+    /**
+     * Used by AIR Academy types to indicate which T1 item they are equivalent to
+     */
+    @HighIsGood(false)
+    @Stackable(false)
+    @DefaultIntValue(0)
+    public int equivalentstandarditem;
     /**
      * The amount of milliseconds before the object explodes.
      */
@@ -255,12 +268,16 @@ public class Rocket
     @Stackable(false)
     @DefaultRealValue(1.0)
     public double thermaldamageresonance;
-    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {AimedLaunch.INSTANCE, Agility.INSTANCE, Hp.INSTANCE, LauncherGroup.INSTANCE, AoeDamageReductionFactor.INSTANCE, StructureUniformity.INSTANCE, AoeVelocity.INSTANCE, AoeCloudSize.INSTANCE, AoeFalloff.INSTANCE, RequiredSkill1Level.INSTANCE, RequiredSkill2Level.INSTANCE, ExplosionDelay.INSTANCE, MetaGroupID.INSTANCE, MaxVelocity.INSTANCE, TechLevel.INSTANCE, DetonationRange.INSTANCE, KineticDamageResonance.INSTANCE, ThermalDamageResonance.INSTANCE, ExplosiveDamageResonance.INSTANCE, EmDamageResonance.INSTANCE, EmDamage.INSTANCE, ExplosiveDamage.INSTANCE, KineticDamage.INSTANCE, ThermalDamage.INSTANCE, RequiredSkill1 .INSTANCE, RequiredSkill2 .INSTANCE, MetaLevelOld.INSTANCE, ArmorPiercingChance.INSTANCE })));
+    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {AimedLaunch.INSTANCE, Agility.INSTANCE, Hp.INSTANCE, LauncherGroup.INSTANCE, AoeDamageReductionFactor.INSTANCE, StructureUniformity.INSTANCE, AoeVelocity.INSTANCE, AoeCloudSize.INSTANCE, AoeFalloff.INSTANCE, RequiredSkill1Level.INSTANCE, RequiredSkill2Level.INSTANCE, ExplosionDelay.INSTANCE, MetaGroupID.INSTANCE, MaxVelocity.INSTANCE, TechLevel.INSTANCE, DetonationRange.INSTANCE, KineticDamageResonance.INSTANCE, ThermalDamageResonance.INSTANCE, ExplosiveDamageResonance.INSTANCE, EmDamageResonance.INSTANCE, EmDamage.INSTANCE, ExplosiveDamage.INSTANCE, KineticDamage.INSTANCE, AcademyItem.INSTANCE, ThermalDamage.INSTANCE, RequiredSkill1 .INSTANCE, EquivalentStandardItem.INSTANCE, RequiredSkill2 .INSTANCE, MetaLevelOld.INSTANCE, ArmorPiercingChance.INSTANCE })));
     public static final Rocket.MetaGroup METAGROUP = new Rocket.MetaGroup();
 
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
+            case  6325 :
+            {
+                return academyitem;
+            }
             case  70 :
             {
                 return agility;
@@ -300,6 +317,10 @@ public class Rocket
             case  113 :
             {
                 return emdamageresonance;
+            }
+            case  6326 :
+            {
+                return equivalentstandarditem;
             }
             case  281 :
             {

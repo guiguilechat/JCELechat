@@ -202,7 +202,7 @@ types:
     fighterabilitymissilesdamagemultiplier: 1
     fighterabilitymissilesdamagereductionfactor: 5.0
     fighterabilitymissilesdamagereductionsensitivity: 5.5
-    fighterabilitymissilesdamagetherm: 359.0
+    fighterabilitymissilesdamagetherm: 359
     fighterabilitymissilesduration: 14000
     fighterabilitymissilesexplosionradius: 350
     fighterabilitymissilesexplosionvelocity: 100
@@ -245,7 +245,7 @@ types:
   47140:
     agility: 700.0
     fighterabilityantifightermissileresistance: 1
-    fighterabilityattackmissiledamageexp: 161.0
+    fighterabilityattackmissiledamageexp: 161
     fighterabilityattackmissiledamagemultiplier: 1
     fighterabilityattackmissileduration: 5000
     fighterabilityattackmissileexplosionradius: 160
@@ -452,7 +452,7 @@ types:
     fighterabilitymissilesdamagemultiplier: 1
     fighterabilitymissilesdamagereductionfactor: 5.0
     fighterabilitymissilesdamagereductionsensitivity: 5.5
-    fighterabilitymissilesdamagetherm: 395.0
+    fighterabilitymissilesdamagetherm: 395
     fighterabilitymissilesduration: 14000
     fighterabilitymissilesexplosionradius: 350
     fighterabilitymissilesexplosionvelocity: 100
@@ -496,7 +496,7 @@ types:
   47144:
     agility: 700.0
     fighterabilityantifightermissileresistance: 1
-    fighterabilityattackmissiledamageexp: 177.0
+    fighterabilityattackmissiledamageexp: 177
     fighterabilityattackmissiledamagemultiplier: 1
     fighterabilityattackmissileduration: 5000
     fighterabilityattackmissileexplosionradius: 160
@@ -683,7 +683,7 @@ types:
     fighterabilitymissilesdamagemultiplier: 1
     fighterabilitymissilesdamagereductionfactor: 2.0
     fighterabilitymissilesdamagereductionsensitivity: 5.5
-    fighterabilitymissilesdamagetherm: 109.0
+    fighterabilitymissilesdamagetherm: 109
     fighterabilitymissilesduration: 3500
     fighterabilitymissilesexplosionradius: 15
     fighterabilitymissilesexplosionvelocity: 300
@@ -856,7 +856,7 @@ types:
     fighterabilitymissilesdamagemultiplier: 1
     fighterabilitymissilesdamagereductionfactor: 2.0
     fighterabilitymissilesdamagereductionsensitivity: 5.5
-    fighterabilitymissilesdamagetherm: 120.0
+    fighterabilitymissilesdamagetherm: 120
     fighterabilitymissilesduration: 3500
     fighterabilitymissilesexplosionradius: 15
     fighterabilitymissilesexplosionvelocity: 300

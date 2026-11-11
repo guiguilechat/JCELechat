@@ -64,6 +64,7 @@ types:
     published: true
     requiredskill1: 3427
     requiredskill1level: 3
+    rigsetdreadguristasmodule: 1
     techlevel: 1
     volume: 5.0
   85007:
@@ -98,5 +99,6 @@ types:
     published: true
     requiredskill1: 3427
     requiredskill1level: 3
+    rigsetcaldarinavymodule: 1
     techlevel: 1
     volume: 5.0

@@ -82,9 +82,9 @@ locations:
     - Stock Exchange
     solarSystem: 0IRK-R
     solarSystemId: 30001643
-  0LTQ-C V - Moon 18 - Intaki Space Police Assembly Plant:
+  0LTQ-C V - Moon 18 - Syndicate Space Police Assembly Plant:
     id: 60013459
-    name: 0LTQ-C V - Moon 18 - Intaki Space Police Assembly Plant
+    name: 0LTQ-C V - Moon 18 - Syndicate Space Police Assembly Plant
     services:
     - Bounty Missions
     - Cloning
@@ -285,9 +285,9 @@ locations:
     - Reprocessing Plant
     solarSystem: 0Z-VHC
     solarSystemId: 30001599
-  1-NKVT X - Intaki Space Police Logistic Support:
+  1-NKVT X - Syndicate Space Police Logistic Support:
     id: 60013444
-    name: 1-NKVT X - Intaki Space Police Logistic Support
+    name: 1-NKVT X - Syndicate Space Police Logistic Support
     services:
     - Bounty Missions
     - Cloning
@@ -568,9 +568,9 @@ locations:
     - Stock Exchange
     solarSystem: 2RV-06
     solarSystemId: 30001615
-  2X-PQG III - Moon 17 - Intaki Syndicate Academy:
+  2X-PQG III - Moon 17 - State Syndicate Academy:
     id: 60013468
-    name: 2X-PQG III - Moon 17 - Intaki Syndicate Academy
+    name: 2X-PQG III - Moon 17 - State Syndicate Academy
     services:
     - Bounty Missions
     - Cloning
@@ -682,9 +682,9 @@ locations:
     - Surgery
     solarSystem: 31-MLU
     solarSystemId: 30003329
-  31-MLU X - Moon 8 - Intaki Syndicate Bureau:
+  31-MLU X - Moon 8 - State Syndicate Bureau:
     id: 60013489
-    name: 31-MLU X - Moon 8 - Intaki Syndicate Bureau
+    name: 31-MLU X - Moon 8 - State Syndicate Bureau
     services:
     - Bounty Missions
     - Cloning
@@ -725,9 +725,9 @@ locations:
     - Surgery
     solarSystem: 319-3D
     solarSystemId: 30004722
-  35-RK9 IX - Moon 4 - Intaki Syndicate Bureau:
+  35-RK9 IX - Moon 4 - State Syndicate Bureau:
     id: 60013540
-    name: 35-RK9 IX - Moon 4 - Intaki Syndicate Bureau
+    name: 35-RK9 IX - Moon 4 - State Syndicate Bureau
     services:
     - Bounty Missions
     - Cloning
@@ -850,9 +850,9 @@ locations:
     - Reprocessing Plant
     solarSystem: 37S-KO
     solarSystemId: 30001868
-  3KNK-A IX - Moon 12 - Intaki Syndicate Bureau:
+  3KNK-A IX - Moon 12 - State Syndicate Bureau:
     id: 60013531
-    name: 3KNK-A IX - Moon 12 - Intaki Syndicate Bureau
+    name: 3KNK-A IX - Moon 12 - State Syndicate Bureau
     services:
     - Bounty Missions
     - Cloning
@@ -910,9 +910,9 @@ locations:
     - Reprocessing Plant
     solarSystem: 3KNK-A
     solarSystemId: 30003322
-  3MOG-V X - Moon 2 - Intaki Syndicate Bureau:
+  3MOG-V X - Moon 2 - State Syndicate Bureau:
     id: 60013528
-    name: 3MOG-V X - Moon 2 - Intaki Syndicate Bureau
+    name: 3MOG-V X - Moon 2 - State Syndicate Bureau
     services:
     - Bounty Missions
     - Cloning
@@ -1124,9 +1124,9 @@ locations:
     - Reprocessing Plant
     solarSystem: 4L-E5P
     solarSystemId: 30003351
-  5-FGQI V - Moon 13 - Intaki Syndicate Academy:
+  5-FGQI V - Moon 13 - State Syndicate Academy:
     id: 60013534
-    name: 5-FGQI V - Moon 13 - Intaki Syndicate Academy
+    name: 5-FGQI V - Moon 13 - State Syndicate Academy
     services:
     - Bounty Missions
     - Cloning
@@ -1393,9 +1393,9 @@ locations:
     - Stock Exchange
     solarSystem: 54-VNO
     solarSystemId: 30001480
-  57-YRU IV - Moon 9 - Intaki Space Police Logistic Support:
+  57-YRU IV - Moon 9 - Syndicate Space Police Logistic Support:
     id: 60013426
-    name: 57-YRU IV - Moon 9 - Intaki Space Police Logistic Support
+    name: 57-YRU IV - Moon 9 - Syndicate Space Police Logistic Support
     services:
     - Bounty Missions
     - Cloning
@@ -1566,9 +1566,9 @@ locations:
     - Stock Exchange
     solarSystem: 6-23NU
     solarSystemId: 30001503
-  6-CZ49 VI - Moon 6 - Intaki Syndicate Bureau:
+  6-CZ49 VI - Moon 6 - State Syndicate Bureau:
     id: 60013549
-    name: 6-CZ49 VI - Moon 6 - Intaki Syndicate Bureau
+    name: 6-CZ49 VI - Moon 6 - State Syndicate Bureau
     services:
     - Bounty Missions
     - Cloning
@@ -2206,9 +2206,9 @@ locations:
     - Surgery
     solarSystem: 98Q-8O
     solarSystemId: 30003373
-  98Q-8O V - Moon 8 - Intaki Space Police Assembly Plant:
+  98Q-8O V - Moon 8 - Syndicate Space Police Assembly Plant:
     id: 60013450
-    name: 98Q-8O V - Moon 8 - Intaki Space Police Assembly Plant
+    name: 98Q-8O V - Moon 8 - Syndicate Space Police Assembly Plant
     services:
     - Bounty Missions
     - Cloning
@@ -2227,9 +2227,9 @@ locations:
     - Security Office
     solarSystem: 98Q-8O
     solarSystemId: 30003373
-  98Q-8O VII - Moon 16 - Intaki Commerce Trading Post:
+  98Q-8O VII - Moon 16 - Syndicate Commerce Trading Post:
     id: 60013402
-    name: 98Q-8O VII - Moon 16 - Intaki Commerce Trading Post
+    name: 98Q-8O VII - Moon 16 - Syndicate Commerce Trading Post
     services:
     - Bounty Missions
     - Cloning
@@ -2247,9 +2247,9 @@ locations:
     - Surgery
     solarSystem: 98Q-8O
     solarSystemId: 30003373
-  9GYL-O V - Moon 13 - Intaki Space Police Assembly Plant:
+  9GYL-O V - Moon 13 - Syndicate Space Police Assembly Plant:
     id: 60013435
-    name: 9GYL-O V - Moon 13 - Intaki Space Police Assembly Plant
+    name: 9GYL-O V - Moon 13 - Syndicate Space Police Assembly Plant
     services:
     - Bounty Missions
     - Cloning
@@ -2268,9 +2268,9 @@ locations:
     - Security Office
     solarSystem: 9GYL-O
     solarSystemId: 30003338
-  9GYL-O V - Moon 9 - Intaki Syndicate Bureau:
+  9GYL-O V - Moon 9 - State Syndicate Bureau:
     id: 60013480
-    name: 9GYL-O V - Moon 9 - Intaki Syndicate Bureau
+    name: 9GYL-O V - Moon 9 - State Syndicate Bureau
     services:
     - Bounty Missions
     - Cloning
@@ -2290,9 +2290,9 @@ locations:
     - Stock Exchange
     solarSystem: 9GYL-O
     solarSystemId: 30003338
-  9GYL-O VI - Moon 16 - Intaki Syndicate Bureau:
+  9GYL-O VI - Moon 16 - State Syndicate Bureau:
     id: 60013474
-    name: 9GYL-O VI - Moon 16 - Intaki Syndicate Bureau
+    name: 9GYL-O VI - Moon 16 - State Syndicate Bureau
     services:
     - Bounty Missions
     - Cloning
@@ -2414,9 +2414,9 @@ locations:
     - Security Office
     solarSystem: A-ELE2
     solarSystemId: 30004708
-  A-SJ8X VII - Moon 1 - Intaki Syndicate Bureau:
+  A-SJ8X VII - Moon 1 - State Syndicate Bureau:
     id: 60013486
-    name: A-SJ8X VII - Moon 1 - Intaki Syndicate Bureau
+    name: A-SJ8X VII - Moon 1 - State Syndicate Bureau
     services:
     - Bounty Missions
     - Cloning
@@ -2455,9 +2455,9 @@ locations:
     - Reprocessing Plant
     solarSystem: A-XASO
     solarSystemId: 30001950
-  A-ZLHX VII - Moon 2 - Intaki Syndicate Bureau:
+  A-ZLHX VII - Moon 2 - State Syndicate Bureau:
     id: 60013492
-    name: A-ZLHX VII - Moon 2 - Intaki Syndicate Bureau
+    name: A-ZLHX VII - Moon 2 - State Syndicate Bureau
     services:
     - Bounty Missions
     - Cloning
@@ -2477,9 +2477,9 @@ locations:
     - Stock Exchange
     solarSystem: A-ZLHX
     solarSystemId: 30003305
-  A-ZLHX XI - Moon 1 - Intaki Syndicate Bureau:
+  A-ZLHX XI - Moon 1 - State Syndicate Bureau:
     id: 60013495
-    name: A-ZLHX XI - Moon 1 - Intaki Syndicate Bureau
+    name: A-ZLHX XI - Moon 1 - State Syndicate Bureau
     services:
     - Bounty Missions
     - Cloning
@@ -12722,27 +12722,6 @@ locations:
     - Reprocessing Plant
     solarSystem: Arza
     solarSystemId: 30005086
-  Arzad VIII - 24th Imperial Crusade Logistic Support:
-    id: 60015057
-    name: Arzad VIII - 24th Imperial Crusade Logistic Support
-    services:
-    - Bounty Missions
-    - Cloning
-    - Courier Missions
-    - Docking
-    - Fitting
-    - Insurance
-    - Loyalty Point Store
-    - Market
-    - Navy Offices
-    - News
-    - Office Rental
-    - Repair Facilities
-    - Reprocessing Plant
-    - Security Office
-    - Surgery
-    solarSystem: Arzad
-    solarSystemId: 30002960
   Arzi X - Moon 1 - Poteque Pharmaceuticals Biotech Production:
     id: 60010402
     name: Arzi X - Moon 1 - Poteque Pharmaceuticals Biotech Production
@@ -16784,9 +16763,9 @@ locations:
     - Stock Exchange
     solarSystem: BKK4-H
     solarSystemId: 30001497
-  BMNV-P XI - Moon 11 - Intaki Space Police Assembly Plant:
+  BMNV-P XI - Moon 11 - Syndicate Space Police Assembly Plant:
     id: 60013462
-    name: BMNV-P XI - Moon 11 - Intaki Space Police Assembly Plant
+    name: BMNV-P XI - Moon 11 - Syndicate Space Police Assembly Plant
     services:
     - Bounty Missions
     - Cloning
@@ -19765,9 +19744,9 @@ locations:
     - Reprocessing Plant
     solarSystem: Bundindus
     solarSystemId: 30002577
-  CIS-7X IX - Moon 6 - Intaki Syndicate Bureau:
+  CIS-7X IX - Moon 6 - State Syndicate Bureau:
     id: 60013507
-    name: CIS-7X IX - Moon 6 - Intaki Syndicate Bureau
+    name: CIS-7X IX - Moon 6 - State Syndicate Bureau
     services:
     - Bounty Missions
     - Cloning
@@ -19787,9 +19766,9 @@ locations:
     - Stock Exchange
     solarSystem: CIS-7X
     solarSystemId: 30003363
-  CIS-7X VII - Intaki Syndicate Bureau:
+  CIS-7X VII - State Syndicate Bureau:
     id: 60013501
-    name: CIS-7X VII - Intaki Syndicate Bureau
+    name: CIS-7X VII - State Syndicate Bureau
     services:
     - Bounty Missions
     - Cloning
@@ -22451,9 +22430,9 @@ locations:
     - Surgery
     solarSystem: D5IW-F
     solarSystemId: 30004502
-  D85-VD VII - Intaki Bank Vault:
+  D85-VD VII - Syndicate Bank Vault:
     id: 60013378
-    name: D85-VD VII - Intaki Bank Vault
+    name: D85-VD VII - Syndicate Bank Vault
     services:
     - Bounty Missions
     - Courier Missions
@@ -22593,9 +22572,9 @@ locations:
     - Stock Exchange
     solarSystem: DLY-RG
     solarSystemId: 30001632
-  DP34-U V - Moon 1 - Intaki Commerce Trading Post:
+  DP34-U V - Moon 1 - Syndicate Commerce Trading Post:
     id: 60013393
-    name: DP34-U V - Moon 1 - Intaki Commerce Trading Post
+    name: DP34-U V - Moon 1 - Syndicate Commerce Trading Post
     services:
     - Bounty Missions
     - Cloning
@@ -25020,9 +24999,9 @@ locations:
     - Stock Exchange
     solarSystem: E2AX-5
     solarSystemId: 30001462
-  EF-F36 III - Moon 1 - Intaki Space Police Logistic Support:
+  EF-F36 III - Moon 1 - Syndicate Space Police Logistic Support:
     id: 60013429
-    name: EF-F36 III - Moon 1 - Intaki Space Police Logistic Support
+    name: EF-F36 III - Moon 1 - Syndicate Space Police Logistic Support
     services:
     - Bounty Missions
     - Cloning
@@ -25062,28 +25041,6 @@ locations:
     - Surgery
     solarSystem: ES-UWY
     solarSystemId: 30001029
-  EZA-FM IV - Intaki Syndicate Bureau:
-    id: 60013552
-    name: EZA-FM IV - Intaki Syndicate Bureau
-    services:
-    - Bounty Missions
-    - Cloning
-    - Courier Missions
-    - Docking
-    - Fitting
-    - Insurance
-    - Interbus
-    - Loyalty Point Store
-    - Market
-    - Navy Offices
-    - News
-    - Office Rental
-    - Repair Facilities
-    - Reprocessing Plant
-    - Security Office
-    - Stock Exchange
-    solarSystem: EZA-FM
-    solarSystemId: 30003281
   EZA-FM IV - Moon 16 - Thukker Mix Factory:
     id: 60014092
     name: EZA-FM IV - Moon 16 - Thukker Mix Factory
@@ -25112,6 +25069,28 @@ locations:
     - Stock Exchange
     - Storage
     - Surgery
+    solarSystem: EZA-FM
+    solarSystemId: 30003281
+  EZA-FM IV - State Syndicate Bureau:
+    id: 60013552
+    name: EZA-FM IV - State Syndicate Bureau
+    services:
+    - Bounty Missions
+    - Cloning
+    - Courier Missions
+    - Docking
+    - Fitting
+    - Insurance
+    - Interbus
+    - Loyalty Point Store
+    - Market
+    - Navy Offices
+    - News
+    - Office Rental
+    - Repair Facilities
+    - Reprocessing Plant
+    - Security Office
+    - Stock Exchange
     solarSystem: EZA-FM
     solarSystemId: 30003281
   Ealur IX - Moon 16 - Aliastra Warehouse:
@@ -29750,9 +29729,9 @@ locations:
     - Stock Exchange
     solarSystem: Eystur
     solarSystemId: 30002543
-  F67E-Q VIII - Moon 2 - Intaki Commerce Trading Post:
+  F67E-Q VIII - Moon 2 - Syndicate Commerce Trading Post:
     id: 60013381
-    name: F67E-Q VIII - Moon 2 - Intaki Commerce Trading Post
+    name: F67E-Q VIII - Moon 2 - Syndicate Commerce Trading Post
     services:
     - Bounty Missions
     - Cloning
@@ -29791,9 +29770,9 @@ locations:
     - Security Office
     solarSystem: F9SX-1
     solarSystemId: 30001888
-  FD-MLJ VII - Moon 2 - Intaki Bank Depository:
+  FD-MLJ VII - Moon 2 - Syndicate Bank Depository:
     id: 60013360
-    name: FD-MLJ VII - Moon 2 - Intaki Bank Depository
+    name: FD-MLJ VII - Moon 2 - Syndicate Bank Depository
     services:
     - Bounty Missions
     - Courier Missions
@@ -29809,9 +29788,9 @@ locations:
     - Stock Exchange
     solarSystem: FD-MLJ
     solarSystemId: 30003276
-  FD-MLJ VII - Moon 4 - Intaki Space Police Assembly Plant:
+  FD-MLJ VII - Moon 4 - Syndicate Space Police Assembly Plant:
     id: 60013408
-    name: FD-MLJ VII - Moon 4 - Intaki Space Police Assembly Plant
+    name: FD-MLJ VII - Moon 4 - Syndicate Space Police Assembly Plant
     services:
     - Bounty Missions
     - Cloning
@@ -32555,9 +32534,9 @@ locations:
     - Security Office
     solarSystem: GDO-7H
     solarSystemId: 30001873
-  GRNJ-3 III - Intaki Space Police Testing Facilities:
+  GRNJ-3 III - Syndicate Space Police Testing Facilities:
     id: 60013432
-    name: GRNJ-3 III - Intaki Space Police Testing Facilities
+    name: GRNJ-3 III - Syndicate Space Police Testing Facilities
     services:
     - Bounty Missions
     - Courier Missions
@@ -42701,30 +42680,9 @@ locations:
     - Surgery
     solarSystem: I0AB-R
     solarSystemId: 30003317
-  I0AB-R VI - Intaki Space Police Assembly Plant:
-    id: 60013414
-    name: I0AB-R VI - Intaki Space Police Assembly Plant
-    services:
-    - Bounty Missions
-    - Cloning
-    - Courier Missions
-    - Docking
-    - Factory
-    - Fitting
-    - Insurance
-    - Loyalty Point Store
-    - Market
-    - Navy Offices
-    - News
-    - Office Rental
-    - Repair Facilities
-    - Reprocessing Plant
-    - Security Office
-    solarSystem: I0AB-R
-    solarSystemId: 30003317
-  I0AB-R VI - Moon 2 - Intaki Syndicate Bureau:
+  I0AB-R VI - Moon 2 - State Syndicate Bureau:
     id: 60013537
-    name: I0AB-R VI - Moon 2 - Intaki Syndicate Bureau
+    name: I0AB-R VI - Moon 2 - State Syndicate Bureau
     services:
     - Bounty Missions
     - Cloning
@@ -42742,6 +42700,27 @@ locations:
     - Reprocessing Plant
     - Security Office
     - Stock Exchange
+    solarSystem: I0AB-R
+    solarSystemId: 30003317
+  I0AB-R VI - Syndicate Space Police Assembly Plant:
+    id: 60013414
+    name: I0AB-R VI - Syndicate Space Police Assembly Plant
+    services:
+    - Bounty Missions
+    - Cloning
+    - Courier Missions
+    - Docking
+    - Factory
+    - Fitting
+    - Insurance
+    - Loyalty Point Store
+    - Market
+    - Navy Offices
+    - News
+    - Office Rental
+    - Repair Facilities
+    - Reprocessing Plant
+    - Security Office
     solarSystem: I0AB-R
     solarSystemId: 30003317
   I3Q-II VII - Moon 2 - Blood Raiders Assembly Plant:
@@ -42939,9 +42918,9 @@ locations:
     - Storage
     solarSystem: II-1B3
     solarSystemId: 30001602
-  IIRH-G VIII - Intaki Space Police Logistic Support:
+  IIRH-G VIII - Syndicate Space Police Logistic Support:
     id: 60013411
-    name: IIRH-G VIII - Intaki Space Police Logistic Support
+    name: IIRH-G VIII - Syndicate Space Police Logistic Support
     services:
     - Bounty Missions
     - Cloning
@@ -51615,9 +51594,9 @@ locations:
     - Security Office
     solarSystem: K3JR-J
     solarSystemId: 30001274
-  K5-JRD VIII - Moon 2 - Intaki Syndicate Bureau:
+  K5-JRD VIII - Moon 2 - State Syndicate Bureau:
     id: 60013471
-    name: K5-JRD VIII - Moon 2 - Intaki Syndicate Bureau
+    name: K5-JRD VIII - Moon 2 - State Syndicate Bureau
     services:
     - Bounty Missions
     - Cloning
@@ -51741,9 +51720,9 @@ locations:
     - Stock Exchange
     solarSystem: KFR-ZE
     solarSystemId: 30003343
-  KFR-ZE VII - Moon 6 - Intaki Space Police Assembly Plant:
+  KFR-ZE VII - Moon 6 - Syndicate Space Police Assembly Plant:
     id: 60013456
-    name: KFR-ZE VII - Moon 6 - Intaki Space Police Assembly Plant
+    name: KFR-ZE VII - Moon 6 - Syndicate Space Police Assembly Plant
     services:
     - Bounty Missions
     - Cloning
@@ -51762,9 +51741,9 @@ locations:
     - Security Office
     solarSystem: KFR-ZE
     solarSystemId: 30003343
-  KLYN-8 II - Moon 14 - Intaki Bank Depository:
+  KLYN-8 II - Moon 14 - Syndicate Bank Depository:
     id: 60013375
-    name: KLYN-8 II - Moon 14 - Intaki Bank Depository
+    name: KLYN-8 II - Moon 14 - Syndicate Bank Depository
     services:
     - Bounty Missions
     - Courier Missions
@@ -51780,9 +51759,9 @@ locations:
     - Stock Exchange
     solarSystem: KLYN-8
     solarSystemId: 30003344
-  KLYN-8 IV - Moon 14 - Intaki Syndicate Academy:
+  KLYN-8 IV - Moon 14 - State Syndicate Academy:
     id: 60013516
-    name: KLYN-8 IV - Moon 14 - Intaki Syndicate Academy
+    name: KLYN-8 IV - Moon 14 - State Syndicate Academy
     services:
     - Bounty Missions
     - Cloning
@@ -51803,9 +51782,9 @@ locations:
     - Stock Exchange
     solarSystem: KLYN-8
     solarSystemId: 30003344
-  KLYN-8 IV - Moon 21 - Intaki Syndicate Bureau:
+  KLYN-8 IV - Moon 21 - State Syndicate Bureau:
     id: 60013513
-    name: KLYN-8 IV - Moon 21 - Intaki Syndicate Bureau
+    name: KLYN-8 IV - Moon 21 - State Syndicate Bureau
     services:
     - Bounty Missions
     - Cloning
@@ -60214,9 +60193,9 @@ locations:
     - Surgery
     solarSystem: M-N7WD
     solarSystemId: 30001032
-  M2-CF1 X - Moon 3 - Intaki Syndicate Bureau:
+  M2-CF1 X - Moon 3 - State Syndicate Bureau:
     id: 60013546
-    name: M2-CF1 X - Moon 3 - Intaki Syndicate Bureau
+    name: M2-CF1 X - Moon 3 - State Syndicate Bureau
     services:
     - Bounty Missions
     - Cloning
@@ -60315,9 +60294,9 @@ locations:
     - Security Office
     solarSystem: MN5N-X
     solarSystemId: 30004618
-  MXYS-8 II - Intaki Commerce Warehouse:
+  MXYS-8 II - Syndicate Commerce Warehouse:
     id: 60013396
-    name: MXYS-8 II - Intaki Commerce Warehouse
+    name: MXYS-8 II - Syndicate Commerce Warehouse
     services:
     - Bounty Missions
     - Courier Missions
@@ -60334,9 +60313,9 @@ locations:
     - Storage
     solarSystem: MXYS-8
     solarSystemId: 30003318
-  MXYS-8 IV - Moon 1 - Intaki Syndicate Treasury:
+  MXYS-8 IV - Moon 1 - State Syndicate Treasury:
     id: 60013543
-    name: MXYS-8 IV - Moon 1 - Intaki Syndicate Treasury
+    name: MXYS-8 IV - Moon 1 - State Syndicate Treasury
     services:
     - Bounty Missions
     - Cloning
@@ -75230,9 +75209,9 @@ locations:
     - Stock Exchange
     solarSystem: PBXG-A
     solarSystemId: 30001483
-  PC9-AY III - Intaki Commerce Trading Post:
+  PC9-AY III - Syndicate Commerce Trading Post:
     id: 60013387
-    name: PC9-AY III - Intaki Commerce Trading Post
+    name: PC9-AY III - Syndicate Commerce Trading Post
     services:
     - Bounty Missions
     - Cloning
@@ -75250,9 +75229,9 @@ locations:
     - Surgery
     solarSystem: PC9-AY
     solarSystemId: 30003286
-  PC9-AY VIII - Moon 7 - Intaki Commerce Warehouse:
+  PC9-AY VIII - Moon 7 - Syndicate Commerce Warehouse:
     id: 60013390
-    name: PC9-AY VIII - Moon 7 - Intaki Commerce Warehouse
+    name: PC9-AY VIII - Moon 7 - Syndicate Commerce Warehouse
     services:
     - Bounty Missions
     - Courier Missions
@@ -78907,9 +78886,9 @@ locations:
     - Storage
     solarSystem: Poinen
     solarSystemId: 30000153
-  Poitot V - Moon 14 - Intaki Syndicate Bureau:
+  Poitot V - Moon 14 - State Syndicate Bureau:
     id: 60013465
-    name: Poitot V - Moon 14 - Intaki Syndicate Bureau
+    name: Poitot V - Moon 14 - State Syndicate Bureau
     services:
     - Bounty Missions
     - Cloning
@@ -78929,9 +78908,9 @@ locations:
     - Stock Exchange
     solarSystem: Poitot
     solarSystemId: 30003271
-  Poitot VI - Moon 17 - Intaki Space Police Assembly Plant:
+  Poitot VI - Moon 17 - Syndicate Space Police Assembly Plant:
     id: 60013405
-    name: Poitot VI - Moon 17 - Intaki Space Police Assembly Plant
+    name: Poitot VI - Moon 17 - Syndicate Space Police Assembly Plant
     services:
     - Bounty Missions
     - Cloning
@@ -79805,9 +79784,9 @@ locations:
     - Security Office
     solarSystem: RA-NXN
     solarSystemId: 30001018
-  RF-GGF V - Intaki Syndicate Academy:
+  RF-GGF V - State Syndicate Academy:
     id: 60013483
-    name: RF-GGF V - Intaki Syndicate Academy
+    name: RF-GGF V - State Syndicate Academy
     services:
     - Bounty Missions
     - Cloning
@@ -79879,9 +79858,9 @@ locations:
     - Reprocessing Plant
     solarSystem: RLDS-R
     solarSystemId: 30001902
-  RLL-9R IX - Intaki Space Police Assembly Plant:
+  RLL-9R IX - Syndicate Space Police Assembly Plant:
     id: 60013423
-    name: RLL-9R IX - Intaki Space Police Assembly Plant
+    name: RLL-9R IX - Syndicate Space Police Assembly Plant
     services:
     - Bounty Missions
     - Cloning
@@ -82884,27 +82863,6 @@ locations:
     - Reprocessing Plant
     solarSystem: S-U8A4
     solarSystemId: 30003368
-  S-U8A4 V - Intaki Space Police Logistic Support:
-    id: 60013447
-    name: S-U8A4 V - Intaki Space Police Logistic Support
-    services:
-    - Bounty Missions
-    - Cloning
-    - Courier Missions
-    - Docking
-    - Fitting
-    - Insurance
-    - Loyalty Point Store
-    - Market
-    - Navy Offices
-    - News
-    - Office Rental
-    - Repair Facilities
-    - Reprocessing Plant
-    - Security Office
-    - Surgery
-    solarSystem: S-U8A4
-    solarSystemId: 30003368
   S-U8A4 V - Moon 1 - Ishukone Corporation Factory:
     id: 60002104
     name: S-U8A4 V - Moon 1 - Ishukone Corporation Factory
@@ -82932,6 +82890,27 @@ locations:
     - Reprocessing Plant
     - Stock Exchange
     - Storage
+    - Surgery
+    solarSystem: S-U8A4
+    solarSystemId: 30003368
+  S-U8A4 V - Syndicate Space Police Logistic Support:
+    id: 60013447
+    name: S-U8A4 V - Syndicate Space Police Logistic Support
+    services:
+    - Bounty Missions
+    - Cloning
+    - Courier Missions
+    - Docking
+    - Fitting
+    - Insurance
+    - Loyalty Point Store
+    - Market
+    - Navy Offices
+    - News
+    - Office Rental
+    - Repair Facilities
+    - Reprocessing Plant
+    - Security Office
     - Surgery
     solarSystem: S-U8A4
     solarSystemId: 30003368
@@ -89357,6 +89336,46 @@ locations:
     - Stock Exchange
     solarSystem: Stacmon
     solarSystemId: 30003794
+  Starkman Prime - Starkmanir Council Hall of Restoration:
+    id: 60015266
+    name: Starkman Prime - Starkmanir Council Hall of Restoration
+    services:
+    - Cloning
+    - Docking
+    - Factory
+    - Fitting
+    - Insurance
+    - Market
+    - Navy Offices
+    - News
+    - Office Rental
+    - Paintshop
+    - Repair Facilities
+    - Reprocessing Plant
+    - Storage
+    solarSystem: Starkman
+    solarSystemId: 30002960
+  Starkman VIII - 24th Imperial Crusade Logistic Support:
+    id: 60015057
+    name: Starkman VIII - 24th Imperial Crusade Logistic Support
+    services:
+    - Bounty Missions
+    - Cloning
+    - Courier Missions
+    - Docking
+    - Fitting
+    - Insurance
+    - Loyalty Point Store
+    - Market
+    - Navy Offices
+    - News
+    - Office Rental
+    - Repair Facilities
+    - Reprocessing Plant
+    - Security Office
+    - Surgery
+    solarSystem: Starkman
+    solarSystemId: 30002960
   Stayme VI - Moon 3 - X-Sense Chemical Refinery:
     id: 60014545
     name: Stayme VI - Moon 3 - X-Sense Chemical Refinery
@@ -90960,9 +90979,9 @@ locations:
     - Storage
     solarSystem: T22-QI
     solarSystemId: 30003287
-  T22-QI V - Moon 14 - Intaki Syndicate Academy:
+  T22-QI V - Moon 14 - State Syndicate Academy:
     id: 60013525
-    name: T22-QI V - Moon 14 - Intaki Syndicate Academy
+    name: T22-QI V - Moon 14 - State Syndicate Academy
     services:
     - Bounty Missions
     - Cloning
@@ -90983,9 +91002,9 @@ locations:
     - Stock Exchange
     solarSystem: T22-QI
     solarSystemId: 30003287
-  T22-QI VI - Moon 12 - Intaki Syndicate Academy:
+  T22-QI VI - Moon 12 - State Syndicate Academy:
     id: 60013519
-    name: T22-QI VI - Moon 12 - Intaki Syndicate Academy
+    name: T22-QI VI - Moon 12 - State Syndicate Academy
     services:
     - Bounty Missions
     - Cloning
@@ -91025,9 +91044,9 @@ locations:
     - Storage
     solarSystem: T22-QI
     solarSystemId: 30003287
-  T22-QI VI - Moon 6 - Intaki Syndicate Academy:
+  T22-QI VI - Moon 6 - State Syndicate Academy:
     id: 60013522
-    name: T22-QI VI - Moon 6 - Intaki Syndicate Academy
+    name: T22-QI VI - Moon 6 - State Syndicate Academy
     services:
     - Bounty Missions
     - Cloning
@@ -91048,9 +91067,9 @@ locations:
     - Stock Exchange
     solarSystem: T22-QI
     solarSystemId: 30003287
-  T22-QI VI - Moon 9 - Intaki Space Police Testing Facilities:
+  T22-QI VI - Moon 9 - Syndicate Space Police Testing Facilities:
     id: 60013417
-    name: T22-QI VI - Moon 9 - Intaki Space Police Testing Facilities
+    name: T22-QI VI - Moon 9 - Syndicate Space Police Testing Facilities
     services:
     - Bounty Missions
     - Courier Missions
@@ -91189,9 +91208,9 @@ locations:
     - Security Office
     solarSystem: TO21-U
     solarSystemId: 30001519
-  TXW-EI I - Intaki Bank Depository:
+  TXW-EI I - Syndicate Bank Depository:
     id: 60013369
-    name: TXW-EI I - Intaki Bank Depository
+    name: TXW-EI I - Syndicate Bank Depository
     services:
     - Bounty Missions
     - Courier Missions
@@ -91207,9 +91226,9 @@ locations:
     - Stock Exchange
     solarSystem: TXW-EI
     solarSystemId: 30003323
-  TXW-EI IX - Moon 2 - Intaki Bank Depository:
+  TXW-EI IX - Moon 2 - Syndicate Bank Depository:
     id: 60013372
-    name: TXW-EI IX - Moon 2 - Intaki Bank Depository
+    name: TXW-EI IX - Moon 2 - Syndicate Bank Depository
     services:
     - Bounty Missions
     - Courier Missions
@@ -98625,9 +98644,9 @@ locations:
     - Storage
     solarSystem: V-IUEL
     solarSystemId: 30001008
-  V4-L0X IV - Moon 1 - Intaki Space Police Assembly Plant:
+  V4-L0X IV - Moon 1 - Syndicate Space Police Assembly Plant:
     id: 60013441
-    name: V4-L0X IV - Moon 1 - Intaki Space Police Assembly Plant
+    name: V4-L0X IV - Moon 1 - Syndicate Space Police Assembly Plant
     services:
     - Bounty Missions
     - Cloning
@@ -98686,9 +98705,9 @@ locations:
     - Security Office
     solarSystem: V7D-JD
     solarSystemId: 30001015
-  VLGD-R III - Moon 2 - Intaki Syndicate Academy:
+  VLGD-R III - Moon 2 - State Syndicate Academy:
     id: 60013477
-    name: VLGD-R III - Moon 2 - Intaki Syndicate Academy
+    name: VLGD-R III - Moon 2 - State Syndicate Academy
     services:
     - Bounty Missions
     - Cloning
@@ -98709,9 +98728,9 @@ locations:
     - Stock Exchange
     solarSystem: VLGD-R
     solarSystemId: 30003339
-  VLGD-R V - Moon 3 - Intaki Space Police Logistic Support:
+  VLGD-R V - Moon 3 - Syndicate Space Police Logistic Support:
     id: 60013438
-    name: VLGD-R V - Moon 3 - Intaki Space Police Logistic Support
+    name: VLGD-R V - Moon 3 - Syndicate Space Police Logistic Support
     services:
     - Bounty Missions
     - Cloning
@@ -98748,9 +98767,9 @@ locations:
     - Storage
     solarSystem: VSIG-K
     solarSystemId: 30003361
-  VSIG-K VIII - Moon 1 - Intaki Syndicate Bureau:
+  VSIG-K VIII - Moon 1 - State Syndicate Bureau:
     id: 60013504
-    name: VSIG-K VIII - Moon 1 - Intaki Syndicate Bureau
+    name: VSIG-K VIII - Moon 1 - State Syndicate Bureau
     services:
     - Bounty Missions
     - Cloning
@@ -102588,9 +102607,9 @@ locations:
     - Stock Exchange
     solarSystem: X-7OMU
     solarSystemId: 30001978
-  X-BV98 VIII - Moon 5 - Intaki Bank Depository:
+  X-BV98 VIII - Moon 5 - Syndicate Bank Depository:
     id: 60013357
-    name: X-BV98 VIII - Moon 5 - Intaki Bank Depository
+    name: X-BV98 VIII - Moon 5 - Syndicate Bank Depository
     services:
     - Bounty Missions
     - Courier Missions
@@ -102606,9 +102625,9 @@ locations:
     - Stock Exchange
     solarSystem: X-BV98
     solarSystemId: 30003274
-  X-M2LR VI - Moon 8 - Intaki Commerce Warehouse:
+  X-M2LR VI - Moon 8 - Syndicate Commerce Warehouse:
     id: 60013384
-    name: X-M2LR VI - Moon 8 - Intaki Commerce Warehouse
+    name: X-M2LR VI - Moon 8 - Syndicate Commerce Warehouse
     services:
     - Bounty Missions
     - Courier Missions
@@ -102848,9 +102867,9 @@ locations:
     - Stock Exchange
     solarSystem: Y-W6GF
     solarSystemId: 30003342
-  Y-W6GF IX - Moon 3 - Intaki Syndicate Bureau:
+  Y-W6GF IX - Moon 3 - State Syndicate Bureau:
     id: 60013510
-    name: Y-W6GF IX - Moon 3 - Intaki Syndicate Bureau
+    name: Y-W6GF IX - Moon 3 - State Syndicate Bureau
     services:
     - Bounty Missions
     - Cloning
@@ -102870,9 +102889,9 @@ locations:
     - Stock Exchange
     solarSystem: Y-W6GF
     solarSystemId: 30003342
-  Y-W6GF VIII - Moon 17 - Intaki Space Police Logistic Support:
+  Y-W6GF VIII - Moon 17 - Syndicate Space Police Logistic Support:
     id: 60013453
-    name: Y-W6GF VIII - Moon 17 - Intaki Space Police Logistic Support
+    name: Y-W6GF VIII - Moon 17 - Syndicate Space Police Logistic Support
     services:
     - Bounty Missions
     - Cloning
@@ -102931,9 +102950,9 @@ locations:
     - Stock Exchange
     solarSystem: Y-W6GF
     solarSystemId: 30003342
-  Y9G-KS VI - Moon 14 - Intaki Syndicate Bureau:
+  Y9G-KS VI - Moon 14 - State Syndicate Bureau:
     id: 60013498
-    name: Y9G-KS VI - Moon 14 - Intaki Syndicate Bureau
+    name: Y9G-KS VI - Moon 14 - State Syndicate Bureau
     services:
     - Bounty Missions
     - Cloning
@@ -104456,9 +104475,9 @@ locations:
     - Storage
     solarSystem: ZH-KEV
     solarSystemId: 30001922
-  ZN0-SR III - Intaki Bank Depository:
+  ZN0-SR III - Syndicate Bank Depository:
     id: 60013366
-    name: ZN0-SR III - Intaki Bank Depository
+    name: ZN0-SR III - Syndicate Bank Depository
     services:
     - Bounty Missions
     - Courier Missions
@@ -104474,9 +104493,9 @@ locations:
     - Stock Exchange
     solarSystem: ZN0-SR
     solarSystemId: 30003289
-  ZN0-SR V - Moon 7 - Intaki Bank Depository:
+  ZN0-SR V - Moon 7 - Syndicate Bank Depository:
     id: 60013363
-    name: ZN0-SR V - Moon 7 - Intaki Bank Depository
+    name: ZN0-SR V - Moon 7 - Syndicate Bank Depository
     services:
     - Bounty Missions
     - Courier Missions
@@ -104492,9 +104511,9 @@ locations:
     - Stock Exchange
     solarSystem: ZN0-SR
     solarSystemId: 30003289
-  ZN0-SR VI - Moon 4 - Intaki Space Police Assembly Plant:
+  ZN0-SR VI - Moon 4 - Syndicate Space Police Assembly Plant:
     id: 60013420
-    name: ZN0-SR VI - Moon 4 - Intaki Space Police Assembly Plant
+    name: ZN0-SR VI - Moon 4 - Syndicate Space Police Assembly Plant
     services:
     - Bounty Missions
     - Cloning
@@ -104513,9 +104532,9 @@ locations:
     - Security Office
     solarSystem: ZN0-SR
     solarSystemId: 30003289
-  ZV-72W IX - Moon 1 - Intaki Commerce Trading Post:
+  ZV-72W IX - Moon 1 - Syndicate Commerce Trading Post:
     id: 60013399
-    name: ZV-72W IX - Moon 1 - Intaki Commerce Trading Post
+    name: ZV-72W IX - Moon 1 - Syndicate Commerce Trading Post
     services:
     - Bounty Missions
     - Cloning

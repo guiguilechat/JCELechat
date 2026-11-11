@@ -64,7 +64,7 @@ types:
     agility: 500.0
     fighterabilityafterburnerspeedbonus: 100
     fighterabilityantifightermissileresistance: 1
-    fighterabilityattackmissiledamageexp: 789.0
+    fighterabilityattackmissiledamageexp: 789
     fighterabilityattackmissiledamagemultiplier: 1
     fighterabilityattackmissileduration: 8000
     fighterabilityattackmissileexplosionradius: 495
@@ -193,7 +193,7 @@ types:
     fighterabilitymissilesdamagemultiplier: 1
     fighterabilitymissilesdamagereductionfactor: 5.5
     fighterabilitymissilesdamagereductionsensitivity: 5.5
-    fighterabilitymissilesdamagetherm: 9656.0
+    fighterabilitymissilesdamagetherm: 9656
     fighterabilitymissilesduration: 40000
     fighterabilitymissilesexplosionradius: 5000
     fighterabilitymissilesexplosionvelocity: 50
@@ -237,7 +237,7 @@ types:
     agility: 500.0
     fighterabilityafterburnerspeedbonus: 100
     fighterabilityantifightermissileresistance: 1
-    fighterabilityattackmissiledamageexp: 987.0
+    fighterabilityattackmissiledamageexp: 987
     fighterabilityattackmissiledamagemultiplier: 1
     fighterabilityattackmissileduration: 5000
     fighterabilityattackmissileexplosionradius: 3000
@@ -435,7 +435,7 @@ types:
     fighterabilitymissilesdamagemultiplier: 1
     fighterabilitymissilesdamagereductionfactor: 5.5
     fighterabilitymissilesdamagereductionsensitivity: 5.5
-    fighterabilitymissilesdamagetherm: 10672.0
+    fighterabilitymissilesdamagetherm: 10672
     fighterabilitymissilesduration: 40000
     fighterabilitymissilesexplosionradius: 5000
     fighterabilitymissilesexplosionvelocity: 50
@@ -480,7 +480,7 @@ types:
     agility: 500.0
     fighterabilityafterburnerspeedbonus: 100
     fighterabilityantifightermissileresistance: 1
-    fighterabilityattackmissiledamageexp: 1092.0
+    fighterabilityattackmissiledamageexp: 1092
     fighterabilityattackmissiledamagemultiplier: 1
     fighterabilityattackmissileduration: 5000
     fighterabilityattackmissileexplosionradius: 3000
@@ -920,7 +920,7 @@ types:
     agility: 500.0
     fighterabilityafterburnerspeedbonus: 100
     fighterabilityantifightermissileresistance: 1
-    fighterabilityattackmissiledamageexp: 875.0
+    fighterabilityattackmissiledamageexp: 875
     fighterabilityattackmissiledamagemultiplier: 1
     fighterabilityattackmissileduration: 8000
     fighterabilityattackmissileexplosionradius: 495

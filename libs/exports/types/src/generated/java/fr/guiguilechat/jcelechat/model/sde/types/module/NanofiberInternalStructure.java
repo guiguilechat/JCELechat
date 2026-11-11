@@ -14,13 +14,17 @@ import fr.guiguilechat.jcelechat.model.sde.annotations.DefaultIntValue;
 import fr.guiguilechat.jcelechat.model.sde.annotations.DefaultRealValue;
 import fr.guiguilechat.jcelechat.model.sde.annotations.HighIsGood;
 import fr.guiguilechat.jcelechat.model.sde.annotations.Stackable;
+import fr.guiguilechat.jcelechat.model.sde.attributes.AcademyItem;
 import fr.guiguilechat.jcelechat.model.sde.attributes.AgilityMultiplier;
+import fr.guiguilechat.jcelechat.model.sde.attributes.EquivalentStandardItem;
 import fr.guiguilechat.jcelechat.model.sde.attributes.Hp;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ImplantBonusVelocity;
 import fr.guiguilechat.jcelechat.model.sde.attributes.MetaGroupID;
 import fr.guiguilechat.jcelechat.model.sde.attributes.MetaLevelOld;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1Level;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetDominationAngelModule;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetMinmatarFleetModule;
 import fr.guiguilechat.jcelechat.model.sde.attributes.StructureHPMultiplier;
 import fr.guiguilechat.jcelechat.model.sde.attributes.TechLevel;
 import fr.guiguilechat.jcelechat.model.sde.types.Module;
@@ -30,6 +34,10 @@ import org.yaml.snakeyaml.Yaml;
 public class NanofiberInternalStructure
     extends Module
 {
+    @HighIsGood(false)
+    @Stackable(false)
+    @DefaultIntValue(0)
+    public int academyitem;
     /**
      * Multiplier to the agility of an object.
      */
@@ -37,6 +45,13 @@ public class NanofiberInternalStructure
     @Stackable(true)
     @DefaultRealValue(0.0)
     public double agilitymultiplier;
+    /**
+     * Used by AIR Academy types to indicate which T1 item they are equivalent to
+     */
+    @HighIsGood(false)
+    @Stackable(false)
+    @DefaultIntValue(0)
+    public int equivalentstandarditem;
     /**
      * 
      */
@@ -73,6 +88,14 @@ public class NanofiberInternalStructure
     @Stackable(true)
     @DefaultIntValue(0)
     public int requiredskill1level;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetdominationangelmodule;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetminmatarfleetmodule;
     /**
      * Multiplier to the ships structural HP.
      */
@@ -80,15 +103,23 @@ public class NanofiberInternalStructure
     @Stackable(true)
     @DefaultRealValue(1.0)
     public double structurehpmultiplier;
-    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {ImplantBonusVelocity.INSTANCE, RequiredSkill1Level.INSTANCE, StructureHPMultiplier.INSTANCE, RequiredSkill1 .INSTANCE, TechLevel.INSTANCE, AgilityMultiplier.INSTANCE, Hp.INSTANCE, MetaLevelOld.INSTANCE, MetaGroupID.INSTANCE })));
+    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {TechLevel.INSTANCE, RigSetDominationAngelModule.INSTANCE, AgilityMultiplier.INSTANCE, Hp.INSTANCE, RigSetMinmatarFleetModule.INSTANCE, ImplantBonusVelocity.INSTANCE, RequiredSkill1Level.INSTANCE, AcademyItem.INSTANCE, StructureHPMultiplier.INSTANCE, RequiredSkill1 .INSTANCE, EquivalentStandardItem.INSTANCE, MetaLevelOld.INSTANCE, MetaGroupID.INSTANCE })));
     public static final NanofiberInternalStructure.MetaGroup METAGROUP = new NanofiberInternalStructure.MetaGroup();
 
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
+            case  6325 :
+            {
+                return academyitem;
+            }
             case  169 :
             {
                 return agilitymultiplier;
+            }
+            case  6326 :
+            {
+                return equivalentstandarditem;
             }
             case  1076 :
             {
@@ -105,6 +136,14 @@ public class NanofiberInternalStructure
             case  277 :
             {
                 return requiredskill1level;
+            }
+            case  6376 :
+            {
+                return rigsetdominationangelmodule;
+            }
+            case  6315 :
+            {
+                return rigsetminmatarfleetmodule;
             }
             case  150 :
             {

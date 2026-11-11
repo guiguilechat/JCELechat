@@ -7,7 +7,7 @@ types:
     id: 92568
     marketGroup: 3849
     mass: 1.0E+35
-    name: Kangite X-Grade
+    name: Flawed Kangite
     orebasictype: 1228
     portionSize: 100
     price: 23.0
@@ -23,6 +23,78 @@ types:
     asteroidradiusgrowthfactor: 0.011
     asteroidradiusunitsize: 600
     id: 92821
+    marketGroup: 3849
+    mass: 1.0E+35
+    name: Compressed Flawed Kangite
+    orebasictype: 1228
+    portionSize: 100
+    price: 23.0
+    published: true
+    reprocessingskilltype: 60377
+    requiredskill1: 3386
+    requiredskill1level: 1
+    stasiswebifierresistance: 1.0
+    volume: 0.01
+  96290:
+    asteroidmaxradius: 16255
+    asteroidmetalevel: 4
+    asteroidradiusgrowthfactor: 0.35
+    asteroidradiusunitsize: 600
+    id: 96290
+    marketGroup: 3849
+    mass: 1.0E+35
+    name: Kangite Z-Grade
+    orebasictype: 1228
+    portionSize: 100
+    price: 23.0
+    published: true
+    reprocessingskilltype: 60377
+    requiredskill1: 3386
+    requiredskill1level: 1
+    stasiswebifierresistance: 1.0
+    volume: 1.0
+  96294:
+    asteroidmaxradius: 16255
+    asteroidmetalevel: 4
+    asteroidradiusgrowthfactor: 0.35
+    asteroidradiusunitsize: 600
+    id: 96294
+    marketGroup: 3849
+    mass: 1.0E+35
+    name: Compressed Kangite Z-Grade
+    orebasictype: 1228
+    portionSize: 100
+    price: 23.0
+    published: true
+    reprocessingskilltype: 60377
+    requiredskill1: 3386
+    requiredskill1level: 1
+    stasiswebifierresistance: 1.0
+    volume: 0.01
+  97562:
+    asteroidmaxradius: 16255
+    asteroidmetalevel: 4
+    asteroidradiusgrowthfactor: 0.35
+    asteroidradiusunitsize: 600
+    id: 97562
+    marketGroup: 3849
+    mass: 1.0E+35
+    name: Kangite X-Grade
+    orebasictype: 1228
+    portionSize: 100
+    price: 23.0
+    published: true
+    reprocessingskilltype: 60377
+    requiredskill1: 3386
+    requiredskill1level: 1
+    stasiswebifierresistance: 1.0
+    volume: 1.0
+  97570:
+    asteroidmaxradius: 16255
+    asteroidmetalevel: 4
+    asteroidradiusgrowthfactor: 0.35
+    asteroidradiusunitsize: 600
+    id: 97570
     marketGroup: 3849
     mass: 1.0E+35
     name: Compressed Kangite X-Grade

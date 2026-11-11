@@ -110,8 +110,8 @@ public class LightFighter
      */
     @HighIsGood(true)
     @Stackable(false)
-    @DefaultRealValue(0.0)
-    public double fighterabilityattackmissiledamageexp;
+    @DefaultIntValue(0)
+    public int fighterabilityattackmissiledamageexp;
     /**
      * Kinetic Damage
      */
@@ -143,7 +143,7 @@ public class LightFighter
     /**
      * Explosion Radius
      */
-    @HighIsGood(true)
+    @HighIsGood(false)
     @Stackable(false)
     @DefaultIntValue(0)
     public int fighterabilityattackmissileexplosionradius;
@@ -278,8 +278,8 @@ public class LightFighter
      */
     @HighIsGood(true)
     @Stackable(false)
-    @DefaultRealValue(0.0)
-    public double fighterabilitymissilesdamagetherm;
+    @DefaultIntValue(0)
+    public int fighterabilitymissilesdamagetherm;
     /**
      * Rate of fire
      */
@@ -290,7 +290,7 @@ public class LightFighter
     /**
      * Explosion Radius
      */
-    @HighIsGood(true)
+    @HighIsGood(false)
     @Stackable(false)
     @DefaultIntValue(0)
     public int fighterabilitymissilesexplosionradius;

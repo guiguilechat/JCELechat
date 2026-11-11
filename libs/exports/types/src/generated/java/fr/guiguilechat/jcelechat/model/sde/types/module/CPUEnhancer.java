@@ -22,6 +22,10 @@ import fr.guiguilechat.jcelechat.model.sde.attributes.MetaLevelOld;
 import fr.guiguilechat.jcelechat.model.sde.attributes.Power;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1Level;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetCaldariNavyModule;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetDreadGuristasModule;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetGallenteNavyModule;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetShadowSerpentisModule;
 import fr.guiguilechat.jcelechat.model.sde.attributes.TechLevel;
 import fr.guiguilechat.jcelechat.model.sde.types.Module;
 import org.yaml.snakeyaml.LoaderOptions;
@@ -80,7 +84,23 @@ public class CPUEnhancer
     @Stackable(true)
     @DefaultIntValue(0)
     public int requiredskill1level;
-    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {Cpu.INSTANCE, RequiredSkill1Level.INSTANCE, RequiredSkill1 .INSTANCE, TechLevel.INSTANCE, Hp.INSTANCE, MetaLevelOld.INSTANCE, CpuMultiplier.INSTANCE, MetaGroupID.INSTANCE, Power.INSTANCE })));
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetcaldarinavymodule;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetdreadguristasmodule;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetgallentenavymodule;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetshadowserpentismodule;
+    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {RigSetDreadGuristasModule.INSTANCE, TechLevel.INSTANCE, RigSetShadowSerpentisModule.INSTANCE, RigSetCaldariNavyModule.INSTANCE, Hp.INSTANCE, CpuMultiplier.INSTANCE, RigSetGallenteNavyModule.INSTANCE, Cpu.INSTANCE, RequiredSkill1Level.INSTANCE, RequiredSkill1 .INSTANCE, MetaLevelOld.INSTANCE, MetaGroupID.INSTANCE, Power.INSTANCE })));
     public static final CPUEnhancer.MetaGroup METAGROUP = new CPUEnhancer.MetaGroup();
 
     @Override
@@ -109,6 +129,22 @@ public class CPUEnhancer
             case  277 :
             {
                 return requiredskill1level;
+            }
+            case  6313 :
+            {
+                return rigsetcaldarinavymodule;
+            }
+            case  6374 :
+            {
+                return rigsetdreadguristasmodule;
+            }
+            case  6314 :
+            {
+                return rigsetgallentenavymodule;
+            }
+            case  6375 :
+            {
+                return rigsetshadowserpentismodule;
             }
             default:
             {

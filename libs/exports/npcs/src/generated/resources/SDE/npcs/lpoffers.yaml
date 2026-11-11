@@ -44770,6 +44770,190 @@ offers:
       quantity: 1
     requirements:
       lp: 11000
+  19635:
+    id: 19635
+    name: Oracle Navy Issue Corporation Emblem
+    product:
+      id: 95664
+      quantity: 1
+    requirements:
+      lp: 13000
+  19636:
+    id: 19636
+    name: Oracle Navy Issue Alliance Emblem
+    product:
+      id: 95665
+      quantity: 1
+    requirements:
+      lp: 13000
+  19637:
+    id: 19637
+    name: Naga Navy Issue Corporation Emblem
+    product:
+      id: 95666
+      quantity: 1
+    requirements:
+      lp: 13000
+  19638:
+    id: 19638
+    name: Naga Navy Issue Alliance Emblem
+    product:
+      id: 95667
+      quantity: 1
+    requirements:
+      lp: 13000
+  19639:
+    id: 19639
+    name: Talos Navy Issue Corporation Emblem
+    product:
+      id: 95668
+      quantity: 1
+    requirements:
+      lp: 13000
+  19640:
+    id: 19640
+    name: Talos Navy Issue Alliance Emblem
+    product:
+      id: 95669
+      quantity: 1
+    requirements:
+      lp: 13000
+  19641:
+    id: 19641
+    name: Tornado Fleet Issue Corporation Emblem
+    product:
+      id: 95670
+      quantity: 1
+    requirements:
+      lp: 13000
+  19642:
+    id: 19642
+    name: Tornado Fleet Issue Alliance Emblem
+    product:
+      id: 95671
+      quantity: 1
+    requirements:
+      lp: 13000
+  19643:
+    bpid: 95634
+    bpruns: 1
+    id: 19643
+    name: Oracle Navy Issue(BPC)
+    product:
+      id: 95629
+      quantity: 1
+    requirements:
+      isk: 13000000
+      items:
+      - id: 34
+        quantity: 3640000
+      - id: 35
+        quantity: 1300000
+      - id: 36
+        quantity: 234000
+      - id: 37
+        quantity: 26000
+      - id: 38
+        quantity: 10400
+      - id: 39
+        quantity: 2600
+      - id: 40
+        quantity: 520
+      - id: 57478
+        quantity: 130
+      - id: 57486
+        quantity: 65
+      lp: 52000
+  19644:
+    bpid: 95635
+    bpruns: 1
+    id: 19644
+    name: Naga Navy Issue(BPC)
+    product:
+      id: 95630
+      quantity: 1
+    requirements:
+      isk: 13000000
+      items:
+      - id: 34
+        quantity: 3640000
+      - id: 35
+        quantity: 1300000
+      - id: 36
+        quantity: 234000
+      - id: 37
+        quantity: 26000
+      - id: 38
+        quantity: 10400
+      - id: 39
+        quantity: 2600
+      - id: 40
+        quantity: 520
+      - id: 57478
+        quantity: 130
+      - id: 57486
+        quantity: 65
+      lp: 52000
+  19645:
+    bpid: 95636
+    bpruns: 1
+    id: 19645
+    name: Talos Navy Issue(BPC)
+    product:
+      id: 95631
+      quantity: 1
+    requirements:
+      isk: 13000000
+      items:
+      - id: 34
+        quantity: 3640000
+      - id: 35
+        quantity: 1300000
+      - id: 36
+        quantity: 234000
+      - id: 37
+        quantity: 26000
+      - id: 38
+        quantity: 10400
+      - id: 39
+        quantity: 2600
+      - id: 40
+        quantity: 520
+      - id: 57478
+        quantity: 130
+      - id: 57486
+        quantity: 65
+      lp: 52000
+  19646:
+    bpid: 95637
+    bpruns: 1
+    id: 19646
+    name: Tornado Fleet Issue(BPC)
+    product:
+      id: 95632
+      quantity: 1
+    requirements:
+      isk: 13000000
+      items:
+      - id: 34
+        quantity: 3640000
+      - id: 35
+        quantity: 1300000
+      - id: 36
+        quantity: 234000
+      - id: 37
+        quantity: 26000
+      - id: 38
+        quantity: 10400
+      - id: 39
+        quantity: 2600
+      - id: 40
+        quantity: 520
+      - id: 57478
+        quantity: 130
+      - id: 57486
+        quantity: 65
+      lp: 52000
   19647:
     id: 19647
     name: Akoman Corporation Emblem
@@ -44786,6 +44970,786 @@ offers:
       quantity: 1
     requirements:
       lp: 13000
+  19651:
+    bpid: 96146
+    bpruns: 10
+    id: 19651
+    name: 10* Small Imperial Navy Synchronizer(BPC)
+    product:
+      id: 96130
+      quantity: 10
+    requirements:
+      isk: 20000000
+      items:
+      - id: 25592
+        quantity: 120
+      - id: 25597
+        quantity: 150
+      - id: 25599
+        quantity: 120
+      - id: 25601
+        quantity: 50
+      - id: 25603
+        quantity: 60
+      - id: 25604
+        quantity: 50
+      - id: 25605
+        quantity: 60
+      - id: 30019
+        quantity: 900
+      - id: 30021
+        quantity: 1500
+      - id: 30024
+        quantity: 900
+      - id: 30252
+        quantity: 300
+      - id: 30254
+        quantity: 1500
+      - id: 30304
+        quantity: 1000
+      - id: 30305
+        quantity: 1000
+      lp: 40000
+  19652:
+    bpid: 96147
+    bpruns: 10
+    id: 19652
+    name: 10* Medium Imperial Navy Synchronizer(BPC)
+    product:
+      id: 96131
+      quantity: 10
+    requirements:
+      isk: 50000000
+      items:
+      - id: 25592
+        quantity: 600
+      - id: 25597
+        quantity: 750
+      - id: 25599
+        quantity: 600
+      - id: 25601
+        quantity: 250
+      - id: 25603
+        quantity: 300
+      - id: 25604
+        quantity: 250
+      - id: 25605
+        quantity: 300
+      - id: 30019
+        quantity: 4500
+      - id: 30021
+        quantity: 7500
+      - id: 30024
+        quantity: 4500
+      - id: 30252
+        quantity: 1500
+      - id: 30254
+        quantity: 7500
+      - id: 30304
+        quantity: 5000
+      - id: 30305
+        quantity: 5000
+      lp: 180000
+  19653:
+    bpid: 96148
+    bpruns: 10
+    id: 19653
+    name: 10* Large Imperial Navy Synchronizer(BPC)
+    product:
+      id: 96132
+      quantity: 10
+    requirements:
+      isk: 200000000
+      items:
+      - id: 25592
+        quantity: 3000
+      - id: 25597
+        quantity: 3750
+      - id: 25599
+        quantity: 3000
+      - id: 25601
+        quantity: 1250
+      - id: 25603
+        quantity: 1500
+      - id: 25604
+        quantity: 1250
+      - id: 25605
+        quantity: 1500
+      - id: 30019
+        quantity: 22500
+      - id: 30021
+        quantity: 37500
+      - id: 30024
+        quantity: 22500
+      - id: 30252
+        quantity: 7500
+      - id: 30254
+        quantity: 37500
+      - id: 30304
+        quantity: 25000
+      - id: 30305
+        quantity: 25000
+      lp: 1000000
+  19654:
+    bpid: 96149
+    bpruns: 10
+    id: 19654
+    name: 10* Small Caldari Navy Synchronizer(BPC)
+    product:
+      id: 96139
+      quantity: 10
+    requirements:
+      isk: 20000000
+      items:
+      - id: 25588
+        quantity: 120
+      - id: 25597
+        quantity: 150
+      - id: 25599
+        quantity: 120
+      - id: 25600
+        quantity: 60
+      - id: 25601
+        quantity: 50
+      - id: 25604
+        quantity: 50
+      - id: 25606
+        quantity: 60
+      - id: 30019
+        quantity: 900
+      - id: 30021
+        quantity: 1500
+      - id: 30024
+        quantity: 900
+      - id: 30252
+        quantity: 300
+      - id: 30254
+        quantity: 1500
+      - id: 30304
+        quantity: 1000
+      - id: 30305
+        quantity: 1000
+      lp: 40000
+  19655:
+    bpid: 96150
+    bpruns: 10
+    id: 19655
+    name: 10* Medium Caldari Navy Synchronizer(BPC)
+    product:
+      id: 96144
+      quantity: 10
+    requirements:
+      isk: 50000000
+      items:
+      - id: 25588
+        quantity: 600
+      - id: 25597
+        quantity: 750
+      - id: 25599
+        quantity: 600
+      - id: 25600
+        quantity: 300
+      - id: 25601
+        quantity: 250
+      - id: 25604
+        quantity: 250
+      - id: 25606
+        quantity: 300
+      - id: 30019
+        quantity: 4500
+      - id: 30021
+        quantity: 7500
+      - id: 30024
+        quantity: 4500
+      - id: 30252
+        quantity: 1500
+      - id: 30254
+        quantity: 7500
+      - id: 30304
+        quantity: 5000
+      - id: 30305
+        quantity: 5000
+      lp: 180000
+  19656:
+    bpid: 96151
+    bpruns: 10
+    id: 19656
+    name: 10* Large Caldari Navy Synchronizer(BPC)
+    product:
+      id: 96145
+      quantity: 10
+    requirements:
+      isk: 200000000
+      items:
+      - id: 25588
+        quantity: 3000
+      - id: 25597
+        quantity: 3750
+      - id: 25599
+        quantity: 3000
+      - id: 25600
+        quantity: 1500
+      - id: 25601
+        quantity: 1250
+      - id: 25604
+        quantity: 1250
+      - id: 25606
+        quantity: 1500
+      - id: 30019
+        quantity: 22500
+      - id: 30021
+        quantity: 37500
+      - id: 30024
+        quantity: 22500
+      - id: 30252
+        quantity: 7500
+      - id: 30254
+        quantity: 37500
+      - id: 30304
+        quantity: 25000
+      - id: 30305
+        quantity: 25000
+      lp: 1000000
+  19657:
+    bpid: 96152
+    bpruns: 10
+    id: 19657
+    name: 10* Small Federation Navy Synchronizer(BPC)
+    product:
+      id: 95809
+      quantity: 10
+    requirements:
+      isk: 20000000
+      items:
+      - id: 25590
+        quantity: 60
+      - id: 25591
+        quantity: 120
+      - id: 25595
+        quantity: 60
+      - id: 25597
+        quantity: 150
+      - id: 25599
+        quantity: 120
+      - id: 25601
+        quantity: 50
+      - id: 25604
+        quantity: 50
+      - id: 28361
+        quantity: 150
+      - id: 28362
+        quantity: 90
+      - id: 28363
+        quantity: 30
+      - id: 28364
+        quantity: 90
+      - id: 28365
+        quantity: 150
+      - id: 30304
+        quantity: 1000
+      - id: 30305
+        quantity: 1000
+      lp: 40000
+  19658:
+    bpid: 96153
+    bpruns: 10
+    id: 19658
+    name: 10* Medium Federation Navy Synchronizer(BPC)
+    product:
+      id: 96128
+      quantity: 10
+    requirements:
+      isk: 50000000
+      items:
+      - id: 25590
+        quantity: 300
+      - id: 25591
+        quantity: 600
+      - id: 25595
+        quantity: 300
+      - id: 25597
+        quantity: 750
+      - id: 25599
+        quantity: 600
+      - id: 25601
+        quantity: 250
+      - id: 25604
+        quantity: 250
+      - id: 28361
+        quantity: 750
+      - id: 28362
+        quantity: 450
+      - id: 28363
+        quantity: 150
+      - id: 28364
+        quantity: 450
+      - id: 28365
+        quantity: 750
+      - id: 30304
+        quantity: 5000
+      - id: 30305
+        quantity: 5000
+      lp: 180000
+  19659:
+    bpid: 96154
+    bpruns: 10
+    id: 19659
+    name: 10* Large Federation Navy Synchronizer(BPC)
+    product:
+      id: 96129
+      quantity: 10
+    requirements:
+      isk: 200000000
+      items:
+      - id: 25590
+        quantity: 1500
+      - id: 25591
+        quantity: 3000
+      - id: 25595
+        quantity: 1500
+      - id: 25597
+        quantity: 3750
+      - id: 25599
+        quantity: 3000
+      - id: 25601
+        quantity: 1250
+      - id: 25604
+        quantity: 1250
+      - id: 28361
+        quantity: 3750
+      - id: 28362
+        quantity: 2250
+      - id: 28363
+        quantity: 750
+      - id: 28364
+        quantity: 2250
+      - id: 28365
+        quantity: 3750
+      - id: 30304
+        quantity: 25000
+      - id: 30305
+        quantity: 25000
+      lp: 1000000
+  19660:
+    bpid: 96155
+    bpruns: 10
+    id: 19660
+    name: 10* Small Republic Fleet Synchronizer(BPC)
+    product:
+      id: 96136
+      quantity: 10
+    requirements:
+      isk: 20000000
+      items:
+      - id: 25589
+        quantity: 60
+      - id: 25593
+        quantity: 120
+      - id: 25597
+        quantity: 150
+      - id: 25599
+        quantity: 120
+      - id: 25601
+        quantity: 50
+      - id: 25602
+        quantity: 60
+      - id: 25604
+        quantity: 50
+      - id: 30019
+        quantity: 900
+      - id: 30021
+        quantity: 1500
+      - id: 30024
+        quantity: 900
+      - id: 30252
+        quantity: 300
+      - id: 30254
+        quantity: 1500
+      - id: 30304
+        quantity: 1000
+      - id: 30305
+        quantity: 1000
+      lp: 40000
+  19661:
+    bpid: 96156
+    bpruns: 10
+    id: 19661
+    name: 10* Medium Republic Fleet Synchronizer(BPC)
+    product:
+      id: 96137
+      quantity: 10
+    requirements:
+      isk: 50000000
+      items:
+      - id: 25589
+        quantity: 300
+      - id: 25593
+        quantity: 600
+      - id: 25597
+        quantity: 750
+      - id: 25599
+        quantity: 600
+      - id: 25601
+        quantity: 250
+      - id: 25602
+        quantity: 300
+      - id: 25604
+        quantity: 250
+      - id: 30019
+        quantity: 4500
+      - id: 30021
+        quantity: 7500
+      - id: 30024
+        quantity: 4500
+      - id: 30252
+        quantity: 1500
+      - id: 30254
+        quantity: 7500
+      - id: 30304
+        quantity: 5000
+      - id: 30305
+        quantity: 5000
+      lp: 180000
+  19662:
+    bpid: 96157
+    bpruns: 10
+    id: 19662
+    name: 10* Large Republic Fleet Synchronizer(BPC)
+    product:
+      id: 96138
+      quantity: 10
+    requirements:
+      isk: 200000000
+      items:
+      - id: 25589
+        quantity: 1500
+      - id: 25593
+        quantity: 3000
+      - id: 25597
+        quantity: 3750
+      - id: 25599
+        quantity: 3000
+      - id: 25601
+        quantity: 1250
+      - id: 25602
+        quantity: 1500
+      - id: 25604
+        quantity: 1250
+      - id: 30019
+        quantity: 22500
+      - id: 30021
+        quantity: 37500
+      - id: 30024
+        quantity: 22500
+      - id: 30252
+        quantity: 7500
+      - id: 30254
+        quantity: 37500
+      - id: 30304
+        quantity: 25000
+      - id: 30305
+        quantity: 25000
+      lp: 1000000
+  19663:
+    bpid: 96774
+    bpruns: 10
+    id: 19663
+    name: 10* Small Dark Blood Synchronizer(BPC)
+    product:
+      id: 96541
+      quantity: 10
+    requirements:
+      isk: 20000000
+      items:
+      - id: 30304
+        quantity: 1000
+      - id: 30305
+        quantity: 1000
+      - id: 96130
+        quantity: 10
+      - id: 96136
+        quantity: 10
+      lp: 40000
+  19664:
+    bpid: 96775
+    bpruns: 10
+    id: 19664
+    name: 10* Medium Dark Blood Synchronizer(BPC)
+    product:
+      id: 96559
+      quantity: 10
+    requirements:
+      isk: 50000000
+      items:
+      - id: 30304
+        quantity: 5000
+      - id: 30305
+        quantity: 5000
+      - id: 96131
+        quantity: 10
+      - id: 96137
+        quantity: 10
+      lp: 180000
+  19665:
+    bpid: 96776
+    bpruns: 10
+    id: 19665
+    name: 10* Large Dark Blood Synchronizer(BPC)
+    product:
+      id: 96564
+      quantity: 10
+    requirements:
+      isk: 200000000
+      items:
+      - id: 30304
+        quantity: 25000
+      - id: 30305
+        quantity: 25000
+      - id: 96132
+        quantity: 10
+      - id: 96138
+        quantity: 10
+      lp: 1000000
+  19666:
+    bpid: 96777
+    bpruns: 10
+    id: 19666
+    name: 10* Small True Sansha Synchronizer(BPC)
+    product:
+      id: 96587
+      quantity: 10
+    requirements:
+      isk: 20000000
+      items:
+      - id: 30304
+        quantity: 1000
+      - id: 30305
+        quantity: 1000
+      - id: 96130
+        quantity: 10
+      - id: 96139
+        quantity: 10
+      lp: 40000
+  19667:
+    bpid: 96778
+    bpruns: 10
+    id: 19667
+    name: 10* Medium True Sansha Synchronizer(BPC)
+    product:
+      id: 96594
+      quantity: 10
+    requirements:
+      isk: 50000000
+      items:
+      - id: 30304
+        quantity: 5000
+      - id: 30305
+        quantity: 5000
+      - id: 96131
+        quantity: 10
+      - id: 96144
+        quantity: 10
+      lp: 180000
+  19668:
+    bpid: 96779
+    bpruns: 10
+    id: 19668
+    name: 10* Large True Sansha Synchronizer(BPC)
+    product:
+      id: 96595
+      quantity: 10
+    requirements:
+      isk: 200000000
+      items:
+      - id: 30304
+        quantity: 25000
+      - id: 30305
+        quantity: 25000
+      - id: 96132
+        quantity: 10
+      - id: 96145
+        quantity: 10
+      lp: 1000000
+  19669:
+    bpid: 96780
+    bpruns: 10
+    id: 19669
+    name: 10* Small Dread Guristas Synchronizer(BPC)
+    product:
+      id: 96696
+      quantity: 10
+    requirements:
+      isk: 20000000
+      items:
+      - id: 30304
+        quantity: 1000
+      - id: 30305
+        quantity: 1000
+      - id: 95809
+        quantity: 10
+      - id: 96139
+        quantity: 10
+      lp: 40000
+  19670:
+    bpid: 96781
+    bpruns: 10
+    id: 19670
+    name: 10* Medium Dread Guristas Synchronizer(BPC)
+    product:
+      id: 96719
+      quantity: 10
+    requirements:
+      isk: 50000000
+      items:
+      - id: 30304
+        quantity: 5000
+      - id: 30305
+        quantity: 5000
+      - id: 96128
+        quantity: 10
+      - id: 96144
+        quantity: 10
+      lp: 180000
+  19671:
+    bpid: 96782
+    bpruns: 10
+    id: 19671
+    name: 10* Large Dread Guristas Synchronizer(BPC)
+    product:
+      id: 96720
+      quantity: 10
+    requirements:
+      isk: 200000000
+      items:
+      - id: 30304
+        quantity: 25000
+      - id: 30305
+        quantity: 25000
+      - id: 96129
+        quantity: 10
+      - id: 96145
+        quantity: 10
+      lp: 1000000
+  19672:
+    bpid: 96786
+    bpruns: 10
+    id: 19672
+    name: 10* Small Domination Synchronizer(BPC)
+    product:
+      id: 96723
+      quantity: 10
+    requirements:
+      isk: 20000000
+      items:
+      - id: 30304
+        quantity: 1000
+      - id: 30305
+        quantity: 1000
+      - id: 95809
+        quantity: 10
+      - id: 96136
+        quantity: 10
+      lp: 40000
+  19673:
+    bpid: 96787
+    bpruns: 10
+    id: 19673
+    name: 10* Medium Domination Synchronizer(BPC)
+    product:
+      id: 96725
+      quantity: 10
+    requirements:
+      isk: 50000000
+      items:
+      - id: 30304
+        quantity: 5000
+      - id: 30305
+        quantity: 5000
+      - id: 96128
+        quantity: 10
+      - id: 96137
+        quantity: 10
+      lp: 180000
+  19674:
+    bpid: 96788
+    bpruns: 10
+    id: 19674
+    name: 10* Large Domination Synchronizer(BPC)
+    product:
+      id: 96726
+      quantity: 10
+    requirements:
+      isk: 200000000
+      items:
+      - id: 30304
+        quantity: 25000
+      - id: 30305
+        quantity: 25000
+      - id: 96129
+        quantity: 10
+      - id: 96138
+        quantity: 10
+      lp: 1000000
+  19675:
+    bpid: 96783
+    bpruns: 10
+    id: 19675
+    name: 10* Small Shadow Serpentis Synchronizer(BPC)
+    product:
+      id: 96625
+      quantity: 10
+    requirements:
+      isk: 20000000
+      items:
+      - id: 30304
+        quantity: 1000
+      - id: 30305
+        quantity: 1000
+      - id: 95809
+        quantity: 10
+      - id: 96136
+        quantity: 10
+      lp: 40000
+  19676:
+    bpid: 96784
+    bpruns: 10
+    id: 19676
+    name: 10* Medium Shadow Serpentis Synchronizer(BPC)
+    product:
+      id: 96640
+      quantity: 10
+    requirements:
+      isk: 50000000
+      items:
+      - id: 30304
+        quantity: 5000
+      - id: 30305
+        quantity: 5000
+      - id: 96128
+        quantity: 10
+      - id: 96137
+        quantity: 10
+      lp: 180000
+  19677:
+    bpid: 96785
+    bpruns: 10
+    id: 19677
+    name: 10* Large Shadow Serpentis Synchronizer(BPC)
+    product:
+      id: 96641
+      quantity: 10
+    requirements:
+      isk: 200000000
+      items:
+      - id: 30304
+        quantity: 25000
+      - id: 30305
+        quantity: 25000
+      - id: 96129
+        quantity: 10
+      - id: 96138
+        quantity: 10
+      lp: 1000000
   19678:
     id: 19678
     name: Radical Drone Link Augmentor Mutaplasmid
@@ -44841,3 +45805,305 @@ offers:
       items:
       - id: 91773
         quantity: 300
+  19683:
+    bpid: 93146
+    bpruns: 5
+    id: 19683
+    name: 5* 'Pluto' Ice Harvesting Drone(BPC)
+    product:
+      id: 93145
+      quantity: 5
+    requirements:
+      isk: 100000000
+      items:
+      - id: 11399
+        quantity: 1000
+      - id: 11481
+        quantity: 75
+      - id: 11531
+        quantity: 100
+      - id: 11535
+        quantity: 225
+      - id: 11541
+        quantity: 2500
+      - id: 11545
+        quantity: 2500
+      - id: 11547
+        quantity: 75
+      - id: 11553
+        quantity: 600
+      - id: 11556
+        quantity: 225
+      - id: 21815
+        quantity: 250
+      - id: 22229
+        quantity: 5
+      - id: 28361
+        quantity: 3000
+      - id: 28362
+        quantity: 1750
+      - id: 28363
+        quantity: 625
+      - id: 28364
+        quantity: 625
+      - id: 28365
+        quantity: 750
+      - id: 28366
+        quantity: 375
+      - id: 28578
+        quantity: 50
+      lp: 200000
+  19686:
+    bpid: 97993
+    bpruns: 5
+    id: 19686
+    name: 5* Imperial Navy Warp Disruptor(BPC)
+    product:
+      id: 97957
+      quantity: 5
+    requirements:
+      isk: 62400000
+      items:
+      - id: 34
+        quantity: 2510
+      - id: 35
+        quantity: 1485
+      - id: 36
+        quantity: 1670
+      - id: 37
+        quantity: 985
+      - id: 39
+        quantity: 20
+      lp: 240000
+  19687:
+    bpid: 97994
+    bpruns: 5
+    id: 19687
+    name: 5* Imperial Navy Warp Scrambler(BPC)
+    product:
+      id: 97956
+      quantity: 5
+    requirements:
+      isk: 62400000
+      items:
+      - id: 34
+        quantity: 2510
+      - id: 35
+        quantity: 1485
+      - id: 36
+        quantity: 1670
+      - id: 37
+        quantity: 985
+      - id: 39
+        quantity: 20
+      lp: 240000
+  19688:
+    bpid: 97995
+    bpruns: 5
+    id: 19688
+    name: 5* Imperial Navy Stasis Webifier(BPC)
+    product:
+      id: 97955
+      quantity: 5
+    requirements:
+      isk: 31200000
+      items:
+      - id: 34
+        quantity: 4310
+      - id: 35
+        quantity: 3960
+      - id: 36
+        quantity: 2645
+      lp: 60000
+  19689:
+    id: 19689
+    name: 20* Focused Void Bomb
+    product:
+      id: 34264
+      quantity: 20
+    requirements:
+      isk: 1000000
+      items:
+      - id: 27924
+        quantity: 20
+      lp: 16000
+  19690:
+    id: 19690
+    name: Syndicate Signal Amplifier
+    product:
+      id: 41197
+      quantity: 1
+    requirements:
+      isk: 20000000
+      items:
+      - id: 1986
+        quantity: 1
+      lp: 80000
+  19691:
+    id: 19691
+    name: Syndicate Mobile Medium Warp Disruptor
+    product:
+      id: 28772
+      quantity: 1
+    requirements:
+      isk: 24000000
+      items:
+      - id: 26890
+        quantity: 1
+      lp: 144000
+  19692:
+    id: 19692
+    name: Syndicate Mobile Small Warp Disruptor
+    product:
+      id: 28774
+      quantity: 1
+    requirements:
+      isk: 18000000
+      items:
+      - id: 26892
+        quantity: 1
+      lp: 108000
+  19693:
+    bpid: 93144
+    bpruns: 5
+    id: 19693
+    name: 5* 'Pluto' Mining Drone(BPC)
+    product:
+      id: 93143
+      quantity: 5
+    requirements:
+      isk: 100000000
+      items:
+      - id: 11399
+        quantity: 1000
+      - id: 11481
+        quantity: 75
+      - id: 11531
+        quantity: 100
+      - id: 11535
+        quantity: 225
+      - id: 11541
+        quantity: 2500
+      - id: 11545
+        quantity: 2500
+      - id: 11547
+        quantity: 75
+      - id: 11553
+        quantity: 600
+      - id: 11556
+        quantity: 225
+      - id: 17912
+        quantity: 5
+      - id: 21815
+        quantity: 250
+      - id: 28361
+        quantity: 3000
+      - id: 28362
+        quantity: 1750
+      - id: 28363
+        quantity: 625
+      - id: 28364
+        quantity: 625
+      - id: 28365
+        quantity: 750
+      - id: 28366
+        quantity: 375
+      - id: 28576
+        quantity: 50
+      lp: 200000
+  19694:
+    bpid: 93146
+    bpruns: 5
+    id: 19694
+    name: 5* 'Pluto' Ice Harvesting Drone(BPC)
+    product:
+      id: 93145
+      quantity: 5
+    requirements:
+      isk: 100000000
+      items:
+      - id: 11399
+        quantity: 1000
+      - id: 11481
+        quantity: 75
+      - id: 11531
+        quantity: 100
+      - id: 11535
+        quantity: 225
+      - id: 11541
+        quantity: 2500
+      - id: 11545
+        quantity: 2500
+      - id: 11547
+        quantity: 75
+      - id: 11553
+        quantity: 600
+      - id: 11556
+        quantity: 225
+      - id: 21815
+        quantity: 250
+      - id: 22229
+        quantity: 5
+      - id: 28361
+        quantity: 3000
+      - id: 28362
+        quantity: 1750
+      - id: 28363
+        quantity: 625
+      - id: 28364
+        quantity: 625
+      - id: 28365
+        quantity: 750
+      - id: 28366
+        quantity: 375
+      - id: 28578
+        quantity: 50
+      lp: 100000
+  19695:
+    bpid: 93144
+    bpruns: 5
+    id: 19695
+    name: 5* 'Pluto' Mining Drone(BPC)
+    product:
+      id: 93143
+      quantity: 5
+    requirements:
+      isk: 100000000
+      items:
+      - id: 11399
+        quantity: 1000
+      - id: 11481
+        quantity: 75
+      - id: 11531
+        quantity: 100
+      - id: 11535
+        quantity: 225
+      - id: 11541
+        quantity: 2500
+      - id: 11545
+        quantity: 2500
+      - id: 11547
+        quantity: 75
+      - id: 11553
+        quantity: 600
+      - id: 11556
+        quantity: 225
+      - id: 17912
+        quantity: 5
+      - id: 21815
+        quantity: 250
+      - id: 28361
+        quantity: 3000
+      - id: 28362
+        quantity: 1750
+      - id: 28363
+        quantity: 625
+      - id: 28364
+        quantity: 625
+      - id: 28365
+        quantity: 750
+      - id: 28366
+        quantity: 375
+      - id: 28576
+        quantity: 50
+      lp: 100000

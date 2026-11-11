@@ -201,6 +201,7 @@ types:
     requiredskill1: 3394
     requiredskill1level: 3
     requiredthermodynamicsskill: 1
+    rigsettruesanshamodule: 1
     techlevel: 1
     volume: 5.0
   13972:
@@ -225,6 +226,7 @@ types:
     requiredskill1: 3394
     requiredskill1level: 3
     requiredthermodynamicsskill: 1
+    rigsetdarkbloodmodule: 1
     techlevel: 1
     volume: 5.0
   13974:
@@ -249,6 +251,7 @@ types:
     requiredskill1: 3394
     requiredskill1level: 3
     requiredthermodynamicsskill: 1
+    rigsettruesanshamodule: 1
     techlevel: 1
     volume: 5.0
   13976:
@@ -273,6 +276,7 @@ types:
     requiredskill1: 3394
     requiredskill1level: 3
     requiredthermodynamicsskill: 1
+    rigsetdarkbloodmodule: 1
     techlevel: 1
     volume: 5.0
   13978:
@@ -297,6 +301,7 @@ types:
     requiredskill1: 3394
     requiredskill1level: 3
     requiredthermodynamicsskill: 1
+    rigsettruesanshamodule: 1
     techlevel: 1
     volume: 5.0
   13980:
@@ -321,6 +326,7 @@ types:
     requiredskill1: 3394
     requiredskill1level: 3
     requiredthermodynamicsskill: 1
+    rigsetdarkbloodmodule: 1
     techlevel: 1
     volume: 5.0
   13982:
@@ -344,6 +350,7 @@ types:
     requiredskill1: 3394
     requiredskill1level: 3
     requiredthermodynamicsskill: 1
+    rigsettruesanshamodule: 1
     techlevel: 1
     thermaldamageresistancebonus: -55.0
     volume: 5.0
@@ -368,6 +375,7 @@ types:
     requiredskill1: 3394
     requiredskill1level: 3
     requiredthermodynamicsskill: 1
+    rigsetdarkbloodmodule: 1
     techlevel: 1
     thermaldamageresistancebonus: -55.0
     volume: 5.0
@@ -393,6 +401,7 @@ types:
     requiredskill1: 3394
     requiredskill1level: 3
     requiredthermodynamicsskill: 1
+    rigsetdominationangelmodule: 1
     techlevel: 1
     volume: 5.0
   13988:
@@ -417,6 +426,7 @@ types:
     requiredskill1: 3394
     requiredskill1level: 3
     requiredthermodynamicsskill: 1
+    rigsetdominationangelmodule: 1
     techlevel: 1
     volume: 5.0
   13990:
@@ -441,6 +451,7 @@ types:
     requiredskill1: 3394
     requiredskill1level: 3
     requiredthermodynamicsskill: 1
+    rigsetdominationangelmodule: 1
     techlevel: 1
     volume: 5.0
   13992:
@@ -464,6 +475,7 @@ types:
     requiredskill1: 3394
     requiredskill1level: 3
     requiredthermodynamicsskill: 1
+    rigsetdominationangelmodule: 1
     techlevel: 1
     thermaldamageresistancebonus: -55.0
     volume: 5.0
@@ -489,6 +501,7 @@ types:
     requiredskill1: 3394
     requiredskill1level: 3
     requiredthermodynamicsskill: 1
+    rigsetshadowserpentismodule: 1
     techlevel: 1
     volume: 5.0
   14061:
@@ -513,6 +526,7 @@ types:
     requiredskill1: 3394
     requiredskill1level: 3
     requiredthermodynamicsskill: 1
+    rigsetshadowserpentismodule: 1
     techlevel: 1
     volume: 5.0
   14063:
@@ -537,6 +551,7 @@ types:
     requiredskill1: 3394
     requiredskill1level: 3
     requiredthermodynamicsskill: 1
+    rigsetshadowserpentismodule: 1
     techlevel: 1
     volume: 5.0
   14065:
@@ -560,6 +575,7 @@ types:
     requiredskill1: 3394
     requiredskill1level: 3
     requiredthermodynamicsskill: 1
+    rigsetshadowserpentismodule: 1
     techlevel: 1
     thermaldamageresistancebonus: -55.0
     volume: 5.0
@@ -1736,6 +1752,7 @@ types:
     requiredskill1: 3394
     requiredskill1level: 3
     requiredthermodynamicsskill: 1
+    rigsetamarrnavymodule: 1
     techlevel: 1
     thermaldamageresistancebonus: -55.0
     volume: 5.0
@@ -1761,6 +1778,7 @@ types:
     requiredskill1: 3394
     requiredskill1level: 3
     requiredthermodynamicsskill: 1
+    rigsetamarrnavymodule: 1
     techlevel: 1
     volume: 5.0
   15709:
@@ -1785,6 +1803,7 @@ types:
     requiredskill1: 3394
     requiredskill1level: 3
     requiredthermodynamicsskill: 1
+    rigsetamarrnavymodule: 1
     techlevel: 1
     volume: 5.0
   15711:
@@ -1809,6 +1828,7 @@ types:
     requiredskill1: 3394
     requiredskill1level: 3
     requiredthermodynamicsskill: 1
+    rigsetamarrnavymodule: 1
     techlevel: 1
     volume: 5.0
   15713:
@@ -1832,6 +1852,7 @@ types:
     requiredskill1: 3394
     requiredskill1level: 3
     requiredthermodynamicsskill: 1
+    rigsetminmatarfleetmodule: 1
     techlevel: 1
     thermaldamageresistancebonus: -55.0
     volume: 5.0
@@ -1857,6 +1878,7 @@ types:
     requiredskill1: 3394
     requiredskill1level: 3
     requiredthermodynamicsskill: 1
+    rigsetminmatarfleetmodule: 1
     techlevel: 1
     volume: 5.0
   15717:
@@ -1881,6 +1903,7 @@ types:
     requiredskill1: 3394
     requiredskill1level: 3
     requiredthermodynamicsskill: 1
+    rigsetminmatarfleetmodule: 1
     techlevel: 1
     volume: 5.0
   15719:
@@ -1905,6 +1928,7 @@ types:
     requiredskill1: 3394
     requiredskill1level: 3
     requiredthermodynamicsskill: 1
+    rigsetminmatarfleetmodule: 1
     techlevel: 1
     volume: 5.0
   16357:
@@ -2209,6 +2233,7 @@ types:
     requiredskill1: 3394
     requiredskill1level: 3
     requiredthermodynamicsskill: 1
+    rigsetgallentenavymodule: 1
     techlevel: 1
     volume: 5.0
   17834:
@@ -2233,6 +2258,7 @@ types:
     requiredskill1: 3394
     requiredskill1level: 3
     requiredthermodynamicsskill: 1
+    rigsetgallentenavymodule: 1
     techlevel: 1
     volume: 5.0
   17836:
@@ -2257,6 +2283,7 @@ types:
     requiredskill1: 3394
     requiredskill1level: 3
     requiredthermodynamicsskill: 1
+    rigsetgallentenavymodule: 1
     techlevel: 1
     volume: 5.0
   17838:
@@ -2280,6 +2307,7 @@ types:
     requiredskill1: 3394
     requiredskill1level: 3
     requiredthermodynamicsskill: 1
+    rigsetgallentenavymodule: 1
     techlevel: 1
     thermaldamageresistancebonus: -55.0
     volume: 5.0

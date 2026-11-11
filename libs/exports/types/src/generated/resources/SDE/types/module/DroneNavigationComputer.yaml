@@ -125,6 +125,7 @@ types:
     radius: 100.0
     requiredskill1: 12305
     requiredskill1level: 3
+    rigsetgallentenavymodule: 1
     speedfactor: 32.0
     techlevel: 1
     volume: 25.0
@@ -162,4 +163,27 @@ types:
     requiredskill1level: 5
     speedfactor: 30.0
     techlevel: 2
+    volume: 25.0
+  97976:
+    capacitorneed: 24.0
+    cpu: 30.0
+    disallowrepeatingactivation: 1
+    duration: 20000.0
+    hp: 40.0
+    id: 97976
+    marketGroup: 938
+    mass: 200.0
+    maxtypefitted: 1
+    moduleaberrantdronenavigationcomputerbonuseffect: 36
+    modulereactivationdelay: 120000
+    name: '''Vigilant'' Vital Drone Navigation Computer'
+    portionSize: 1
+    power: 1
+    price: 139232.0
+    published: true
+    radius: 100.0
+    requiredskill1: 12305
+    requiredskill1level: 5
+    speedfactor: 20.0
+    techlevel: 1
     volume: 25.0

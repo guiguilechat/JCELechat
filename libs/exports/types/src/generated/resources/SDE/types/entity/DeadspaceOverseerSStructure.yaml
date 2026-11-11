@@ -6962,3 +6962,43 @@ types:
     structureuniformity: 1.0
     thermaldamageresonance: 0.001
     volume: 10250000.0
+  96162:
+    armoremdamageresonance: 1.0
+    armorexplosivedamageresonance: 1.0
+    armorhp: 200.0
+    armorkineticdamageresonance: 1.0
+    armorthermaldamageresonance: 1.0
+    armoruniformity: 1.0
+    disallowassistance: 1
+    emdamageresonance: 1.0
+    entityattackrange: 15000
+    entitychasemaxdistance: 2500
+    entityequipmentgroupmax: 1
+    entityequipmentmax: 2
+    entityequipmentmin: -3
+    entityflyrange: 500.0
+    entitylootcountmax: 2
+    entitylootcountmin: -3
+    explosivedamageresonance: 1.0
+    falloff: 1.0
+    hp: 300.0
+    id: 96162
+    kineticdamageresonance: 1.0
+    lootrespawntime: 600000.0
+    mass: 100000.0
+    missileentityflighttimemultiplier: 1.0
+    missileentityvelocitymultiplier: 1.0
+    name: Drone Bunker
+    portionSize: 1
+    published: false
+    radius: 717.0
+    shieldcapacity: 200.0
+    shieldemdamageresonance: 1.0
+    shieldexplosivedamageresonance: 1.0
+    shieldkineticdamageresonance: 1.0
+    shieldrechargerate: 8.64E7
+    shieldthermaldamageresonance: 1.0
+    signatureradius: 1000.0
+    structureuniformity: 1.0
+    thermaldamageresonance: 1.0
+    volume: 100000000.0

@@ -198,8 +198,8 @@ public class DefensiveSubsystem
     public double subsystembonusgallentedefensive3;
     @HighIsGood(true)
     @Stackable(true)
-    @DefaultIntValue(0)
-    public int subsystembonusmassaddition;
+    @DefaultRealValue(0.0)
+    public double subsystembonusmassaddition;
     /**
      * 
      */

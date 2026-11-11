@@ -5,7 +5,7 @@ types:
     canfitshipgroup02: 541
     canfitshipgroup03: 1534
     canfitshipgroup04: 1305
-    capacitorneed: 50.0
+    capacitorneed: 5.0
     chargegroup1: 88
     chargerate: 1
     cpu: 10.0

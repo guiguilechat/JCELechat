@@ -825,6 +825,7 @@ types:
     requiredskill1: 3423
     requiredskill1level: 1
     requiredthermodynamicsskill: 1
+    rigsetamarrnavymodule: 1
     techlevel: 1
     volume: 25.0
   31948:
@@ -852,6 +853,7 @@ types:
     requiredskill1: 3423
     requiredskill1level: 1
     requiredthermodynamicsskill: 1
+    rigsetamarrnavymodule: 1
     techlevel: 1
     volume: 10.0
   31950:
@@ -879,6 +881,7 @@ types:
     requiredskill1: 3423
     requiredskill1level: 1
     requiredthermodynamicsskill: 1
+    rigsetamarrnavymodule: 1
     techlevel: 1
     volume: 5.0
   41565:

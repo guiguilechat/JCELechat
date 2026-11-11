@@ -9,6 +9,8 @@ types:
     armoruniformity: 0.75
     basejumpbridgecapacitorcost: 14000
     basewarpspeed: 1
+    bclargelaunchercpu: 1.0
+    bclargelauncherpower: 1.0
     bclargeturretcap: 0.5
     bclargeturretcpu: 0.5
     bclargeturretpower: 0.05
@@ -97,6 +99,8 @@ types:
     armoruniformity: 0.75
     basejumpbridgecapacitorcost: 14000
     basewarpspeed: 1
+    bclargelaunchercpu: 1.0
+    bclargelauncherpower: 1.0
     bclargeturretcap: 0.5
     bclargeturretcpu: 0.5
     bclargeturretpower: 0.05
@@ -185,6 +189,8 @@ types:
     armoruniformity: 0.75
     basejumpbridgecapacitorcost: 14000
     basewarpspeed: 1
+    bclargelaunchercpu: 1.0
+    bclargelauncherpower: 1.0
     bclargeturretcap: 0.5
     bclargeturretcpu: 0.5
     bclargeturretpower: 0.05
@@ -275,6 +281,8 @@ types:
     armoruniformity: 0.75
     basejumpbridgecapacitorcost: 14000
     basewarpspeed: 1
+    bclargelaunchercpu: 1.0
+    bclargelauncherpower: 1.0
     bclargeturretcap: 1.0
     bclargeturretcpu: 0.5
     bclargeturretpower: 0.05
@@ -365,6 +373,8 @@ types:
     armoruniformity: 0.75
     basejumpbridgecapacitorcost: 14000
     basewarpspeed: 1
+    bclargelaunchercpu: 1.0
+    bclargelauncherpower: 1.0
     bclargeturretcap: 0.5
     bclargeturretcpu: 0.5
     bclargeturretpower: 0.05
@@ -445,6 +455,372 @@ types:
     warpcapacitorneed: 8.13E-7
     warpspeedmultiplier: 3.5
     weapondisruptionresistance: 1.0
+  95629:
+    agility: 0.47
+    armoremdamageresonance: 0.5
+    armorexplosivedamageresonance: 0.8
+    armorhp: 2700.0
+    armorkineticdamageresonance: 0.75
+    armorthermaldamageresonance: 0.65
+    armoruniformity: 0.75
+    basejumpbridgecapacitorcost: 14000
+    basewarpspeed: 1
+    bclargelaunchercpu: 1.0
+    bclargelauncherpower: 1.0
+    bclargeturretcap: 0.5
+    bclargeturretcpu: 0.5
+    bclargeturretpower: 0.05
+    capacitorcapacity: 3500.0
+    cpuoutput: 345
+    emdamageresonance: 0.67
+    energywarfareresistance: 1.0
+    explosivedamageresonance: 0.67
+    fwlpkill: 200
+    gfxboosterid: 394
+    heatattenuationhi: 0.79
+    heatattenuationlow: 0.79
+    heatattenuationmed: 0.5
+    heatcapacityhi: 100
+    heatcapacitylow: 100
+    heatcapacitymed: 100
+    heatdissipationratehi: 0.01
+    heatdissipationratelow: 0.01
+    heatdissipationratemed: 0.01
+    heatgenerationmultiplier: 0.65
+    hislots: 7
+    hp: 2500.0
+    id: 95629
+    kineticdamageresonance: 0.67
+    lowslots: 7
+    maincolor: 16777215
+    marketGroup: 3865
+    mass: 14760000.0
+    maxdirectionalscanrange: 2.147483647E12
+    maxdirectionalvelocity: 2000
+    maxlockedtargets: 7
+    maxpassengers: 450
+    maxtargetrange: 70000.0
+    maxvelocity: 225.0
+    medslots: 3
+    mintargetveldmgmultiplier: 0.25
+    name: Oracle Navy Issue
+    packagedVolume: 15000.0
+    portionSize: 1
+    poweroutput: 1200.0
+    powertospeed: 1
+    price: 52500000.0
+    propulsiongraphicid: 394
+    published: true
+    radius: 199.0
+    rechargerate: 875000.0
+    requiredskill1: 33095
+    requiredskill1level: 2
+    rigsize: 2
+    rigslots: 3
+    scanradarstrength: 22.0
+    scanresolution: 230.0
+    scanspeed: 5000
+    sensordampenerresistance: 1.0
+    shieldcapacity: 2000.0
+    shieldemdamageresonance: 1.0
+    shieldexplosivedamageresonance: 0.5
+    shieldkineticdamageresonance: 0.6
+    shieldrechargerate: 1400000.0
+    shieldthermaldamageresonance: 0.8
+    shielduniformity: 0.75
+    shipbonusabc1: -10.0
+    shipbonusabc2: 15.0
+    shipbonusabc3: 7.5
+    shipbonusmb: 5.0
+    signatureradius: 210.0
+    stasiswebifierresistance: 1.0
+    structureuniformity: 1.0
+    techlevel: 1
+    thermaldamageresonance: 0.67
+    turretslotsleft: 6
+    typecolorscheme: 11313
+    uniformity: 1.0
+    upgradecapacity: 400
+    upgradeslotsleft: 3
+    volume: 234000.0
+    warpcapacitorneed: 8.13E-7
+    warpspeedmultiplier: 3.5
+    weapondisruptionresistance: 1.0
+  95630:
+    agility: 0.5
+    armoremdamageresonance: 0.5
+    armorexplosivedamageresonance: 0.9
+    armorhp: 2000.0
+    armorkineticdamageresonance: 0.75
+    armorthermaldamageresonance: 0.55
+    armoruniformity: 0.75
+    basejumpbridgecapacitorcost: 14000
+    basewarpspeed: 1
+    bclargelaunchercpu: 0.5
+    bclargelauncherpower: 0.05
+    bclargeturretcap: 1.0
+    bclargeturretcpu: 1.0
+    bclargeturretpower: 1.0
+    capacitorcapacity: 2900.0
+    cpuoutput: 475
+    emdamageresonance: 0.67
+    energywarfareresistance: 1.0
+    explosivedamageresonance: 0.67
+    fwlpkill: 200
+    gfxboosterid: 395
+    heatattenuationhi: 0.79
+    heatattenuationlow: 0.5
+    heatattenuationmed: 0.79
+    heatcapacityhi: 100
+    heatcapacitylow: 100
+    heatcapacitymed: 100
+    heatdissipationratehi: 0.01
+    heatdissipationratelow: 0.01
+    heatdissipationratemed: 0.01
+    heatgenerationmultiplier: 0.65
+    hislots: 7
+    hp: 2200.0
+    id: 95630
+    kineticdamageresonance: 0.67
+    launcherslotsleft: 6
+    lowslots: 3
+    maincolor: 16777215
+    marketGroup: 3866
+    mass: 15000000.0
+    maxdirectionalscanrange: 2.147483647E12
+    maxdirectionalvelocity: 2000
+    maxlockedtargets: 8
+    maxpassengers: 450
+    maxtargetrange: 80000.0
+    maxvelocity: 220.0
+    medslots: 7
+    mintargetveldmgmultiplier: 0.25
+    name: Naga Navy Issue
+    packagedVolume: 15000.0
+    portionSize: 1
+    poweroutput: 650.0
+    powertospeed: 1
+    price: 52500000.0
+    propulsiongraphicid: 395
+    published: true
+    radius: 263.0
+    rechargerate: 725000.0
+    requiredskill1: 33096
+    requiredskill1level: 2
+    rigsize: 2
+    rigslots: 3
+    scangravimetricstrength: 26.0
+    scanresolution: 210.0
+    scanspeed: 6000
+    sensordampenerresistance: 1.0
+    shieldcapacity: 2700.0
+    shieldemdamageresonance: 1.0
+    shieldexplosivedamageresonance: 0.5
+    shieldkineticdamageresonance: 0.6
+    shieldrechargerate: 1400000.0
+    shieldthermaldamageresonance: 0.8
+    shielduniformity: 0.75
+    shipbonuscbc1: 10.0
+    shipbonuscbc2: 5.0
+    shipbonuscbc3: 10.0
+    shipbonusmb: 5.0
+    signatureradius: 215.0
+    stasiswebifierresistance: 1.0
+    structureuniformity: 1.0
+    techlevel: 1
+    thermaldamageresonance: 0.67
+    typecolorscheme: 11324
+    uniformity: 1.0
+    upgradecapacity: 400
+    upgradeslotsleft: 3
+    volume: 252000.0
+    warpcapacitorneed: 8.13E-7
+    warpspeedmultiplier: 3.5
+    weapondisruptionresistance: 1.0
+  95631:
+    agility: 0.43
+    armoremdamageresonance: 0.5
+    armorexplosivedamageresonance: 0.9
+    armorhp: 2400.0
+    armorkineticdamageresonance: 0.65
+    armorthermaldamageresonance: 0.65
+    armoruniformity: 0.75
+    basejumpbridgecapacitorcost: 14000
+    basewarpspeed: 1
+    bclargelaunchercpu: 1.0
+    bclargelauncherpower: 1.0
+    bclargeturretcap: 0.5
+    bclargeturretcpu: 0.5
+    bclargeturretpower: 0.05
+    capacitorcapacity: 3100.0
+    cpuoutput: 360
+    dronebandwidth: 25
+    dronecapacity: 25
+    emdamageresonance: 0.67
+    energywarfareresistance: 1.0
+    explosivedamageresonance: 0.67
+    fwlpkill: 200
+    gfxboosterid: 394
+    heatattenuationhi: 0.79
+    heatattenuationlow: 0.76
+    heatattenuationmed: 0.63
+    heatcapacityhi: 100
+    heatcapacitylow: 100
+    heatcapacitymed: 100
+    heatdissipationratehi: 0.01
+    heatdissipationratelow: 0.01
+    heatdissipationratemed: 0.01
+    heatgenerationmultiplier: 0.65
+    hislots: 7
+    hp: 2750.0
+    id: 95631
+    kineticdamageresonance: 0.67
+    lowslots: 6
+    maincolor: 16777215
+    marketGroup: 3867
+    mass: 15552000.0
+    maxdirectionalscanrange: 2.147483647E12
+    maxdirectionalvelocity: 2000
+    maxlockedtargets: 8
+    maxpassengers: 450
+    maxtargetrange: 75000.0
+    maxvelocity: 265.0
+    medslots: 4
+    mintargetveldmgmultiplier: 0.25
+    name: Talos Navy Issue
+    packagedVolume: 15000.0
+    portionSize: 1
+    poweroutput: 975.0
+    powertospeed: 1
+    price: 52500000.0
+    propulsiongraphicid: 394
+    published: true
+    radius: 266.0
+    rechargerate: 775000.0
+    requiredskill1: 33097
+    requiredskill1level: 2
+    rigsize: 2
+    rigslots: 3
+    scanmagnetometricstrength: 25.0
+    scanresolution: 220.0
+    scanspeed: 5500
+    sensordampenerresistance: 1.0
+    shieldcapacity: 2200.0
+    shieldemdamageresonance: 1.0
+    shieldexplosivedamageresonance: 0.5
+    shieldkineticdamageresonance: 0.6
+    shieldrechargerate: 1400000.0
+    shieldthermaldamageresonance: 0.8
+    shielduniformity: 0.75
+    shipbonusgbc1: 7.5
+    shipbonusgbc2: 15.0
+    shipbonusgbc3: -15
+    shipbonusmb: 5.0
+    signatureradius: 220.0
+    stasiswebifierresistance: 1.0
+    structureuniformity: 1.0
+    techlevel: 1
+    thermaldamageresonance: 0.67
+    turretslotsleft: 6
+    typecolorscheme: 11331
+    uniformity: 1.0
+    upgradecapacity: 400
+    upgradeslotsleft: 3
+    volume: 270000.0
+    warpcapacitorneed: 8.13E-7
+    warpspeedmultiplier: 3.5
+    weapondisruptionresistance: 1.0
+  95632:
+    agility: 0.52
+    armoremdamageresonance: 0.4
+    armorexplosivedamageresonance: 0.9
+    armorhp: 2250.0
+    armorkineticdamageresonance: 0.75
+    armorthermaldamageresonance: 0.65
+    armoruniformity: 0.75
+    basejumpbridgecapacitorcost: 14000
+    basewarpspeed: 1
+    bclargelaunchercpu: 1.0
+    bclargelauncherpower: 1.0
+    bclargeturretcap: 1.0
+    bclargeturretcpu: 0.5
+    bclargeturretpower: 0.05
+    capacitorcapacity: 2700.0
+    cpuoutput: 375
+    emdamageresonance: 0.67
+    energywarfareresistance: 1.0
+    explosivedamageresonance: 0.67
+    fwlpkill: 200
+    gfxboosterid: 397
+    heatattenuationhi: 0.79
+    heatattenuationlow: 0.63
+    heatattenuationmed: 0.76
+    heatcapacityhi: 100
+    heatcapacitylow: 100
+    heatcapacitymed: 100
+    heatdissipationratehi: 0.01
+    heatdissipationratelow: 0.01
+    heatdissipationratemed: 0.01
+    heatgenerationmultiplier: 0.65
+    hislots: 7
+    hp: 2250.0
+    id: 95632
+    kineticdamageresonance: 0.67
+    lowslots: 4
+    maincolor: 16777215
+    marketGroup: 3868
+    mass: 15228000.0
+    maxdirectionalscanrange: 2.147483647E12
+    maxdirectionalvelocity: 2000
+    maxlockedtargets: 7
+    maxpassengers: 450
+    maxtargetrange: 65000.0
+    maxvelocity: 280.0
+    medslots: 6
+    mintargetveldmgmultiplier: 0.25
+    name: Tornado Fleet Issue
+    packagedVolume: 15000.0
+    portionSize: 1
+    poweroutput: 865.0
+    powertospeed: 1
+    price: 52500000.0
+    propulsiongraphicid: 397
+    published: true
+    radius: 246.0
+    rechargerate: 675000.0
+    requiredskill1: 33098
+    requiredskill1level: 2
+    rigsize: 2
+    rigslots: 3
+    scanladarstrength: 21.0
+    scanresolution: 240.0
+    scanspeed: 4500
+    sensordampenerresistance: 1.0
+    shieldcapacity: 2400.0
+    shieldemdamageresonance: 1.0
+    shieldexplosivedamageresonance: 0.5
+    shieldkineticdamageresonance: 0.6
+    shieldrechargerate: 1400000.0
+    shieldthermaldamageresonance: 0.8
+    shielduniformity: 0.75
+    shipbonusmb: 5.0
+    shipbonusmbc1: -10.0
+    shipbonusmbc2: 7.5
+    shipbonusmbc3: -15
+    signatureradius: 195.0
+    stasiswebifierresistance: 1.0
+    structureuniformity: 1.0
+    techlevel: 1
+    thermaldamageresonance: 0.67
+    turretslotsleft: 6
+    typecolorscheme: 11342
+    uniformity: 1.0
+    upgradecapacity: 400
+    upgradeslotsleft: 3
+    volume: 216000.0
+    warpcapacitorneed: 8.13E-7
+    warpspeedmultiplier: 3.5
+    weapondisruptionresistance: 1.0
   95741:
     agility: 0.47
     armoremdamageresonance: 0.5
@@ -455,6 +831,8 @@ types:
     armoruniformity: 0.75
     basejumpbridgecapacitorcost: 14000
     basewarpspeed: 1
+    bclargelaunchercpu: 1.0
+    bclargelauncherpower: 1.0
     bclargeturretcap: 0.5
     bclargeturretcpu: 0.5
     bclargeturretpower: 0.05

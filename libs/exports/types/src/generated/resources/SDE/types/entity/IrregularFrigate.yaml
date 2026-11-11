@@ -6119,7 +6119,7 @@ types:
     missilelaunchduration: 2000.0
     modifytargetspeedduration: 5000.0
     modifytargetspeedrange: 20000
-    name: SARO Pacifier
+    name: Subduing Pacifier
     npcbehaviormaximumcombatorbitrange: 6000.0
     optimalsigradius: 1000
     portionSize: 1
@@ -6206,7 +6206,7 @@ types:
     missilelaunchduration: 20000.0
     modifytargetspeedduration: 5000.0
     modifytargetspeedrange: 20000
-    name: SARO Skybreaker
+    name: Detector Skybreaker
     npcbehaviormaximumcombatorbitrange: 8000.0
     optimalsigradius: 40000
     portionSize: 1
@@ -6291,7 +6291,7 @@ types:
     missilelaunchduration: 19000.0
     modifytargetspeedduration: 5000.0
     modifytargetspeedrange: 20000
-    name: SARO Nemesis
+    name: Flashbang Nemesis
     npcbehaviormaximumcombatorbitrange: 15000.0
     optimalsigradius: 1000
     portionSize: 1
@@ -15990,6 +15990,256 @@ types:
     speed: 1500.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
+    trackingspeed: 600.0
+    vortonarcrange: 1
+    vortonarctargets: 1
+    warpspeedmultiplier: 3.0
+  98149:
+    agility: 2.4
+    aipreferredsignatureradius: -1
+    aitankingmodifierdrone: 0.7
+    aoedamagereductionfactor: 1.0
+    armoremdamageresonance: 0.8
+    armorexplosivedamageresonance: 0.45
+    armorhp: 2250.0
+    armorkineticdamageresonance: 0.55
+    armorthermaldamageresonance: 0.6
+    behaviorecmdischarge: 60.0
+    behaviorecmduration: 20000
+    behaviorecmfalloff: 30000.0
+    behaviorecmrange: 30000
+    capacitorcapacity: 500.0
+    damagemultiplier: 1.0
+    damagemultiplierbonusmax: 0.5
+    emdamage: 90.0
+    emdamageresonance: 1.0
+    entityattackrange: 15000
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
+    entitycruisespeed: 700.0
+    entityequipmentgroupmax: 1
+    entityfactionloss: 0.09
+    entityflyrange: 500.0
+    entitygrouprespawnchance: 1
+    entitykillbounty: 75000
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    entityreactionfactor: 1.0
+    entitysensordampenduration: 30000
+    entityshieldboostdelaychance: 1.0
+    entityshieldboostduration: 10000
+    explosivedamageresonance: 1.0
+    falloff: 10000.0
+    fighterabilityantifightermissileresistance: 1
+    gfxboosterid: 394
+    hp: 500.0
+    id: 98149
+    kineticdamageresonance: 1.0
+    mass: 1000000.0
+    maxlockedtargets: 8
+    maxrange: 20000.0
+    maxtargetrange: 100000.0
+    maxtargetrangemultiplier: 1.0
+    maxvelocity: 2100.0
+    missiledamagemultiplier: 1.0
+    missileentityaoecloudsizemultiplier: 1.0
+    missileentityaoevelocitymultiplier: 1.0
+    missileentityflighttimemultiplier: 1.0
+    missileentityvelocitymultiplier: 1.0
+    missilelaunchduration: 20000.0
+    modifytargetspeedduration: 5000.0
+    modifytargetspeedrange: 20000
+    name: Blackout Driller
+    optimalsigradius: 40000
+    portionSize: 1
+    published: false
+    radius: 25.0
+    rechargerate: 120000.0
+    scangravimetricstrengthbonus: 2.6
+    scanladarstrengthbonus: 2.6
+    scanmagnetometricstrength: 10.0
+    scanmagnetometricstrengthbonus: 2.6
+    scanradarstrengthbonus: 2.6
+    scanresolution: 800.0
+    shieldcapacity: 250.0
+    shieldemdamageresonance: 0.8
+    shieldexplosivedamageresonance: 0.45
+    shieldkineticdamageresonance: 0.55
+    shieldrechargerate: 120000.0
+    shieldthermaldamageresonance: 0.6
+    shielduniformity: 0.75
+    signatureradius: 80.0
+    speed: 1500.0
+    speedfactor: 1.0
+    structureuniformity: 1.0
+    thermaldamage: 60.0
+    thermaldamageresonance: 1.0
+    trackingspeed: 600.0
+    vortonarcrange: 1
+    vortonarctargets: 1
+    warpspeedmultiplier: 3.0
+  98150:
+    agility: 2.4
+    aipreferredsignatureradius: -1
+    aitankingmodifierdrone: 0.7
+    aoedamagereductionfactor: 1.0
+    armoremdamageresonance: 0.8
+    armorexplosivedamageresonance: 0.45
+    armorhp: 1750.0
+    armorkineticdamageresonance: 0.55
+    armorthermaldamageresonance: 0.6
+    behaviorecmdischarge: 60.0
+    behaviorecmduration: 20000
+    behaviorecmfalloff: 30000.0
+    behaviorecmrange: 30000
+    capacitorcapacity: 500.0
+    damagemultiplier: 1.0
+    damagemultiplierbonusmax: 0.5
+    emdamage: 75.0
+    emdamageresonance: 1.0
+    entityattackrange: 15000
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
+    entitycruisespeed: 700.0
+    entityequipmentgroupmax: 1
+    entityfactionloss: 0.06
+    entityflyrange: 500.0
+    entitygrouprespawnchance: 1
+    entitykillbounty: 62500
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    entityreactionfactor: 1.0
+    entitysensordampenduration: 30000
+    entityshieldboostdelaychance: 1.0
+    entityshieldboostduration: 10000
+    explosivedamageresonance: 1.0
+    falloff: 10000.0
+    fighterabilityantifightermissileresistance: 1
+    gfxboosterid: 394
+    hp: 500.0
+    id: 98150
+    kineticdamageresonance: 1.0
+    mass: 1000000.0
+    maxlockedtargets: 8
+    maxrange: 20000.0
+    maxtargetrange: 100000.0
+    maxtargetrangemultiplier: 1.0
+    maxvelocity: 2100.0
+    missiledamagemultiplier: 1.0
+    missileentityaoecloudsizemultiplier: 1.0
+    missileentityaoevelocitymultiplier: 1.0
+    missileentityflighttimemultiplier: 1.0
+    missileentityvelocitymultiplier: 1.0
+    missilelaunchduration: 20000.0
+    modifytargetspeedduration: 5000.0
+    modifytargetspeedrange: 20000
+    name: Blackout Handler
+    optimalsigradius: 40000
+    portionSize: 1
+    published: false
+    radius: 25.0
+    rechargerate: 120000.0
+    scangravimetricstrengthbonus: 2.6
+    scanladarstrengthbonus: 2.6
+    scanmagnetometricstrength: 10.0
+    scanmagnetometricstrengthbonus: 2.6
+    scanradarstrengthbonus: 2.6
+    scanresolution: 800.0
+    shieldcapacity: 250.0
+    shieldemdamageresonance: 0.8
+    shieldexplosivedamageresonance: 0.45
+    shieldkineticdamageresonance: 0.55
+    shieldrechargerate: 120000.0
+    shieldthermaldamageresonance: 0.6
+    shielduniformity: 0.75
+    signatureradius: 80.0
+    speed: 1650.0
+    speedfactor: 1.0
+    structureuniformity: 1.0
+    thermaldamage: 50.0
+    thermaldamageresonance: 1.0
+    trackingspeed: 600.0
+    vortonarcrange: 1
+    vortonarctargets: 1
+    warpspeedmultiplier: 3.0
+  98151:
+    agility: 2.4
+    aipreferredsignatureradius: -1
+    aitankingmodifierdrone: 0.7
+    aoedamagereductionfactor: 1.0
+    armoremdamageresonance: 0.8
+    armorexplosivedamageresonance: 0.45
+    armorhp: 1500.0
+    armorkineticdamageresonance: 0.55
+    armorthermaldamageresonance: 0.6
+    capacitorcapacity: 400.0
+    damagemultiplier: 1.0
+    damagemultiplierbonusmax: 0.5
+    emdamage: 75.0
+    emdamageresonance: 1.0
+    entityattackrange: 15000
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
+    entitycruisespeed: 750.0
+    entityequipmentgroupmax: 1
+    entityfactionloss: 0.06
+    entityflyrange: 500.0
+    entitygrouprespawnchance: 1
+    entitykillbounty: 56250
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    entityreactionfactor: 1.0
+    entitysensordampenduration: 30000
+    entityshieldboostdelaychance: 1.0
+    entityshieldboostduration: 10000
+    explosivedamageresonance: 1.0
+    falloff: 10000.0
+    fighterabilityantifightermissileresistance: 1
+    gfxboosterid: 394
+    hp: 500.0
+    id: 98151
+    kineticdamageresonance: 1.0
+    mass: 1000000.0
+    maxlockedtargets: 8
+    maxrange: 20000.0
+    maxtargetrange: 100000.0
+    maxtargetrangemultiplier: 1.0
+    maxvelocity: 2250.0
+    missiledamagemultiplier: 1.0
+    missileentityaoecloudsizemultiplier: 1.0
+    missileentityaoevelocitymultiplier: 1.0
+    missileentityflighttimemultiplier: 1.0
+    missileentityvelocitymultiplier: 1.0
+    missilelaunchduration: 20000.0
+    modifytargetspeedduration: 5000.0
+    modifytargetspeedrange: 20000
+    name: Corrupted Handler
+    optimalsigradius: 40000
+    portionSize: 1
+    published: false
+    radius: 25.0
+    rechargerate: 120000.0
+    scanmagnetometricstrength: 10.0
+    scanresolution: 800.0
+    shieldcapacity: 250.0
+    shieldemdamageresonance: 0.8
+    shieldexplosivedamageresonance: 0.45
+    shieldkineticdamageresonance: 0.55
+    shieldrechargerate: 120000.0
+    shieldthermaldamageresonance: 0.6
+    shielduniformity: 0.75
+    signatureradius: 80.0
+    speed: 1350.0
+    speedfactor: 1.0
+    structureuniformity: 1.0
+    thermaldamage: 50.0
     thermaldamageresonance: 1.0
     trackingspeed: 600.0
     vortonarcrange: 1

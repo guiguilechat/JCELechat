@@ -82,6 +82,7 @@ types:
     published: true
     requiredskill1: 3318
     requiredskill1level: 1
+    rigsetdarkbloodmodule: 1
     speedmultiplier: 0.89
     techlevel: 1
     volume: 5.0
@@ -100,6 +101,7 @@ types:
     published: true
     requiredskill1: 3318
     requiredskill1level: 1
+    rigsettruesanshamodule: 1
     speedmultiplier: 0.89
     techlevel: 1
     volume: 5.0
@@ -280,6 +282,7 @@ types:
     published: true
     requiredskill1: 3318
     requiredskill1level: 1
+    rigsetamarrnavymodule: 1
     speedmultiplier: 0.89
     techlevel: 1
     volume: 5.0
@@ -367,6 +370,7 @@ types:
     requiredskill1level: 2
     requiredskill2: 3436
     requiredskill2level: 2
+    rigsetamarrnavymodule: 1
     speedmultiplier: 0.93
     techlevel: 1
     volume: 5.0
@@ -387,6 +391,7 @@ types:
     requiredskill1level: 5
     requiredskill2: 3436
     requiredskill2level: 5
+    rigsetamarrnavymodule: 1
     speedmultiplier: 0.9
     techlevel: 1
     volume: 5.0

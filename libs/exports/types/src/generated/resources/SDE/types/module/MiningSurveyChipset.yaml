@@ -95,5 +95,6 @@ types:
     published: true
     requiredskill1: 3426
     requiredskill1level: 2
+    rigsetminmatarfleetmodule: 1
     techlevel: 1
     volume: 5.0

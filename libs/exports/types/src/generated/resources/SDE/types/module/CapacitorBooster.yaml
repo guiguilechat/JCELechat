@@ -259,6 +259,7 @@ types:
     requiredskill1: 3417
     requiredskill1level: 1
     requiredthermodynamicsskill: 1
+    rigsetdarkbloodmodule: 1
     techlevel: 1
     volume: 20.0
   14174:
@@ -284,6 +285,7 @@ types:
     requiredskill1: 3417
     requiredskill1level: 1
     requiredthermodynamicsskill: 1
+    rigsettruesanshamodule: 1
     techlevel: 1
     volume: 20.0
   14176:
@@ -309,6 +311,7 @@ types:
     requiredskill1: 3417
     requiredskill1level: 1
     requiredthermodynamicsskill: 1
+    rigsetdarkbloodmodule: 1
     techlevel: 1
     volume: 10.0
   14178:
@@ -334,6 +337,7 @@ types:
     requiredskill1: 3417
     requiredskill1level: 1
     requiredthermodynamicsskill: 1
+    rigsettruesanshamodule: 1
     techlevel: 1
     volume: 10.0
   14184:
@@ -359,6 +363,7 @@ types:
     requiredskill1: 3417
     requiredskill1level: 1
     requiredthermodynamicsskill: 1
+    rigsetdarkbloodmodule: 1
     techlevel: 1
     volume: 5.0
   14186:
@@ -384,6 +389,7 @@ types:
     requiredskill1: 3417
     requiredskill1level: 1
     requiredthermodynamicsskill: 1
+    rigsettruesanshamodule: 1
     techlevel: 1
     volume: 5.0
   15128:
@@ -684,6 +690,7 @@ types:
     requiredskill1: 3417
     requiredskill1level: 1
     requiredthermodynamicsskill: 1
+    rigsetamarrnavymodule: 1
     techlevel: 1
     volume: 5.0
   15784:
@@ -709,6 +716,7 @@ types:
     requiredskill1: 3417
     requiredskill1level: 1
     requiredthermodynamicsskill: 1
+    rigsetamarrnavymodule: 1
     techlevel: 1
     volume: 10.0
   15786:
@@ -734,6 +742,7 @@ types:
     requiredskill1: 3417
     requiredskill1level: 1
     requiredthermodynamicsskill: 1
+    rigsetamarrnavymodule: 1
     techlevel: 1
     volume: 20.0
   20555:
@@ -984,6 +993,7 @@ types:
     requiredskill1: 3417
     requiredskill1level: 1
     requiredthermodynamicsskill: 1
+    rigsetdarkbloodmodule: 1
     techlevel: 1
     volume: 4000.0
   41495:
@@ -1010,6 +1020,7 @@ types:
     requiredskill1: 3417
     requiredskill1level: 1
     requiredthermodynamicsskill: 1
+    rigsettruesanshamodule: 1
     techlevel: 1
     volume: 4000.0
   85027:

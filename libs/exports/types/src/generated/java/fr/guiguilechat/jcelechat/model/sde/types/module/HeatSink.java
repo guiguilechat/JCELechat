@@ -14,9 +14,11 @@ import fr.guiguilechat.jcelechat.model.sde.annotations.DefaultIntValue;
 import fr.guiguilechat.jcelechat.model.sde.annotations.DefaultRealValue;
 import fr.guiguilechat.jcelechat.model.sde.annotations.HighIsGood;
 import fr.guiguilechat.jcelechat.model.sde.annotations.Stackable;
+import fr.guiguilechat.jcelechat.model.sde.attributes.AcademyItem;
 import fr.guiguilechat.jcelechat.model.sde.attributes.Cpu;
 import fr.guiguilechat.jcelechat.model.sde.attributes.DamageMultiplier;
 import fr.guiguilechat.jcelechat.model.sde.attributes.DroneDamageBonus;
+import fr.guiguilechat.jcelechat.model.sde.attributes.EquivalentStandardItem;
 import fr.guiguilechat.jcelechat.model.sde.attributes.Hp;
 import fr.guiguilechat.jcelechat.model.sde.attributes.MetaGroupID;
 import fr.guiguilechat.jcelechat.model.sde.attributes.MetaLevelOld;
@@ -25,6 +27,9 @@ import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1Level;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill2;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill2Level;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetAmarrNavyModule;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetDarkBloodModule;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetTrueSanshaModule;
 import fr.guiguilechat.jcelechat.model.sde.attributes.SpeedMultiplier;
 import fr.guiguilechat.jcelechat.model.sde.attributes.TechLevel;
 import fr.guiguilechat.jcelechat.model.sde.types.Module;
@@ -34,6 +39,10 @@ import org.yaml.snakeyaml.Yaml;
 public class HeatSink
     extends Module
 {
+    @HighIsGood(false)
+    @Stackable(false)
+    @DefaultIntValue(0)
+    public int academyitem;
     /**
      * CPU need of module
      */
@@ -55,6 +64,13 @@ public class HeatSink
     @Stackable(false)
     @DefaultRealValue(0.0)
     public double dronedamagebonus;
+    /**
+     * Used by AIR Academy types to indicate which T1 item they are equivalent to
+     */
+    @HighIsGood(false)
+    @Stackable(false)
+    @DefaultIntValue(0)
+    public int equivalentstandarditem;
     /**
      * Authoring has been moved to FSD.
      * meta group of type
@@ -105,6 +121,18 @@ public class HeatSink
     @Stackable(true)
     @DefaultIntValue(0)
     public int requiredskill2level;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetamarrnavymodule;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetdarkbloodmodule;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsettruesanshamodule;
     /**
      * Typically scales the firing speed of a weapon.  Reducing speed means faster, strangely..
      */
@@ -112,12 +140,16 @@ public class HeatSink
     @Stackable(true)
     @DefaultRealValue(1.0)
     public double speedmultiplier;
-    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {DamageMultiplier.INSTANCE, TechLevel.INSTANCE, DroneDamageBonus.INSTANCE, Hp.INSTANCE, SpeedMultiplier.INSTANCE, Cpu.INSTANCE, RequiredSkill1Level.INSTANCE, RequiredSkill1 .INSTANCE, RequiredSkill2Level.INSTANCE, RequiredSkill2 .INSTANCE, MetaLevelOld.INSTANCE, MetaGroupID.INSTANCE, Power.INSTANCE })));
+    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {DamageMultiplier.INSTANCE, RigSetDarkBloodModule.INSTANCE, RigSetTrueSanshaModule.INSTANCE, TechLevel.INSTANCE, DroneDamageBonus.INSTANCE, RigSetAmarrNavyModule.INSTANCE, Hp.INSTANCE, SpeedMultiplier.INSTANCE, Cpu.INSTANCE, RequiredSkill1Level.INSTANCE, AcademyItem.INSTANCE, RequiredSkill1 .INSTANCE, RequiredSkill2Level.INSTANCE, EquivalentStandardItem.INSTANCE, RequiredSkill2 .INSTANCE, MetaLevelOld.INSTANCE, MetaGroupID.INSTANCE, Power.INSTANCE })));
     public static final HeatSink.MetaGroup METAGROUP = new HeatSink.MetaGroup();
 
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
+            case  6325 :
+            {
+                return academyitem;
+            }
             case  50 :
             {
                 return cpu;
@@ -129,6 +161,10 @@ public class HeatSink
             case  1255 :
             {
                 return dronedamagebonus;
+            }
+            case  6326 :
+            {
+                return equivalentstandarditem;
             }
             case  1692 :
             {
@@ -153,6 +189,18 @@ public class HeatSink
             case  278 :
             {
                 return requiredskill2level;
+            }
+            case  6312 :
+            {
+                return rigsetamarrnavymodule;
+            }
+            case  6372 :
+            {
+                return rigsetdarkbloodmodule;
+            }
+            case  6373 :
+            {
+                return rigsettruesanshamodule;
             }
             case  204 :
             {

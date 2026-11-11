@@ -33209,33 +33209,6 @@ locations:
     name: Arza
     region: Kor-Azor
     truesec: 0.327651
-  Arzad:
-    adjacentConstellations:
-    - Jayai
-    adjacentSystems:
-    - Ezzara
-    - Sifilar
-    - Tararan
-    anchorStructures: true
-    centerX: -1.4582209888436125E+17
-    centerY: 2.032256442928088E+16
-    centerZ: !!float '-24392713035377732'
-    constellation: Semou
-    id: 30002960
-    isAbyssal: false
-    isBorder: true
-    isCorridor: false
-    isFringe: false
-    isHidden: false
-    isHub: true
-    isJovian: false
-    isKS: true
-    isPochven: false
-    isVoid: false
-    isWormhole: false
-    name: Arzad
-    region: Devoid
-    truesec: 0.22043
   Arzanni:
     adjacentConstellations:
     - Fekhoya
@@ -53136,7 +53109,7 @@ locations:
     adjacentRegions:
     - Heimatar
     adjacentSystems:
-    - Arzad
+    - Starkman
     - Vard
     anchorStructures: true
     centerX: -1.442838301557738E+17
@@ -69935,9 +69908,14 @@ locations:
     region: Domain
     truesec: 0.799627
   Ienakkamon:
+    adjacentConstellations:
+    - DS-M4Q
+    adjacentRegions:
+    - Syndicate
     adjacentSystems:
     - Ashitsu
     - Okagaiken
+    - T-LIWS
     anchorStructures: true
     centerX: -2.7056398500045235E+17
     centerY: 7.728115610244389E+16
@@ -130513,11 +130491,15 @@ locations:
     truesec: 0.7616
   Jufvitte:
     adjacentConstellations:
+    - Crux
     - Woenckee
+    adjacentRegions:
+    - Essence
     adjacentSystems:
     - Amygnon
     - Ansalle
     - Ouelletta
+    - Renyn
     - Scheenins
     anchorStructures: true
     centerX: -2.45323662421549E+17
@@ -167780,15 +167762,18 @@ locations:
   Renyn:
     adjacentConstellations:
     - Disier
+    - Kiartanne
     - Sanctum
     adjacentRegions:
     - Genesis
     - Sinq Laison
+    - Verge Vendor
     adjacentSystems:
     - Algogille
     - Du Annes
     - Duripant
     - Grinacanne
+    - Jufvitte
     - Oursulaert
     - Pakhshi
     anchorStructures: true
@@ -173537,9 +173522,9 @@ locations:
     truesec: 0.27801
   Sifilar:
     adjacentSystems:
-    - Arzad
     - Oyeman
     - Raa
+    - Starkman
     - Tzvi
     anchorStructures: true
     centerX: -1.428445843409016E+17
@@ -174603,6 +174588,33 @@ locations:
     name: Stacmon
     region: Placid
     truesec: 0.60528
+  Starkman:
+    adjacentConstellations:
+    - Jayai
+    adjacentSystems:
+    - Ezzara
+    - Sifilar
+    - Tararan
+    anchorStructures: true
+    centerX: -1.4582209888436125E+17
+    centerY: 2.032256442928088E+16
+    centerZ: !!float '-24392713035377732'
+    constellation: Semou
+    id: 30002960
+    isAbyssal: false
+    isBorder: true
+    isCorridor: false
+    isFringe: false
+    isHidden: false
+    isHub: true
+    isJovian: false
+    isKS: true
+    isPochven: false
+    isVoid: false
+    isWormhole: false
+    name: Starkman
+    region: Devoid
+    truesec: 0.22043
   Stayme:
     adjacentSystems:
     - Dunraelare
@@ -175339,7 +175351,12 @@ locations:
     region: Tenal
     truesec: -0.732418
   T-LIWS:
+    adjacentConstellations:
+    - Urpiken
+    adjacentRegions:
+    - Black Rise
     adjacentSystems:
+    - Ienakkamon
     - UM-Q7F
     - V4-L0X
     anchorStructures: true
@@ -177425,10 +177442,10 @@ locations:
     adjacentConstellations:
     - Semou
     adjacentSystems:
-    - Arzad
     - Asghed
     - Halmah
     - Sosan
+    - Starkman
     anchorStructures: true
     centerX: -1.541885492643657E+17
     centerY: 4.234391272436066E+16

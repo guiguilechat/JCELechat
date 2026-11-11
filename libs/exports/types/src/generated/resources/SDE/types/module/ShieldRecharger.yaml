@@ -60,6 +60,7 @@ types:
     radius: 1000.0
     requiredskill1: 3425
     requiredskill1level: 3
+    rigsetminmatarfleetmodule: 1
     shieldrechargeratemultiplier: 0.84
     techlevel: 1
     volume: 5.0

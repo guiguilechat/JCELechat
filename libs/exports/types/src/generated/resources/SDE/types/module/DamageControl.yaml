@@ -395,6 +395,7 @@ types:
     published: true
     requiredskill1: 3394
     requiredskill1level: 1
+    rigsetshadowserpentismodule: 1
     shieldemdamageresonance: 0.86
     shieldexplosivedamageresonance: 0.86
     shieldkineticdamageresonance: 0.86
@@ -865,6 +866,7 @@ types:
     requiredskill1: 3394
     requiredskill1level: 1
     resistancemultiplier: 0.25
+    rigsetshadowserpentismodule: 1
     shieldemdamageresonance: 0.925
     shieldexplosivedamageresonance: 0.925
     shieldkineticdamageresonance: 0.925

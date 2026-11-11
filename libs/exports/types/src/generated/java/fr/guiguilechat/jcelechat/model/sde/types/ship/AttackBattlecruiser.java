@@ -25,6 +25,8 @@ import fr.guiguilechat.jcelechat.model.sde.attributes.ArmorThermalDamageResonanc
 import fr.guiguilechat.jcelechat.model.sde.attributes.ArmorUniformity;
 import fr.guiguilechat.jcelechat.model.sde.attributes.BaseJumpBridgeCapacitorCost;
 import fr.guiguilechat.jcelechat.model.sde.attributes.BaseWarpSpeed;
+import fr.guiguilechat.jcelechat.model.sde.attributes.BcLargeLauncherCPU;
+import fr.guiguilechat.jcelechat.model.sde.attributes.BcLargeLauncherPower;
 import fr.guiguilechat.jcelechat.model.sde.attributes.BcLargeTurretCPU;
 import fr.guiguilechat.jcelechat.model.sde.attributes.BcLargeTurretCap;
 import fr.guiguilechat.jcelechat.model.sde.attributes.BcLargeTurretPower;
@@ -96,12 +98,15 @@ import fr.guiguilechat.jcelechat.model.sde.attributes.ShipBonusABC2;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ShipBonusABC3;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ShipBonusCBC1;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ShipBonusCBC2;
+import fr.guiguilechat.jcelechat.model.sde.attributes.ShipBonusCBC3;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ShipBonusCI2;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ShipBonusGBC1;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ShipBonusGBC2;
+import fr.guiguilechat.jcelechat.model.sde.attributes.ShipBonusGBC3;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ShipBonusMB;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ShipBonusMBC1;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ShipBonusMBC2;
+import fr.guiguilechat.jcelechat.model.sde.attributes.ShipBonusMBC3;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ShipBonusRole7;
 import fr.guiguilechat.jcelechat.model.sde.attributes.SignatureRadius;
 import fr.guiguilechat.jcelechat.model.sde.attributes.StanceSwitchTime;
@@ -140,6 +145,20 @@ public class AttackBattlecruiser
     @Stackable(true)
     @DefaultIntValue(0)
     public int basejumpbridgecapacitorcost;
+    /**
+     * Used by Battlecruisers for large missile launcher CPU reduction
+     */
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultRealValue(1.0)
+    public double bclargelaunchercpu;
+    /**
+     * Used by Battlecruisers for large missile launcher powergrid reduction
+     */
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultRealValue(1.0)
+    public double bclargelauncherpower;
     /**
      * Used by Battlecruisers for large turret CPU reduction
      */
@@ -333,6 +352,10 @@ public class AttackBattlecruiser
     @Stackable(true)
     @DefaultRealValue(0.0)
     public double shipbonuscbc2;
+    @HighIsGood(false)
+    @Stackable(true)
+    @DefaultRealValue(0.0)
+    public double shipbonuscbc3;
     /**
      * 
      */
@@ -354,6 +377,10 @@ public class AttackBattlecruiser
     @Stackable(true)
     @DefaultRealValue(0.0)
     public double shipbonusgbc2;
+    @HighIsGood(false)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int shipbonusgbc3;
     /**
      * 
      */
@@ -375,6 +402,10 @@ public class AttackBattlecruiser
     @Stackable(true)
     @DefaultRealValue(0.0)
     public double shipbonusmbc2;
+    @HighIsGood(false)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int shipbonusmbc3;
     /**
      * Fixed Role Bonus on a ship.
      */
@@ -410,7 +441,7 @@ public class AttackBattlecruiser
     @Stackable(true)
     @DefaultIntValue(0)
     public int upgradeslotsleft;
-    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {BaseWarpSpeed.INSTANCE, Damage.INSTANCE, ShieldCapacity.INSTANCE, Hp.INSTANCE, ArmorHP.INSTANCE, RigSize.INSTANCE, PowerOutput.INSTANCE, ArmorEmDamageResonance.INSTANCE, LowSlots.INSTANCE, ArmorExplosiveDamageResonance.INSTANCE, ArmorUniformity.INSTANCE, MedSlots.INSTANCE, ArmorKineticDamageResonance.INSTANCE, StructureUniformity.INSTANCE, HiSlots.INSTANCE, ArmorThermalDamageResonance.INSTANCE, PowerLoad.INSTANCE, ShieldEmDamageResonance.INSTANCE, ShieldExplosiveDamageResonance.INSTANCE, ShieldKineticDamageResonance.INSTANCE, ShieldThermalDamageResonance.INSTANCE, FwLpKill.INSTANCE, PowerToSpeed.INSTANCE, RequiredSkill1Level.INSTANCE, WarpFactor.INSTANCE, RequiredSkill2Level.INSTANCE, ShipBonusRole7 .INSTANCE, ShipBonusABC1 .INSTANCE, DroneCapacity.INSTANCE, MaxVelocity.INSTANCE, SignatureRadius.INSTANCE, ShipBonusCI2 .INSTANCE, CpuOutput.INSTANCE, CpuLoad.INSTANCE, ScanResolution.INSTANCE, RechargeRate.INSTANCE, SensorDampenerResistance.INSTANCE, WeaponDisruptionResistance.INSTANCE, StasisWebifierResistance.INSTANCE, Agility.INSTANCE, MaxTargetRange.INSTANCE, ScanSpeed.INSTANCE, ShipBonusABC3 .INSTANCE, WarpSpeedMultiplier.INSTANCE, ShipBonusABC2 .INSTANCE, LauncherSlotsLeft.INSTANCE, TurretSlotsLeft.INSTANCE, UpgradeCapacity.INSTANCE, KineticDamageResonance.INSTANCE, ThermalDamageResonance.INSTANCE, ExplosiveDamageResonance.INSTANCE, RigSlots.INSTANCE, EmDamageResonance.INSTANCE, MetaLevelOld.INSTANCE, MainColor.INSTANCE, MaxPassengers.INSTANCE, UpgradeSlotsLeft.INSTANCE, Uniformity.INSTANCE, MaxDirectionalVelocity.INSTANCE, MinTargetVelDmgMultiplier.INSTANCE, NosOverride.INSTANCE, WarpCapacitorNeed.INSTANCE, HeatCapacityHi.INSTANCE, HeatDissipationRateHi.INSTANCE, MaxDirectionalScanRange.INSTANCE, AnhingaLargeMissilePowerFittingBonus.INSTANCE, TechLevel.INSTANCE, AnhingaLargeMissileCpuFittingBonus.INSTANCE, HeatDissipationRateMed.INSTANCE, HeatDissipationRateLow.INSTANCE, HeatCapacityMed.INSTANCE, HeatCapacityLow.INSTANCE, RequiredSkill1 .INSTANCE, RequiredSkill2 .INSTANCE, CargoScanResistance.INSTANCE, MaxLockedTargets.INSTANCE, StanceSwitchTime.INSTANCE, HeatGenerationMultiplier.INSTANCE, ScanRadarStrength.INSTANCE, ScanLadarStrength.INSTANCE, ScanMagnetometricStrength.INSTANCE, ScanGravimetricStrength.INSTANCE, PropulsionGraphicID.INSTANCE, BaseJumpBridgeCapacitorCost.INSTANCE, ShieldRechargeRate.INSTANCE, CapacitorCapacity.INSTANCE, ShieldUniformity.INSTANCE, ShipBonusCBC1 .INSTANCE, TypeColorScheme.INSTANCE, ShipBonusCBC2 .INSTANCE, ShipBonusGBC2 .INSTANCE, ShipBonusMB.INSTANCE, HeatAttenuationHi.INSTANCE, ShipBonusGBC1 .INSTANCE, ShipBonusMBC1 .INSTANCE, HeatAttenuationMed.INSTANCE, ShipBonusMBC2 .INSTANCE, HeatAttenuationLow.INSTANCE, GfxBoosterID.INSTANCE, DroneBandwidth.INSTANCE, BcLargeTurretPower.INSTANCE, BcLargeTurretCPU.INSTANCE, BcLargeTurretCap.INSTANCE, EnergyWarfareResistance.INSTANCE })));
+    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {BaseWarpSpeed.INSTANCE, Damage.INSTANCE, ShieldCapacity.INSTANCE, Hp.INSTANCE, ArmorHP.INSTANCE, RigSize.INSTANCE, PowerOutput.INSTANCE, ArmorEmDamageResonance.INSTANCE, LowSlots.INSTANCE, ArmorExplosiveDamageResonance.INSTANCE, ArmorUniformity.INSTANCE, MedSlots.INSTANCE, ArmorKineticDamageResonance.INSTANCE, StructureUniformity.INSTANCE, HiSlots.INSTANCE, ArmorThermalDamageResonance.INSTANCE, PowerLoad.INSTANCE, ShieldEmDamageResonance.INSTANCE, ShieldExplosiveDamageResonance.INSTANCE, ShieldKineticDamageResonance.INSTANCE, ShieldThermalDamageResonance.INSTANCE, FwLpKill.INSTANCE, PowerToSpeed.INSTANCE, RequiredSkill1Level.INSTANCE, WarpFactor.INSTANCE, RequiredSkill2Level.INSTANCE, ShipBonusRole7 .INSTANCE, ShipBonusABC1 .INSTANCE, DroneCapacity.INSTANCE, MaxVelocity.INSTANCE, SignatureRadius.INSTANCE, ShipBonusCI2 .INSTANCE, CpuOutput.INSTANCE, CpuLoad.INSTANCE, ScanResolution.INSTANCE, RechargeRate.INSTANCE, SensorDampenerResistance.INSTANCE, WeaponDisruptionResistance.INSTANCE, StasisWebifierResistance.INSTANCE, Agility.INSTANCE, MaxTargetRange.INSTANCE, ScanSpeed.INSTANCE, ShipBonusABC3 .INSTANCE, ShipBonusMBC3 .INSTANCE, WarpSpeedMultiplier.INSTANCE, ShipBonusABC2 .INSTANCE, LauncherSlotsLeft.INSTANCE, TurretSlotsLeft.INSTANCE, UpgradeCapacity.INSTANCE, KineticDamageResonance.INSTANCE, ThermalDamageResonance.INSTANCE, ExplosiveDamageResonance.INSTANCE, RigSlots.INSTANCE, EmDamageResonance.INSTANCE, MetaLevelOld.INSTANCE, MainColor.INSTANCE, MaxPassengers.INSTANCE, UpgradeSlotsLeft.INSTANCE, BcLargeLauncherPower.INSTANCE, Uniformity.INSTANCE, BcLargeLauncherCPU.INSTANCE, MaxDirectionalVelocity.INSTANCE, MinTargetVelDmgMultiplier.INSTANCE, NosOverride.INSTANCE, WarpCapacitorNeed.INSTANCE, HeatCapacityHi.INSTANCE, HeatDissipationRateHi.INSTANCE, MaxDirectionalScanRange.INSTANCE, AnhingaLargeMissilePowerFittingBonus.INSTANCE, TechLevel.INSTANCE, AnhingaLargeMissileCpuFittingBonus.INSTANCE, HeatDissipationRateMed.INSTANCE, HeatDissipationRateLow.INSTANCE, HeatCapacityMed.INSTANCE, HeatCapacityLow.INSTANCE, ShipBonusCBC3 .INSTANCE, RequiredSkill1 .INSTANCE, ShipBonusGBC3 .INSTANCE, RequiredSkill2 .INSTANCE, CargoScanResistance.INSTANCE, MaxLockedTargets.INSTANCE, StanceSwitchTime.INSTANCE, HeatGenerationMultiplier.INSTANCE, ScanRadarStrength.INSTANCE, ScanLadarStrength.INSTANCE, ScanMagnetometricStrength.INSTANCE, ScanGravimetricStrength.INSTANCE, PropulsionGraphicID.INSTANCE, BaseJumpBridgeCapacitorCost.INSTANCE, ShieldRechargeRate.INSTANCE, CapacitorCapacity.INSTANCE, ShieldUniformity.INSTANCE, ShipBonusCBC1 .INSTANCE, TypeColorScheme.INSTANCE, ShipBonusCBC2 .INSTANCE, ShipBonusGBC2 .INSTANCE, ShipBonusMB.INSTANCE, HeatAttenuationHi.INSTANCE, ShipBonusGBC1 .INSTANCE, ShipBonusMBC1 .INSTANCE, ShipBonusMBC2 .INSTANCE, HeatAttenuationMed.INSTANCE, HeatAttenuationLow.INSTANCE, GfxBoosterID.INSTANCE, DroneBandwidth.INSTANCE, BcLargeTurretPower.INSTANCE, BcLargeTurretCPU.INSTANCE, BcLargeTurretCap.INSTANCE, EnergyWarfareResistance.INSTANCE })));
     public static final AttackBattlecruiser.MetaGroup METAGROUP = new AttackBattlecruiser.MetaGroup();
 
     @Override
@@ -427,6 +458,14 @@ public class AttackBattlecruiser
             case  6364 :
             {
                 return basejumpbridgecapacitorcost;
+            }
+            case  6281 :
+            {
+                return bclargelaunchercpu;
+            }
+            case  6280 :
+            {
+                return bclargelauncherpower;
             }
             case  1787 :
             {
@@ -540,6 +579,10 @@ public class AttackBattlecruiser
             {
                 return shipbonuscbc2;
             }
+            case  5044 :
+            {
+                return shipbonuscbc3;
+            }
             case  811 :
             {
                 return shipbonusci2;
@@ -552,6 +595,10 @@ public class AttackBattlecruiser
             {
                 return shipbonusgbc2;
             }
+            case  5046 :
+            {
+                return shipbonusgbc3;
+            }
             case  490 :
             {
                 return shipbonusmb;
@@ -563,6 +610,10 @@ public class AttackBattlecruiser
             case  749 :
             {
                 return shipbonusmbc2;
+            }
+            case  5207 :
+            {
+                return shipbonusmbc3;
             }
             case  793 :
             {

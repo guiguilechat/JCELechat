@@ -224,6 +224,7 @@ types:
     requiredskill1: 3453
     requiredskill1level: 1
     requiredthermodynamicsskill: 1
+    rigsetshadowserpentismodule: 1
     speedfactor: -87.0
     techlevel: 1
     volume: 50.0
@@ -263,6 +264,7 @@ types:
     requiredskill1: 3453
     requiredskill1level: 1
     requiredthermodynamicsskill: 1
+    rigsetdominationangelmodule: 1
     speedfactor: -86.0
     techlevel: 1
     volume: 50.0

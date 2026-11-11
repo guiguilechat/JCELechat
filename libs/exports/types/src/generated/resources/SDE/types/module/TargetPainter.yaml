@@ -172,6 +172,7 @@ types:
     requiredskill2: 19921
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsetminmatarfleetmodule: 1
     signatureradiusbonus: 33.0
     techlevel: 1
     volume: 5.0
@@ -198,6 +199,7 @@ types:
     requiredskill2: 19921
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsetdominationangelmodule: 1
     signatureradiusbonus: 33.0
     techlevel: 1
     volume: 5.0

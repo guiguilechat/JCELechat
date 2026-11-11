@@ -24,6 +24,9 @@ import fr.guiguilechat.jcelechat.model.sde.attributes.Power;
 import fr.guiguilechat.jcelechat.model.sde.attributes.PowerOutputMultiplier;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1Level;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetDarkBloodModule;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetShadowSerpentisModule;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetTrueSanshaModule;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ShieldCapacityMultiplier;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ShieldRechargeRateMultiplier;
 import fr.guiguilechat.jcelechat.model.sde.attributes.TechLevel;
@@ -98,6 +101,18 @@ public class ReactorControlUnit
     @Stackable(true)
     @DefaultIntValue(0)
     public int requiredskill1level;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetdarkbloodmodule;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetshadowserpentismodule;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsettruesanshamodule;
     /**
      * Multiplier to the capacity of a shield.
      */
@@ -112,7 +127,7 @@ public class ReactorControlUnit
     @Stackable(true)
     @DefaultRealValue(1.0)
     public double shieldrechargeratemultiplier;
-    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {ShieldRechargeRateMultiplier.INSTANCE, TechLevel.INSTANCE, Hp.INSTANCE, CapacitorRechargeRateMultiplier.INSTANCE, PowerOutputMultiplier.INSTANCE, Cpu.INSTANCE, ShieldCapacityMultiplier.INSTANCE, CapacitorCapacityMultiplier.INSTANCE, RequiredSkill1Level.INSTANCE, RequiredSkill1 .INSTANCE, MetaLevelOld.INSTANCE, MetaGroupID.INSTANCE, Power.INSTANCE })));
+    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {RigSetDarkBloodModule.INSTANCE, RigSetTrueSanshaModule.INSTANCE, ShieldRechargeRateMultiplier.INSTANCE, TechLevel.INSTANCE, RigSetShadowSerpentisModule.INSTANCE, Hp.INSTANCE, CapacitorRechargeRateMultiplier.INSTANCE, PowerOutputMultiplier.INSTANCE, Cpu.INSTANCE, ShieldCapacityMultiplier.INSTANCE, CapacitorCapacityMultiplier.INSTANCE, RequiredSkill1Level.INSTANCE, RequiredSkill1 .INSTANCE, MetaLevelOld.INSTANCE, MetaGroupID.INSTANCE, Power.INSTANCE })));
     public static final ReactorControlUnit.MetaGroup METAGROUP = new ReactorControlUnit.MetaGroup();
 
     @Override
@@ -149,6 +164,18 @@ public class ReactorControlUnit
             case  277 :
             {
                 return requiredskill1level;
+            }
+            case  6372 :
+            {
+                return rigsetdarkbloodmodule;
+            }
+            case  6375 :
+            {
+                return rigsetshadowserpentismodule;
+            }
+            case  6373 :
+            {
+                return rigsettruesanshamodule;
             }
             case  146 :
             {

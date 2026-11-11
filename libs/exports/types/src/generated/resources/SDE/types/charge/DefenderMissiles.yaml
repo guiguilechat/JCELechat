@@ -5,7 +5,7 @@ types:
     aoedamagereductionfactor: 0.1
     aoevelocity: 400
     emdamage: 200.0
-    explosiondelay: 3000
+    explosiondelay: 5000
     explosivedamage: 200.0
     hp: 5.0
     id: 32782

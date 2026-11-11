@@ -35,6 +35,7 @@ import fr.guiguilechat.jcelechat.model.sde.attributes.RemoteResistanceID;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1Level;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredThermoDynamicsSkill;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetShadowSerpentisModule;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ScanGravimetricStrengthPercent;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ScanLadarStrengthPercent;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ScanMagnetometricStrengthPercent;
@@ -189,6 +190,10 @@ public class RemoteSensorBooster
     @Stackable(true)
     @DefaultIntValue(0)
     public int requiredthermodynamicsskill;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetshadowserpentismodule;
     /**
      * 
      */
@@ -224,7 +229,7 @@ public class RemoteSensorBooster
     @Stackable(false)
     @DefaultRealValue(0.0)
     public double scanresolutionbonus;
-    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {ChargeSize.INSTANCE, ReloadTime.INSTANCE, ScanGravimetricStrengthPercent.INSTANCE, ScanLadarStrengthPercent.INSTANCE, ScanMagnetometricStrengthPercent.INSTANCE, CapacitorNeed.INSTANCE, DisallowAgainstEwImmuneTarget.INSTANCE, ScanRadarStrengthPercent.INSTANCE, Duration.INSTANCE, Hp.INSTANCE, OverloadSensorModuleStrengthBonus.INSTANCE, RequiredSkill1Level.INSTANCE, RemoteResistanceID.INSTANCE, ChargeGroup1 .INSTANCE, HeatAbsorbtionRateModifier.INSTANCE, MetaGroupID.INSTANCE, Power.INSTANCE, TechLevel.INSTANCE, Cpu.INSTANCE, MaxTargetRangeBonus.INSTANCE, MaxRange.INSTANCE, RequiredSkill1 .INSTANCE, ScanResolutionBonus.INSTANCE, MetaLevelOld.INSTANCE, HeatDamage.INSTANCE, RequiredThermoDynamicsSkill.INSTANCE, FalloffEffectiveness.INSTANCE })));
+    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {ChargeSize.INSTANCE, ReloadTime.INSTANCE, ScanGravimetricStrengthPercent.INSTANCE, ScanLadarStrengthPercent.INSTANCE, ScanMagnetometricStrengthPercent.INSTANCE, CapacitorNeed.INSTANCE, DisallowAgainstEwImmuneTarget.INSTANCE, ScanRadarStrengthPercent.INSTANCE, Duration.INSTANCE, Hp.INSTANCE, OverloadSensorModuleStrengthBonus.INSTANCE, RequiredSkill1Level.INSTANCE, RemoteResistanceID.INSTANCE, ChargeGroup1 .INSTANCE, HeatAbsorbtionRateModifier.INSTANCE, MetaGroupID.INSTANCE, Power.INSTANCE, TechLevel.INSTANCE, RigSetShadowSerpentisModule.INSTANCE, Cpu.INSTANCE, MaxTargetRangeBonus.INSTANCE, MaxRange.INSTANCE, RequiredSkill1 .INSTANCE, ScanResolutionBonus.INSTANCE, MetaLevelOld.INSTANCE, HeatDamage.INSTANCE, RequiredThermoDynamicsSkill.INSTANCE, FalloffEffectiveness.INSTANCE })));
     public static final RemoteSensorBooster.MetaGroup METAGROUP = new RemoteSensorBooster.MetaGroup();
 
     @Override
@@ -305,6 +310,10 @@ public class RemoteSensorBooster
             case  1212 :
             {
                 return requiredthermodynamicsskill;
+            }
+            case  6375 :
+            {
+                return rigsetshadowserpentismodule;
             }
             case  1027 :
             {

@@ -13,13 +13,22 @@ types:
     capacitorcapacity: 665.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 100000
+    entitymaxvelocitysignatureradiusmultiplier: 6
     entitymissiletypeid: 211
+    explosivedamageresonance: 1.0
     falloff: 1.0
     gfxboosterid: 394
     gfxturretid: 499
     hp: 600.0
     id: 77254
+    kineticdamageresonance: 1.0
     mass: 1190000.0
     maxlockedtargets: 4
     maxtargetrange: 31250.0
@@ -52,7 +61,9 @@ types:
     signatureradius: 37.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     volume: 28100.0
+    warpspeedmultiplier: 3.0
   77255:
     agility: 2.39625
     armordamageamount: 196.0
@@ -68,11 +79,20 @@ types:
     capacitorcapacity: 757.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 75000
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 1.0
     gfxboosterid: 394
     hp: 500.0
     id: 77255
+    kineticdamageresonance: 1.0
     mass: 1630000.0
     maxlockedtargets: 7
     maxtargetrange: 45000.0
@@ -101,7 +121,9 @@ types:
     signatureradius: 34.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     volume: 28700.0
+    warpspeedmultiplier: 3.0
   77256:
     agility: 2.26125
     armoremdamageresonance: 0.9
@@ -116,13 +138,22 @@ types:
     capacitorcapacity: 433.0
     damagemultiplier: 2.6
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 62500
+    entitymaxvelocitysignatureradiusmultiplier: 6
     explosivedamage: 6.0
+    explosivedamageresonance: 1.0
     falloff: 1250.0
     gfxboosterid: 394
     gfxturretid: 451
     hp: 500.0
     id: 77256
+    kineticdamageresonance: 1.0
     mass: 1064000.0
     maxlockedtargets: 6
     maxrange: 6300.0
@@ -158,8 +189,10 @@ types:
     speedfactor: 1.0
     structureuniformity: 1.0
     thermaldamage: 10.0
+    thermaldamageresonance: 1.0
     trackingspeed: 385.0
     volume: 28100.0
+    warpspeedmultiplier: 3.0
   77258:
     agility: 1.9575
     armoremdamageresonance: 0.9
@@ -170,13 +203,22 @@ types:
     capacitorcapacity: 665.0
     damagemultiplier: 2.6
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 56250
+    entitymaxvelocitysignatureradiusmultiplier: 6
     explosivedamage: 6.0
+    explosivedamageresonance: 1.0
     falloff: 2500.0
     gfxboosterid: 394
     gfxturretid: 454
     hp: 500.0
     id: 77258
+    kineticdamageresonance: 1.0
     mass: 1190000.0
     maxlockedtargets: 4
     maxrange: 14437.5
@@ -208,8 +250,10 @@ types:
     speedfactor: 1.0
     structureuniformity: 1.0
     thermaldamage: 10.0
+    thermaldamageresonance: 1.0
     trackingspeed: 146.25
     volume: 28600.0
+    warpspeedmultiplier: 3.0
   77487:
     agility: 1.9575
     armoremdamageresonance: 0.9
@@ -220,13 +264,22 @@ types:
     capacitorcapacity: 665.0
     damagemultiplier: 5.2
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 56250
+    entitymaxvelocitysignatureradiusmultiplier: 6
     explosivedamage: 6.0
+    explosivedamageresonance: 1.0
     falloff: 2500.0
     gfxboosterid: 394
     gfxturretid: 454
     hp: 500.0
     id: 77487
+    kineticdamageresonance: 1.0
     mass: 1190000.0
     maxlockedtargets: 4
     maxrange: 14437.5
@@ -258,8 +311,10 @@ types:
     speedfactor: 1.0
     structureuniformity: 1.0
     thermaldamage: 10.0
+    thermaldamageresonance: 1.0
     trackingspeed: 146.25
     volume: 28600.0
+    warpspeedmultiplier: 3.0
   77527:
     agility: 2.26125
     armoremdamageresonance: 0.45
@@ -274,12 +329,21 @@ types:
     capacitorcapacity: 433.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
     energyneutralizeramount: 180.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 50000
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 1.0
     gfxboosterid: 394
     hp: 500.0
     id: 77527
+    kineticdamageresonance: 1.0
     mass: 1064000.0
     maxlockedtargets: 6
     maxtargetrange: 80000.0
@@ -308,7 +372,9 @@ types:
     signatureradius: 38.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     volume: 28100.0
+    warpspeedmultiplier: 3.0
   77534:
     agility: 2.26125
     armoremdamageresonance: 0.54
@@ -323,12 +389,21 @@ types:
     capacitorcapacity: 433.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
     energyneutralizeramount: 180.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 50000
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 1.0
     gfxboosterid: 394
     hp: 500.0
     id: 77534
+    kineticdamageresonance: 1.0
     mass: 1064000.0
     maxlockedtargets: 6
     maxtargetrange: 80000.0
@@ -357,7 +432,9 @@ types:
     signatureradius: 38.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     volume: 28100.0
+    warpspeedmultiplier: 3.0
   77535:
     agility: 2.26125
     armoremdamageresonance: 0.9
@@ -372,12 +449,21 @@ types:
     capacitorcapacity: 433.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
     energyneutralizeramount: 180.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 50000
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 1.0
     gfxboosterid: 397
     hp: 500.0
     id: 77535
+    kineticdamageresonance: 1.0
     mass: 1064000.0
     maxlockedtargets: 6
     maxtargetrange: 80000.0
@@ -406,7 +492,9 @@ types:
     signatureradius: 38.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     volume: 28100.0
+    warpspeedmultiplier: 3.0
   77536:
     agility: 2.26125
     armoremdamageresonance: 0.54
@@ -421,12 +509,21 @@ types:
     capacitorcapacity: 433.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
     energyneutralizeramount: 180.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 50000
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 1.0
     gfxboosterid: 395
     hp: 500.0
     id: 77536
+    kineticdamageresonance: 1.0
     mass: 1064000.0
     maxlockedtargets: 6
     maxtargetrange: 80000.0
@@ -455,7 +552,9 @@ types:
     signatureradius: 38.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     volume: 28100.0
+    warpspeedmultiplier: 3.0
   77537:
     agility: 1.9575
     armoremdamageresonance: 0.9
@@ -466,13 +565,22 @@ types:
     capacitorcapacity: 665.0
     damagemultiplier: 5.2
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 56250
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 2500.0
     gfxboosterid: 395
     gfxturretid: 563
     hp: 500.0
     id: 77537
     kineticdamage: 10.0
+    kineticdamageresonance: 1.0
     mass: 1190000.0
     maxlockedtargets: 4
     maxrange: 14437.5
@@ -504,8 +612,10 @@ types:
     speedfactor: 1.0
     structureuniformity: 1.0
     thermaldamage: 6.0
+    thermaldamageresonance: 1.0
     trackingspeed: 146.25
     volume: 28600.0
+    warpspeedmultiplier: 3.0
   77538:
     agility: 1.9575
     armoremdamageresonance: 0.45
@@ -517,11 +627,20 @@ types:
     damagemultiplier: 5.2
     damagemultiplierbonusmax: 0.5
     emdamage: 10.0
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 56250
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 2500.0
     gfxboosterid: 394
     hp: 500.0
     id: 77538
+    kineticdamageresonance: 1.0
     mass: 1190000.0
     maxlockedtargets: 4
     maxrange: 14437.5
@@ -553,8 +672,10 @@ types:
     speedfactor: 1.0
     structureuniformity: 1.0
     thermaldamage: 6.0
+    thermaldamageresonance: 1.0
     trackingspeed: 146.25
     volume: 28600.0
+    warpspeedmultiplier: 3.0
   77539:
     agility: 1.9575
     armoremdamageresonance: 0.9
@@ -565,14 +686,23 @@ types:
     capacitorcapacity: 665.0
     damagemultiplier: 5.2
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 56250
+    entitymaxvelocitysignatureradiusmultiplier: 6
     explosivedamage: 10.0
+    explosivedamageresonance: 1.0
     falloff: 2500.0
     gfxboosterid: 397
     gfxturretid: 486
     hp: 500.0
     id: 77539
     kineticdamage: 6.0
+    kineticdamageresonance: 1.0
     mass: 1190000.0
     maxlockedtargets: 4
     maxrange: 14437.5
@@ -603,8 +733,10 @@ types:
     speed: 1400.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     trackingspeed: 146.25
     volume: 28600.0
+    warpspeedmultiplier: 3.0
   77556:
     agility: 1.9575
     armoremdamageresonance: 0.9
@@ -615,13 +747,22 @@ types:
     capacitorcapacity: 665.0
     damagemultiplier: 2.6
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 56250
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 2500.0
     gfxboosterid: 394
     gfxturretid: 563
     hp: 500.0
     id: 77556
     kineticdamage: 6.0
+    kineticdamageresonance: 1.0
     mass: 1190000.0
     maxlockedtargets: 4
     maxrange: 14437.5
@@ -653,8 +794,10 @@ types:
     speedfactor: 1.0
     structureuniformity: 1.0
     thermaldamage: 10.0
+    thermaldamageresonance: 1.0
     trackingspeed: 146.25
     volume: 28600.0
+    warpspeedmultiplier: 3.0
   77557:
     agility: 1.9575
     armoremdamageresonance: 0.9
@@ -665,14 +808,23 @@ types:
     capacitorcapacity: 665.0
     damagemultiplier: 2.6
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 56250
+    entitymaxvelocitysignatureradiusmultiplier: 6
     explosivedamage: 10.0
+    explosivedamageresonance: 1.0
     falloff: 2500.0
     gfxboosterid: 397
     gfxturretid: 486
     hp: 500.0
     id: 77557
     kineticdamage: 6.0
+    kineticdamageresonance: 1.0
     mass: 1190000.0
     maxlockedtargets: 4
     maxrange: 14437.5
@@ -703,8 +855,10 @@ types:
     speed: 1400.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     trackingspeed: 146.25
     volume: 28600.0
+    warpspeedmultiplier: 3.0
   77558:
     agility: 1.9575
     armoremdamageresonance: 0.54
@@ -716,13 +870,22 @@ types:
     damagemultiplier: 2.6
     damagemultiplierbonusmax: 0.5
     emdamage: 6.0
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 56250
+    entitymaxvelocitysignatureradiusmultiplier: 6
     explosivedamage: 10.0
+    explosivedamageresonance: 1.0
     falloff: 2500.0
     gfxboosterid: 395
     gfxturretid: 563
     hp: 500.0
     id: 77558
+    kineticdamageresonance: 1.0
     mass: 1190000.0
     maxlockedtargets: 4
     maxrange: 14437.5
@@ -753,8 +916,10 @@ types:
     speed: 1400.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     trackingspeed: 146.25
     volume: 28600.0
+    warpspeedmultiplier: 3.0
   77559:
     agility: 1.9575
     armoremdamageresonance: 0.54
@@ -766,13 +931,22 @@ types:
     damagemultiplier: 2.6
     damagemultiplierbonusmax: 0.5
     emdamage: 6.0
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 56250
+    entitymaxvelocitysignatureradiusmultiplier: 6
     explosivedamage: 10.0
+    explosivedamageresonance: 1.0
     falloff: 2500.0
     gfxboosterid: 394
     gfxturretid: 563
     hp: 500.0
     id: 77559
+    kineticdamageresonance: 1.0
     mass: 1190000.0
     maxlockedtargets: 4
     maxrange: 14437.5
@@ -803,8 +977,10 @@ types:
     speed: 1400.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     trackingspeed: 146.25
     volume: 28600.0
+    warpspeedmultiplier: 3.0
   77560:
     agility: 1.9575
     armoremdamageresonance: 0.54
@@ -816,12 +992,21 @@ types:
     damagemultiplier: 2.6
     damagemultiplierbonusmax: 0.5
     emdamage: 6.0
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 56250
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 2500.0
     gfxboosterid: 397
     gfxturretid: 486
     hp: 500.0
     id: 77560
+    kineticdamageresonance: 1.0
     mass: 1190000.0
     maxlockedtargets: 4
     maxrange: 14437.5
@@ -853,8 +1038,10 @@ types:
     speedfactor: 1.0
     structureuniformity: 1.0
     thermaldamage: 10.0
+    thermaldamageresonance: 1.0
     trackingspeed: 146.25
     volume: 28600.0
+    warpspeedmultiplier: 3.0
   77561:
     agility: 1.9575
     armoremdamageresonance: 0.45
@@ -866,11 +1053,20 @@ types:
     damagemultiplier: 2.6
     damagemultiplierbonusmax: 0.5
     emdamage: 10.0
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 56250
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 2500.0
     gfxboosterid: 394
     hp: 500.0
     id: 77561
+    kineticdamageresonance: 1.0
     mass: 1190000.0
     maxlockedtargets: 4
     maxrange: 14437.5
@@ -902,8 +1098,10 @@ types:
     speedfactor: 1.0
     structureuniformity: 1.0
     thermaldamage: 6.0
+    thermaldamageresonance: 1.0
     trackingspeed: 146.25
     volume: 28600.0
+    warpspeedmultiplier: 3.0
   77562:
     agility: 1.9575
     armoremdamageresonance: 0.9
@@ -915,13 +1113,22 @@ types:
     damagemultiplier: 2.6
     damagemultiplierbonusmax: 1.5
     damagemultiplierbonuspercycle: 0.05
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 56250
+    entitymaxvelocitysignatureradiusmultiplier: 6
     explosivedamage: 6.0
+    explosivedamageresonance: 1.0
     falloff: 2500.0
     gfxboosterid: 397
     gfxturretid: 47914
     hp: 500.0
     id: 77562
+    kineticdamageresonance: 1.0
     mass: 1190000.0
     maxlockedtargets: 4
     maxrange: 14437.5
@@ -953,8 +1160,10 @@ types:
     speedfactor: 1.0
     structureuniformity: 1.0
     thermaldamage: 10.0
+    thermaldamageresonance: 1.0
     trackingspeed: 146.25
     volume: 28600.0
+    warpspeedmultiplier: 3.0
   77563:
     agility: 1.9575
     armoremdamageresonance: 0.6525
@@ -966,14 +1175,23 @@ types:
     damagemultiplier: 2.6
     damagemultiplierbonusmax: 0.5
     emdamage: 4.0
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 56250
+    entitymaxvelocitysignatureradiusmultiplier: 6
     explosivedamage: 4.0
+    explosivedamageresonance: 1.0
     falloff: 2500.0
     gfxboosterid: 397
     gfxturretid: 4044
     hp: 500.0
     id: 77563
     kineticdamage: 4.0
+    kineticdamageresonance: 1.0
     mass: 1190000.0
     maxlockedtargets: 4
     maxrange: 14437.5
@@ -1003,8 +1221,10 @@ types:
     speedfactor: 1.0
     structureuniformity: 1.0
     thermaldamage: 4.0
+    thermaldamageresonance: 1.0
     trackingspeed: 146.25
     volume: 28600.0
+    warpspeedmultiplier: 3.0
   77564:
     agility: 1.9575
     armoremdamageresonance: 0.9
@@ -1015,13 +1235,22 @@ types:
     capacitorcapacity: 665.0
     damagemultiplier: 2.6
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 56250
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 2500.0
     gfxboosterid: 394
     gfxturretid: 563
     hp: 500.0
     id: 77564
     kineticdamage: 10.0
+    kineticdamageresonance: 1.0
     mass: 1190000.0
     maxlockedtargets: 4
     maxrange: 14437.5
@@ -1053,8 +1282,10 @@ types:
     speedfactor: 1.0
     structureuniformity: 1.0
     thermaldamage: 6.0
+    thermaldamageresonance: 1.0
     trackingspeed: 146.25
     volume: 28600.0
+    warpspeedmultiplier: 3.0
   77565:
     agility: 1.9575
     armoremdamageresonance: 0.9
@@ -1065,14 +1296,23 @@ types:
     capacitorcapacity: 665.0
     damagemultiplier: 2.6
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 56250
+    entitymaxvelocitysignatureradiusmultiplier: 6
     explosivedamage: 10.0
+    explosivedamageresonance: 1.0
     falloff: 2500.0
     gfxboosterid: 397
     gfxturretid: 486
     hp: 500.0
     id: 77565
     kineticdamage: 6.0
+    kineticdamageresonance: 1.0
     mass: 1190000.0
     maxlockedtargets: 4
     maxrange: 14437.5
@@ -1103,8 +1343,10 @@ types:
     speed: 1400.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     trackingspeed: 146.25
     volume: 28600.0
+    warpspeedmultiplier: 3.0
   77566:
     agility: 1.9575
     armoremdamageresonance: 0.45
@@ -1116,12 +1358,21 @@ types:
     damagemultiplier: 2.6
     damagemultiplierbonusmax: 0.5
     emdamage: 10.0
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 56250
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 2500.0
     gfxboosterid: 394
     gfxturretid: 454
     hp: 500.0
     id: 77566
+    kineticdamageresonance: 1.0
     mass: 1190000.0
     maxlockedtargets: 4
     maxrange: 14437.5
@@ -1153,8 +1404,10 @@ types:
     speedfactor: 1.0
     structureuniformity: 1.0
     thermaldamage: 6.0
+    thermaldamageresonance: 1.0
     trackingspeed: 146.25
     volume: 28600.0
+    warpspeedmultiplier: 3.0
   77567:
     agility: 1.9575
     armoremdamageresonance: 0.9
@@ -1165,13 +1418,22 @@ types:
     capacitorcapacity: 665.0
     damagemultiplier: 2.6
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 56250
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 2500.0
     gfxboosterid: 395
     gfxturretid: 563
     hp: 500.0
     id: 77567
     kineticdamage: 10.0
+    kineticdamageresonance: 1.0
     mass: 1190000.0
     maxlockedtargets: 4
     maxrange: 14437.5
@@ -1203,8 +1465,10 @@ types:
     speedfactor: 1.0
     structureuniformity: 1.0
     thermaldamage: 6.0
+    thermaldamageresonance: 1.0
     trackingspeed: 146.25
     volume: 28600.0
+    warpspeedmultiplier: 3.0
   77568:
     agility: 1.9575
     armoremdamageresonance: 0.45
@@ -1216,12 +1480,21 @@ types:
     damagemultiplier: 2.6
     damagemultiplierbonusmax: 0.5
     emdamage: 10.0
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 56250
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 2500.0
     gfxboosterid: 394
     gfxturretid: 454
     hp: 500.0
     id: 77568
+    kineticdamageresonance: 1.0
     mass: 1190000.0
     maxlockedtargets: 4
     maxrange: 14437.5
@@ -1253,8 +1526,10 @@ types:
     speedfactor: 1.0
     structureuniformity: 1.0
     thermaldamage: 6.0
+    thermaldamageresonance: 1.0
     trackingspeed: 146.25
     volume: 28600.0
+    warpspeedmultiplier: 3.0
   77569:
     agility: 1.9575
     armoremdamageresonance: 0.9
@@ -1265,13 +1540,22 @@ types:
     capacitorcapacity: 665.0
     damagemultiplier: 2.6
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 56250
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 2500.0
     gfxboosterid: 395
     gfxturretid: 563
     hp: 500.0
     id: 77569
     kineticdamage: 10.0
+    kineticdamageresonance: 1.0
     mass: 1190000.0
     maxlockedtargets: 4
     maxrange: 14437.5
@@ -1303,8 +1587,10 @@ types:
     speedfactor: 1.0
     structureuniformity: 1.0
     thermaldamage: 6.0
+    thermaldamageresonance: 1.0
     trackingspeed: 146.25
     volume: 28600.0
+    warpspeedmultiplier: 3.0
   77570:
     agility: 2.26125
     aoecloudsizebonus: 15.0
@@ -1318,14 +1604,23 @@ types:
     damagemultiplier: 2.6
     damagemultiplierbonusmax: 0.5
     emdamage: 10.0
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 62500
+    entitymaxvelocitysignatureradiusmultiplier: 6
     explosiondelaybonus: -11.25
+    explosivedamageresonance: 1.0
     falloff: 1250.0
     falloffbonus: -21.4875
     gfxboosterid: 394
     gfxturretid: 451
     hp: 500.0
     id: 77570
+    kineticdamageresonance: 1.0
     mass: 1064000.0
     maxlockedtargets: 6
     maxrange: 6300.0
@@ -1367,9 +1662,11 @@ types:
     speedfactor: 1.0
     structureuniformity: 1.0
     thermaldamage: 6.0
+    thermaldamageresonance: 1.0
     trackingspeed: 385.0
     trackingspeedbonus: -21.4875
     volume: 28100.0
+    warpspeedmultiplier: 3.0
   77571:
     agility: 2.26125
     armoremdamageresonance: 0.9
@@ -1384,13 +1681,22 @@ types:
     capacitorcapacity: 433.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 62500
+    entitymaxvelocitysignatureradiusmultiplier: 6
     entitymissiletypeid: 210
+    explosivedamageresonance: 1.0
     falloff: 1.0
     gfxboosterid: 395
     gfxturretid: 499
     hp: 500.0
     id: 77571
+    kineticdamageresonance: 1.0
     mass: 1064000.0
     maxlockedtargets: 6
     maxtargetrange: 80000.0
@@ -1423,7 +1729,9 @@ types:
     signatureradius: 38.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     volume: 28100.0
+    warpspeedmultiplier: 3.0
   77572:
     agility: 2.26125
     armoremdamageresonance: 0.9
@@ -1438,13 +1746,22 @@ types:
     capacitorcapacity: 433.0
     damagemultiplier: 2.6
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 62500
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 1250.0
     gfxboosterid: 394
     gfxturretid: 561
     hp: 500.0
     id: 77572
     kineticdamage: 6.0
+    kineticdamageresonance: 1.0
     mass: 1064000.0
     maxlockedtargets: 6
     maxrange: 6300.0
@@ -1478,8 +1795,10 @@ types:
     speedfactor: 1.0
     structureuniformity: 1.0
     thermaldamage: 10.0
+    thermaldamageresonance: 1.0
     trackingspeed: 385.0
     volume: 28100.0
+    warpspeedmultiplier: 3.0
   77573:
     agility: 2.26125
     armoremdamageresonance: 0.9
@@ -1494,14 +1813,23 @@ types:
     capacitorcapacity: 433.0
     damagemultiplier: 2.6
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 62500
+    entitymaxvelocitysignatureradiusmultiplier: 6
     explosivedamage: 10.0
+    explosivedamageresonance: 1.0
     falloff: 1250.0
     gfxboosterid: 397
     gfxturretid: 484
     hp: 500.0
     id: 77573
     kineticdamage: 6.0
+    kineticdamageresonance: 1.0
     mass: 1064000.0
     maxlockedtargets: 6
     maxrange: 6300.0
@@ -1533,8 +1861,10 @@ types:
     speed: 1700.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     trackingspeed: 385.0
     volume: 28100.0
+    warpspeedmultiplier: 3.0
   77574:
     agility: 2.26125
     armoremdamageresonance: 0.45
@@ -1549,11 +1879,20 @@ types:
     damagemultiplier: 2.6
     damagemultiplierbonusmax: 0.5
     emdamage: 10.0
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 62500
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 1250.0
     gfxboosterid: 394
     hp: 500.0
     id: 77574
+    kineticdamageresonance: 1.0
     mass: 1064000.0
     maxlockedtargets: 6
     maxrange: 6300.0
@@ -1585,8 +1924,10 @@ types:
     speedfactor: -40.0
     structureuniformity: 1.0
     thermaldamage: 6.0
+    thermaldamageresonance: 1.0
     trackingspeed: 385.0
     volume: 28100.0
+    warpspeedmultiplier: 3.0
   77575:
     agility: 2.26125
     armoremdamageresonance: 0.9
@@ -1602,13 +1943,22 @@ types:
     damagemultiplier: 2.6
     damagemultiplierbonusmax: 1.5
     damagemultiplierbonuspercycle: 0.05
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 62500
+    entitymaxvelocitysignatureradiusmultiplier: 6
     explosivedamage: 6.0
+    explosivedamageresonance: 1.0
     falloff: 1250.0
     gfxboosterid: 397
     gfxturretid: 47914
     hp: 500.0
     id: 77575
+    kineticdamageresonance: 1.0
     mass: 1064000.0
     maxlockedtargets: 6
     maxrange: 6300.0
@@ -1641,8 +1991,10 @@ types:
     speedfactor: 1.0
     structureuniformity: 1.0
     thermaldamage: 10.0
+    thermaldamageresonance: 1.0
     trackingspeed: 385.0
     volume: 28100.0
+    warpspeedmultiplier: 3.0
   77576:
     agility: 2.26125
     armoremdamageresonance: 0.6525
@@ -1658,15 +2010,24 @@ types:
     damagemultiplier: 2.6
     damagemultiplierbonusmax: 0.5
     emdamage: 4.0
+    emdamageresonance: 1.0
     energyneutralizeramount: 45.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 62500
+    entitymaxvelocitysignatureradiusmultiplier: 6
     explosivedamage: 4.0
+    explosivedamageresonance: 1.0
     falloff: 1250.0
     gfxboosterid: 397
     gfxturretid: 4044
     hp: 500.0
     id: 77576
     kineticdamage: 4.0
+    kineticdamageresonance: 1.0
     mass: 1064000.0
     maxlockedtargets: 6
     maxrange: 6300.0
@@ -1696,8 +2057,10 @@ types:
     speedfactor: 1.0
     structureuniformity: 1.0
     thermaldamage: 4.0
+    thermaldamageresonance: 1.0
     trackingspeed: 385.0
     volume: 28100.0
+    warpspeedmultiplier: 3.0
   77577:
     agility: 2.26125
     armoremdamageresonance: 0.54
@@ -1713,14 +2076,23 @@ types:
     damagemultiplier: 2.6
     damagemultiplierbonusmax: 0.5
     emdamage: 6.0
+    emdamageresonance: 1.0
     energyneutralizeramount: 45.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 62500
+    entitymaxvelocitysignatureradiusmultiplier: 6
     explosivedamage: 10.0
+    explosivedamageresonance: 1.0
     falloff: 1250.0
     gfxboosterid: 394
     gfxturretid: 561
     hp: 500.0
     id: 77577
+    kineticdamageresonance: 1.0
     mass: 1064000.0
     maxlockedtargets: 6
     maxrange: 6300.0
@@ -1751,8 +2123,10 @@ types:
     speed: 1700.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     trackingspeed: 385.0
     volume: 28100.0
+    warpspeedmultiplier: 3.0
   77578:
     agility: 2.26125
     armoremdamageresonance: 0.54
@@ -1767,14 +2141,23 @@ types:
     capacitorcapacity: 433.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
     energyneutralizeramount: 45.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 62500
+    entitymaxvelocitysignatureradiusmultiplier: 6
     entitymissiletypeid: 213
+    explosivedamageresonance: 1.0
     falloff: 1.0
     gfxboosterid: 395
     gfxturretid: 499
     hp: 500.0
     id: 77578
+    kineticdamageresonance: 1.0
     mass: 1064000.0
     maxlockedtargets: 6
     maxtargetrange: 80000.0
@@ -1803,7 +2186,9 @@ types:
     signatureradius: 38.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     volume: 28100.0
+    warpspeedmultiplier: 3.0
   77579:
     agility: 2.26125
     armoremdamageresonance: 0.54
@@ -1818,13 +2203,22 @@ types:
     capacitorcapacity: 433.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 62500
+    entitymaxvelocitysignatureradiusmultiplier: 6
     entitymissiletypeid: 211
+    explosivedamageresonance: 1.0
     falloff: 1.0
     gfxboosterid: 397
     gfxturretid: 499
     hp: 500.0
     id: 77579
+    kineticdamageresonance: 1.0
     mass: 1064000.0
     maxlockedtargets: 6
     maxtargetrange: 80000.0
@@ -1857,7 +2251,9 @@ types:
     signatureradius: 38.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     volume: 28100.0
+    warpspeedmultiplier: 3.0
   77580:
     agility: 2.26125
     armoremdamageresonance: 0.9
@@ -1872,13 +2268,22 @@ types:
     capacitorcapacity: 433.0
     damagemultiplier: 2.6
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 62500
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 1250.0
     gfxboosterid: 394
     gfxturretid: 561
     hp: 500.0
     id: 77580
     kineticdamage: 10.0
+    kineticdamageresonance: 1.0
     mass: 1064000.0
     maxlockedtargets: 6
     maxrange: 6300.0
@@ -1912,8 +2317,10 @@ types:
     speedfactor: 1.0
     structureuniformity: 1.0
     thermaldamage: 6.0
+    thermaldamageresonance: 1.0
     trackingspeed: 385.0
     volume: 28100.0
+    warpspeedmultiplier: 3.0
   77581:
     agility: 2.26125
     armoremdamageresonance: 0.9
@@ -1928,13 +2335,22 @@ types:
     capacitorcapacity: 433.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 62500
+    entitymaxvelocitysignatureradiusmultiplier: 6
     entitymissiletypeid: 213
+    explosivedamageresonance: 1.0
     falloff: 1.0
     gfxboosterid: 397
     gfxturretid: 499
     hp: 500.0
     id: 77581
+    kineticdamageresonance: 1.0
     mass: 1064000.0
     maxlockedtargets: 6
     maxtargetrange: 80000.0
@@ -1964,7 +2380,9 @@ types:
     signatureradiusbonus: 34.375
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     volume: 28100.0
+    warpspeedmultiplier: 3.0
   77582:
     agility: 2.26125
     aoecloudsizebonus: 15.0
@@ -1978,14 +2396,23 @@ types:
     damagemultiplier: 2.6
     damagemultiplierbonusmax: 0.5
     emdamage: 10.0
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 62500
+    entitymaxvelocitysignatureradiusmultiplier: 6
     explosiondelaybonus: -11.25
+    explosivedamageresonance: 1.0
     falloff: 1250.0
     falloffbonus: -21.4875
     gfxboosterid: 394
     gfxturretid: 451
     hp: 500.0
     id: 77582
+    kineticdamageresonance: 1.0
     mass: 1064000.0
     maxlockedtargets: 6
     maxrange: 6300.0
@@ -2027,9 +2454,11 @@ types:
     speedfactor: 1.0
     structureuniformity: 1.0
     thermaldamage: 6.0
+    thermaldamageresonance: 1.0
     trackingspeed: 385.0
     trackingspeedbonus: -21.4875
     volume: 28100.0
+    warpspeedmultiplier: 3.0
   77583:
     agility: 2.26125
     armoremdamageresonance: 0.9
@@ -2044,13 +2473,22 @@ types:
     capacitorcapacity: 433.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 62500
+    entitymaxvelocitysignatureradiusmultiplier: 6
     entitymissiletypeid: 210
+    explosivedamageresonance: 1.0
     falloff: 1.0
     gfxboosterid: 395
     gfxturretid: 499
     hp: 500.0
     id: 77583
+    kineticdamageresonance: 1.0
     mass: 1064000.0
     maxlockedtargets: 6
     maxtargetrange: 80000.0
@@ -2083,7 +2521,9 @@ types:
     signatureradius: 38.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     volume: 28100.0
+    warpspeedmultiplier: 3.0
   77584:
     agility: 2.39625
     armordamageamount: 196.0
@@ -2099,11 +2539,20 @@ types:
     capacitorcapacity: 757.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 75000
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 1.0
     gfxboosterid: 394
     hp: 500.0
     id: 77584
+    kineticdamageresonance: 1.0
     mass: 1630000.0
     maxlockedtargets: 7
     maxtargetrange: 45000.0
@@ -2132,7 +2581,9 @@ types:
     signatureradius: 34.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     volume: 28700.0
+    warpspeedmultiplier: 3.0
   77585:
     agility: 2.39625
     armoremdamageresonance: 0.54
@@ -2147,11 +2598,20 @@ types:
     capacitorcapacity: 757.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 75000
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 1.0
     gfxboosterid: 395
     hp: 500.0
     id: 77585
+    kineticdamageresonance: 1.0
     mass: 1630000.0
     maxlockedtargets: 7
     maxtargetrange: 45000.0
@@ -2181,7 +2641,9 @@ types:
     signatureradius: 34.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     volume: 28700.0
+    warpspeedmultiplier: 3.0
   77586:
     agility: 2.39625
     armoremdamageresonance: 0.9
@@ -2196,11 +2658,20 @@ types:
     capacitorcapacity: 757.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 75000
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 1.0
     gfxboosterid: 397
     hp: 500.0
     id: 77586
+    kineticdamageresonance: 1.0
     mass: 1630000.0
     maxlockedtargets: 7
     maxtargetrange: 45000.0
@@ -2230,7 +2701,9 @@ types:
     signatureradius: 34.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     volume: 28700.0
+    warpspeedmultiplier: 3.0
   77587:
     agility: 2.39625
     armordamageamount: 196.0
@@ -2246,11 +2719,20 @@ types:
     capacitorcapacity: 757.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 75000
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 1.0
     gfxboosterid: 394
     hp: 500.0
     id: 77587
+    kineticdamageresonance: 1.0
     mass: 1630000.0
     maxlockedtargets: 7
     maxtargetrange: 45000.0
@@ -2279,7 +2761,9 @@ types:
     signatureradius: 34.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     volume: 28700.0
+    warpspeedmultiplier: 3.0
   77588:
     agility: 2.39625
     armoremdamageresonance: 0.9
@@ -2294,11 +2778,20 @@ types:
     capacitorcapacity: 757.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 75000
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 1.0
     gfxboosterid: 395
     hp: 500.0
     id: 77588
+    kineticdamageresonance: 1.0
     mass: 1630000.0
     maxlockedtargets: 7
     maxtargetrange: 45000.0
@@ -2328,7 +2821,9 @@ types:
     signatureradius: 34.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     volume: 28700.0
+    warpspeedmultiplier: 3.0
   77589:
     agility: 2.39625
     armordamageamount: 196.0
@@ -2344,11 +2839,20 @@ types:
     capacitorcapacity: 757.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 75000
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 1.0
     gfxboosterid: 394
     hp: 500.0
     id: 77589
+    kineticdamageresonance: 1.0
     mass: 1630000.0
     maxlockedtargets: 7
     maxtargetrange: 45000.0
@@ -2377,7 +2881,9 @@ types:
     signatureradius: 34.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     volume: 28700.0
+    warpspeedmultiplier: 3.0
   77590:
     agility: 2.39625
     armoremdamageresonance: 0.9
@@ -2392,11 +2898,20 @@ types:
     capacitorcapacity: 757.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 75000
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 1.0
     gfxboosterid: 397
     hp: 500.0
     id: 77590
+    kineticdamageresonance: 1.0
     mass: 1630000.0
     maxlockedtargets: 7
     maxtargetrange: 45000.0
@@ -2426,7 +2941,9 @@ types:
     signatureradius: 34.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     volume: 28700.0
+    warpspeedmultiplier: 3.0
   77591:
     agility: 2.39625
     armordamageamount: 196.0
@@ -2442,11 +2959,20 @@ types:
     capacitorcapacity: 757.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 75000
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 1.0
     gfxboosterid: 394
     hp: 500.0
     id: 77591
+    kineticdamageresonance: 1.0
     mass: 1630000.0
     maxlockedtargets: 7
     maxtargetrange: 45000.0
@@ -2475,7 +3001,9 @@ types:
     signatureradius: 34.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     volume: 28700.0
+    warpspeedmultiplier: 3.0
   77592:
     agility: 2.39625
     armordamageamount: 196.0
@@ -2491,11 +3019,20 @@ types:
     capacitorcapacity: 757.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 75000
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 1.0
     gfxboosterid: 397
     hp: 500.0
     id: 77592
+    kineticdamageresonance: 1.0
     mass: 1630000.0
     maxlockedtargets: 7
     maxtargetrange: 45000.0
@@ -2524,7 +3061,9 @@ types:
     signatureradius: 34.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     volume: 28700.0
+    warpspeedmultiplier: 3.0
   77593:
     agility: 2.39625
     armordamageamount: 196.0
@@ -2540,11 +3079,20 @@ types:
     capacitorcapacity: 757.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 75000
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 1.0
     gfxboosterid: 397
     hp: 500.0
     id: 77593
+    kineticdamageresonance: 1.0
     mass: 1630000.0
     maxlockedtargets: 7
     maxtargetrange: 45000.0
@@ -2571,7 +3119,9 @@ types:
     signatureradius: 34.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     volume: 28700.0
+    warpspeedmultiplier: 3.0
   77594:
     agility: 2.39625
     armoremdamageresonance: 0.54
@@ -2586,11 +3136,20 @@ types:
     capacitorcapacity: 757.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 75000
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 1.0
     gfxboosterid: 397
     hp: 500.0
     id: 77594
+    kineticdamageresonance: 1.0
     mass: 1630000.0
     maxlockedtargets: 7
     maxtargetrange: 45000.0
@@ -2620,7 +3179,9 @@ types:
     signatureradius: 34.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     volume: 28700.0
+    warpspeedmultiplier: 3.0
   77595:
     agility: 2.39625
     armordamageamount: 196.0
@@ -2636,11 +3197,20 @@ types:
     capacitorcapacity: 757.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 75000
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 1.0
     gfxboosterid: 394
     hp: 500.0
     id: 77595
+    kineticdamageresonance: 1.0
     mass: 1630000.0
     maxlockedtargets: 7
     maxtargetrange: 45000.0
@@ -2669,7 +3239,9 @@ types:
     signatureradius: 34.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     volume: 28700.0
+    warpspeedmultiplier: 3.0
   77596:
     agility: 2.39625
     armoremdamageresonance: 0.9
@@ -2684,11 +3256,20 @@ types:
     capacitorcapacity: 757.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 75000
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 1.0
     gfxboosterid: 395
     hp: 500.0
     id: 77596
+    kineticdamageresonance: 1.0
     mass: 1630000.0
     maxlockedtargets: 7
     maxtargetrange: 45000.0
@@ -2718,7 +3299,9 @@ types:
     signatureradius: 34.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     volume: 28700.0
+    warpspeedmultiplier: 3.0
   77597:
     agility: 2.39625
     armordamageamount: 196.0
@@ -2734,11 +3317,20 @@ types:
     capacitorcapacity: 757.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 75000
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 1.0
     gfxboosterid: 397
     hp: 500.0
     id: 77597
+    kineticdamageresonance: 1.0
     mass: 1630000.0
     maxlockedtargets: 7
     maxtargetrange: 45000.0
@@ -2767,7 +3359,9 @@ types:
     signatureradius: 34.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     volume: 28700.0
+    warpspeedmultiplier: 3.0
   77598:
     agility: 1.9575
     armoremdamageresonance: 0.9
@@ -2782,13 +3376,22 @@ types:
     capacitorcapacity: 665.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 100000
+    entitymaxvelocitysignatureradiusmultiplier: 6
     entitymissiletypeid: 210
+    explosivedamageresonance: 1.0
     falloff: 1.0
     gfxboosterid: 395
     gfxturretid: 499
     hp: 600.0
     id: 77598
+    kineticdamageresonance: 1.0
     mass: 1190000.0
     maxlockedtargets: 4
     maxtargetrange: 31250.0
@@ -2821,7 +3424,9 @@ types:
     signatureradius: 37.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     volume: 28100.0
+    warpspeedmultiplier: 3.0
   77599:
     agility: 1.9575
     armoremdamageresonance: 0.9
@@ -2836,13 +3441,22 @@ types:
     capacitorcapacity: 665.0
     damagemultiplier: 2.8
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 100000
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 1250.0
     gfxboosterid: 394
     gfxturretid: 564
     hp: 600.0
     id: 77599
     kineticdamage: 10.0
+    kineticdamageresonance: 1.0
     mass: 1190000.0
     maxlockedtargets: 4
     maxrange: 6300.0
@@ -2876,8 +3490,10 @@ types:
     speedfactor: 1.0
     structureuniformity: 1.0
     thermaldamage: 6.0
+    thermaldamageresonance: 1.0
     trackingspeed: 385.0
     volume: 28100.0
+    warpspeedmultiplier: 3.0
   77600:
     agility: 1.9575
     armoremdamageresonance: 0.54
@@ -2893,14 +3509,23 @@ types:
     damagemultiplier: 2.8
     damagemultiplierbonusmax: 0.5
     emdamage: 6.0
+    emdamageresonance: 1.0
     energyneutralizeramount: 45.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 100000
+    entitymaxvelocitysignatureradiusmultiplier: 6
     explosivedamage: 10.0
+    explosivedamageresonance: 1.0
     falloff: 1250.0
     gfxboosterid: 394
     gfxturretid: 564
     hp: 600.0
     id: 77600
+    kineticdamageresonance: 1.0
     mass: 1190000.0
     maxlockedtargets: 4
     maxrange: 6300.0
@@ -2931,8 +3556,10 @@ types:
     speed: 1400.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     trackingspeed: 385.0
     volume: 28100.0
+    warpspeedmultiplier: 3.0
   77601:
     agility: 1.9575
     armoremdamageresonance: 0.54
@@ -2947,14 +3574,23 @@ types:
     capacitorcapacity: 665.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
     energyneutralizeramount: 55.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 100000
+    entitymaxvelocitysignatureradiusmultiplier: 6
     entitymissiletypeid: 213
+    explosivedamageresonance: 1.0
     falloff: 1.0
     gfxboosterid: 395
     gfxturretid: 499
     hp: 600.0
     id: 77601
+    kineticdamageresonance: 1.0
     mass: 1190000.0
     maxlockedtargets: 4
     maxtargetrange: 31250.0
@@ -2983,7 +3619,9 @@ types:
     signatureradius: 37.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     volume: 28100.0
+    warpspeedmultiplier: 3.0
   77602:
     agility: 1.9575
     armoremdamageresonance: 0.9
@@ -2998,14 +3636,23 @@ types:
     capacitorcapacity: 665.0
     damagemultiplier: 2.8
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 100000
+    entitymaxvelocitysignatureradiusmultiplier: 6
     explosivedamage: 10.0
+    explosivedamageresonance: 1.0
     falloff: 1250.0
     gfxboosterid: 397
     gfxturretid: 487
     hp: 600.0
     id: 77602
     kineticdamage: 6.0
+    kineticdamageresonance: 1.0
     mass: 1190000.0
     maxlockedtargets: 4
     maxrange: 6300.0
@@ -3037,8 +3684,10 @@ types:
     speed: 1400.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     trackingspeed: 385.0
     volume: 28100.0
+    warpspeedmultiplier: 3.0
   77603:
     agility: 1.9575
     armoremdamageresonance: 0.45
@@ -3054,13 +3703,22 @@ types:
     damagemultiplier: 2.8
     damagemultiplierbonusmax: 0.5
     emdamage: 10.0
+    emdamageresonance: 1.0
     energyneutralizeramount: 55.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 100000
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 1250.0
     gfxboosterid: 394
     gfxturretid: 450
     hp: 600.0
     id: 77603
+    kineticdamageresonance: 1.0
     mass: 1190000.0
     maxlockedtargets: 6
     maxrange: 6300.0
@@ -3092,8 +3750,10 @@ types:
     speedfactor: 1.0
     structureuniformity: 1.0
     thermaldamage: 6.0
+    thermaldamageresonance: 1.0
     trackingspeed: 385.0
     volume: 28100.0
+    warpspeedmultiplier: 3.0
   77604:
     agility: 1.9575
     armoremdamageresonance: 0.9
@@ -3108,13 +3768,22 @@ types:
     capacitorcapacity: 665.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 100000
+    entitymaxvelocitysignatureradiusmultiplier: 6
     entitymissiletypeid: 210
+    explosivedamageresonance: 1.0
     falloff: 1.0
     gfxboosterid: 395
     gfxturretid: 499
     hp: 600.0
     id: 77604
+    kineticdamageresonance: 1.0
     mass: 1190000.0
     maxlockedtargets: 4
     maxtargetrange: 31250.0
@@ -3147,7 +3816,9 @@ types:
     signatureradius: 37.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     volume: 28100.0
+    warpspeedmultiplier: 3.0
   77605:
     agility: 1.9575
     armoremdamageresonance: 0.9
@@ -3162,13 +3833,22 @@ types:
     capacitorcapacity: 665.0
     damagemultiplier: 2.8
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 100000
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 1250.0
     gfxboosterid: 397
     gfxturretid: 564
     hp: 600.0
     id: 77605
     kineticdamage: 6.0
+    kineticdamageresonance: 1.0
     mass: 1190000.0
     maxlockedtargets: 4
     maxrange: 6300.0
@@ -3202,8 +3882,10 @@ types:
     speedfactor: 1.0
     structureuniformity: 1.0
     thermaldamage: 10.0
+    thermaldamageresonance: 1.0
     trackingspeed: 385.0
     volume: 28100.0
+    warpspeedmultiplier: 3.0
   77606:
     agility: 1.9575
     armoremdamageresonance: 0.9
@@ -3218,14 +3900,23 @@ types:
     capacitorcapacity: 665.0
     damagemultiplier: 2.8
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 100000
+    entitymaxvelocitysignatureradiusmultiplier: 6
     explosivedamage: 10.0
+    explosivedamageresonance: 1.0
     falloff: 1250.0
     gfxboosterid: 397
     gfxturretid: 487
     hp: 600.0
     id: 77606
     kineticdamage: 6.0
+    kineticdamageresonance: 1.0
     mass: 1190000.0
     maxlockedtargets: 4
     maxrange: 6300.0
@@ -3257,8 +3948,10 @@ types:
     speed: 1400.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     trackingspeed: 385.0
     volume: 28100.0
+    warpspeedmultiplier: 3.0
   77607:
     agility: 1.9575
     armoremdamageresonance: 0.45
@@ -3273,11 +3966,20 @@ types:
     damagemultiplier: 2.8
     damagemultiplierbonusmax: 0.5
     emdamage: 10.0
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 100000
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 1250.0
     gfxboosterid: 394
     hp: 600.0
     id: 77607
+    kineticdamageresonance: 1.0
     mass: 1190000.0
     maxlockedtargets: 4
     maxrange: 6300.0
@@ -3309,8 +4011,10 @@ types:
     speedfactor: -40.0
     structureuniformity: 1.0
     thermaldamage: 6.0
+    thermaldamageresonance: 1.0
     trackingspeed: 385.0
     volume: 28100.0
+    warpspeedmultiplier: 3.0
   77608:
     agility: 1.9575
     aoecloudsizebonus: 15.0
@@ -3324,15 +4028,24 @@ types:
     damagemultiplier: 2.8
     damagemultiplierbonusmax: 1.5
     damagemultiplierbonuspercycle: 0.05
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 100000
+    entitymaxvelocitysignatureradiusmultiplier: 6
     explosiondelaybonus: -11.25
     explosivedamage: 6.0
+    explosivedamageresonance: 1.0
     falloff: 2500.0
     falloffbonus: -21.4875
     gfxboosterid: 397
     gfxturretid: 47914
     hp: 600.0
     id: 77608
+    kineticdamageresonance: 1.0
     mass: 1190000.0
     maxlockedtargets: 4
     maxrange: 14437.5
@@ -3374,9 +4087,11 @@ types:
     speedfactor: 1.0
     structureuniformity: 1.0
     thermaldamage: 10.0
+    thermaldamageresonance: 1.0
     trackingspeed: 146.25
     trackingspeedbonus: -21.4875
     volume: 28100.0
+    warpspeedmultiplier: 3.0
   77609:
     agility: 1.9575
     armoremdamageresonance: 0.6525
@@ -3392,15 +4107,24 @@ types:
     damagemultiplier: 2.8
     damagemultiplierbonusmax: 0.5
     emdamage: 4.0
+    emdamageresonance: 1.0
     energyneutralizeramount: 55.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 100000
+    entitymaxvelocitysignatureradiusmultiplier: 6
     explosivedamage: 4.0
+    explosivedamageresonance: 1.0
     falloff: 1250.0
     gfxboosterid: 397
     gfxturretid: 4044
     hp: 600.0
     id: 77609
     kineticdamage: 4.0
+    kineticdamageresonance: 1.0
     mass: 1190000.0
     maxlockedtargets: 4
     maxrange: 6300.0
@@ -3430,8 +4154,10 @@ types:
     speedfactor: 1.0
     structureuniformity: 1.0
     thermaldamage: 4.0
+    thermaldamageresonance: 1.0
     trackingspeed: 385.0
     volume: 28100.0
+    warpspeedmultiplier: 3.0
   77610:
     agility: 1.9575
     armoremdamageresonance: 0.54
@@ -3447,12 +4173,21 @@ types:
     damagemultiplier: 2.8
     damagemultiplierbonusmax: 0.5
     emdamage: 6.0
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 100000
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 1250.0
     gfxboosterid: 397
     gfxturretid: 487
     hp: 600.0
     id: 77610
+    kineticdamageresonance: 1.0
     mass: 1190000.0
     maxlockedtargets: 4
     maxrange: 6300.0
@@ -3488,8 +4223,10 @@ types:
     speedfactor: 1.0
     structureuniformity: 1.0
     thermaldamage: 10.0
+    thermaldamageresonance: 1.0
     trackingspeed: 385.0
     volume: 28100.0
+    warpspeedmultiplier: 3.0
   77611:
     agility: 1.9575
     armoremdamageresonance: 0.45
@@ -3504,14 +4241,23 @@ types:
     capacitorcapacity: 665.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
     energyneutralizeramount: 55.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 100000
+    entitymaxvelocitysignatureradiusmultiplier: 6
     entitymissiletypeid: 212
+    explosivedamageresonance: 1.0
     falloff: 1.0
     gfxboosterid: 394
     gfxturretid: 499
     hp: 600.0
     id: 77611
+    kineticdamageresonance: 1.0
     mass: 1190000.0
     maxlockedtargets: 4
     maxtargetrange: 31250.0
@@ -3540,7 +4286,9 @@ types:
     signatureradius: 37.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     volume: 28100.0
+    warpspeedmultiplier: 3.0
   77877:
     agility: 2.26125
     armoremdamageresonance: 0.45
@@ -3555,11 +4303,20 @@ types:
     capacitorcapacity: 433.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 50000
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 1.0
     gfxboosterid: 394
     hp: 500.0
     id: 77877
+    kineticdamageresonance: 1.0
     mass: 1064000.0
     maxlockedtargets: 6
     maxtargetrange: 80000.0
@@ -3592,7 +4349,9 @@ types:
     signatureradius: 38.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     volume: 28100.0
+    warpspeedmultiplier: 3.0
   77879:
     agility: 2.26125
     armoremdamageresonance: 0.54
@@ -3607,11 +4366,20 @@ types:
     capacitorcapacity: 433.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 50000
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 1.0
     gfxboosterid: 395
     hp: 500.0
     id: 77879
+    kineticdamageresonance: 1.0
     mass: 1064000.0
     maxlockedtargets: 6
     maxtargetrange: 80000.0
@@ -3644,7 +4412,9 @@ types:
     signatureradius: 38.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     volume: 28100.0
+    warpspeedmultiplier: 3.0
   77881:
     agility: 2.26125
     armoremdamageresonance: 0.54
@@ -3659,11 +4429,20 @@ types:
     capacitorcapacity: 433.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 50000
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 1.0
     gfxboosterid: 394
     hp: 500.0
     id: 77881
+    kineticdamageresonance: 1.0
     mass: 1064000.0
     maxlockedtargets: 6
     maxtargetrange: 80000.0
@@ -3696,7 +4475,9 @@ types:
     signatureradius: 38.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     volume: 28100.0
+    warpspeedmultiplier: 3.0
   77883:
     agility: 2.26125
     armoremdamageresonance: 0.9
@@ -3711,11 +4492,20 @@ types:
     capacitorcapacity: 433.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 50000
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 1.0
     gfxboosterid: 397
     hp: 500.0
     id: 77883
+    kineticdamageresonance: 1.0
     mass: 1064000.0
     maxlockedtargets: 6
     maxtargetrange: 80000.0
@@ -3748,7 +4538,9 @@ types:
     signatureradius: 38.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     volume: 28100.0
+    warpspeedmultiplier: 3.0
   81597:
     agility: 2.39625
     armoremdamageresonance: 0.6525
@@ -3762,11 +4554,20 @@ types:
     capacitorcapacity: 757.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 75000
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 1.0
     gfxboosterid: 397
     hp: 500.0
     id: 81597
+    kineticdamageresonance: 1.0
     mass: 1630000.0
     maxlockedtargets: 7
     maxtargetrange: 45000.0
@@ -3794,7 +4595,9 @@ types:
     signatureradius: 34.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     volume: 28700.0
+    warpspeedmultiplier: 3.0
   81598:
     agility: 1.9575
     armoremdamageresonance: 0.45
@@ -3806,11 +4609,20 @@ types:
     damagemultiplier: 2.6
     damagemultiplierbonusmax: 0.5
     emdamage: 10.0
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 5000.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 2500
+    entitychasemaxduration: 5000
+    entitychasemaxdurationchance: 1.0
     entitykillbounty: 56250
+    entitymaxvelocitysignatureradiusmultiplier: 6
+    explosivedamageresonance: 1.0
     falloff: 2500.0
     gfxboosterid: 394
     hp: 500.0
     id: 81598
+    kineticdamageresonance: 1.0
     mass: 1190000.0
     maxlockedtargets: 4
     maxrange: 14437.5
@@ -3841,5 +4653,2316 @@ types:
     speed: 1400.0
     speedfactor: 1.0
     structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     trackingspeed: 146.25
     volume: 28600.0
+    warpspeedmultiplier: 3.0
+  97843:
+    agility: 0.3
+    armoremdamageresonance: 0.3
+    armorexplosivedamageresonance: 0.8
+    armorhp: 275.0
+    armorkineticdamageresonance: 0.7
+    armorthermaldamageresonance: 0.65
+    behaviorarmorrepaireramount: 5
+    behaviorarmorrepairerdischarge: 5
+    behaviorarmorrepairerduration: 2000
+    behaviorenergyneutralizerdischarge: 2.0
+    behaviorenergyneutralizerduration: 7000
+    behaviorenergyneutralizerfalloff: 6000.0
+    behaviorenergyneutralizerrange: 6000.0
+    behaviorwarpscrambledischarge: 1.0
+    behaviorwarpscrambleduration: 5000
+    behaviorwarpscramblerange: 10000.0
+    behaviorwarpscramblestrength: 2
+    behaviorwebifierdischarge: 1.0
+    behaviorwebifierduration: 5000.0
+    behaviorwebifierrange: 12000.0
+    capacitorcapacity: 1500.0
+    damagemultiplier: 3.0
+    damagemultiplierbonusmax: 0.5
+    emdamage: 5.0
+    emdamageresonance: 1.0
+    energyneutralizeramount: 6.0
+    entitychasemaxdelay: 1.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 9000
+    entitychasemaxduration: 1000
+    entitychasemaxdurationchance: 1.0
+    entitycruisespeed: 360.0
+    entitykillbounty: 10000
+    entitymaxvelocitysignatureradiusmultiplier: 4
+    entitysecuritymaxgain: 5.0
+    entitysecuritystatuskillbonus: 0.01
+    explosivedamageresonance: 1.0
+    falloff: 10000.0
+    gfxboosterid: 246
+    gfxturretid: 3001
+    hp: 150.0
+    id: 97843
+    kineticdamageresonance: 1.0
+    mass: 1430000.0
+    maxlockedtargets: 10
+    maxrange: 4000.0
+    maxtargetrange: 160000.0
+    maxvelocity: 1800.0
+    missiledamagemultiplier: 1.0
+    missileentityaoecloudsizemultiplier: 1.0
+    missileentityaoevelocitymultiplier: 1.0
+    missileentityflighttimemultiplier: 1.0
+    missileentityvelocitymultiplier: 1.0
+    missilelaunchduration: 20000.0
+    name: Damning Punisher
+    npcbehaviormaximumcombatorbitrange: 4000.0
+    optimalsigradius: 40000
+    portionSize: 1
+    published: false
+    radius: 32.0
+    rechargerate: 150000.0
+    scanladarstrength: 20.0
+    scanresolution: 600.0
+    shieldcapacity: 175.0
+    shieldemdamageresonance: 0.8
+    shieldexplosivedamageresonance: 0.5
+    shieldkineticdamageresonance: 0.6
+    shieldrechargerate: 625000.0
+    shieldthermaldamageresonance: 0.75
+    shielduniformity: 0.75
+    signatureradius: 90.0
+    speed: 3000.0
+    speedfactor: -30.0
+    structureuniformity: 1.0
+    thermaldamage: 3.0
+    thermaldamageresonance: 1.0
+    trackingspeed: 700.0
+    volume: 26500.0
+    warpspeedmultiplier: 10.0
+  97844:
+    agility: 0.3
+    armoremdamageresonance: 0.3
+    armorexplosivedamageresonance: 0.8
+    armorhp: 275.0
+    armorkineticdamageresonance: 0.7
+    armorthermaldamageresonance: 0.65
+    behaviorarmorrepaireramount: 5
+    behaviorarmorrepairerdischarge: 5
+    behaviorarmorrepairerduration: 2000
+    behaviorenergyneutralizerdischarge: 2.0
+    behaviorenergyneutralizerduration: 7000
+    behaviorenergyneutralizerfalloff: 6000.0
+    behaviorenergyneutralizerrange: 6000.0
+    behaviorwarpscrambledischarge: 1.0
+    behaviorwarpscrambleduration: 5000
+    behaviorwarpscramblerange: 10000.0
+    behaviorwarpscramblestrength: 2
+    behaviorwebifierdischarge: 1.0
+    behaviorwebifierduration: 5000.0
+    behaviorwebifierrange: 12000.0
+    capacitorcapacity: 1500.0
+    damagemultiplier: 3.0
+    damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    energyneutralizeramount: 6.0
+    entitychasemaxdelay: 1.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 9000
+    entitychasemaxduration: 1000
+    entitychasemaxdurationchance: 1.0
+    entitycruisespeed: 360.0
+    entitykillbounty: 10000
+    entitymaxvelocitysignatureradiusmultiplier: 4
+    entitysecuritymaxgain: 5.0
+    entitysecuritystatuskillbonus: 0.01
+    explosivedamageresonance: 1.0
+    falloff: 10000.0
+    gfxboosterid: 246
+    gfxturretid: 10680
+    hp: 150.0
+    id: 97844
+    kineticdamage: 5.0
+    kineticdamageresonance: 1.0
+    mass: 1430000.0
+    maxlockedtargets: 10
+    maxrange: 4000.0
+    maxtargetrange: 160000.0
+    maxvelocity: 1800.0
+    missiledamagemultiplier: 1.0
+    missileentityaoecloudsizemultiplier: 1.0
+    missileentityaoevelocitymultiplier: 1.0
+    missileentityflighttimemultiplier: 1.0
+    missileentityvelocitymultiplier: 1.0
+    missilelaunchduration: 20000.0
+    name: Obstructor Merlin
+    npcbehaviormaximumcombatorbitrange: 4000.0
+    optimalsigradius: 40000
+    portionSize: 1
+    published: false
+    radius: 32.0
+    rechargerate: 150000.0
+    scanladarstrength: 20.0
+    scanresolution: 600.0
+    shieldcapacity: 175.0
+    shieldemdamageresonance: 0.8
+    shieldexplosivedamageresonance: 0.5
+    shieldkineticdamageresonance: 0.6
+    shieldrechargerate: 625000.0
+    shieldthermaldamageresonance: 0.75
+    shielduniformity: 0.75
+    signatureradius: 90.0
+    speed: 3000.0
+    speedfactor: -30.0
+    structureuniformity: 1.0
+    thermaldamage: 3.0
+    thermaldamageresonance: 1.0
+    trackingspeed: 700.0
+    volume: 26500.0
+    warpspeedmultiplier: 10.0
+  97845:
+    agility: 0.3
+    armoremdamageresonance: 0.3
+    armorexplosivedamageresonance: 0.8
+    armorhp: 275.0
+    armorkineticdamageresonance: 0.7
+    armorthermaldamageresonance: 0.65
+    behaviorarmorrepaireramount: 5
+    behaviorarmorrepairerdischarge: 5
+    behaviorarmorrepairerduration: 2000
+    behaviorenergyneutralizerdischarge: 2.0
+    behaviorenergyneutralizerduration: 7000
+    behaviorenergyneutralizerfalloff: 6000.0
+    behaviorenergyneutralizerrange: 6000.0
+    behaviorwarpscrambledischarge: 1.0
+    behaviorwarpscrambleduration: 5000
+    behaviorwarpscramblerange: 10000.0
+    behaviorwarpscramblestrength: 2
+    behaviorwebifierdischarge: 1.0
+    behaviorwebifierduration: 5000.0
+    behaviorwebifierrange: 12000.0
+    capacitorcapacity: 1500.0
+    damagemultiplier: 3.0
+    damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    energyneutralizeramount: 6.0
+    entitychasemaxdelay: 1.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 9000
+    entitychasemaxduration: 1000
+    entitychasemaxdurationchance: 1.0
+    entitycruisespeed: 360.0
+    entitykillbounty: 10000
+    entitymaxvelocitysignatureradiusmultiplier: 4
+    entitysecuritymaxgain: 5.0
+    entitysecuritystatuskillbonus: 0.01
+    explosivedamageresonance: 1.0
+    falloff: 10000.0
+    gfxboosterid: 246
+    gfxturretid: 3170
+    hp: 150.0
+    id: 97845
+    kineticdamage: 3.0
+    kineticdamageresonance: 1.0
+    mass: 1430000.0
+    maxlockedtargets: 10
+    maxrange: 4000.0
+    maxtargetrange: 160000.0
+    maxvelocity: 1800.0
+    missiledamagemultiplier: 1.0
+    missileentityaoecloudsizemultiplier: 1.0
+    missileentityaoevelocitymultiplier: 1.0
+    missileentityflighttimemultiplier: 1.0
+    missileentityvelocitymultiplier: 1.0
+    missilelaunchduration: 20000.0
+    name: Crippling Incursus
+    npcbehaviormaximumcombatorbitrange: 4000.0
+    optimalsigradius: 40000
+    portionSize: 1
+    published: false
+    radius: 32.0
+    rechargerate: 150000.0
+    scanladarstrength: 20.0
+    scanresolution: 600.0
+    shieldcapacity: 175.0
+    shieldemdamageresonance: 0.8
+    shieldexplosivedamageresonance: 0.5
+    shieldkineticdamageresonance: 0.6
+    shieldrechargerate: 625000.0
+    shieldthermaldamageresonance: 0.75
+    shielduniformity: 0.75
+    signatureradius: 90.0
+    speed: 3000.0
+    speedfactor: -30.0
+    structureuniformity: 1.0
+    thermaldamage: 5.0
+    thermaldamageresonance: 1.0
+    trackingspeed: 700.0
+    volume: 26500.0
+    warpspeedmultiplier: 10.0
+  97846:
+    agility: 0.3
+    armoremdamageresonance: 0.3
+    armorexplosivedamageresonance: 0.8
+    armorhp: 275.0
+    armorkineticdamageresonance: 0.7
+    armorthermaldamageresonance: 0.65
+    behaviorarmorrepaireramount: 5
+    behaviorarmorrepairerdischarge: 5
+    behaviorarmorrepairerduration: 2000
+    behaviorenergyneutralizerdischarge: 2.0
+    behaviorenergyneutralizerduration: 7000
+    behaviorenergyneutralizerfalloff: 6000.0
+    behaviorenergyneutralizerrange: 6000.0
+    behaviorwarpscrambledischarge: 1.0
+    behaviorwarpscrambleduration: 5000
+    behaviorwarpscramblerange: 10000.0
+    behaviorwarpscramblestrength: 2
+    behaviorwebifierdischarge: 1.0
+    behaviorwebifierduration: 5000.0
+    behaviorwebifierrange: 12000.0
+    capacitorcapacity: 1500.0
+    damagemultiplier: 3.0
+    damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    energyneutralizeramount: 6.0
+    entitychasemaxdelay: 1.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 9000
+    entitychasemaxduration: 1000
+    entitychasemaxdurationchance: 1.0
+    entitycruisespeed: 360.0
+    entitykillbounty: 10000
+    entitymaxvelocitysignatureradiusmultiplier: 4
+    entitysecuritymaxgain: 5.0
+    entitysecuritystatuskillbonus: 0.01
+    explosivedamage: 3.0
+    explosivedamageresonance: 1.0
+    falloff: 10000.0
+    gfxboosterid: 246
+    gfxturretid: 2881
+    hp: 150.0
+    id: 97846
+    kineticdamage: 2.0
+    kineticdamageresonance: 1.0
+    mass: 1430000.0
+    maxlockedtargets: 10
+    maxrange: 4000.0
+    maxtargetrange: 160000.0
+    maxvelocity: 1800.0
+    missiledamagemultiplier: 1.0
+    missileentityaoecloudsizemultiplier: 1.0
+    missileentityaoevelocitymultiplier: 1.0
+    missileentityflighttimemultiplier: 1.0
+    missileentityvelocitymultiplier: 1.0
+    missilelaunchduration: 20000.0
+    name: Hellir Rifter
+    npcbehaviormaximumcombatorbitrange: 4000.0
+    optimalsigradius: 40000
+    portionSize: 1
+    published: false
+    radius: 32.0
+    rechargerate: 150000.0
+    scanladarstrength: 20.0
+    scanresolution: 600.0
+    shieldcapacity: 175.0
+    shieldemdamageresonance: 0.8
+    shieldexplosivedamageresonance: 0.5
+    shieldkineticdamageresonance: 0.6
+    shieldrechargerate: 625000.0
+    shieldthermaldamageresonance: 0.75
+    shielduniformity: 0.75
+    signatureradius: 90.0
+    speed: 3000.0
+    speedfactor: -30.0
+    structureuniformity: 1.0
+    thermaldamage: 3.0
+    thermaldamageresonance: 1.0
+    trackingspeed: 700.0
+    volume: 26500.0
+    warpspeedmultiplier: 10.0
+  97847:
+    agility: 0.3
+    armoremdamageresonance: 0.5
+    armorexplosivedamageresonance: 0.8
+    armorhp: 150.0
+    armorkineticdamageresonance: 0.7
+    armorthermaldamageresonance: 0.45
+    behaviorshieldboosteramount: 6
+    behaviorshieldboosterdischarge: 5
+    behaviorshieldboosterduration: 2000
+    behaviorwarpdisruptdischarge: 1.0
+    behaviorwarpdisruptduration: 5000
+    behaviorwarpdisruptrange: 24000
+    behaviorwarpdisruptstrength: 1
+    capacitorcapacity: 1200.0
+    damagemultiplier: 1.0
+    damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 1.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 14000
+    entitychasemaxduration: 1000
+    entitychasemaxdurationchance: 1.0
+    entitycruisespeed: 460.0
+    entitykillbounty: 10000
+    entitymaxvelocitysignatureradiusmultiplier: 4
+    entitymissiletypeid: 212
+    entitysecuritymaxgain: 5.0
+    entitysecuritystatuskillbonus: 0.01
+    explosivedamageresonance: 1.0
+    falloff: 1.0
+    gfxboosterid: 246
+    hp: 200.0
+    id: 97847
+    kineticdamageresonance: 1.0
+    mass: 1065000.0
+    maxlockedtargets: 7
+    maxtargetrange: 100000.0
+    maxvelocity: 2300.0
+    missiledamagemultiplier: 1.0
+    missileentityaoecloudsizemultiplier: 0.75
+    missileentityaoevelocitymultiplier: 1.5
+    missileentityflighttimemultiplier: 2.0
+    missileentityvelocitymultiplier: 1.5
+    missilelaunchduration: 5000.0
+    name: Damning Malediction
+    npcbehaviormaximumcombatorbitrange: 9000.0
+    optimalsigradius: 1000
+    portionSize: 1
+    published: false
+    radius: 33.0
+    rechargerate: 150000.0
+    scangravimetricstrength: 12.0
+    scanresolution: 675.0
+    shieldcapacity: 350.0
+    shieldemdamageresonance: 0.9
+    shieldexplosivedamageresonance: 0.5
+    shieldkineticdamageresonance: 0.6
+    shieldrechargerate: 625000.0
+    shieldthermaldamageresonance: 0.65
+    shielduniformity: 0.75
+    signatureradius: 90.0
+    speedfactor: 1.0
+    structureuniformity: 1.0
+    thermaldamageresonance: 1.0
+    volume: 26500.0
+    warpspeedmultiplier: 10.0
+  97848:
+    agility: 0.3
+    armoremdamageresonance: 0.5
+    armorexplosivedamageresonance: 0.8
+    armorhp: 150.0
+    armorkineticdamageresonance: 0.7
+    armorthermaldamageresonance: 0.45
+    behaviorshieldboosteramount: 6
+    behaviorshieldboosterdischarge: 5
+    behaviorshieldboosterduration: 2000
+    behaviorwarpdisruptdischarge: 1.0
+    behaviorwarpdisruptduration: 5000
+    behaviorwarpdisruptrange: 24000
+    behaviorwarpdisruptstrength: 1
+    capacitorcapacity: 1200.0
+    damagemultiplier: 1.0
+    damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 1.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 14000
+    entitychasemaxduration: 1000
+    entitychasemaxdurationchance: 1.0
+    entitycruisespeed: 460.0
+    entitykillbounty: 10000
+    entitymaxvelocitysignatureradiusmultiplier: 4
+    entitymissiletypeid: 211
+    entitysecuritymaxgain: 5.0
+    entitysecuritystatuskillbonus: 0.01
+    explosivedamageresonance: 1.0
+    falloff: 1.0
+    gfxboosterid: 246
+    hp: 200.0
+    id: 97848
+    kineticdamageresonance: 1.0
+    mass: 1065000.0
+    maxlockedtargets: 7
+    maxtargetrange: 100000.0
+    maxvelocity: 2300.0
+    missiledamagemultiplier: 1.0
+    missileentityaoecloudsizemultiplier: 0.75
+    missileentityaoevelocitymultiplier: 1.5
+    missileentityflighttimemultiplier: 2.0
+    missileentityvelocitymultiplier: 1.5
+    missilelaunchduration: 5000.0
+    name: Damning Malediction
+    npcbehaviormaximumcombatorbitrange: 9000.0
+    optimalsigradius: 1000
+    portionSize: 1
+    published: false
+    radius: 33.0
+    rechargerate: 150000.0
+    scangravimetricstrength: 12.0
+    scanresolution: 675.0
+    shieldcapacity: 350.0
+    shieldemdamageresonance: 0.9
+    shieldexplosivedamageresonance: 0.5
+    shieldkineticdamageresonance: 0.6
+    shieldrechargerate: 625000.0
+    shieldthermaldamageresonance: 0.65
+    shielduniformity: 0.75
+    signatureradius: 90.0
+    speedfactor: 1.0
+    structureuniformity: 1.0
+    thermaldamageresonance: 1.0
+    volume: 26500.0
+    warpspeedmultiplier: 10.0
+  97849:
+    agility: 0.3
+    armoremdamageresonance: 0.5
+    armorexplosivedamageresonance: 0.8
+    armorhp: 150.0
+    armorkineticdamageresonance: 0.7
+    armorthermaldamageresonance: 0.45
+    behaviorshieldboosteramount: 6
+    behaviorshieldboosterdischarge: 5
+    behaviorshieldboosterduration: 2000
+    behaviorwarpdisruptdischarge: 1.0
+    behaviorwarpdisruptduration: 5000
+    behaviorwarpdisruptrange: 24000
+    behaviorwarpdisruptstrength: 1
+    capacitorcapacity: 1200.0
+    damagemultiplier: 1.0
+    damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 1.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 14000
+    entitychasemaxduration: 1000
+    entitychasemaxdurationchance: 1.0
+    entitycruisespeed: 460.0
+    entitykillbounty: 10000
+    entitymaxvelocitysignatureradiusmultiplier: 4
+    entitymissiletypeid: 210
+    entitysecuritymaxgain: 5.0
+    entitysecuritystatuskillbonus: 0.01
+    explosivedamageresonance: 1.0
+    falloff: 1.0
+    gfxboosterid: 246
+    hp: 200.0
+    id: 97849
+    kineticdamageresonance: 1.0
+    mass: 1065000.0
+    maxlockedtargets: 7
+    maxtargetrange: 100000.0
+    maxvelocity: 2300.0
+    missiledamagemultiplier: 1.0
+    missileentityaoecloudsizemultiplier: 0.75
+    missileentityaoevelocitymultiplier: 1.5
+    missileentityflighttimemultiplier: 2.0
+    missileentityvelocitymultiplier: 1.5
+    missilelaunchduration: 5000.0
+    name: Damning Malediction
+    npcbehaviormaximumcombatorbitrange: 9000.0
+    optimalsigradius: 1000
+    portionSize: 1
+    published: false
+    radius: 33.0
+    rechargerate: 150000.0
+    scangravimetricstrength: 12.0
+    scanresolution: 675.0
+    shieldcapacity: 350.0
+    shieldemdamageresonance: 0.9
+    shieldexplosivedamageresonance: 0.5
+    shieldkineticdamageresonance: 0.6
+    shieldrechargerate: 625000.0
+    shieldthermaldamageresonance: 0.65
+    shielduniformity: 0.75
+    signatureradius: 90.0
+    speedfactor: 1.0
+    structureuniformity: 1.0
+    thermaldamageresonance: 1.0
+    volume: 26500.0
+    warpspeedmultiplier: 10.0
+  97850:
+    agility: 0.3
+    armoremdamageresonance: 0.5
+    armorexplosivedamageresonance: 0.8
+    armorhp: 150.0
+    armorkineticdamageresonance: 0.7
+    armorthermaldamageresonance: 0.45
+    behaviorshieldboosteramount: 6
+    behaviorshieldboosterdischarge: 5
+    behaviorshieldboosterduration: 2000
+    behaviorwarpdisruptdischarge: 1.0
+    behaviorwarpdisruptduration: 5000
+    behaviorwarpdisruptrange: 24000
+    behaviorwarpdisruptstrength: 1
+    capacitorcapacity: 1200.0
+    damagemultiplier: 1.0
+    damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 1.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 14000
+    entitychasemaxduration: 1000
+    entitychasemaxdurationchance: 1.0
+    entitycruisespeed: 460.0
+    entitykillbounty: 10000
+    entitymaxvelocitysignatureradiusmultiplier: 4
+    entitymissiletypeid: 213
+    entitysecuritymaxgain: 5.0
+    entitysecuritystatuskillbonus: 0.01
+    explosivedamageresonance: 1.0
+    falloff: 1.0
+    gfxboosterid: 246
+    hp: 200.0
+    id: 97850
+    kineticdamageresonance: 1.0
+    mass: 1065000.0
+    maxlockedtargets: 7
+    maxtargetrange: 100000.0
+    maxvelocity: 2300.0
+    missiledamagemultiplier: 1.0
+    missileentityaoecloudsizemultiplier: 0.75
+    missileentityaoevelocitymultiplier: 1.5
+    missileentityflighttimemultiplier: 2.0
+    missileentityvelocitymultiplier: 1.5
+    missilelaunchduration: 5000.0
+    name: Damning Malediction
+    npcbehaviormaximumcombatorbitrange: 9000.0
+    optimalsigradius: 1000
+    portionSize: 1
+    published: false
+    radius: 33.0
+    rechargerate: 150000.0
+    scangravimetricstrength: 12.0
+    scanresolution: 675.0
+    shieldcapacity: 350.0
+    shieldemdamageresonance: 0.9
+    shieldexplosivedamageresonance: 0.5
+    shieldkineticdamageresonance: 0.6
+    shieldrechargerate: 625000.0
+    shieldthermaldamageresonance: 0.65
+    shielduniformity: 0.75
+    signatureradius: 90.0
+    speedfactor: 1.0
+    structureuniformity: 1.0
+    thermaldamageresonance: 1.0
+    volume: 26500.0
+    warpspeedmultiplier: 10.0
+  97851:
+    agility: 0.3
+    armoremdamageresonance: 0.5
+    armorexplosivedamageresonance: 0.8
+    armorhp: 150.0
+    armorkineticdamageresonance: 0.7
+    armorthermaldamageresonance: 0.45
+    behaviorshieldboosteramount: 6
+    behaviorshieldboosterdischarge: 5
+    behaviorshieldboosterduration: 2000
+    behaviorwarpdisruptdischarge: 1.0
+    behaviorwarpdisruptduration: 5000
+    behaviorwarpdisruptrange: 24000
+    behaviorwarpdisruptstrength: 1
+    capacitorcapacity: 1200.0
+    damagemultiplier: 1.0
+    damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 1.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 14000
+    entitychasemaxduration: 1000
+    entitychasemaxdurationchance: 1.0
+    entitycruisespeed: 460.0
+    entitykillbounty: 10000
+    entitymaxvelocitysignatureradiusmultiplier: 4
+    entitymissiletypeid: 212
+    entitysecuritymaxgain: 5.0
+    entitysecuritystatuskillbonus: 0.01
+    explosivedamageresonance: 1.0
+    falloff: 1.0
+    gfxboosterid: 246
+    hp: 200.0
+    id: 97851
+    kineticdamageresonance: 1.0
+    mass: 1065000.0
+    maxlockedtargets: 7
+    maxtargetrange: 100000.0
+    maxvelocity: 2300.0
+    missiledamagemultiplier: 1.0
+    missileentityaoecloudsizemultiplier: 0.75
+    missileentityaoevelocitymultiplier: 1.5
+    missileentityflighttimemultiplier: 2.0
+    missileentityvelocitymultiplier: 1.5
+    missilelaunchduration: 5000.0
+    name: Obstructor Crow
+    npcbehaviormaximumcombatorbitrange: 9000.0
+    optimalsigradius: 1000
+    portionSize: 1
+    published: false
+    radius: 33.0
+    rechargerate: 150000.0
+    scangravimetricstrength: 12.0
+    scanresolution: 675.0
+    shieldcapacity: 350.0
+    shieldemdamageresonance: 0.9
+    shieldexplosivedamageresonance: 0.5
+    shieldkineticdamageresonance: 0.6
+    shieldrechargerate: 625000.0
+    shieldthermaldamageresonance: 0.65
+    shielduniformity: 0.75
+    signatureradius: 90.0
+    speedfactor: 1.0
+    structureuniformity: 1.0
+    thermaldamageresonance: 1.0
+    volume: 26500.0
+    warpspeedmultiplier: 10.0
+  97852:
+    agility: 0.3
+    armoremdamageresonance: 0.5
+    armorexplosivedamageresonance: 0.8
+    armorhp: 150.0
+    armorkineticdamageresonance: 0.7
+    armorthermaldamageresonance: 0.45
+    behaviorshieldboosteramount: 6
+    behaviorshieldboosterdischarge: 5
+    behaviorshieldboosterduration: 2000
+    behaviorwarpdisruptdischarge: 1.0
+    behaviorwarpdisruptduration: 5000
+    behaviorwarpdisruptrange: 24000
+    behaviorwarpdisruptstrength: 1
+    capacitorcapacity: 1200.0
+    damagemultiplier: 1.0
+    damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 1.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 14000
+    entitychasemaxduration: 1000
+    entitychasemaxdurationchance: 1.0
+    entitycruisespeed: 460.0
+    entitykillbounty: 10000
+    entitymaxvelocitysignatureradiusmultiplier: 4
+    entitymissiletypeid: 211
+    entitysecuritymaxgain: 5.0
+    entitysecuritystatuskillbonus: 0.01
+    explosivedamageresonance: 1.0
+    falloff: 1.0
+    gfxboosterid: 246
+    hp: 200.0
+    id: 97852
+    kineticdamageresonance: 1.0
+    mass: 1065000.0
+    maxlockedtargets: 7
+    maxtargetrange: 100000.0
+    maxvelocity: 2300.0
+    missiledamagemultiplier: 1.0
+    missileentityaoecloudsizemultiplier: 0.75
+    missileentityaoevelocitymultiplier: 1.5
+    missileentityflighttimemultiplier: 2.0
+    missileentityvelocitymultiplier: 1.5
+    missilelaunchduration: 5000.0
+    name: Obstructor Crow
+    npcbehaviormaximumcombatorbitrange: 9000.0
+    optimalsigradius: 1000
+    portionSize: 1
+    published: false
+    radius: 33.0
+    rechargerate: 150000.0
+    scangravimetricstrength: 12.0
+    scanresolution: 675.0
+    shieldcapacity: 350.0
+    shieldemdamageresonance: 0.9
+    shieldexplosivedamageresonance: 0.5
+    shieldkineticdamageresonance: 0.6
+    shieldrechargerate: 625000.0
+    shieldthermaldamageresonance: 0.65
+    shielduniformity: 0.75
+    signatureradius: 90.0
+    speedfactor: 1.0
+    structureuniformity: 1.0
+    thermaldamageresonance: 1.0
+    volume: 26500.0
+    warpspeedmultiplier: 10.0
+  97853:
+    agility: 0.3
+    armoremdamageresonance: 0.5
+    armorexplosivedamageresonance: 0.8
+    armorhp: 150.0
+    armorkineticdamageresonance: 0.7
+    armorthermaldamageresonance: 0.45
+    behaviorshieldboosteramount: 6
+    behaviorshieldboosterdischarge: 5
+    behaviorshieldboosterduration: 2000
+    behaviorwarpdisruptdischarge: 1.0
+    behaviorwarpdisruptduration: 5000
+    behaviorwarpdisruptrange: 24000
+    behaviorwarpdisruptstrength: 1
+    capacitorcapacity: 1200.0
+    damagemultiplier: 1.0
+    damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 1.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 14000
+    entitychasemaxduration: 1000
+    entitychasemaxdurationchance: 1.0
+    entitycruisespeed: 460.0
+    entitykillbounty: 10000
+    entitymaxvelocitysignatureradiusmultiplier: 4
+    entitymissiletypeid: 210
+    entitysecuritymaxgain: 5.0
+    entitysecuritystatuskillbonus: 0.01
+    explosivedamageresonance: 1.0
+    falloff: 1.0
+    gfxboosterid: 246
+    hp: 200.0
+    id: 97853
+    kineticdamageresonance: 1.0
+    mass: 1065000.0
+    maxlockedtargets: 7
+    maxtargetrange: 100000.0
+    maxvelocity: 2300.0
+    missiledamagemultiplier: 1.0
+    missileentityaoecloudsizemultiplier: 0.75
+    missileentityaoevelocitymultiplier: 1.5
+    missileentityflighttimemultiplier: 2.0
+    missileentityvelocitymultiplier: 1.5
+    missilelaunchduration: 5000.0
+    name: Obstructor Crow
+    npcbehaviormaximumcombatorbitrange: 9000.0
+    optimalsigradius: 1000
+    portionSize: 1
+    published: false
+    radius: 33.0
+    rechargerate: 150000.0
+    scangravimetricstrength: 12.0
+    scanresolution: 675.0
+    shieldcapacity: 350.0
+    shieldemdamageresonance: 0.9
+    shieldexplosivedamageresonance: 0.5
+    shieldkineticdamageresonance: 0.6
+    shieldrechargerate: 625000.0
+    shieldthermaldamageresonance: 0.65
+    shielduniformity: 0.75
+    signatureradius: 90.0
+    speedfactor: 1.0
+    structureuniformity: 1.0
+    thermaldamageresonance: 1.0
+    volume: 26500.0
+    warpspeedmultiplier: 10.0
+  97854:
+    agility: 0.3
+    armoremdamageresonance: 0.5
+    armorexplosivedamageresonance: 0.8
+    armorhp: 150.0
+    armorkineticdamageresonance: 0.7
+    armorthermaldamageresonance: 0.45
+    behaviorshieldboosteramount: 6
+    behaviorshieldboosterdischarge: 5
+    behaviorshieldboosterduration: 2000
+    behaviorwarpdisruptdischarge: 1.0
+    behaviorwarpdisruptduration: 5000
+    behaviorwarpdisruptrange: 24000
+    behaviorwarpdisruptstrength: 1
+    capacitorcapacity: 1200.0
+    damagemultiplier: 1.0
+    damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 1.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 14000
+    entitychasemaxduration: 1000
+    entitychasemaxdurationchance: 1.0
+    entitycruisespeed: 460.0
+    entitykillbounty: 10000
+    entitymaxvelocitysignatureradiusmultiplier: 4
+    entitymissiletypeid: 213
+    entitysecuritymaxgain: 5.0
+    entitysecuritystatuskillbonus: 0.01
+    explosivedamageresonance: 1.0
+    falloff: 1.0
+    gfxboosterid: 246
+    hp: 200.0
+    id: 97854
+    kineticdamageresonance: 1.0
+    mass: 1065000.0
+    maxlockedtargets: 7
+    maxtargetrange: 100000.0
+    maxvelocity: 2300.0
+    missiledamagemultiplier: 1.0
+    missileentityaoecloudsizemultiplier: 0.75
+    missileentityaoevelocitymultiplier: 1.5
+    missileentityflighttimemultiplier: 2.0
+    missileentityvelocitymultiplier: 1.5
+    missilelaunchduration: 5000.0
+    name: Obstructor Crow
+    npcbehaviormaximumcombatorbitrange: 9000.0
+    optimalsigradius: 1000
+    portionSize: 1
+    published: false
+    radius: 33.0
+    rechargerate: 150000.0
+    scangravimetricstrength: 12.0
+    scanresolution: 675.0
+    shieldcapacity: 350.0
+    shieldemdamageresonance: 0.9
+    shieldexplosivedamageresonance: 0.5
+    shieldkineticdamageresonance: 0.6
+    shieldrechargerate: 625000.0
+    shieldthermaldamageresonance: 0.65
+    shielduniformity: 0.75
+    signatureradius: 90.0
+    speedfactor: 1.0
+    structureuniformity: 1.0
+    thermaldamageresonance: 1.0
+    volume: 26500.0
+    warpspeedmultiplier: 10.0
+  97855:
+    agility: 0.3
+    armoremdamageresonance: 0.5
+    armorexplosivedamageresonance: 0.8
+    armorhp: 150.0
+    armorkineticdamageresonance: 0.7
+    armorthermaldamageresonance: 0.45
+    behaviorshieldboosteramount: 6
+    behaviorshieldboosterdischarge: 5
+    behaviorshieldboosterduration: 2000
+    behaviorwarpdisruptdischarge: 1.0
+    behaviorwarpdisruptduration: 5000
+    behaviorwarpdisruptrange: 24000
+    behaviorwarpdisruptstrength: 1
+    capacitorcapacity: 1200.0
+    damagemultiplier: 1.0
+    damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 1.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 14000
+    entitychasemaxduration: 1000
+    entitychasemaxdurationchance: 1.0
+    entitycruisespeed: 460.0
+    entitykillbounty: 10000
+    entitymaxvelocitysignatureradiusmultiplier: 4
+    entitymissiletypeid: 212
+    entitysecuritymaxgain: 5.0
+    entitysecuritystatuskillbonus: 0.01
+    explosivedamageresonance: 1.0
+    falloff: 1.0
+    gfxboosterid: 246
+    hp: 200.0
+    id: 97855
+    kineticdamageresonance: 1.0
+    mass: 1065000.0
+    maxlockedtargets: 7
+    maxtargetrange: 100000.0
+    maxvelocity: 2300.0
+    missiledamagemultiplier: 1.0
+    missileentityaoecloudsizemultiplier: 0.75
+    missileentityaoevelocitymultiplier: 1.5
+    missileentityflighttimemultiplier: 2.0
+    missileentityvelocitymultiplier: 1.5
+    missilelaunchduration: 5000.0
+    name: Crippling Ares
+    npcbehaviormaximumcombatorbitrange: 9000.0
+    optimalsigradius: 1000
+    portionSize: 1
+    published: false
+    radius: 33.0
+    rechargerate: 150000.0
+    scangravimetricstrength: 12.0
+    scanresolution: 675.0
+    shieldcapacity: 350.0
+    shieldemdamageresonance: 0.9
+    shieldexplosivedamageresonance: 0.5
+    shieldkineticdamageresonance: 0.6
+    shieldrechargerate: 625000.0
+    shieldthermaldamageresonance: 0.65
+    shielduniformity: 0.75
+    signatureradius: 90.0
+    speedfactor: 1.0
+    structureuniformity: 1.0
+    thermaldamageresonance: 1.0
+    volume: 26500.0
+    warpspeedmultiplier: 10.0
+  97856:
+    agility: 0.3
+    armoremdamageresonance: 0.5
+    armorexplosivedamageresonance: 0.8
+    armorhp: 150.0
+    armorkineticdamageresonance: 0.7
+    armorthermaldamageresonance: 0.45
+    behaviorshieldboosteramount: 6
+    behaviorshieldboosterdischarge: 5
+    behaviorshieldboosterduration: 2000
+    behaviorwarpdisruptdischarge: 1.0
+    behaviorwarpdisruptduration: 5000
+    behaviorwarpdisruptrange: 24000
+    behaviorwarpdisruptstrength: 1
+    capacitorcapacity: 1200.0
+    damagemultiplier: 1.0
+    damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 1.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 14000
+    entitychasemaxduration: 1000
+    entitychasemaxdurationchance: 1.0
+    entitycruisespeed: 460.0
+    entitykillbounty: 10000
+    entitymaxvelocitysignatureradiusmultiplier: 4
+    entitymissiletypeid: 211
+    entitysecuritymaxgain: 5.0
+    entitysecuritystatuskillbonus: 0.01
+    explosivedamageresonance: 1.0
+    falloff: 1.0
+    gfxboosterid: 246
+    hp: 200.0
+    id: 97856
+    kineticdamageresonance: 1.0
+    mass: 1065000.0
+    maxlockedtargets: 7
+    maxtargetrange: 100000.0
+    maxvelocity: 2300.0
+    missiledamagemultiplier: 1.0
+    missileentityaoecloudsizemultiplier: 0.75
+    missileentityaoevelocitymultiplier: 1.5
+    missileentityflighttimemultiplier: 2.0
+    missileentityvelocitymultiplier: 1.5
+    missilelaunchduration: 5000.0
+    name: Crippling Ares
+    npcbehaviormaximumcombatorbitrange: 9000.0
+    optimalsigradius: 1000
+    portionSize: 1
+    published: false
+    radius: 33.0
+    rechargerate: 150000.0
+    scangravimetricstrength: 12.0
+    scanresolution: 675.0
+    shieldcapacity: 350.0
+    shieldemdamageresonance: 0.9
+    shieldexplosivedamageresonance: 0.5
+    shieldkineticdamageresonance: 0.6
+    shieldrechargerate: 625000.0
+    shieldthermaldamageresonance: 0.65
+    shielduniformity: 0.75
+    signatureradius: 90.0
+    speedfactor: 1.0
+    structureuniformity: 1.0
+    thermaldamageresonance: 1.0
+    volume: 26500.0
+    warpspeedmultiplier: 10.0
+  97857:
+    agility: 0.3
+    armoremdamageresonance: 0.5
+    armorexplosivedamageresonance: 0.8
+    armorhp: 150.0
+    armorkineticdamageresonance: 0.7
+    armorthermaldamageresonance: 0.45
+    behaviorshieldboosteramount: 6
+    behaviorshieldboosterdischarge: 5
+    behaviorshieldboosterduration: 2000
+    behaviorwarpdisruptdischarge: 1.0
+    behaviorwarpdisruptduration: 5000
+    behaviorwarpdisruptrange: 24000
+    behaviorwarpdisruptstrength: 1
+    capacitorcapacity: 1200.0
+    damagemultiplier: 1.0
+    damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 1.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 14000
+    entitychasemaxduration: 1000
+    entitychasemaxdurationchance: 1.0
+    entitycruisespeed: 460.0
+    entitykillbounty: 10000
+    entitymaxvelocitysignatureradiusmultiplier: 4
+    entitymissiletypeid: 210
+    entitysecuritymaxgain: 5.0
+    entitysecuritystatuskillbonus: 0.01
+    explosivedamageresonance: 1.0
+    falloff: 1.0
+    gfxboosterid: 246
+    hp: 200.0
+    id: 97857
+    kineticdamageresonance: 1.0
+    mass: 1065000.0
+    maxlockedtargets: 7
+    maxtargetrange: 100000.0
+    maxvelocity: 2300.0
+    missiledamagemultiplier: 1.0
+    missileentityaoecloudsizemultiplier: 0.75
+    missileentityaoevelocitymultiplier: 1.5
+    missileentityflighttimemultiplier: 2.0
+    missileentityvelocitymultiplier: 1.5
+    missilelaunchduration: 5000.0
+    name: Crippling Ares
+    npcbehaviormaximumcombatorbitrange: 9000.0
+    optimalsigradius: 1000
+    portionSize: 1
+    published: false
+    radius: 33.0
+    rechargerate: 150000.0
+    scangravimetricstrength: 12.0
+    scanresolution: 675.0
+    shieldcapacity: 350.0
+    shieldemdamageresonance: 0.9
+    shieldexplosivedamageresonance: 0.5
+    shieldkineticdamageresonance: 0.6
+    shieldrechargerate: 625000.0
+    shieldthermaldamageresonance: 0.65
+    shielduniformity: 0.75
+    signatureradius: 90.0
+    speedfactor: 1.0
+    structureuniformity: 1.0
+    thermaldamageresonance: 1.0
+    volume: 26500.0
+    warpspeedmultiplier: 10.0
+  97858:
+    agility: 0.3
+    armoremdamageresonance: 0.5
+    armorexplosivedamageresonance: 0.8
+    armorhp: 150.0
+    armorkineticdamageresonance: 0.7
+    armorthermaldamageresonance: 0.45
+    behaviorshieldboosteramount: 6
+    behaviorshieldboosterdischarge: 5
+    behaviorshieldboosterduration: 2000
+    behaviorwarpdisruptdischarge: 1.0
+    behaviorwarpdisruptduration: 5000
+    behaviorwarpdisruptrange: 24000
+    behaviorwarpdisruptstrength: 1
+    capacitorcapacity: 1200.0
+    damagemultiplier: 1.0
+    damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 1.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 14000
+    entitychasemaxduration: 1000
+    entitychasemaxdurationchance: 1.0
+    entitycruisespeed: 460.0
+    entitykillbounty: 10000
+    entitymaxvelocitysignatureradiusmultiplier: 4
+    entitymissiletypeid: 213
+    entitysecuritymaxgain: 5.0
+    entitysecuritystatuskillbonus: 0.01
+    explosivedamageresonance: 1.0
+    falloff: 1.0
+    gfxboosterid: 246
+    hp: 200.0
+    id: 97858
+    kineticdamageresonance: 1.0
+    mass: 1065000.0
+    maxlockedtargets: 7
+    maxtargetrange: 100000.0
+    maxvelocity: 2300.0
+    missiledamagemultiplier: 1.0
+    missileentityaoecloudsizemultiplier: 0.75
+    missileentityaoevelocitymultiplier: 1.5
+    missileentityflighttimemultiplier: 2.0
+    missileentityvelocitymultiplier: 1.5
+    missilelaunchduration: 5000.0
+    name: Crippling Ares
+    npcbehaviormaximumcombatorbitrange: 9000.0
+    optimalsigradius: 1000
+    portionSize: 1
+    published: false
+    radius: 33.0
+    rechargerate: 150000.0
+    scangravimetricstrength: 12.0
+    scanresolution: 675.0
+    shieldcapacity: 350.0
+    shieldemdamageresonance: 0.9
+    shieldexplosivedamageresonance: 0.5
+    shieldkineticdamageresonance: 0.6
+    shieldrechargerate: 625000.0
+    shieldthermaldamageresonance: 0.65
+    shielduniformity: 0.75
+    signatureradius: 90.0
+    speedfactor: 1.0
+    structureuniformity: 1.0
+    thermaldamageresonance: 1.0
+    volume: 26500.0
+    warpspeedmultiplier: 10.0
+  97859:
+    agility: 0.3
+    armoremdamageresonance: 0.5
+    armorexplosivedamageresonance: 0.8
+    armorhp: 150.0
+    armorkineticdamageresonance: 0.7
+    armorthermaldamageresonance: 0.45
+    behaviorshieldboosteramount: 6
+    behaviorshieldboosterdischarge: 5
+    behaviorshieldboosterduration: 2000
+    behaviorwarpdisruptdischarge: 1.0
+    behaviorwarpdisruptduration: 5000
+    behaviorwarpdisruptrange: 24000
+    behaviorwarpdisruptstrength: 1
+    capacitorcapacity: 1200.0
+    damagemultiplier: 1.0
+    damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 1.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 14000
+    entitychasemaxduration: 1000
+    entitychasemaxdurationchance: 1.0
+    entitycruisespeed: 460.0
+    entitykillbounty: 10000
+    entitymaxvelocitysignatureradiusmultiplier: 4
+    entitymissiletypeid: 212
+    entitysecuritymaxgain: 5.0
+    entitysecuritystatuskillbonus: 0.01
+    explosivedamageresonance: 1.0
+    falloff: 1.0
+    gfxboosterid: 246
+    hp: 200.0
+    id: 97859
+    kineticdamageresonance: 1.0
+    mass: 1065000.0
+    maxlockedtargets: 7
+    maxtargetrange: 100000.0
+    maxvelocity: 2300.0
+    missiledamagemultiplier: 1.0
+    missileentityaoecloudsizemultiplier: 0.75
+    missileentityaoevelocitymultiplier: 1.5
+    missileentityflighttimemultiplier: 2.0
+    missileentityvelocitymultiplier: 1.5
+    missilelaunchduration: 5000.0
+    name: Hellir Stiletto
+    npcbehaviormaximumcombatorbitrange: 9000.0
+    optimalsigradius: 1000
+    portionSize: 1
+    published: false
+    radius: 33.0
+    rechargerate: 150000.0
+    scangravimetricstrength: 12.0
+    scanresolution: 675.0
+    shieldcapacity: 350.0
+    shieldemdamageresonance: 0.9
+    shieldexplosivedamageresonance: 0.5
+    shieldkineticdamageresonance: 0.6
+    shieldrechargerate: 625000.0
+    shieldthermaldamageresonance: 0.65
+    shielduniformity: 0.75
+    signatureradius: 90.0
+    speedfactor: 1.0
+    structureuniformity: 1.0
+    thermaldamageresonance: 1.0
+    volume: 26500.0
+    warpspeedmultiplier: 10.0
+  97860:
+    agility: 0.3
+    armoremdamageresonance: 0.5
+    armorexplosivedamageresonance: 0.8
+    armorhp: 150.0
+    armorkineticdamageresonance: 0.7
+    armorthermaldamageresonance: 0.45
+    behaviorshieldboosteramount: 6
+    behaviorshieldboosterdischarge: 5
+    behaviorshieldboosterduration: 2000
+    behaviorwarpdisruptdischarge: 1.0
+    behaviorwarpdisruptduration: 5000
+    behaviorwarpdisruptrange: 24000
+    behaviorwarpdisruptstrength: 1
+    capacitorcapacity: 1200.0
+    damagemultiplier: 1.0
+    damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 1.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 14000
+    entitychasemaxduration: 1000
+    entitychasemaxdurationchance: 1.0
+    entitycruisespeed: 460.0
+    entitykillbounty: 10000
+    entitymaxvelocitysignatureradiusmultiplier: 4
+    entitymissiletypeid: 211
+    entitysecuritymaxgain: 5.0
+    entitysecuritystatuskillbonus: 0.01
+    explosivedamageresonance: 1.0
+    falloff: 1.0
+    gfxboosterid: 246
+    hp: 200.0
+    id: 97860
+    kineticdamageresonance: 1.0
+    mass: 1065000.0
+    maxlockedtargets: 7
+    maxtargetrange: 100000.0
+    maxvelocity: 2300.0
+    missiledamagemultiplier: 1.0
+    missileentityaoecloudsizemultiplier: 0.75
+    missileentityaoevelocitymultiplier: 1.5
+    missileentityflighttimemultiplier: 2.0
+    missileentityvelocitymultiplier: 1.5
+    missilelaunchduration: 5000.0
+    name: Hellir Stiletto
+    npcbehaviormaximumcombatorbitrange: 9000.0
+    optimalsigradius: 1000
+    portionSize: 1
+    published: false
+    radius: 33.0
+    rechargerate: 150000.0
+    scangravimetricstrength: 12.0
+    scanresolution: 675.0
+    shieldcapacity: 350.0
+    shieldemdamageresonance: 0.9
+    shieldexplosivedamageresonance: 0.5
+    shieldkineticdamageresonance: 0.6
+    shieldrechargerate: 625000.0
+    shieldthermaldamageresonance: 0.65
+    shielduniformity: 0.75
+    signatureradius: 90.0
+    speedfactor: 1.0
+    structureuniformity: 1.0
+    thermaldamageresonance: 1.0
+    volume: 26500.0
+    warpspeedmultiplier: 10.0
+  97861:
+    agility: 0.3
+    armoremdamageresonance: 0.5
+    armorexplosivedamageresonance: 0.8
+    armorhp: 150.0
+    armorkineticdamageresonance: 0.7
+    armorthermaldamageresonance: 0.45
+    behaviorshieldboosteramount: 6
+    behaviorshieldboosterdischarge: 5
+    behaviorshieldboosterduration: 2000
+    behaviorwarpdisruptdischarge: 1.0
+    behaviorwarpdisruptduration: 5000
+    behaviorwarpdisruptrange: 24000
+    behaviorwarpdisruptstrength: 1
+    capacitorcapacity: 1200.0
+    damagemultiplier: 1.0
+    damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 1.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 14000
+    entitychasemaxduration: 1000
+    entitychasemaxdurationchance: 1.0
+    entitycruisespeed: 460.0
+    entitykillbounty: 10000
+    entitymaxvelocitysignatureradiusmultiplier: 4
+    entitymissiletypeid: 210
+    entitysecuritymaxgain: 5.0
+    entitysecuritystatuskillbonus: 0.01
+    explosivedamageresonance: 1.0
+    falloff: 1.0
+    gfxboosterid: 246
+    hp: 200.0
+    id: 97861
+    kineticdamageresonance: 1.0
+    mass: 1065000.0
+    maxlockedtargets: 7
+    maxtargetrange: 100000.0
+    maxvelocity: 2300.0
+    missiledamagemultiplier: 1.0
+    missileentityaoecloudsizemultiplier: 0.75
+    missileentityaoevelocitymultiplier: 1.5
+    missileentityflighttimemultiplier: 2.0
+    missileentityvelocitymultiplier: 1.5
+    missilelaunchduration: 5000.0
+    name: Hellir Stiletto
+    npcbehaviormaximumcombatorbitrange: 9000.0
+    optimalsigradius: 1000
+    portionSize: 1
+    published: false
+    radius: 33.0
+    rechargerate: 150000.0
+    scangravimetricstrength: 12.0
+    scanresolution: 675.0
+    shieldcapacity: 350.0
+    shieldemdamageresonance: 0.9
+    shieldexplosivedamageresonance: 0.5
+    shieldkineticdamageresonance: 0.6
+    shieldrechargerate: 625000.0
+    shieldthermaldamageresonance: 0.65
+    shielduniformity: 0.75
+    signatureradius: 90.0
+    speedfactor: 1.0
+    structureuniformity: 1.0
+    thermaldamageresonance: 1.0
+    volume: 26500.0
+    warpspeedmultiplier: 10.0
+  97862:
+    agility: 0.3
+    armoremdamageresonance: 0.5
+    armorexplosivedamageresonance: 0.8
+    armorhp: 150.0
+    armorkineticdamageresonance: 0.7
+    armorthermaldamageresonance: 0.45
+    behaviorshieldboosteramount: 6
+    behaviorshieldboosterdischarge: 5
+    behaviorshieldboosterduration: 2000
+    behaviorwarpdisruptdischarge: 1.0
+    behaviorwarpdisruptduration: 5000
+    behaviorwarpdisruptrange: 24000
+    behaviorwarpdisruptstrength: 1
+    capacitorcapacity: 1200.0
+    damagemultiplier: 1.0
+    damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 1.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 14000
+    entitychasemaxduration: 1000
+    entitychasemaxdurationchance: 1.0
+    entitycruisespeed: 460.0
+    entitykillbounty: 10000
+    entitymaxvelocitysignatureradiusmultiplier: 4
+    entitymissiletypeid: 213
+    entitysecuritymaxgain: 5.0
+    entitysecuritystatuskillbonus: 0.01
+    explosivedamageresonance: 1.0
+    falloff: 1.0
+    gfxboosterid: 246
+    hp: 200.0
+    id: 97862
+    kineticdamageresonance: 1.0
+    mass: 1065000.0
+    maxlockedtargets: 7
+    maxtargetrange: 100000.0
+    maxvelocity: 2300.0
+    missiledamagemultiplier: 1.0
+    missileentityaoecloudsizemultiplier: 0.75
+    missileentityaoevelocitymultiplier: 1.5
+    missileentityflighttimemultiplier: 2.0
+    missileentityvelocitymultiplier: 1.5
+    missilelaunchduration: 5000.0
+    name: Hellir Stiletto
+    npcbehaviormaximumcombatorbitrange: 9000.0
+    optimalsigradius: 1000
+    portionSize: 1
+    published: false
+    radius: 33.0
+    rechargerate: 150000.0
+    scangravimetricstrength: 12.0
+    scanresolution: 675.0
+    shieldcapacity: 350.0
+    shieldemdamageresonance: 0.9
+    shieldexplosivedamageresonance: 0.5
+    shieldkineticdamageresonance: 0.6
+    shieldrechargerate: 625000.0
+    shieldthermaldamageresonance: 0.65
+    shielduniformity: 0.75
+    signatureradius: 90.0
+    speedfactor: 1.0
+    structureuniformity: 1.0
+    thermaldamageresonance: 1.0
+    volume: 26500.0
+    warpspeedmultiplier: 10.0
+  97867:
+    agility: 0.3
+    armoremdamageresonance: 0.28
+    armorexplosivedamageresonance: 0.67
+    armorhp: 350.0
+    armorkineticdamageresonance: 0.58
+    armorthermaldamageresonance: 0.44
+    behaviorenergyneutralizerdischarge: 2.0
+    behaviorenergyneutralizerduration: 8000
+    behaviorenergyneutralizerfalloff: 5000.0
+    behaviorenergyneutralizerrange: 10000.0
+    behaviorshieldboosteramount: 8
+    behaviorshieldboosterdischarge: 2
+    behaviorshieldboosterduration: 3000
+    behaviortargetpainterdischarge: 2.0
+    behaviortargetpainterduration: 5000.0
+    behaviortargetpainterfalloff: 75000.0
+    behaviortargetpainterrange: 80000.0
+    behaviorwarpdisruptdischarge: 2.0
+    behaviorwarpdisruptduration: 5000
+    behaviorwarpdisruptrange: 24000
+    behaviorwarpdisruptstrength: 1
+    behaviorwebifierdischarge: 2.0
+    behaviorwebifierduration: 5000.0
+    behaviorwebifierrange: 30000.0
+    capacitorcapacity: 500.0
+    damagemultiplier: 9.0
+    damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    energyneutralizeramount: 7.0
+    entitychasemaxdelay: 1.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 14000
+    entitychasemaxduration: 3000
+    entitychasemaxdurationchance: 1.0
+    entitycruisespeed: 300.0
+    entitykillbounty: 50000
+    entitymaxvelocitysignatureradiusmultiplier: 4
+    entitysecuritymaxgain: 5.0
+    entitysecuritystatuskillbonus: 0.01
+    explosivedamage: 8.0
+    explosivedamageresonance: 1.0
+    falloff: 10000.0
+    gfxboosterid: 397
+    gfxturretid: 2889
+    hp: 250.0
+    id: 97867
+    kineticdamage: 2.0
+    kineticdamageresonance: 1.0
+    mass: 1191300.0
+    maxlockedtargets: 4
+    maxrange: 10000.0
+    maxtargetrange: 80000.0
+    maxvelocity: 2500.0
+    missiledamagemultiplier: 1.0
+    missileentityaoecloudsizemultiplier: 1.0
+    missileentityaoevelocitymultiplier: 1.0
+    missileentityflighttimemultiplier: 1.0
+    missileentityvelocitymultiplier: 1.0
+    missilelaunchduration: 20000.0
+    name: Slothful Crucifier
+    npcbehaviormaximumcombatorbitrange: 8000.0
+    optimalsigradius: 40000
+    portionSize: 1
+    published: false
+    radius: 29.0
+    rechargerate: 150000.0
+    scanladarstrength: 21.0
+    scanresolution: 900.0
+    shieldcapacity: 550.0
+    shieldemdamageresonance: 0.34
+    shieldexplosivedamageresonance: 0.34
+    shieldkineticdamageresonance: 0.39
+    shieldrechargerate: 625000.0
+    shieldthermaldamageresonance: 0.39
+    shielduniformity: 0.75
+    signatureradius: 85.0
+    signatureradiusbonus: 60.0
+    speed: 6000.0
+    speedfactor: -50.0
+    structureuniformity: 1.0
+    thermaldamageresonance: 1.0
+    trackingspeed: 1000.0
+    volume: 26500.0
+    warpspeedmultiplier: 10.0
+  97868:
+    agility: 0.3
+    armoremdamageresonance: 0.28
+    armorexplosivedamageresonance: 0.67
+    armorhp: 350.0
+    armorkineticdamageresonance: 0.58
+    armorthermaldamageresonance: 0.44
+    behaviorenergyneutralizerdischarge: 2.0
+    behaviorenergyneutralizerduration: 8000
+    behaviorenergyneutralizerfalloff: 5000.0
+    behaviorenergyneutralizerrange: 10000.0
+    behaviorshieldboosteramount: 8
+    behaviorshieldboosterdischarge: 2
+    behaviorshieldboosterduration: 3000
+    behaviortargetpainterdischarge: 2.0
+    behaviortargetpainterduration: 5000.0
+    behaviortargetpainterfalloff: 75000.0
+    behaviortargetpainterrange: 80000.0
+    behaviorwarpdisruptdischarge: 2.0
+    behaviorwarpdisruptduration: 5000
+    behaviorwarpdisruptrange: 24000
+    behaviorwarpdisruptstrength: 1
+    behaviorwebifierdischarge: 2.0
+    behaviorwebifierduration: 5000.0
+    behaviorwebifierrange: 30000.0
+    capacitorcapacity: 500.0
+    damagemultiplier: 9.0
+    damagemultiplierbonusmax: 0.5
+    emdamage: 8.0
+    emdamageresonance: 1.0
+    energyneutralizeramount: 7.0
+    entitychasemaxdelay: 1.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 14000
+    entitychasemaxduration: 3000
+    entitychasemaxdurationchance: 1.0
+    entitycruisespeed: 300.0
+    entitykillbounty: 50000
+    entitymaxvelocitysignatureradiusmultiplier: 4
+    entitysecuritymaxgain: 5.0
+    entitysecuritystatuskillbonus: 0.01
+    explosivedamage: 2.0
+    explosivedamageresonance: 1.0
+    falloff: 10000.0
+    gfxboosterid: 397
+    gfxturretid: 3041
+    hp: 250.0
+    id: 97868
+    kineticdamageresonance: 1.0
+    mass: 1191300.0
+    maxlockedtargets: 4
+    maxrange: 10000.0
+    maxtargetrange: 80000.0
+    maxvelocity: 2500.0
+    missiledamagemultiplier: 1.0
+    missileentityaoecloudsizemultiplier: 1.0
+    missileentityaoevelocitymultiplier: 1.0
+    missileentityflighttimemultiplier: 1.0
+    missileentityvelocitymultiplier: 1.0
+    missilelaunchduration: 20000.0
+    name: Activist Griffin
+    npcbehaviormaximumcombatorbitrange: 8000.0
+    optimalsigradius: 40000
+    portionSize: 1
+    published: false
+    radius: 29.0
+    rechargerate: 150000.0
+    scanladarstrength: 21.0
+    scanresolution: 900.0
+    shieldcapacity: 550.0
+    shieldemdamageresonance: 0.34
+    shieldexplosivedamageresonance: 0.34
+    shieldkineticdamageresonance: 0.39
+    shieldrechargerate: 625000.0
+    shieldthermaldamageresonance: 0.39
+    shielduniformity: 0.75
+    signatureradius: 85.0
+    signatureradiusbonus: 60.0
+    speed: 6000.0
+    speedfactor: -50.0
+    structureuniformity: 1.0
+    thermaldamageresonance: 1.0
+    trackingspeed: 1000.0
+    volume: 26500.0
+    warpspeedmultiplier: 10.0
+  97869:
+    agility: 0.3
+    armoremdamageresonance: 0.28
+    armorexplosivedamageresonance: 0.67
+    armorhp: 350.0
+    armorkineticdamageresonance: 0.58
+    armorthermaldamageresonance: 0.44
+    behaviorenergyneutralizerdischarge: 2.0
+    behaviorenergyneutralizerduration: 8000
+    behaviorenergyneutralizerfalloff: 5000.0
+    behaviorenergyneutralizerrange: 10000.0
+    behaviorshieldboosteramount: 8
+    behaviorshieldboosterdischarge: 2
+    behaviorshieldboosterduration: 3000
+    behaviortargetpainterdischarge: 2.0
+    behaviortargetpainterduration: 5000.0
+    behaviortargetpainterfalloff: 75000.0
+    behaviortargetpainterrange: 80000.0
+    behaviorwarpdisruptdischarge: 2.0
+    behaviorwarpdisruptduration: 5000
+    behaviorwarpdisruptrange: 24000
+    behaviorwarpdisruptstrength: 1
+    behaviorwebifierdischarge: 2.0
+    behaviorwebifierduration: 5000.0
+    behaviorwebifierrange: 30000.0
+    capacitorcapacity: 500.0
+    damagemultiplier: 9.0
+    damagemultiplierbonusmax: 0.5
+    emdamage: 2.0
+    emdamageresonance: 1.0
+    energyneutralizeramount: 7.0
+    entitychasemaxdelay: 1.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 14000
+    entitychasemaxduration: 3000
+    entitychasemaxdurationchance: 1.0
+    entitycruisespeed: 300.0
+    entitykillbounty: 50000
+    entitymaxvelocitysignatureradiusmultiplier: 4
+    entitysecuritymaxgain: 5.0
+    entitysecuritystatuskillbonus: 0.01
+    explosivedamage: 8.0
+    explosivedamageresonance: 1.0
+    falloff: 10000.0
+    gfxboosterid: 397
+    gfxturretid: 2889
+    hp: 250.0
+    id: 97869
+    kineticdamageresonance: 1.0
+    mass: 1191300.0
+    maxlockedtargets: 4
+    maxrange: 10000.0
+    maxtargetrange: 80000.0
+    maxvelocity: 2500.0
+    missiledamagemultiplier: 1.0
+    missileentityaoecloudsizemultiplier: 1.0
+    missileentityaoevelocitymultiplier: 1.0
+    missileentityflighttimemultiplier: 1.0
+    missileentityvelocitymultiplier: 1.0
+    missilelaunchduration: 20000.0
+    name: Regressive Maulus
+    npcbehaviormaximumcombatorbitrange: 8000.0
+    optimalsigradius: 40000
+    portionSize: 1
+    published: false
+    radius: 29.0
+    rechargerate: 150000.0
+    scanladarstrength: 21.0
+    scanresolution: 900.0
+    shieldcapacity: 550.0
+    shieldemdamageresonance: 0.34
+    shieldexplosivedamageresonance: 0.34
+    shieldkineticdamageresonance: 0.39
+    shieldrechargerate: 625000.0
+    shieldthermaldamageresonance: 0.39
+    shielduniformity: 0.75
+    signatureradius: 85.0
+    signatureradiusbonus: 60.0
+    speed: 6000.0
+    speedfactor: -50.0
+    structureuniformity: 1.0
+    thermaldamageresonance: 1.0
+    trackingspeed: 1000.0
+    volume: 26500.0
+    warpspeedmultiplier: 10.0
+  97870:
+    agility: 0.3
+    armoremdamageresonance: 0.28
+    armorexplosivedamageresonance: 0.67
+    armorhp: 350.0
+    armorkineticdamageresonance: 0.58
+    armorthermaldamageresonance: 0.44
+    behaviorenergyneutralizerdischarge: 2.0
+    behaviorenergyneutralizerduration: 8000
+    behaviorenergyneutralizerfalloff: 5000.0
+    behaviorenergyneutralizerrange: 10000.0
+    behaviorshieldboosteramount: 8
+    behaviorshieldboosterdischarge: 2
+    behaviorshieldboosterduration: 3000
+    behaviortargetpainterdischarge: 2.0
+    behaviortargetpainterduration: 5000.0
+    behaviortargetpainterfalloff: 75000.0
+    behaviortargetpainterrange: 80000.0
+    behaviorwarpdisruptdischarge: 2.0
+    behaviorwarpdisruptduration: 5000
+    behaviorwarpdisruptrange: 24000
+    behaviorwarpdisruptstrength: 1
+    behaviorwebifierdischarge: 2.0
+    behaviorwebifierduration: 5000.0
+    behaviorwebifierrange: 30000.0
+    capacitorcapacity: 500.0
+    damagemultiplier: 9.0
+    damagemultiplierbonusmax: 0.5
+    emdamage: 8.0
+    emdamageresonance: 1.0
+    energyneutralizeramount: 7.0
+    entitychasemaxdelay: 1.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 14000
+    entitychasemaxduration: 3000
+    entitychasemaxdurationchance: 1.0
+    entitycruisespeed: 300.0
+    entitykillbounty: 50000
+    entitymaxvelocitysignatureradiusmultiplier: 4
+    entitysecuritymaxgain: 5.0
+    entitysecuritystatuskillbonus: 0.01
+    explosivedamage: 2.0
+    explosivedamageresonance: 1.0
+    falloff: 10000.0
+    gfxboosterid: 397
+    gfxturretid: 3041
+    hp: 250.0
+    id: 97870
+    kineticdamageresonance: 1.0
+    mass: 1191300.0
+    maxlockedtargets: 4
+    maxrange: 10000.0
+    maxtargetrange: 80000.0
+    maxvelocity: 2500.0
+    missiledamagemultiplier: 1.0
+    missileentityaoecloudsizemultiplier: 1.0
+    missileentityaoevelocitymultiplier: 1.0
+    missileentityflighttimemultiplier: 1.0
+    missileentityvelocitymultiplier: 1.0
+    missilelaunchduration: 20000.0
+    name: Weaver Vigil
+    npcbehaviormaximumcombatorbitrange: 8000.0
+    optimalsigradius: 40000
+    portionSize: 1
+    published: false
+    radius: 29.0
+    rechargerate: 150000.0
+    scanladarstrength: 21.0
+    scanresolution: 900.0
+    shieldcapacity: 550.0
+    shieldemdamageresonance: 0.34
+    shieldexplosivedamageresonance: 0.34
+    shieldkineticdamageresonance: 0.39
+    shieldrechargerate: 625000.0
+    shieldthermaldamageresonance: 0.39
+    shielduniformity: 0.75
+    signatureradius: 85.0
+    signatureradiusbonus: 60.0
+    speed: 6000.0
+    speedfactor: -50.0
+    structureuniformity: 1.0
+    thermaldamageresonance: 1.0
+    trackingspeed: 1000.0
+    volume: 26500.0
+    warpspeedmultiplier: 10.0
+  97871:
+    agility: 0.2
+    armoremdamageresonance: 0.46
+    armorexplosivedamageresonance: 0.69
+    armorhp: 300.0
+    armorkineticdamageresonance: 0.6
+    armorthermaldamageresonance: 0.44
+    behaviorshieldboosteramount: 9
+    behaviorshieldboosterdischarge: 2
+    behaviorshieldboosterduration: 3000
+    behaviorwarpdisruptdischarge: 2.0
+    behaviorwarpdisruptduration: 5000
+    behaviorwarpdisruptrange: 24000
+    behaviorwarpdisruptstrength: 1
+    capacitorcapacity: 500.0
+    damagemultiplier: 7.0
+    damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 1.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 9000
+    entitychasemaxduration: 3000
+    entitychasemaxdurationchance: 1.0
+    entitycruisespeed: 400.0
+    entitykillbounty: 50000
+    entitymaxvelocitysignatureradiusmultiplier: 4
+    entitysecuritymaxgain: 5.0
+    entitysecuritystatuskillbonus: 0.01
+    explosivedamage: 5.0
+    explosivedamageresonance: 1.0
+    falloff: 4000.0
+    gfxboosterid: 395
+    gfxturretid: 2889
+    hp: 300.0
+    id: 97871
+    kineticdamage: 5.0
+    kineticdamageresonance: 1.0
+    mass: 1050000.0
+    maxlockedtargets: 4
+    maxrange: 8000.0
+    maxtargetrange: 80000.0
+    maxvelocity: 3000.0
+    missiledamagemultiplier: 1.0
+    missileentityaoecloudsizemultiplier: 1.0
+    missileentityaoevelocitymultiplier: 1.0
+    missileentityflighttimemultiplier: 1.0
+    missileentityvelocitymultiplier: 1.0
+    missilelaunchduration: 20000.0
+    name: Atgeir Claw
+    npcbehaviormaximumcombatorbitrange: 5000.0
+    optimalsigradius: 40000
+    portionSize: 1
+    published: false
+    radius: 33.0
+    rechargerate: 150000.0
+    scangravimetricstrength: 14.0
+    scanresolution: 1000.0
+    shieldcapacity: 650.0
+    shieldemdamageresonance: 0.49
+    shieldexplosivedamageresonance: 0.3
+    shieldkineticdamageresonance: 0.34
+    shieldrechargerate: 625000.0
+    shieldthermaldamageresonance: 0.37
+    shielduniformity: 0.75
+    signatureradius: 100.0
+    speed: 3000.0
+    speedfactor: 1.0
+    structureuniformity: 1.0
+    thermaldamageresonance: 1.0
+    trackingspeed: 1000.0
+    volume: 26500.0
+    warpspeedmultiplier: 10.0
+  97872:
+    agility: 0.2
+    armoremdamageresonance: 0.46
+    armorexplosivedamageresonance: 0.69
+    armorhp: 300.0
+    armorkineticdamageresonance: 0.6
+    armorthermaldamageresonance: 0.44
+    behaviorshieldboosteramount: 9
+    behaviorshieldboosterdischarge: 2
+    behaviorshieldboosterduration: 3000
+    behaviorwarpdisruptdischarge: 2.0
+    behaviorwarpdisruptduration: 5000
+    behaviorwarpdisruptrange: 24000
+    behaviorwarpdisruptstrength: 1
+    capacitorcapacity: 500.0
+    damagemultiplier: 7.0
+    damagemultiplierbonusmax: 0.5
+    emdamage: 5.0
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 1.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 9000
+    entitychasemaxduration: 3000
+    entitychasemaxdurationchance: 1.0
+    entitycruisespeed: 400.0
+    entitykillbounty: 50000
+    entitymaxvelocitysignatureradiusmultiplier: 4
+    entitysecuritymaxgain: 5.0
+    entitysecuritystatuskillbonus: 0.01
+    explosivedamageresonance: 1.0
+    falloff: 4000.0
+    gfxboosterid: 395
+    gfxturretid: 3041
+    hp: 300.0
+    id: 97872
+    kineticdamageresonance: 1.0
+    mass: 1050000.0
+    maxlockedtargets: 4
+    maxrange: 8000.0
+    maxtargetrange: 80000.0
+    maxvelocity: 3000.0
+    missiledamagemultiplier: 1.0
+    missileentityaoecloudsizemultiplier: 1.0
+    missileentityaoevelocitymultiplier: 1.0
+    missileentityflighttimemultiplier: 1.0
+    missileentityvelocitymultiplier: 1.0
+    missilelaunchduration: 20000.0
+    name: Wrathful Crusader
+    npcbehaviormaximumcombatorbitrange: 5000.0
+    optimalsigradius: 40000
+    portionSize: 1
+    published: false
+    radius: 33.0
+    rechargerate: 150000.0
+    scangravimetricstrength: 14.0
+    scanresolution: 1000.0
+    shieldcapacity: 650.0
+    shieldemdamageresonance: 0.49
+    shieldexplosivedamageresonance: 0.3
+    shieldkineticdamageresonance: 0.34
+    shieldrechargerate: 625000.0
+    shieldthermaldamageresonance: 0.37
+    shielduniformity: 0.75
+    signatureradius: 100.0
+    speed: 3000.0
+    speedfactor: 1.0
+    structureuniformity: 1.0
+    thermaldamage: 5.0
+    thermaldamageresonance: 1.0
+    trackingspeed: 1000.0
+    volume: 26500.0
+    warpspeedmultiplier: 10.0
+  97873:
+    agility: 0.2
+    armoremdamageresonance: 0.46
+    armorexplosivedamageresonance: 0.69
+    armorhp: 300.0
+    armorkineticdamageresonance: 0.6
+    armorthermaldamageresonance: 0.44
+    behaviorshieldboosteramount: 9
+    behaviorshieldboosterdischarge: 2
+    behaviorshieldboosterduration: 3000
+    behaviorwarpdisruptdischarge: 2.0
+    behaviorwarpdisruptduration: 5000
+    behaviorwarpdisruptrange: 24000
+    behaviorwarpdisruptstrength: 1
+    capacitorcapacity: 500.0
+    damagemultiplier: 7.0
+    damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 1.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 9000
+    entitychasemaxduration: 3000
+    entitychasemaxdurationchance: 1.0
+    entitycruisespeed: 400.0
+    entitykillbounty: 50000
+    entitymaxvelocitysignatureradiusmultiplier: 4
+    entitysecuritymaxgain: 5.0
+    entitysecuritystatuskillbonus: 0.01
+    explosivedamageresonance: 1.0
+    falloff: 4000.0
+    gfxboosterid: 395
+    gfxturretid: 3074
+    hp: 300.0
+    id: 97873
+    kineticdamage: 5.0
+    kineticdamageresonance: 1.0
+    mass: 1050000.0
+    maxlockedtargets: 4
+    maxrange: 8000.0
+    maxtargetrange: 80000.0
+    maxvelocity: 3000.0
+    missiledamagemultiplier: 1.0
+    missileentityaoecloudsizemultiplier: 1.0
+    missileentityaoevelocitymultiplier: 1.0
+    missileentityflighttimemultiplier: 1.0
+    missileentityvelocitymultiplier: 1.0
+    missilelaunchduration: 20000.0
+    name: Activist Raptor
+    npcbehaviormaximumcombatorbitrange: 5000.0
+    optimalsigradius: 40000
+    portionSize: 1
+    published: false
+    radius: 33.0
+    rechargerate: 150000.0
+    scangravimetricstrength: 14.0
+    scanresolution: 1000.0
+    shieldcapacity: 650.0
+    shieldemdamageresonance: 0.49
+    shieldexplosivedamageresonance: 0.3
+    shieldkineticdamageresonance: 0.34
+    shieldrechargerate: 625000.0
+    shieldthermaldamageresonance: 0.37
+    shielduniformity: 0.75
+    signatureradius: 100.0
+    speed: 3000.0
+    speedfactor: 1.0
+    structureuniformity: 1.0
+    thermaldamage: 5.0
+    thermaldamageresonance: 1.0
+    trackingspeed: 1000.0
+    volume: 26500.0
+    warpspeedmultiplier: 10.0
+  97874:
+    agility: 0.2
+    armoremdamageresonance: 0.46
+    armorexplosivedamageresonance: 0.69
+    armorhp: 300.0
+    armorkineticdamageresonance: 0.6
+    armorthermaldamageresonance: 0.44
+    behaviorshieldboosteramount: 9
+    behaviorshieldboosterdischarge: 2
+    behaviorshieldboosterduration: 3000
+    behaviorwarpdisruptdischarge: 2.0
+    behaviorwarpdisruptduration: 5000
+    behaviorwarpdisruptrange: 24000
+    behaviorwarpdisruptstrength: 1
+    capacitorcapacity: 500.0
+    damagemultiplier: 7.0
+    damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 1.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 9000
+    entitychasemaxduration: 3000
+    entitychasemaxdurationchance: 1.0
+    entitycruisespeed: 400.0
+    entitykillbounty: 50000
+    entitymaxvelocitysignatureradiusmultiplier: 4
+    entitysecuritymaxgain: 5.0
+    entitysecuritystatuskillbonus: 0.01
+    explosivedamageresonance: 1.0
+    falloff: 4000.0
+    gfxboosterid: 395
+    gfxturretid: 3178
+    hp: 300.0
+    id: 97874
+    kineticdamage: 5.0
+    kineticdamageresonance: 1.0
+    mass: 1050000.0
+    maxlockedtargets: 4
+    maxrange: 8000.0
+    maxtargetrange: 80000.0
+    maxvelocity: 3000.0
+    missiledamagemultiplier: 1.0
+    missileentityaoecloudsizemultiplier: 1.0
+    missileentityaoevelocitymultiplier: 1.0
+    missileentityflighttimemultiplier: 1.0
+    missileentityvelocitymultiplier: 1.0
+    missilelaunchduration: 20000.0
+    name: Errant Taranis
+    npcbehaviormaximumcombatorbitrange: 5000.0
+    optimalsigradius: 40000
+    portionSize: 1
+    published: false
+    radius: 33.0
+    rechargerate: 150000.0
+    scangravimetricstrength: 14.0
+    scanresolution: 1000.0
+    shieldcapacity: 650.0
+    shieldemdamageresonance: 0.49
+    shieldexplosivedamageresonance: 0.3
+    shieldkineticdamageresonance: 0.34
+    shieldrechargerate: 625000.0
+    shieldthermaldamageresonance: 0.37
+    shielduniformity: 0.75
+    signatureradius: 100.0
+    speed: 3000.0
+    speedfactor: 1.0
+    structureuniformity: 1.0
+    thermaldamage: 5.0
+    thermaldamageresonance: 1.0
+    trackingspeed: 1000.0
+    volume: 26500.0
+    warpspeedmultiplier: 10.0
+  97875:
+    agility: 0.3
+    armoremdamageresonance: 0.26
+    armorexplosivedamageresonance: 0.67
+    armorhp: 900.0
+    armorkineticdamageresonance: 0.58
+    armorthermaldamageresonance: 0.42
+    behaviorarmorrepaireramount: 8
+    behaviorarmorrepairerdischarge: 2
+    behaviorarmorrepairerduration: 2000
+    behaviorwarpdisruptdischarge: 2.0
+    behaviorwarpdisruptduration: 5000
+    behaviorwarpdisruptrange: 24000
+    behaviorwarpdisruptstrength: 1
+    capacitorcapacity: 500.0
+    damagemultiplier: 11.0
+    damagemultiplierbonusmax: 0.5
+    emdamage: 7.0
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 1.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 12000
+    entitychasemaxduration: 3000
+    entitychasemaxdurationchance: 1.0
+    entitycruisespeed: 300.0
+    entitykillbounty: 50000
+    entitymaxvelocitysignatureradiusmultiplier: 4
+    entitysecuritymaxgain: 5.0
+    entitysecuritystatuskillbonus: 0.01
+    explosivedamageresonance: 1.0
+    falloff: 12000.0
+    gfxboosterid: 397
+    gfxturretid: 2977
+    hp: 400.0
+    id: 97875
+    kineticdamageresonance: 1.0
+    mass: 1191300.0
+    maxlockedtargets: 4
+    maxrange: 8000.0
+    maxtargetrange: 80000.0
+    maxvelocity: 2500.0
+    missiledamagemultiplier: 1.0
+    missileentityaoecloudsizemultiplier: 1.0
+    missileentityaoevelocitymultiplier: 1.0
+    missileentityflighttimemultiplier: 1.0
+    missileentityvelocitymultiplier: 1.0
+    missilelaunchduration: 20000.0
+    name: Wrathful Retribution
+    npcbehaviormaximumcombatorbitrange: 6000.0
+    optimalsigradius: 40000
+    portionSize: 1
+    published: false
+    radius: 31.0
+    rechargerate: 150000.0
+    scanladarstrength: 21.0
+    scanresolution: 900.0
+    shieldcapacity: 600.0
+    shieldemdamageresonance: 0.32
+    shieldexplosivedamageresonance: 0.34
+    shieldkineticdamageresonance: 0.39
+    shieldrechargerate: 625000.0
+    shieldthermaldamageresonance: 0.37
+    shielduniformity: 0.75
+    signatureradius: 85.0
+    speed: 4000.0
+    speedfactor: 1.0
+    structureuniformity: 1.0
+    thermaldamage: 3.0
+    thermaldamageresonance: 1.0
+    trackingspeed: 1000.0
+    volume: 26500.0
+    warpspeedmultiplier: 10.0
+  97876:
+    agility: 0.3
+    armoremdamageresonance: 0.26
+    armorexplosivedamageresonance: 0.67
+    armorhp: 900.0
+    armorkineticdamageresonance: 0.58
+    armorthermaldamageresonance: 0.42
+    behaviorarmorrepaireramount: 8
+    behaviorarmorrepairerdischarge: 2
+    behaviorarmorrepairerduration: 2000
+    behaviorwarpdisruptdischarge: 2.0
+    behaviorwarpdisruptduration: 5000
+    behaviorwarpdisruptrange: 24000
+    behaviorwarpdisruptstrength: 1
+    capacitorcapacity: 500.0
+    damagemultiplier: 11.0
+    damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 1.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 12000
+    entitychasemaxduration: 3000
+    entitychasemaxdurationchance: 1.0
+    entitycruisespeed: 300.0
+    entitykillbounty: 50000
+    entitymaxvelocitysignatureradiusmultiplier: 4
+    entitysecuritymaxgain: 5.0
+    entitysecuritystatuskillbonus: 0.01
+    explosivedamageresonance: 1.0
+    falloff: 12000.0
+    gfxboosterid: 397
+    gfxturretid: 2977
+    hp: 400.0
+    id: 97876
+    kineticdamage: 7.0
+    kineticdamageresonance: 1.0
+    mass: 1191300.0
+    maxlockedtargets: 4
+    maxrange: 8000.0
+    maxtargetrange: 80000.0
+    maxvelocity: 2500.0
+    missiledamagemultiplier: 1.0
+    missileentityaoecloudsizemultiplier: 1.0
+    missileentityaoevelocitymultiplier: 1.0
+    missileentityflighttimemultiplier: 1.0
+    missileentityvelocitymultiplier: 1.0
+    missilelaunchduration: 20000.0
+    name: Activist Harpy
+    npcbehaviormaximumcombatorbitrange: 6000.0
+    optimalsigradius: 40000
+    portionSize: 1
+    published: false
+    radius: 31.0
+    rechargerate: 150000.0
+    scanladarstrength: 21.0
+    scanresolution: 900.0
+    shieldcapacity: 600.0
+    shieldemdamageresonance: 0.32
+    shieldexplosivedamageresonance: 0.34
+    shieldkineticdamageresonance: 0.39
+    shieldrechargerate: 625000.0
+    shieldthermaldamageresonance: 0.37
+    shielduniformity: 0.75
+    signatureradius: 85.0
+    speed: 4000.0
+    speedfactor: 1.0
+    structureuniformity: 1.0
+    thermaldamage: 3.0
+    thermaldamageresonance: 1.0
+    trackingspeed: 1000.0
+    volume: 26500.0
+    warpspeedmultiplier: 10.0
+  97877:
+    agility: 0.3
+    armoremdamageresonance: 0.26
+    armorexplosivedamageresonance: 0.67
+    armorhp: 900.0
+    armorkineticdamageresonance: 0.58
+    armorthermaldamageresonance: 0.42
+    behaviorarmorrepaireramount: 8
+    behaviorarmorrepairerdischarge: 2
+    behaviorarmorrepairerduration: 2000
+    behaviorwarpdisruptdischarge: 2.0
+    behaviorwarpdisruptduration: 5000
+    behaviorwarpdisruptrange: 24000
+    behaviorwarpdisruptstrength: 1
+    capacitorcapacity: 500.0
+    damagemultiplier: 11.0
+    damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 1.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 12000
+    entitychasemaxduration: 3000
+    entitychasemaxdurationchance: 1.0
+    entitycruisespeed: 300.0
+    entitykillbounty: 50000
+    entitymaxvelocitysignatureradiusmultiplier: 4
+    entitysecuritymaxgain: 5.0
+    entitysecuritystatuskillbonus: 0.01
+    explosivedamageresonance: 1.0
+    falloff: 12000.0
+    gfxboosterid: 397
+    gfxturretid: 2977
+    hp: 400.0
+    id: 97877
+    kineticdamage: 3.0
+    kineticdamageresonance: 1.0
+    mass: 1191300.0
+    maxlockedtargets: 4
+    maxrange: 8000.0
+    maxtargetrange: 80000.0
+    maxvelocity: 2500.0
+    missiledamagemultiplier: 1.0
+    missileentityaoecloudsizemultiplier: 1.0
+    missileentityaoevelocitymultiplier: 1.0
+    missileentityflighttimemultiplier: 1.0
+    missileentityvelocitymultiplier: 1.0
+    missilelaunchduration: 20000.0
+    name: Errant Enyo
+    npcbehaviormaximumcombatorbitrange: 6000.0
+    optimalsigradius: 40000
+    portionSize: 1
+    published: false
+    radius: 31.0
+    rechargerate: 150000.0
+    scanladarstrength: 21.0
+    scanresolution: 900.0
+    shieldcapacity: 600.0
+    shieldemdamageresonance: 0.32
+    shieldexplosivedamageresonance: 0.34
+    shieldkineticdamageresonance: 0.39
+    shieldrechargerate: 625000.0
+    shieldthermaldamageresonance: 0.37
+    shielduniformity: 0.75
+    signatureradius: 85.0
+    speed: 4000.0
+    speedfactor: 1.0
+    structureuniformity: 1.0
+    thermaldamage: 7.0
+    thermaldamageresonance: 1.0
+    trackingspeed: 1000.0
+    volume: 26500.0
+    warpspeedmultiplier: 10.0
+  97878:
+    agility: 0.3
+    armoremdamageresonance: 0.26
+    armorexplosivedamageresonance: 0.67
+    armorhp: 900.0
+    armorkineticdamageresonance: 0.58
+    armorthermaldamageresonance: 0.42
+    behaviorarmorrepaireramount: 8
+    behaviorarmorrepairerdischarge: 2
+    behaviorarmorrepairerduration: 2000
+    behaviorwarpdisruptdischarge: 2.0
+    behaviorwarpdisruptduration: 5000
+    behaviorwarpdisruptrange: 24000
+    behaviorwarpdisruptstrength: 1
+    capacitorcapacity: 500.0
+    damagemultiplier: 11.0
+    damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entitychasemaxdelay: 1.0
+    entitychasemaxdelaychance: 1.0
+    entitychasemaxdistance: 12000
+    entitychasemaxduration: 3000
+    entitychasemaxdurationchance: 1.0
+    entitycruisespeed: 300.0
+    entitykillbounty: 50000
+    entitymaxvelocitysignatureradiusmultiplier: 4
+    entitysecuritymaxgain: 5.0
+    entitysecuritystatuskillbonus: 0.01
+    explosivedamage: 7.0
+    explosivedamageresonance: 1.0
+    falloff: 12000.0
+    gfxboosterid: 397
+    gfxturretid: 2977
+    hp: 400.0
+    id: 97878
+    kineticdamage: 3.0
+    kineticdamageresonance: 1.0
+    mass: 1191300.0
+    maxlockedtargets: 4
+    maxrange: 8000.0
+    maxtargetrange: 80000.0
+    maxvelocity: 2500.0
+    missiledamagemultiplier: 1.0
+    missileentityaoecloudsizemultiplier: 1.0
+    missileentityaoevelocitymultiplier: 1.0
+    missileentityflighttimemultiplier: 1.0
+    missileentityvelocitymultiplier: 1.0
+    missilelaunchduration: 20000.0
+    name: Atgeir Wolf
+    npcbehaviormaximumcombatorbitrange: 6000.0
+    optimalsigradius: 40000
+    portionSize: 1
+    published: false
+    radius: 31.0
+    rechargerate: 150000.0
+    scanladarstrength: 21.0
+    scanresolution: 900.0
+    shieldcapacity: 600.0
+    shieldemdamageresonance: 0.32
+    shieldexplosivedamageresonance: 0.34
+    shieldkineticdamageresonance: 0.39
+    shieldrechargerate: 625000.0
+    shieldthermaldamageresonance: 0.37
+    shielduniformity: 0.75
+    signatureradius: 85.0
+    speed: 4000.0
+    speedfactor: 1.0
+    structureuniformity: 1.0
+    thermaldamageresonance: 1.0
+    trackingspeed: 1000.0
+    volume: 26500.0
+    warpspeedmultiplier: 10.0

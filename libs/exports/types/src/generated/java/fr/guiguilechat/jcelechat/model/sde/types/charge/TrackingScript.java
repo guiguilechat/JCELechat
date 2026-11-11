@@ -13,9 +13,11 @@ import fr.guiguilechat.jcelechat.model.sde.IMetaGroup;
 import fr.guiguilechat.jcelechat.model.sde.annotations.DefaultIntValue;
 import fr.guiguilechat.jcelechat.model.sde.annotations.HighIsGood;
 import fr.guiguilechat.jcelechat.model.sde.annotations.Stackable;
+import fr.guiguilechat.jcelechat.model.sde.attributes.AcademyItem;
 import fr.guiguilechat.jcelechat.model.sde.attributes.AoeCloudSizeBonusBonus;
 import fr.guiguilechat.jcelechat.model.sde.attributes.AoeVelocityBonusBonus;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ChargeSize;
+import fr.guiguilechat.jcelechat.model.sde.attributes.EquivalentStandardItem;
 import fr.guiguilechat.jcelechat.model.sde.attributes.FalloffBonusBonus;
 import fr.guiguilechat.jcelechat.model.sde.attributes.LauncherGroup;
 import fr.guiguilechat.jcelechat.model.sde.attributes.LauncherGroup2;
@@ -31,6 +33,10 @@ import org.yaml.snakeyaml.Yaml;
 public class TrackingScript
     extends Charge
 {
+    @HighIsGood(false)
+    @Stackable(false)
+    @DefaultIntValue(0)
+    public int academyitem;
     /**
      * 
      */
@@ -52,6 +58,13 @@ public class TrackingScript
     @Stackable(true)
     @DefaultIntValue(0)
     public int chargesize;
+    /**
+     * Used by AIR Academy types to indicate which T1 item they are equivalent to
+     */
+    @HighIsGood(false)
+    @Stackable(false)
+    @DefaultIntValue(0)
+    public int equivalentstandarditem;
     /**
      * 
      */
@@ -109,12 +122,16 @@ public class TrackingScript
     @Stackable(true)
     @DefaultIntValue(0)
     public int trackingspeedbonusbonus;
-    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {ChargeSize.INSTANCE, MaxRangeBonusBonus.INSTANCE, TrackingSpeedBonusBonus.INSTANCE, FalloffBonusBonus.INSTANCE, TechLevel.INSTANCE, AoeCloudSizeBonusBonus.INSTANCE, AoeVelocityBonusBonus.INSTANCE, LauncherGroup.INSTANCE, LauncherGroup2 .INSTANCE, LauncherGroup3 .INSTANCE, MainColor.INSTANCE })));
+    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {ChargeSize.INSTANCE, MaxRangeBonusBonus.INSTANCE, TrackingSpeedBonusBonus.INSTANCE, TechLevel.INSTANCE, AoeCloudSizeBonusBonus.INSTANCE, AoeVelocityBonusBonus.INSTANCE, LauncherGroup.INSTANCE, FalloffBonusBonus.INSTANCE, AcademyItem.INSTANCE, EquivalentStandardItem.INSTANCE, LauncherGroup2 .INSTANCE, LauncherGroup3 .INSTANCE, MainColor.INSTANCE })));
     public static final TrackingScript.MetaGroup METAGROUP = new TrackingScript.MetaGroup();
 
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
+            case  6325 :
+            {
+                return academyitem;
+            }
             case  2023 :
             {
                 return aoecloudsizebonusbonus;
@@ -126,6 +143,10 @@ public class TrackingScript
             case  128 :
             {
                 return chargesize;
+            }
+            case  6326 :
+            {
+                return equivalentstandarditem;
             }
             case  1332 :
             {

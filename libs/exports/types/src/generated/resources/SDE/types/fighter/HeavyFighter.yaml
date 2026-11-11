@@ -81,7 +81,7 @@ types:
     fighterabilitymissilesdamagemultiplier: 1
     fighterabilitymissilesdamagereductionfactor: 5.5
     fighterabilitymissilesdamagereductionsensitivity: 5.5
-    fighterabilitymissilesdamagetherm: 2926.0
+    fighterabilitymissilesdamagetherm: 2926
     fighterabilitymissilesduration: 40000
     fighterabilitymissilesexplosionradius: 5000
     fighterabilitymissilesexplosionvelocity: 50
@@ -193,7 +193,7 @@ types:
     agility: 500.0
     fighterabilityafterburnerspeedbonus: 100
     fighterabilityantifightermissileresistance: 1
-    fighterabilityattackmissiledamageexp: 299.0
+    fighterabilityattackmissiledamageexp: 299
     fighterabilityattackmissiledamagemultiplier: 1
     fighterabilityattackmissileduration: 5000
     fighterabilityattackmissileexplosionradius: 3000
@@ -489,7 +489,7 @@ types:
     agility: 500.0
     fighterabilityafterburnerspeedbonus: 100
     fighterabilityantifightermissileresistance: 1
-    fighterabilityattackmissiledamageexp: 239.0
+    fighterabilityattackmissiledamageexp: 239
     fighterabilityattackmissiledamagemultiplier: 1
     fighterabilityattackmissileduration: 8000
     fighterabilityattackmissileexplosionradius: 570
@@ -584,6 +584,8 @@ types:
     requiredskill1level: 4
     requiredskill2: 23069
     requiredskill2level: 5
+    requiredskill3: 92397
+    requiredskill3level: 1
     scanradarstrength: 8.0
     scanresolution: 450.0
     shieldcapacity: 4158.0
@@ -648,6 +650,8 @@ types:
     requiredskill1level: 4
     requiredskill2: 23069
     requiredskill2level: 5
+    requiredskill3: 92397
+    requiredskill3level: 1
     scanradarstrength: 8.0
     scanresolution: 520.0
     shieldcapacity: 4433.0
@@ -705,6 +709,8 @@ types:
     requiredskill1level: 4
     requiredskill2: 23069
     requiredskill2level: 5
+    requiredskill3: 92398
+    requiredskill3level: 1
     scanmagnetometricstrength: 8.0
     scanresolution: 450.0
     shieldcapacity: 4158.0
@@ -739,7 +745,7 @@ types:
     fighterabilitymissilesdamagemultiplier: 1
     fighterabilitymissilesdamagereductionfactor: 5.5
     fighterabilitymissilesdamagereductionsensitivity: 5.5
-    fighterabilitymissilesdamagetherm: 3234.0
+    fighterabilitymissilesdamagetherm: 3234
     fighterabilitymissilesduration: 40000
     fighterabilitymissilesexplosionradius: 5000
     fighterabilitymissilesexplosionvelocity: 50
@@ -769,6 +775,8 @@ types:
     requiredskill1level: 4
     requiredskill2: 23069
     requiredskill2level: 5
+    requiredskill3: 92398
+    requiredskill3level: 1
     scanmagnetometricstrength: 8.0
     scanresolution: 520.0
     shieldcapacity: 4433.0
@@ -787,7 +795,7 @@ types:
     agility: 500.0
     fighterabilityafterburnerspeedbonus: 100
     fighterabilityantifightermissileresistance: 1
-    fighterabilityattackmissiledamageexp: 265.0
+    fighterabilityattackmissiledamageexp: 265
     fighterabilityattackmissiledamagemultiplier: 1
     fighterabilityattackmissileduration: 8000
     fighterabilityattackmissileexplosionradius: 570
@@ -826,6 +834,8 @@ types:
     requiredskill1level: 4
     requiredskill2: 23069
     requiredskill2level: 5
+    requiredskill3: 92399
+    requiredskill3level: 1
     scanladarstrength: 8.0
     scanresolution: 450.0
     shieldcapacity: 4158.0
@@ -844,7 +854,7 @@ types:
     agility: 500.0
     fighterabilityafterburnerspeedbonus: 100
     fighterabilityantifightermissileresistance: 1
-    fighterabilityattackmissiledamageexp: 331.0
+    fighterabilityattackmissiledamageexp: 331
     fighterabilityattackmissiledamagemultiplier: 1
     fighterabilityattackmissileduration: 5000
     fighterabilityattackmissileexplosionradius: 3000
@@ -890,6 +900,8 @@ types:
     requiredskill1level: 4
     requiredskill2: 23069
     requiredskill2level: 5
+    requiredskill3: 92399
+    requiredskill3level: 1
     scanladarstrength: 8.0
     scanresolution: 520.0
     shieldcapacity: 4433.0
@@ -947,6 +959,8 @@ types:
     requiredskill1level: 4
     requiredskill2: 23069
     requiredskill2level: 5
+    requiredskill3: 92400
+    requiredskill3level: 1
     scangravimetricstrength: 8.0
     scanresolution: 450.0
     shieldcapacity: 4158.0
@@ -1011,6 +1025,8 @@ types:
     requiredskill1level: 4
     requiredskill2: 23069
     requiredskill2level: 5
+    requiredskill3: 92400
+    requiredskill3level: 1
     scangravimetricstrength: 8.0
     scanresolution: 520.0
     shieldcapacity: 4433.0

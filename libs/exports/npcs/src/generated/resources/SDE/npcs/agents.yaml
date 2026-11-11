@@ -506,13 +506,13 @@ agents:
     system: K-QWHE
     type: EpicArc
   Abegias Elteroumie:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Security
     id: 3015934
     isLocator: false
     level: 4
     name: Abegias Elteroumie
-    station: FD-MLJ VII - Moon 4 - Intaki Space Police Assembly Plant
+    station: FD-MLJ VII - Moon 4 - Syndicate Space Police Assembly Plant
     stationId: 60013408
     system: FD-MLJ
     type: Basic
@@ -3135,13 +3135,13 @@ agents:
     system: Aunsou
     type: Basic
   Agrele Anneu:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Security
     id: 3013898
     isLocator: false
     level: 4
     name: Agrele Anneu
-    station: EZA-FM IV - Intaki Syndicate Bureau
+    station: EZA-FM IV - State Syndicate Bureau
     stationId: 60013552
     system: EZA-FM
     type: Basic
@@ -3157,13 +3157,13 @@ agents:
     system: Actee
     type: Basic
   Agrelins Odene:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Security
     id: 3010434
     isLocator: false
     level: 2
     name: Agrelins Odene
-    station: 3MOG-V X - Moon 2 - Intaki Syndicate Bureau
+    station: 3MOG-V X - Moon 2 - State Syndicate Bureau
     stationId: 60013528
     system: 3MOG-V
     type: Basic
@@ -3597,13 +3597,13 @@ agents:
     system: Siyi
     type: Storyline
   Ahroillaine Erion:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Security
     id: 3010442
     isLocator: true
     level: 4
     name: Ahroillaine Erion
-    station: KLYN-8 IV - Moon 21 - Intaki Syndicate Bureau
+    station: KLYN-8 IV - Moon 21 - State Syndicate Bureau
     stationId: 60013513
     system: KLYN-8
     type: Basic
@@ -3960,13 +3960,13 @@ agents:
     system: Sota
     type: Storyline
   Aicer Emmalor:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Security
     id: 3017504
     isLocator: false
     level: 1
     name: Aicer Emmalor
-    station: 0LTQ-C V - Moon 18 - Intaki Space Police Assembly Plant
+    station: 0LTQ-C V - Moon 18 - Syndicate Space Police Assembly Plant
     stationId: 60013459
     system: 0LTQ-C
     type: Storyline
@@ -4334,24 +4334,24 @@ agents:
     system: Miroitem
     type: Basic
   Ailer Heydieles:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Security
     id: 3010410
     isLocator: true
     level: 4
     name: Ailer Heydieles
-    station: KFR-ZE VII - Moon 6 - Intaki Space Police Assembly Plant
+    station: KFR-ZE VII - Moon 6 - Syndicate Space Police Assembly Plant
     stationId: 60013456
     system: KFR-ZE
     type: Basic
   Aillaerdt Stane:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3013894
     isLocator: false
     level: 3
     name: Aillaerdt Stane
-    station: MXYS-8 IV - Moon 1 - Intaki Syndicate Treasury
+    station: MXYS-8 IV - Moon 1 - State Syndicate Treasury
     stationId: 60013543
     system: MXYS-8
     type: Basic
@@ -4433,13 +4433,13 @@ agents:
     system: Ostingele
     type: Basic
   Aimeman Wesschannis:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3017576
     isLocator: false
     level: 1
     name: Aimeman Wesschannis
-    station: M2-CF1 X - Moon 3 - Intaki Syndicate Bureau
+    station: M2-CF1 X - Moon 3 - State Syndicate Bureau
     stationId: 60013546
     system: M2-CF1
     type: Storyline
@@ -4708,13 +4708,13 @@ agents:
     system: Saisio
     type: Event
   Aishio Arilalmon:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3015945
     isLocator: false
     level: 3
     name: Aishio Arilalmon
-    station: KLYN-8 IV - Moon 14 - Intaki Syndicate Academy
+    station: KLYN-8 IV - Moon 14 - State Syndicate Academy
     stationId: 60013516
     system: KLYN-8
     type: Basic
@@ -5852,13 +5852,13 @@ agents:
     system: Villore
     type: Basic
   Alarus Taroix:
-    corporation: Intaki Commerce
+    corporation: Syndicate Commerce
     division: Mining
     id: 3015931
     isLocator: false
     level: 1
     name: Alarus Taroix
-    station: ZV-72W IX - Moon 1 - Intaki Commerce Trading Post
+    station: ZV-72W IX - Moon 1 - Syndicate Commerce Trading Post
     stationId: 60013399
     system: ZV-72W
     type: Basic
@@ -5874,13 +5874,13 @@ agents:
     system: Hemin
     type: Basic
   Alason Ormairsaire:
-    corporation: Intaki Commerce
+    corporation: Syndicate Commerce
     division: Distribution
     id: 3017459
     isLocator: false
     level: 1
     name: Alason Ormairsaire
-    station: 98Q-8O VII - Moon 16 - Intaki Commerce Trading Post
+    station: 98Q-8O VII - Moon 16 - Syndicate Commerce Trading Post
     stationId: 60013402
     system: 98Q-8O
     type: Storyline
@@ -6292,13 +6292,13 @@ agents:
     system: Enal
     type: RnD
   Aldolbod Alrogast:
-    corporation: Intaki Commerce
+    corporation: Syndicate Commerce
     division: Distribution
     id: 3015929
     isLocator: false
     level: 4
     name: Aldolbod Alrogast
-    station: X-M2LR VI - Moon 8 - Intaki Commerce Warehouse
+    station: X-M2LR VI - Moon 8 - Syndicate Commerce Warehouse
     stationId: 60013384
     system: X-M2LR
     type: Basic
@@ -6413,24 +6413,24 @@ agents:
     system: Brundakur
     type: Basic
   Alemirer Estanoiret:
-    corporation: Intaki Bank
+    corporation: Syndicate Bank
     division: Security
     id: 3017272
     isLocator: false
     level: 1
     name: Alemirer Estanoiret
-    station: FD-MLJ VII - Moon 2 - Intaki Bank Depository
+    station: FD-MLJ VII - Moon 2 - Syndicate Bank Depository
     stationId: 60013360
     system: FD-MLJ
     type: Storyline
   Alenckbroodt Ellinaicon:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Security
     id: 3017896
     isLocator: false
     level: 4
     name: Alenckbroodt Ellinaicon
-    station: 3MOG-V X - Moon 2 - Intaki Syndicate Bureau
+    station: 3MOG-V X - Moon 2 - State Syndicate Bureau
     stationId: 60013528
     system: 3MOG-V
     type: Basic
@@ -6749,9 +6749,9 @@ agents:
     isLocator: false
     level: 4
     name: Aliad Sirin
-    station: Arzad VIII - 24th Imperial Crusade Logistic Support
+    station: Starkman VIII - 24th Imperial Crusade Logistic Support
     stationId: 60015057
-    system: Arzad
+    system: Starkman
     type: FactionalWarfare
   Aliana Sanzuch:
     corporation: Royal Amarr Institute
@@ -6776,13 +6776,13 @@ agents:
     system: Kamih
     type: Basic
   Alieu Brummier:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Distribution
     id: 3013893
     isLocator: true
     level: 3
     name: Alieu Brummier
-    station: V4-L0X IV - Moon 1 - Intaki Space Police Assembly Plant
+    station: V4-L0X IV - Moon 1 - Syndicate Space Police Assembly Plant
     stationId: 60013441
     system: V4-L0X
     type: Basic
@@ -7139,13 +7139,13 @@ agents:
     system: Gicodel
     type: Storyline
   Allifrate Alavitte:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3017646
     isLocator: false
     level: 1
     name: Allifrate Alavitte
-    station: CIS-7X IX - Moon 6 - Intaki Syndicate Bureau
+    station: CIS-7X IX - Moon 6 - State Syndicate Bureau
     stationId: 60013507
     system: CIS-7X
     type: Storyline
@@ -7205,13 +7205,13 @@ agents:
     system: Sieh
     type: Basic
   Allolins Odalanne:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Security
     id: 3010404
     isLocator: false
     level: 4
     name: Allolins Odalanne
-    station: I0AB-R VI - Intaki Space Police Assembly Plant
+    station: I0AB-R VI - Syndicate Space Police Assembly Plant
     stationId: 60013414
     system: I0AB-R
     type: Basic
@@ -8052,13 +8052,13 @@ agents:
     system: Adacyne
     type: Basic
   Amane Audocella:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Security
     id: 3018216
     isLocator: false
     level: 3
     name: Amane Audocella
-    station: A-SJ8X VII - Moon 1 - Intaki Syndicate Bureau
+    station: A-SJ8X VII - Moon 1 - State Syndicate Bureau
     stationId: 60013486
     system: A-SJ8X
     type: Basic
@@ -8778,13 +8778,13 @@ agents:
     system: Eugales
     type: Basic
   Amoderia Beneure:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3013896
     isLocator: false
     level: 1
     name: Amoderia Beneure
-    station: A-ZLHX VII - Moon 2 - Intaki Syndicate Bureau
+    station: A-ZLHX VII - Moon 2 - State Syndicate Bureau
     stationId: 60013492
     system: A-ZLHX
     type: Basic
@@ -9042,13 +9042,13 @@ agents:
     system: Illamur
     type: Basic
   Amytier Lallateblan:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3010444
     isLocator: false
     level: 3
     name: Amytier Lallateblan
-    station: VSIG-K VIII - Moon 1 - Intaki Syndicate Bureau
+    station: VSIG-K VIII - Moon 1 - State Syndicate Bureau
     stationId: 60013504
     system: VSIG-K
     type: Basic
@@ -9086,13 +9086,13 @@ agents:
     system: Naka
     type: Basic
   Anais Montvlyrtier:
-    corporation: Intaki Commerce
+    corporation: Syndicate Commerce
     division: Distribution
     id: 3010389
     isLocator: false
     level: 1
     name: Anais Montvlyrtier
-    station: F67E-Q VIII - Moon 2 - Intaki Commerce Trading Post
+    station: F67E-Q VIII - Moon 2 - Syndicate Commerce Trading Post
     stationId: 60013381
     system: F67E-Q
     type: Basic
@@ -9207,13 +9207,13 @@ agents:
     system: Gheth
     type: Basic
   Ancaunnouge Alillon:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Security
     id: 3010412
     isLocator: true
     level: 2
     name: Ancaunnouge Alillon
-    station: RLL-9R IX - Intaki Space Police Assembly Plant
+    station: RLL-9R IX - Syndicate Space Police Assembly Plant
     stationId: 60013423
     system: RLL-9R
     type: Basic
@@ -9240,13 +9240,13 @@ agents:
     system: Mollin
     type: Event
   Ancemel Baliaerdt:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Security
     id: 3010435
     isLocator: false
     level: 2
     name: Ancemel Baliaerdt
-    station: 31-MLU X - Moon 8 - Intaki Syndicate Bureau
+    station: 31-MLU X - Moon 8 - State Syndicate Bureau
     stationId: 60013489
     system: 31-MLU
     type: Basic
@@ -9505,13 +9505,13 @@ agents:
     system: Ennur
     type: Basic
   Andenoules Wysalan:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3018305
     isLocator: false
     level: 3
     name: Andenoules Wysalan
-    station: A-SJ8X VII - Moon 1 - Intaki Syndicate Bureau
+    station: A-SJ8X VII - Moon 1 - State Syndicate Bureau
     stationId: 60013486
     system: A-SJ8X
     type: Basic
@@ -9857,13 +9857,13 @@ agents:
     system: Amo
     type: FactionalWarfare
   Angast Leg:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Security
     id: 3015952
     isLocator: false
     level: 2
     name: Angast Leg
-    station: VLGD-R III - Moon 2 - Intaki Syndicate Academy
+    station: VLGD-R III - Moon 2 - State Syndicate Academy
     stationId: 60013477
     system: VLGD-R
     type: Basic
@@ -10968,13 +10968,13 @@ agents:
     system: Trossere
     type: Career
   Antonede Alst:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3010443
     isLocator: false
     level: 1
     name: Antonede Alst
-    station: KLYN-8 IV - Moon 14 - Intaki Syndicate Academy
+    station: KLYN-8 IV - Moon 14 - State Syndicate Academy
     stationId: 60013516
     system: KLYN-8
     type: Basic
@@ -11529,13 +11529,13 @@ agents:
     system: Adiere
     type: Basic
   Apouttemes Baustiste:
-    corporation: Intaki Bank
+    corporation: Syndicate Bank
     division: Distribution
     id: 3017890
     isLocator: false
     level: 4
     name: Apouttemes Baustiste
-    station: X-BV98 VIII - Moon 5 - Intaki Bank Depository
+    station: X-BV98 VIII - Moon 5 - Syndicate Bank Depository
     stationId: 60013357
     system: X-BV98
     type: Basic
@@ -11826,13 +11826,13 @@ agents:
     system: Nishah
     type: EpicArc
   Araline Fleudette:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3015948
     isLocator: false
     level: 1
     name: Araline Fleudette
-    station: K5-JRD VIII - Moon 2 - Intaki Syndicate Bureau
+    station: K5-JRD VIII - Moon 2 - State Syndicate Bureau
     stationId: 60013471
     system: K5-JRD
     type: Basic
@@ -11980,13 +11980,13 @@ agents:
     system: Arzi
     type: Basic
   Aranza Seyron:
-    corporation: Intaki Bank
+    corporation: Syndicate Bank
     division: Distribution
     id: 3010386
     isLocator: true
     level: 3
     name: Aranza Seyron
-    station: TXW-EI IX - Moon 2 - Intaki Bank Depository
+    station: TXW-EI IX - Moon 2 - Syndicate Bank Depository
     stationId: 60013372
     system: TXW-EI
     type: Basic
@@ -12365,13 +12365,13 @@ agents:
     system: Semiki
     type: Basic
   Archattirain Haseverie:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Security
     id: 3018213
     isLocator: false
     level: 3
     name: Archattirain Haseverie
-    station: EF-F36 III - Moon 1 - Intaki Space Police Logistic Support
+    station: EF-F36 III - Moon 1 - Syndicate Space Police Logistic Support
     stationId: 60013429
     system: EF-F36
     type: Basic
@@ -13234,13 +13234,13 @@ agents:
     system: Elonaya
     type: Basic
   Arkell Tatetur:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3015940
     isLocator: false
     level: 2
     name: Arkell Tatetur
-    station: 3MOG-V X - Moon 2 - Intaki Syndicate Bureau
+    station: 3MOG-V X - Moon 2 - State Syndicate Bureau
     stationId: 60013528
     system: 3MOG-V
     type: Basic
@@ -13729,13 +13729,13 @@ agents:
     system: Sagain
     type: Basic
   Arnanare Anchel:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Security
     id: 3010420
     isLocator: true
     level: 4
     name: Arnanare Anchel
-    station: 6-CZ49 VI - Moon 6 - Intaki Syndicate Bureau
+    station: 6-CZ49 VI - Moon 6 - State Syndicate Bureau
     stationId: 60013549
     system: 6-CZ49
     type: Basic
@@ -14202,13 +14202,13 @@ agents:
     system: Stetille
     type: Basic
   Aronah Aziah:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3015942
     isLocator: false
     level: 2
     name: Aronah Aziah
-    station: A-SJ8X VII - Moon 1 - Intaki Syndicate Bureau
+    station: A-SJ8X VII - Moon 1 - State Syndicate Bureau
     stationId: 60013486
     system: A-SJ8X
     type: Basic
@@ -16029,13 +16029,13 @@ agents:
     system: Pertnineere
     type: Basic
   Asohela Hehkonen:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Security
     id: 3015937
     isLocator: false
     level: 4
     name: Asohela Hehkonen
-    station: RLL-9R IX - Intaki Space Police Assembly Plant
+    station: RLL-9R IX - Syndicate Space Police Assembly Plant
     stationId: 60013423
     system: RLL-9R
     type: Basic
@@ -16128,13 +16128,13 @@ agents:
     system: Litiura
     type: Basic
   Aspant Sairuttire:
-    corporation: Intaki Commerce
+    corporation: Syndicate Commerce
     division: Mining
     id: 3010390
     isLocator: false
     level: 3
     name: Aspant Sairuttire
-    station: X-M2LR VI - Moon 8 - Intaki Commerce Warehouse
+    station: X-M2LR VI - Moon 8 - Syndicate Commerce Warehouse
     stationId: 60013384
     system: X-M2LR
     type: Basic
@@ -16326,13 +16326,13 @@ agents:
     system: Aclan
     type: Basic
   Asson Eules:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Security
     id: 3017434
     isLocator: false
     level: 1
     name: Asson Eules
-    station: Y-W6GF IX - Moon 3 - Intaki Syndicate Bureau
+    station: Y-W6GF IX - Moon 3 - State Syndicate Bureau
     stationId: 60013510
     system: Y-W6GF
     type: Storyline
@@ -17404,13 +17404,13 @@ agents:
     system: Maturat
     type: Storyline
   Atur Aeskana:
-    corporation: Intaki Commerce
+    corporation: Syndicate Commerce
     division: Distribution
     id: 3015933
     isLocator: false
     level: 2
     name: Atur Aeskana
-    station: DP34-U V - Moon 1 - Intaki Commerce Trading Post
+    station: DP34-U V - Moon 1 - Syndicate Commerce Trading Post
     stationId: 60013393
     system: DP34-U
     type: Basic
@@ -17569,13 +17569,13 @@ agents:
     system: Stegette
     type: Event
   Aubulle Sougnieurck:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Security
     id: 3010405
     isLocator: true
     level: 3
     name: Aubulle Sougnieurck
-    station: BMNV-P XI - Moon 11 - Intaki Space Police Assembly Plant
+    station: BMNV-P XI - Moon 11 - Syndicate Space Police Assembly Plant
     stationId: 60013462
     system: BMNV-P
     type: Basic
@@ -18042,13 +18042,13 @@ agents:
     system: Arraron
     type: Basic
   Aundur Mulenzo:
-    corporation: Intaki Commerce
+    corporation: Syndicate Commerce
     division: Distribution
     id: 3015928
     isLocator: false
     level: 4
     name: Aundur Mulenzo
-    station: DP34-U V - Moon 1 - Intaki Commerce Trading Post
+    station: DP34-U V - Moon 1 - Syndicate Commerce Trading Post
     stationId: 60013393
     system: DP34-U
     type: Basic
@@ -18438,13 +18438,13 @@ agents:
     system: Yarebap
     type: Basic
   Aure Oune:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3018304
     isLocator: false
     level: 3
     name: Aure Oune
-    station: 3MOG-V X - Moon 2 - Intaki Syndicate Bureau
+    station: 3MOG-V X - Moon 2 - State Syndicate Bureau
     stationId: 60013528
     system: 3MOG-V
     type: Basic
@@ -18592,13 +18592,13 @@ agents:
     system: Villore
     type: Basic
   Aurmia Cariot:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Security
     id: 3010425
     isLocator: false
     level: 1
     name: Aurmia Cariot
-    station: T22-QI V - Moon 14 - Intaki Syndicate Academy
+    station: T22-QI V - Moon 14 - State Syndicate Academy
     stationId: 60013525
     system: T22-QI
     type: Basic
@@ -18658,13 +18658,13 @@ agents:
     system: IAWJ-X
     type: Basic
   Auroroial Lonchenoire:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Security
     id: 3017291
     isLocator: false
     level: 1
     name: Auroroial Lonchenoire
-    station: RLL-9R IX - Intaki Space Police Assembly Plant
+    station: RLL-9R IX - Syndicate Space Police Assembly Plant
     stationId: 60013423
     system: RLL-9R
     type: Storyline
@@ -19109,13 +19109,13 @@ agents:
     system: Umokka
     type: Basic
   Autlue Dissel:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Security
     id: 3010403
     isLocator: true
     level: 4
     name: Autlue Dissel
-    station: IIRH-G VIII - Intaki Space Police Logistic Support
+    station: IIRH-G VIII - Syndicate Space Police Logistic Support
     stationId: 60013411
     system: IIRH-G
     type: Basic
@@ -19483,13 +19483,13 @@ agents:
     system: Atlulle
     type: RnD
   Avelet Vlielync:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Security
     id: 3017893
     isLocator: false
     level: 4
     name: Avelet Vlielync
-    station: Poitot VI - Moon 17 - Intaki Space Police Assembly Plant
+    station: Poitot VI - Moon 17 - Syndicate Space Police Assembly Plant
     stationId: 60013405
     system: Poitot
     type: Basic
@@ -19736,13 +19736,13 @@ agents:
     system: 37S-KO
     type: Event
   Avoralie Cente:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Security
     id: 3010398
     isLocator: false
     level: 5
     name: Avoralie Cente
-    station: FD-MLJ VII - Moon 4 - Intaki Space Police Assembly Plant
+    station: FD-MLJ VII - Moon 4 - Syndicate Space Police Assembly Plant
     stationId: 60013408
     system: FD-MLJ
     type: Event
@@ -21419,13 +21419,13 @@ agents:
     system: Aphend
     type: Basic
   Batere Auron:
-    corporation: Intaki Commerce
+    corporation: Syndicate Commerce
     division: Distribution
     id: 3013887
     isLocator: false
     level: 1
     name: Batere Auron
-    station: PC9-AY III - Intaki Commerce Trading Post
+    station: PC9-AY III - Syndicate Commerce Trading Post
     stationId: 60013387
     system: PC9-AY
     type: Basic
@@ -21870,13 +21870,13 @@ agents:
     system: Sarum Prime
     type: Event
   Beedaener Handriveau:
-    corporation: Intaki Commerce
+    corporation: Syndicate Commerce
     division: Distribution
     id: 3013888
     isLocator: false
     level: 2
     name: Beedaener Handriveau
-    station: 98Q-8O VII - Moon 16 - Intaki Commerce Trading Post
+    station: 98Q-8O VII - Moon 16 - Syndicate Commerce Trading Post
     stationId: 60013402
     system: 98Q-8O
     type: Basic
@@ -22101,13 +22101,13 @@ agents:
     system: Aulbres
     type: Concord
   Bemps Latault:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Security
     id: 3010424
     isLocator: false
     level: 2
     name: Bemps Latault
-    station: T22-QI VI - Moon 6 - Intaki Syndicate Academy
+    station: T22-QI VI - Moon 6 - State Syndicate Academy
     stationId: 60013522
     system: T22-QI
     type: Basic
@@ -22266,13 +22266,13 @@ agents:
     system: 37S-KO
     type: Storyline
   Benvodis Androy:
-    corporation: Intaki Bank
+    corporation: Syndicate Bank
     division: Distribution
     id: 3010387
     isLocator: false
     level: 4
     name: Benvodis Androy
-    station: KLYN-8 II - Moon 14 - Intaki Bank Depository
+    station: KLYN-8 II - Moon 14 - Syndicate Bank Depository
     stationId: 60013375
     system: KLYN-8
     type: Basic
@@ -22783,13 +22783,13 @@ agents:
     system: Pamah
     type: Basic
   Biessche Cienc:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3010431
     isLocator: false
     level: 3
     name: Biessche Cienc
-    station: MXYS-8 IV - Moon 1 - Intaki Syndicate Treasury
+    station: MXYS-8 IV - Moon 1 - State Syndicate Treasury
     stationId: 60013543
     system: MXYS-8
     type: Basic
@@ -23707,13 +23707,13 @@ agents:
     system: 54-VNO
     type: Basic
   Bomerin Joghorare:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3015941
     isLocator: false
     level: 2
     name: Bomerin Joghorare
-    station: 9GYL-O VI - Moon 16 - Intaki Syndicate Bureau
+    station: 9GYL-O VI - Moon 16 - State Syndicate Bureau
     stationId: 60013474
     system: 9GYL-O
     type: Basic
@@ -23905,13 +23905,13 @@ agents:
     system: 6-HFD6
     type: Basic
   Borrin Aubonnie:
-    corporation: Intaki Commerce
+    corporation: Syndicate Commerce
     division: Security
     id: 3013886
     isLocator: false
     level: 3
     name: Borrin Aubonnie
-    station: MXYS-8 II - Intaki Commerce Warehouse
+    station: MXYS-8 II - Syndicate Commerce Warehouse
     stationId: 60013396
     system: MXYS-8
     type: Basic
@@ -24213,13 +24213,13 @@ agents:
     system: Arittant
     type: Basic
   Bradolle Ogulier:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Security
     id: 3017897
     isLocator: false
     level: 4
     name: Bradolle Ogulier
-    station: A-SJ8X VII - Moon 1 - Intaki Syndicate Bureau
+    station: A-SJ8X VII - Moon 1 - State Syndicate Bureau
     stationId: 60013486
     system: A-SJ8X
     type: Basic
@@ -24653,13 +24653,13 @@ agents:
     system: Inghenges
     type: Basic
   Brouneva Daria:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Security
     id: 3010411
     isLocator: true
     level: 4
     name: Brouneva Daria
-    station: 57-YRU IV - Moon 9 - Intaki Space Police Logistic Support
+    station: 57-YRU IV - Moon 9 - Syndicate Space Police Logistic Support
     stationId: 60013426
     system: 57-YRU
     type: Basic
@@ -24818,13 +24818,13 @@ agents:
     system: Jaschercis
     type: Basic
   Brybbier Tarartault:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3018123
     isLocator: false
     level: 4
     name: Brybbier Tarartault
-    station: A-SJ8X VII - Moon 1 - Intaki Syndicate Bureau
+    station: A-SJ8X VII - Moon 1 - State Syndicate Bureau
     stationId: 60013486
     system: A-SJ8X
     type: Basic
@@ -24939,13 +24939,13 @@ agents:
     system: Mandoo
     type: Basic
   Buin Archyrseult:
-    corporation: Intaki Commerce
+    corporation: Syndicate Commerce
     division: Distribution
     id: 3010396
     isLocator: true
     level: 2
     name: Buin Archyrseult
-    station: 98Q-8O VII - Moon 16 - Intaki Commerce Trading Post
+    station: 98Q-8O VII - Moon 16 - Syndicate Commerce Trading Post
     stationId: 60013402
     system: 98Q-8O
     type: Basic
@@ -25522,13 +25522,13 @@ agents:
     system: Onazel
     type: Basic
   Camatrire Adodoure:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Security
     id: 3018032
     isLocator: false
     level: 4
     name: Camatrire Adodoure
-    station: EF-F36 III - Moon 1 - Intaki Space Police Logistic Support
+    station: EF-F36 III - Moon 1 - Syndicate Space Police Logistic Support
     stationId: 60013429
     system: EF-F36
     type: Basic
@@ -25731,13 +25731,13 @@ agents:
     system: Manifest
     type: EpicArc
   Casschaemena Eurawyns:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Security
     id: 3013892
     isLocator: false
     level: 2
     name: Casschaemena Eurawyns
-    station: IIRH-G VIII - Intaki Space Police Logistic Support
+    station: IIRH-G VIII - Syndicate Space Police Logistic Support
     stationId: 60013411
     system: IIRH-G
     type: Basic
@@ -26017,13 +26017,13 @@ agents:
     system: Bereye
     type: Basic
   Chalandre Debussche:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Security
     id: 3015951
     isLocator: false
     level: 2
     name: Chalandre Debussche
-    station: KLYN-8 IV - Moon 14 - Intaki Syndicate Academy
+    station: KLYN-8 IV - Moon 14 - State Syndicate Academy
     stationId: 60013516
     system: KLYN-8
     type: Basic
@@ -26149,13 +26149,13 @@ agents:
     system: Uosusuokko
     type: Basic
   Chamaert Oillard:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Security
     id: 3010432
     isLocator: false
     level: 3
     name: Chamaert Oillard
-    station: 5-FGQI V - Moon 13 - Intaki Syndicate Academy
+    station: 5-FGQI V - Moon 13 - State Syndicate Academy
     stationId: 60013534
     system: 5-FGQI
     type: Basic
@@ -26573,9 +26573,9 @@ agents:
     isLocator: true
     level: 3
     name: Charthas Zulih
-    station: Arzad VIII - 24th Imperial Crusade Logistic Support
+    station: Starkman VIII - 24th Imperial Crusade Logistic Support
     stationId: 60015057
-    system: Arzad
+    system: Starkman
     type: FactionalWarfare
   Chatoba Saloti:
     corporation: Amarr Constructions
@@ -26589,13 +26589,13 @@ agents:
     system: Myyhera
     type: Basic
   Chattinck Lalycer:
-    corporation: Intaki Bank
+    corporation: Syndicate Bank
     division: Distribution
     id: 3010385
     isLocator: true
     level: 4
     name: Chattinck Lalycer
-    station: TXW-EI I - Intaki Bank Depository
+    station: TXW-EI I - Syndicate Bank Depository
     stationId: 60013369
     system: TXW-EI
     type: Basic
@@ -26875,13 +26875,13 @@ agents:
     system: Yarebap
     type: Basic
   Chilela Kandash:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3015946
     isLocator: false
     level: 3
     name: Chilela Kandash
-    station: M2-CF1 X - Moon 3 - Intaki Syndicate Bureau
+    station: M2-CF1 X - Moon 3 - State Syndicate Bureau
     stationId: 60013546
     system: M2-CF1
     type: Basic
@@ -27480,13 +27480,13 @@ agents:
     system: Jel
     type: Storyline
   Cloul Soeillindre:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3013895
     isLocator: true
     level: 2
     name: Cloul Soeillindre
-    station: KLYN-8 IV - Moon 14 - Intaki Syndicate Academy
+    station: KLYN-8 IV - Moon 14 - State Syndicate Academy
     stationId: 60013516
     system: KLYN-8
     type: Basic
@@ -27920,13 +27920,13 @@ agents:
     system: Airaken
     type: Storyline
   Cosson Amarancke:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Security
     id: 3010415
     isLocator: false
     level: 1
     name: Cosson Amarancke
-    station: S-U8A4 V - Intaki Space Police Logistic Support
+    station: S-U8A4 V - Syndicate Space Police Logistic Support
     stationId: 60013447
     system: S-U8A4
     type: Basic
@@ -27953,13 +27953,13 @@ agents:
     system: WEQT-K
     type: Basic
   Couneriese Meuldia:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Security
     id: 3018035
     isLocator: false
     level: 4
     name: Couneriese Meuldia
-    station: A-SJ8X VII - Moon 1 - Intaki Syndicate Bureau
+    station: A-SJ8X VII - Moon 1 - State Syndicate Bureau
     stationId: 60013486
     system: A-SJ8X
     type: Basic
@@ -28383,13 +28383,13 @@ agents:
     system: Villore
     type: Event
   Daeritte Yvegot:
-    corporation: Intaki Commerce
+    corporation: Syndicate Commerce
     division: Distribution
     id: 3010393
     isLocator: false
     level: 3
     name: Daeritte Yvegot
-    station: DP34-U V - Moon 1 - Intaki Commerce Trading Post
+    station: DP34-U V - Moon 1 - Syndicate Commerce Trading Post
     stationId: 60013393
     system: DP34-U
     type: Basic
@@ -29813,24 +29813,24 @@ agents:
     system: Amygnon
     type: Basic
   Dewnellin Larie:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3018122
     isLocator: false
     level: 4
     name: Dewnellin Larie
-    station: 3MOG-V X - Moon 2 - Intaki Syndicate Bureau
+    station: 3MOG-V X - Moon 2 - State Syndicate Bureau
     stationId: 60013528
     system: 3MOG-V
     type: Basic
   Dhanders Failanard:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Security
     id: 3010446
     isLocator: false
     level: 4
     name: Dhanders Failanard
-    station: CIS-7X IX - Moon 6 - Intaki Syndicate Bureau
+    station: CIS-7X IX - Moon 6 - State Syndicate Bureau
     stationId: 60013507
     system: CIS-7X
     type: Basic
@@ -30418,13 +30418,13 @@ agents:
     system: Riavayed
     type: Basic
   Doufecteau Pettinck:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Security
     id: 3010414
     isLocator: false
     level: 4
     name: Doufecteau Pettinck
-    station: GRNJ-3 III - Intaki Space Police Testing Facilities
+    station: GRNJ-3 III - Syndicate Space Police Testing Facilities
     stationId: 60013432
     system: GRNJ-3
     type: Basic
@@ -30506,13 +30506,13 @@ agents:
     system: Tanoo
     type: EpicArc
   Dovrin Vellaroutte:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Security
     id: 3018215
     isLocator: false
     level: 3
     name: Dovrin Vellaroutte
-    station: 3MOG-V X - Moon 2 - Intaki Syndicate Bureau
+    station: 3MOG-V X - Moon 2 - State Syndicate Bureau
     stationId: 60013528
     system: 3MOG-V
     type: Basic
@@ -30649,13 +30649,13 @@ agents:
     system: RSS-KA
     type: Storyline
   Dubbin Alpuellin:
-    corporation: Intaki Commerce
+    corporation: Syndicate Commerce
     division: Distribution
     id: 3017892
     isLocator: false
     level: 4
     name: Dubbin Alpuellin
-    station: F67E-Q VIII - Moon 2 - Intaki Commerce Trading Post
+    station: F67E-Q VIII - Moon 2 - Syndicate Commerce Trading Post
     stationId: 60013381
     system: F67E-Q
     type: Basic
@@ -30869,24 +30869,24 @@ agents:
     system: Agaullores
     type: Basic
   Dursatsins Thirsier:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3010418
     isLocator: false
     level: 4
     name: Dursatsins Thirsier
-    station: 2X-PQG III - Moon 17 - Intaki Syndicate Academy
+    station: 2X-PQG III - Moon 17 - State Syndicate Academy
     stationId: 60013468
     system: 2X-PQG
     type: Basic
   Dursirinier Sucilevre:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Security
     id: 3017691
     isLocator: false
     level: 1
     name: Dursirinier Sucilevre
-    station: GRNJ-3 III - Intaki Space Police Testing Facilities
+    station: GRNJ-3 III - Syndicate Space Police Testing Facilities
     stationId: 60013432
     system: GRNJ-3
     type: Storyline
@@ -31573,13 +31573,13 @@ agents:
     system: Polfaly
     type: Basic
   Edmanan Vattaux:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3010423
     isLocator: true
     level: 3
     name: Edmanan Vattaux
-    station: T22-QI VI - Moon 12 - Intaki Syndicate Academy
+    station: T22-QI VI - Moon 12 - State Syndicate Academy
     stationId: 60013519
     system: T22-QI
     type: Basic
@@ -32970,13 +32970,13 @@ agents:
     system: Ansalle
     type: Basic
   Elacan Artalin:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Security
     id: 3010397
     isLocator: false
     level: 1
     name: Elacan Artalin
-    station: Poitot VI - Moon 17 - Intaki Space Police Assembly Plant
+    station: Poitot VI - Moon 17 - Syndicate Space Police Assembly Plant
     stationId: 60013405
     system: Poitot
     type: Basic
@@ -33861,13 +33861,13 @@ agents:
     system: Grispire
     type: Basic
   Emeersch Georreroron:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Security
     id: 3010427
     isLocator: false
     level: 5
     name: Emeersch Georreroron
-    station: A-ZLHX XI - Moon 1 - Intaki Syndicate Bureau
+    station: A-ZLHX XI - Moon 1 - State Syndicate Bureau
     stationId: 60013495
     system: A-ZLHX
     type: Event
@@ -34147,13 +34147,13 @@ agents:
     system: Ranni
     type: Basic
   Enalalon Achaert:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Security
     id: 3018031
     isLocator: false
     level: 4
     name: Enalalon Achaert
-    station: Poitot VI - Moon 17 - Intaki Space Police Assembly Plant
+    station: Poitot VI - Moon 17 - Syndicate Space Police Assembly Plant
     stationId: 60013405
     system: Poitot
     type: Basic
@@ -34951,13 +34951,13 @@ agents:
     system: Annaro
     type: Basic
   Erdaron Ware:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Distribution
     id: 3017327
     isLocator: false
     level: 1
     name: Erdaron Ware
-    station: V4-L0X IV - Moon 1 - Intaki Space Police Assembly Plant
+    station: V4-L0X IV - Moon 1 - Syndicate Space Police Assembly Plant
     stationId: 60013441
     system: V4-L0X
     type: Storyline
@@ -35160,13 +35160,13 @@ agents:
     system: Annaro
     type: Basic
   Erieves Orvecel:
-    corporation: Intaki Bank
+    corporation: Syndicate Bank
     division: Security
     id: 3013885
     isLocator: false
     level: 1
     name: Erieves Orvecel
-    station: ZN0-SR V - Moon 7 - Intaki Bank Depository
+    station: ZN0-SR V - Moon 7 - Syndicate Bank Depository
     stationId: 60013363
     system: ZN0-SR
     type: Basic
@@ -35754,13 +35754,13 @@ agents:
     system: Serpentis Prime
     type: Basic
   Ertlie Gere:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Security
     id: 3010430
     isLocator: true
     level: 4
     name: Ertlie Gere
-    station: I0AB-R VI - Moon 2 - Intaki Syndicate Bureau
+    station: I0AB-R VI - Moon 2 - State Syndicate Bureau
     stationId: 60013537
     system: I0AB-R
     type: Basic
@@ -36150,13 +36150,13 @@ agents:
     system: Ravarin
     type: Basic
   Esmerainon Adoutte:
-    corporation: Intaki Commerce
+    corporation: Syndicate Commerce
     division: Distribution
     id: 3017290
     isLocator: false
     level: 1
     name: Esmerainon Adoutte
-    station: DP34-U V - Moon 1 - Intaki Commerce Trading Post
+    station: DP34-U V - Moon 1 - Syndicate Commerce Trading Post
     stationId: 60013393
     system: DP34-U
     type: Storyline
@@ -36172,13 +36172,13 @@ agents:
     system: PFP-GU
     type: Basic
   Esmittault Quitier:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3018214
     isLocator: false
     level: 3
     name: Esmittault Quitier
-    station: Poitot V - Moon 14 - Intaki Syndicate Bureau
+    station: Poitot V - Moon 14 - State Syndicate Bureau
     stationId: 60013465
     system: Poitot
     type: Basic
@@ -36271,13 +36271,13 @@ agents:
     system: Alenia
     type: RnD
   Espirose Andreditte:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3010417
     isLocator: false
     level: 1
     name: Espirose Andreditte
-    station: Poitot V - Moon 14 - Intaki Syndicate Bureau
+    station: Poitot V - Moon 14 - State Syndicate Bureau
     stationId: 60013465
     system: Poitot
     type: Basic
@@ -37195,13 +37195,13 @@ agents:
     system: Orduin
     type: Basic
   Eviane Arorin:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3015943
     isLocator: false
     level: 2
     name: Eviane Arorin
-    station: VLGD-R III - Moon 2 - Intaki Syndicate Academy
+    station: VLGD-R III - Moon 2 - State Syndicate Academy
     stationId: 60013477
     system: VLGD-R
     type: Basic
@@ -38834,13 +38834,13 @@ agents:
     system: Adiere
     type: Basic
   Fluekele Arrodet:
-    corporation: Intaki Commerce
+    corporation: Syndicate Commerce
     division: Security
     id: 3010392
     isLocator: true
     level: 2
     name: Fluekele Arrodet
-    station: PC9-AY VIII - Moon 7 - Intaki Commerce Warehouse
+    station: PC9-AY VIII - Moon 7 - Syndicate Commerce Warehouse
     stationId: 60013390
     system: PC9-AY
     type: Basic
@@ -39032,13 +39032,13 @@ agents:
     system: Pochelympe
     type: Basic
   Forecque Wennier:
-    corporation: Intaki Bank
+    corporation: Syndicate Bank
     division: Distribution
     id: 3017891
     isLocator: false
     level: 4
     name: Forecque Wennier
-    station: D85-VD VII - Intaki Bank Vault
+    station: D85-VD VII - Syndicate Bank Vault
     stationId: 60013378
     system: D85-VD
     type: Basic
@@ -39230,13 +39230,13 @@ agents:
     system: Ridoner
     type: Storyline
   Fre Soulobert:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3010419
     isLocator: false
     level: 3
     name: Fre Soulobert
-    station: K5-JRD VIII - Moon 2 - Intaki Syndicate Bureau
+    station: K5-JRD VIII - Moon 2 - State Syndicate Bureau
     stationId: 60013471
     system: K5-JRD
     type: Basic
@@ -39450,13 +39450,13 @@ agents:
     system: Tindfjalla
     type: Basic
   Frollimmes Gois:
-    corporation: Intaki Bank
+    corporation: Syndicate Bank
     division: Distribution
     id: 3018209
     isLocator: false
     level: 3
     name: Frollimmes Gois
-    station: X-BV98 VIII - Moon 5 - Intaki Bank Depository
+    station: X-BV98 VIII - Moon 5 - Syndicate Bank Depository
     stationId: 60013357
     system: X-BV98
     type: Basic
@@ -39813,13 +39813,13 @@ agents:
     system: Motsu
     type: Basic
   Fusbenne Attens:
-    corporation: Intaki Bank
+    corporation: Syndicate Bank
     division: Distribution
     id: 3010383
     isLocator: false
     level: 2
     name: Fusbenne Attens
-    station: ZN0-SR V - Moon 7 - Intaki Bank Depository
+    station: ZN0-SR V - Moon 7 - Syndicate Bank Depository
     stationId: 60013363
     system: ZN0-SR
     type: Basic
@@ -40033,13 +40033,13 @@ agents:
     system: Cat
     type: Basic
   Gagentrent Annonon:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3015947
     isLocator: false
     level: 1
     name: Gagentrent Annonon
-    station: A-ZLHX XI - Moon 1 - Intaki Syndicate Bureau
+    station: A-ZLHX XI - Moon 1 - State Syndicate Bureau
     stationId: 60013495
     system: A-ZLHX
     type: Basic
@@ -41199,13 +41199,13 @@ agents:
     system: Vestouve
     type: Basic
   Geripiette Ergiers:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Distribution
     id: 3010407
     isLocator: true
     level: 3
     name: Geripiette Ergiers
-    station: 9GYL-O V - Moon 13 - Intaki Space Police Assembly Plant
+    station: 9GYL-O V - Moon 13 - Syndicate Space Police Assembly Plant
     stationId: 60013435
     system: 9GYL-O
     type: Basic
@@ -41628,13 +41628,13 @@ agents:
     system: Leva
     type: Basic
   Gidrine Slassulle:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Security
     id: 3010408
     isLocator: false
     level: 2
     name: Gidrine Slassulle
-    station: VLGD-R V - Moon 3 - Intaki Space Police Logistic Support
+    station: VLGD-R V - Moon 3 - Syndicate Space Police Logistic Support
     stationId: 60013438
     system: VLGD-R
     type: Basic
@@ -41705,13 +41705,13 @@ agents:
     system: Vlillirier
     type: Basic
   Gilalis Vastinck:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3010436
     isLocator: false
     level: 2
     name: Gilalis Vastinck
-    station: RF-GGF V - Intaki Syndicate Academy
+    station: RF-GGF V - State Syndicate Academy
     stationId: 60013483
     system: RF-GGF
     type: Basic
@@ -41771,13 +41771,13 @@ agents:
     system: Nordar
     type: Basic
   Gingire Anchave:
-    corporation: Intaki Bank
+    corporation: Syndicate Bank
     division: Distribution
     id: 3017471
     isLocator: false
     level: 1
     name: Gingire Anchave
-    station: ZN0-SR V - Moon 7 - Intaki Bank Depository
+    station: ZN0-SR V - Moon 7 - Syndicate Bank Depository
     stationId: 60013363
     system: ZN0-SR
     type: Storyline
@@ -42893,13 +42893,13 @@ agents:
     system: Thelan
     type: Basic
   Groete Nilalle:
-    corporation: Intaki Bank
+    corporation: Syndicate Bank
     division: Security
     id: 3013881
     isLocator: false
     level: 4
     name: Groete Nilalle
-    station: TXW-EI IX - Moon 2 - Intaki Bank Depository
+    station: TXW-EI IX - Moon 2 - Syndicate Bank Depository
     stationId: 60013372
     system: TXW-EI
     type: Basic
@@ -43058,13 +43058,13 @@ agents:
     system: Boystin
     type: Basic
   Gue Mouey:
-    corporation: Intaki Commerce
+    corporation: Syndicate Commerce
     division: Distribution
     id: 3018720
     isLocator: false
     level: 1
     name: Gue Mouey
-    station: F67E-Q VIII - Moon 2 - Intaki Commerce Trading Post
+    station: F67E-Q VIII - Moon 2 - Syndicate Commerce Trading Post
     stationId: 60013381
     system: F67E-Q
     type: Event
@@ -43168,13 +43168,13 @@ agents:
     system: Brapelille
     type: Basic
   Guispon Meganier:
-    corporation: Intaki Bank
+    corporation: Syndicate Bank
     division: Distribution
     id: 3013882
     isLocator: false
     level: 3
     name: Guispon Meganier
-    station: TXW-EI I - Intaki Bank Depository
+    station: TXW-EI I - Syndicate Bank Depository
     stationId: 60013369
     system: TXW-EI
     type: Basic
@@ -43311,13 +43311,13 @@ agents:
     system: Stirht
     type: Storyline
   Gungran Stelur:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3015944
     isLocator: false
     level: 1
     name: Gungran Stelur
-    station: 9GYL-O V - Moon 9 - Intaki Syndicate Bureau
+    station: 9GYL-O V - Moon 9 - State Syndicate Bureau
     stationId: 60013480
     system: 9GYL-O
     type: Basic
@@ -45071,13 +45071,13 @@ agents:
     system: Herila
     type: Basic
   Hanckere Octirant:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3018269
     isLocator: false
     level: 3
     name: Hanckere Octirant
-    station: A-SJ8X VII - Moon 1 - Intaki Syndicate Bureau
+    station: A-SJ8X VII - Moon 1 - State Syndicate Bureau
     stationId: 60013486
     system: A-SJ8X
     type: Basic
@@ -46402,13 +46402,13 @@ agents:
     system: Auga
     type: Basic
   Hedarilot Faurent:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3010433
     isLocator: false
     level: 3
     name: Hedarilot Faurent
-    station: 3KNK-A IX - Moon 12 - Intaki Syndicate Bureau
+    station: 3KNK-A IX - Moon 12 - State Syndicate Bureau
     stationId: 60013531
     system: 3KNK-A
     type: Basic
@@ -46743,13 +46743,13 @@ agents:
     system: Isanamo
     type: Basic
   Heine Dalmon:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Security
     id: 3013890
     isLocator: false
     level: 1
     name: Heine Dalmon
-    station: S-U8A4 V - Intaki Space Police Logistic Support
+    station: S-U8A4 V - Syndicate Space Police Logistic Support
     stationId: 60013447
     system: S-U8A4
     type: Basic
@@ -47161,13 +47161,13 @@ agents:
     system: Silen
     type: Basic
   Heneque Mornodire:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3010439
     isLocator: true
     level: 1
     name: Heneque Mornodire
-    station: 9GYL-O V - Moon 9 - Intaki Syndicate Bureau
+    station: 9GYL-O V - Moon 9 - State Syndicate Bureau
     stationId: 60013480
     system: 9GYL-O
     type: Basic
@@ -49372,13 +49372,13 @@ agents:
     system: Riavayed
     type: Basic
   Hoostemiron Allane:
-    corporation: Intaki Bank
+    corporation: Syndicate Bank
     division: Distribution
     id: 3010381
     isLocator: false
     level: 1
     name: Hoostemiron Allane
-    station: X-BV98 VIII - Moon 5 - Intaki Bank Depository
+    station: X-BV98 VIII - Moon 5 - Syndicate Bank Depository
     stationId: 60013357
     system: X-BV98
     type: Basic
@@ -50142,13 +50142,13 @@ agents:
     system: Halle
     type: Basic
   Hummire Gaunt:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Security
     id: 3013891
     isLocator: true
     level: 4
     name: Hummire Gaunt
-    station: RLL-9R IX - Intaki Space Police Assembly Plant
+    station: RLL-9R IX - Syndicate Space Police Assembly Plant
     stationId: 60013423
     system: RLL-9R
     type: Basic
@@ -53475,13 +53475,13 @@ agents:
     system: Kaaputenen
     type: Basic
   Indregulle Mabenere:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3010429
     isLocator: false
     level: 4
     name: Indregulle Mabenere
-    station: 35-RK9 IX - Moon 4 - Intaki Syndicate Bureau
+    station: 35-RK9 IX - Moon 4 - State Syndicate Bureau
     stationId: 60013540
     system: 35-RK9
     type: Basic
@@ -54641,24 +54641,24 @@ agents:
     system: Saila
     type: Basic
   Isana Dagin:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Security
     id: 3018718
     isLocator: false
     level: 4
     name: Isana Dagin
-    station: Poitot V - Moon 14 - Intaki Syndicate Bureau
+    station: Poitot V - Moon 14 - State Syndicate Bureau
     stationId: 60013465
     system: Poitot
     type: Event
   Isana Daginn:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Security
     id: 3018719
     isLocator: false
     level: 1
     name: Isana Daginn
-    station: Poitot V - Moon 14 - Intaki Syndicate Bureau
+    station: Poitot V - Moon 14 - State Syndicate Bureau
     stationId: 60013465
     system: Poitot
     type: StorylineMission
@@ -54839,13 +54839,13 @@ agents:
     system: Ikami
     type: Basic
   Iserisken Ramada:
-    corporation: Intaki Bank
+    corporation: Syndicate Bank
     division: Security
     id: 3015924
     isLocator: false
     level: 1
     name: Iserisken Ramada
-    station: D85-VD VII - Intaki Bank Vault
+    station: D85-VD VII - Syndicate Bank Vault
     stationId: 60013378
     system: D85-VD
     type: Basic
@@ -55994,13 +55994,13 @@ agents:
     system: Kheram
     type: Basic
   Ivorchaert Brawette:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Security
     id: 3010399
     isLocator: false
     level: 3
     name: Ivorchaert Brawette
-    station: T22-QI VI - Moon 9 - Intaki Space Police Testing Facilities
+    station: T22-QI VI - Moon 9 - Syndicate Space Police Testing Facilities
     stationId: 60013417
     system: T22-QI
     type: Basic
@@ -56599,13 +56599,13 @@ agents:
     system: Luromooh
     type: Basic
   Janckee Houfriellan:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Security
     id: 3018212
     isLocator: false
     level: 3
     name: Janckee Houfriellan
-    station: Poitot VI - Moon 17 - Intaki Space Police Assembly Plant
+    station: Poitot VI - Moon 17 - Syndicate Space Police Assembly Plant
     stationId: 60013405
     system: Poitot
     type: Basic
@@ -56632,13 +56632,13 @@ agents:
     system: Avair
     type: Basic
   Janeille Esteller:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Security
     id: 3010401
     isLocator: false
     level: 2
     name: Janeille Esteller
-    station: V4-L0X IV - Moon 1 - Intaki Space Police Assembly Plant
+    station: V4-L0X IV - Moon 1 - Syndicate Space Police Assembly Plant
     stationId: 60013441
     system: V4-L0X
     type: Basic
@@ -59756,13 +59756,13 @@ agents:
     system: Airkio
     type: Basic
   Kamode Atard:
-    corporation: Intaki Bank
+    corporation: Syndicate Bank
     division: Security
     id: 3015925
     isLocator: false
     level: 1
     name: Kamode Atard
-    station: FD-MLJ VII - Moon 2 - Intaki Bank Depository
+    station: FD-MLJ VII - Moon 2 - Syndicate Bank Depository
     stationId: 60013360
     system: FD-MLJ
     type: Basic
@@ -60350,13 +60350,13 @@ agents:
     system: Korama
     type: Basic
   Karontrunger Yvavenis:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Security
     id: 3010445
     isLocator: false
     level: 4
     name: Karontrunger Yvavenis
-    station: CIS-7X VII - Intaki Syndicate Bureau
+    station: CIS-7X VII - State Syndicate Bureau
     stationId: 60013501
     system: CIS-7X
     type: Basic
@@ -66214,13 +66214,13 @@ agents:
     system: Vehan
     type: Basic
   Lange Derchitant:
-    corporation: Intaki Bank
+    corporation: Syndicate Bank
     division: Distribution
     id: 3015927
     isLocator: false
     level: 1
     name: Lange Derchitant
-    station: FD-MLJ VII - Moon 2 - Intaki Bank Depository
+    station: FD-MLJ VII - Moon 2 - Syndicate Bank Depository
     stationId: 60013360
     system: FD-MLJ
     type: Basic
@@ -67633,13 +67633,13 @@ agents:
     system: Maire
     type: Event
   Louis Stiers:
-    corporation: Intaki Bank
+    corporation: Syndicate Bank
     division: Security
     id: 3015926
     isLocator: false
     level: 2
     name: Louis Stiers
-    station: TXW-EI IX - Moon 2 - Intaki Bank Depository
+    station: TXW-EI IX - Moon 2 - Syndicate Bank Depository
     stationId: 60013372
     system: TXW-EI
     type: Basic
@@ -68590,13 +68590,13 @@ agents:
     system: Inari
     type: Basic
   Maic Cynneteyle:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3013897
     isLocator: true
     level: 1
     name: Maic Cynneteyle
-    station: A-SJ8X VII - Moon 1 - Intaki Syndicate Bureau
+    station: A-SJ8X VII - Moon 1 - State Syndicate Bureau
     stationId: 60013486
     system: A-SJ8X
     type: Basic
@@ -69250,13 +69250,13 @@ agents:
     system: Ranni
     type: Basic
   Mamianne Haet:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Security
     id: 3018034
     isLocator: false
     level: 4
     name: Mamianne Haet
-    station: 3MOG-V X - Moon 2 - Intaki Syndicate Bureau
+    station: 3MOG-V X - Moon 2 - State Syndicate Bureau
     stationId: 60013528
     system: 3MOG-V
     type: Basic
@@ -70768,13 +70768,13 @@ agents:
     system: Gerbold
     type: Basic
   Mavalle Annennire:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Security
     id: 3010441
     isLocator: false
     level: 1
     name: Mavalle Annennire
-    station: Y-W6GF IX - Moon 3 - Intaki Syndicate Bureau
+    station: Y-W6GF IX - Moon 3 - State Syndicate Bureau
     stationId: 60013510
     system: Y-W6GF
     type: Basic
@@ -71043,13 +71043,13 @@ agents:
     system: Chej
     type: Basic
   Mecline Keleine:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Security
     id: 3017511
     isLocator: false
     level: 1
     name: Mecline Keleine
-    station: A-ZLHX VII - Moon 2 - Intaki Syndicate Bureau
+    station: A-ZLHX VII - Moon 2 - State Syndicate Bureau
     stationId: 60013492
     system: A-ZLHX
     type: Storyline
@@ -71901,13 +71901,13 @@ agents:
     system: Vorsk
     type: Basic
   Mesybier Echard:
-    corporation: Intaki Bank
+    corporation: Syndicate Bank
     division: Distribution
     id: 3010384
     isLocator: false
     level: 5
     name: Mesybier Echard
-    station: ZN0-SR III - Intaki Bank Depository
+    station: ZN0-SR III - Syndicate Bank Depository
     stationId: 60013366
     system: ZN0-SR
     type: Event
@@ -73441,13 +73441,13 @@ agents:
     system: Sarum Prime
     type: Storyline
   Moledune Hevinivis:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Security
     id: 3010416
     isLocator: true
     level: 4
     name: Moledune Hevinivis
-    station: 98Q-8O V - Moon 8 - Intaki Space Police Assembly Plant
+    station: 98Q-8O V - Moon 8 - Syndicate Space Police Assembly Plant
     stationId: 60013450
     system: 98Q-8O
     type: Basic
@@ -74673,13 +74673,13 @@ agents:
     system: Anin
     type: Basic
   Muteltaine Autrou:
-    corporation: Intaki Bank
+    corporation: Syndicate Bank
     division: Distribution
     id: 3010382
     isLocator: false
     level: 3
     name: Muteltaine Autrou
-    station: FD-MLJ VII - Moon 2 - Intaki Bank Depository
+    station: FD-MLJ VII - Moon 2 - Syndicate Bank Depository
     stationId: 60013360
     system: FD-MLJ
     type: Basic
@@ -77379,13 +77379,13 @@ agents:
     system: Iderion
     type: Basic
   Nirocque Pantaruene:
-    corporation: Intaki Commerce
+    corporation: Syndicate Commerce
     division: Distribution
     id: 3013889
     isLocator: true
     level: 4
     name: Nirocque Pantaruene
-    station: ZV-72W IX - Moon 1 - Intaki Commerce Trading Post
+    station: ZV-72W IX - Moon 1 - Syndicate Commerce Trading Post
     stationId: 60013399
     system: ZV-72W
     type: Basic
@@ -78128,13 +78128,13 @@ agents:
     system: Sobaseki
     type: Storyline
   Noutte Cauvers:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Security
     id: 3010437
     isLocator: false
     level: 2
     name: Noutte Cauvers
-    station: A-SJ8X VII - Moon 1 - Intaki Syndicate Bureau
+    station: A-SJ8X VII - Moon 1 - State Syndicate Bureau
     stationId: 60013486
     system: A-SJ8X
     type: Basic
@@ -79272,13 +79272,13 @@ agents:
     system: Nedegulf
     type: Basic
   Odrongrald Atorasi:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Security
     id: 3015935
     isLocator: false
     level: 3
     name: Odrongrald Atorasi
-    station: ZN0-SR VI - Moon 4 - Intaki Space Police Assembly Plant
+    station: ZN0-SR VI - Moon 4 - Syndicate Space Police Assembly Plant
     stationId: 60013420
     system: ZN0-SR
     type: Basic
@@ -79745,13 +79745,13 @@ agents:
     system: Hrondedir
     type: Basic
   Ogurino Uetamaa:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Security
     id: 3015939
     isLocator: false
     level: 1
     name: Ogurino Uetamaa
-    station: FD-MLJ VII - Moon 4 - Intaki Space Police Assembly Plant
+    station: FD-MLJ VII - Moon 4 - Syndicate Space Police Assembly Plant
     stationId: 60013408
     system: FD-MLJ
     type: Basic
@@ -82506,13 +82506,13 @@ agents:
     system: Villore
     type: FactionalWarfare
   Ombre Pelinoure:
-    corporation: Intaki Bank
+    corporation: Syndicate Bank
     division: Distribution
     id: 3013884
     isLocator: false
     level: 2
     name: Ombre Pelinoure
-    station: FD-MLJ VII - Moon 2 - Intaki Bank Depository
+    station: FD-MLJ VII - Moon 2 - Syndicate Bank Depository
     stationId: 60013360
     system: FD-MLJ
     type: Basic
@@ -84409,13 +84409,13 @@ agents:
     system: 0IRK-R
     type: Basic
   Ornettault Zarlere:
-    corporation: Intaki Bank
+    corporation: Syndicate Bank
     division: Distribution
     id: 3018028
     isLocator: false
     level: 4
     name: Ornettault Zarlere
-    station: X-BV98 VIII - Moon 5 - Intaki Bank Depository
+    station: X-BV98 VIII - Moon 5 - Syndicate Bank Depository
     stationId: 60013357
     system: X-BV98
     type: Basic
@@ -84464,13 +84464,13 @@ agents:
     system: Faspera
     type: Basic
   Orochi Niganaya:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Security
     id: 3015954
     isLocator: false
     level: 1
     name: Orochi Niganaya
-    station: 5-FGQI V - Moon 13 - Intaki Syndicate Academy
+    station: 5-FGQI V - Moon 13 - State Syndicate Academy
     stationId: 60013534
     system: 5-FGQI
     type: Basic
@@ -85971,13 +85971,13 @@ agents:
     system: Toshabia
     type: Basic
   Oure Collamanne:
-    corporation: Intaki Commerce
+    corporation: Syndicate Commerce
     division: Mining
     id: 3015932
     isLocator: false
     level: 3
     name: Oure Collamanne
-    station: PC9-AY III - Intaki Commerce Trading Post
+    station: PC9-AY III - Syndicate Commerce Trading Post
     stationId: 60013387
     system: PC9-AY
     type: Basic
@@ -87621,13 +87621,13 @@ agents:
     system: Hophib
     type: Basic
   Parmedent Chareve:
-    corporation: Intaki Commerce
+    corporation: Syndicate Commerce
     division: Distribution
     id: 3018030
     isLocator: false
     level: 4
     name: Parmedent Chareve
-    station: F67E-Q VIII - Moon 2 - Intaki Commerce Trading Post
+    station: F67E-Q VIII - Moon 2 - Syndicate Commerce Trading Post
     stationId: 60013381
     system: F67E-Q
     type: Basic
@@ -87764,13 +87764,13 @@ agents:
     system: Josekorn
     type: Basic
   Pasitte Essarette:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Security
     id: 3010406
     isLocator: false
     level: 2
     name: Pasitte Essarette
-    station: 0LTQ-C V - Moon 18 - Intaki Space Police Assembly Plant
+    station: 0LTQ-C V - Moon 18 - Syndicate Space Police Assembly Plant
     stationId: 60013459
     system: 0LTQ-C
     type: Basic
@@ -88248,13 +88248,13 @@ agents:
     system: Torvi
     type: Basic
   Pelle Courdorecque:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Security
     id: 3017894
     isLocator: false
     level: 4
     name: Pelle Courdorecque
-    station: EF-F36 III - Moon 1 - Intaki Space Police Logistic Support
+    station: EF-F36 III - Moon 1 - Syndicate Space Police Logistic Support
     stationId: 60013429
     system: EF-F36
     type: Basic
@@ -89447,13 +89447,13 @@ agents:
     system: Weld
     type: RnD
   Planeris Balyu:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Security
     id: 3010402
     isLocator: true
     level: 4
     name: Planeris Balyu
-    station: 1-NKVT X - Intaki Space Police Logistic Support
+    station: 1-NKVT X - Syndicate Space Police Logistic Support
     stationId: 60013444
     system: 1-NKVT
     type: Basic
@@ -90239,13 +90239,13 @@ agents:
     system: Rorsins
     type: Basic
   Prerebot Husel:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3010440
     isLocator: true
     level: 3
     name: Prerebot Husel
-    station: VLGD-R III - Moon 2 - Intaki Syndicate Academy
+    station: VLGD-R III - Moon 2 - State Syndicate Academy
     stationId: 60013477
     system: VLGD-R
     type: Basic
@@ -91059,9 +91059,9 @@ agents:
     isLocator: true
     level: 2
     name: Raban Mahin
-    station: Arzad VIII - 24th Imperial Crusade Logistic Support
+    station: Starkman VIII - 24th Imperial Crusade Logistic Support
     stationId: 60015057
-    system: Arzad
+    system: Starkman
     type: FactionalWarfare
   Rabhaneh Avabab:
     corporation: Kador Family
@@ -91328,13 +91328,13 @@ agents:
     system: Aporulie
     type: Basic
   Railloux Saonellympe:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Security
     id: 3010409
     isLocator: true
     level: 4
     name: Railloux Saonellympe
-    station: Y-W6GF VIII - Moon 17 - Intaki Space Police Logistic Support
+    station: Y-W6GF VIII - Moon 17 - Syndicate Space Police Logistic Support
     stationId: 60013453
     system: Y-W6GF
     type: Basic
@@ -93132,13 +93132,13 @@ agents:
     system: Gedugaud
     type: Basic
   Rhin Dovaille:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3010438
     isLocator: false
     level: 4
     name: Rhin Dovaille
-    station: 9GYL-O VI - Moon 16 - Intaki Syndicate Bureau
+    station: 9GYL-O VI - Moon 16 - State Syndicate Bureau
     stationId: 60013474
     system: 9GYL-O
     type: Basic
@@ -93187,13 +93187,13 @@ agents:
     system: Aymaerne
     type: Basic
   Rhoun Attens:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Security
     id: 3010426
     isLocator: false
     level: 3
     name: Rhoun Attens
-    station: A-ZLHX VII - Moon 2 - Intaki Syndicate Bureau
+    station: A-ZLHX VII - Moon 2 - State Syndicate Bureau
     stationId: 60013492
     system: A-ZLHX
     type: Basic
@@ -94551,13 +94551,13 @@ agents:
     system: Nonni
     type: Basic
   Rotineque Tenemel:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3017895
     isLocator: false
     level: 4
     name: Rotineque Tenemel
-    station: Poitot V - Moon 14 - Intaki Syndicate Bureau
+    station: Poitot V - Moon 14 - State Syndicate Bureau
     stationId: 60013465
     system: Poitot
     type: Basic
@@ -94672,13 +94672,13 @@ agents:
     system: Alentene
     type: Basic
   Rourts Lanercheve:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3010422
     isLocator: true
     level: 1
     name: Rourts Lanercheve
-    station: M2-CF1 X - Moon 3 - Intaki Syndicate Bureau
+    station: M2-CF1 X - Moon 3 - State Syndicate Bureau
     stationId: 60013546
     system: M2-CF1
     type: Basic
@@ -95464,13 +95464,13 @@ agents:
     system: Heluene
     type: Basic
   Sadereron Tande:
-    corporation: Intaki Commerce
+    corporation: Syndicate Commerce
     division: Distribution
     id: 3010395
     isLocator: false
     level: 2
     name: Sadereron Tande
-    station: ZV-72W IX - Moon 1 - Intaki Commerce Trading Post
+    station: ZV-72W IX - Moon 1 - Syndicate Commerce Trading Post
     stationId: 60013399
     system: ZV-72W
     type: Basic
@@ -99941,13 +99941,13 @@ agents:
     system: Aedald
     type: Basic
   Shishkarie Uatir:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Security
     id: 3015936
     isLocator: false
     level: 2
     name: Shishkarie Uatir
-    station: 98Q-8O V - Moon 8 - Intaki Space Police Assembly Plant
+    station: 98Q-8O V - Moon 8 - Syndicate Space Police Assembly Plant
     stationId: 60013450
     system: 98Q-8O
     type: Basic
@@ -101910,24 +101910,24 @@ agents:
     system: 2P-4LS
     type: Basic
   Soeilenuse Cempescain:
-    corporation: Intaki Commerce
+    corporation: Syndicate Commerce
     division: Mining
     id: 3010394
     isLocator: false
     level: 5
     name: Soeilenuse Cempescain
-    station: MXYS-8 II - Intaki Commerce Warehouse
+    station: MXYS-8 II - Syndicate Commerce Warehouse
     stationId: 60013396
     system: MXYS-8
     type: Event
   Sogeria Ronchelin:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Distribution
     id: 3010400
     isLocator: false
     level: 1
     name: Sogeria Ronchelin
-    station: ZN0-SR VI - Moon 4 - Intaki Space Police Assembly Plant
+    station: ZN0-SR VI - Moon 4 - Syndicate Space Police Assembly Plant
     stationId: 60013420
     system: ZN0-SR
     type: Basic
@@ -102141,13 +102141,13 @@ agents:
     system: Vivanier
     type: Basic
   Soltokka Oineshin:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Security
     id: 3015938
     isLocator: false
     level: 3
     name: Soltokka Oineshin
-    station: 0LTQ-C V - Moon 18 - Intaki Space Police Assembly Plant
+    station: 0LTQ-C V - Moon 18 - Syndicate Space Police Assembly Plant
     stationId: 60013459
     system: 0LTQ-C
     type: Basic
@@ -102999,13 +102999,13 @@ agents:
     system: Abudban
     type: Basic
   Stigmalo Andal:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Security
     id: 3015950
     isLocator: false
     level: 2
     name: Stigmalo Andal
-    station: 5-FGQI V - Moon 13 - Intaki Syndicate Academy
+    station: 5-FGQI V - Moon 13 - State Syndicate Academy
     stationId: 60013534
     system: 5-FGQI
     type: Basic
@@ -107201,13 +107201,13 @@ agents:
     system: Villore
     type: Event
   Timsieuwe Weyllaenalle:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Security
     id: 3010413
     isLocator: false
     level: 1
     name: Timsieuwe Weyllaenalle
-    station: EF-F36 III - Moon 1 - Intaki Space Police Logistic Support
+    station: EF-F36 III - Moon 1 - Syndicate Space Police Logistic Support
     stationId: 60013429
     system: EF-F36
     type: Basic
@@ -108356,13 +108356,13 @@ agents:
     system: Itamo
     type: Basic
   Toubuelin Dalledaury:
-    corporation: Intaki Bank
+    corporation: Syndicate Bank
     division: Distribution
     id: 3013883
     isLocator: false
     level: 1
     name: Toubuelin Dalledaury
-    station: ZN0-SR III - Intaki Bank Depository
+    station: ZN0-SR III - Syndicate Bank Depository
     stationId: 60013366
     system: ZN0-SR
     type: Basic
@@ -108631,13 +108631,13 @@ agents:
     system: Klir
     type: Basic
   Trierouck Olediart:
-    corporation: Intaki Commerce
+    corporation: Syndicate Commerce
     division: Distribution
     id: 3018211
     isLocator: false
     level: 3
     name: Trierouck Olediart
-    station: F67E-Q VIII - Moon 2 - Intaki Commerce Trading Post
+    station: F67E-Q VIII - Moon 2 - Syndicate Commerce Trading Post
     stationId: 60013381
     system: F67E-Q
     type: Basic
@@ -108653,13 +108653,13 @@ agents:
     system: Channace
     type: Event
   Triscallion Egghenches:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3017165
     isLocator: false
     level: 1
     name: Triscallion Egghenches
-    station: VLGD-R III - Moon 2 - Intaki Syndicate Academy
+    station: VLGD-R III - Moon 2 - State Syndicate Academy
     stationId: 60013477
     system: VLGD-R
     type: Storyline
@@ -111040,13 +111040,13 @@ agents:
     system: Ebasez
     type: Basic
   Uosaras Kattinen:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Security
     id: 3015949
     isLocator: false
     level: 1
     name: Uosaras Kattinen
-    station: 5-FGQI V - Moon 13 - Intaki Syndicate Academy
+    station: 5-FGQI V - Moon 13 - State Syndicate Academy
     stationId: 60013534
     system: 5-FGQI
     type: Basic
@@ -111711,13 +111711,13 @@ agents:
     system: RA-NXN
     type: Basic
   Urwald Gogimund:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Security
     id: 3015953
     isLocator: false
     level: 3
     name: Urwald Gogimund
-    station: T22-QI VI - Moon 12 - Intaki Syndicate Academy
+    station: T22-QI VI - Moon 12 - State Syndicate Academy
     stationId: 60013519
     system: T22-QI
     type: Basic
@@ -113284,13 +113284,13 @@ agents:
     system: Josameto
     type: Basic
   Vediere Baider:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3010421
     isLocator: false
     level: 1
     name: Vediere Baider
-    station: EZA-FM IV - Intaki Syndicate Bureau
+    station: EZA-FM IV - State Syndicate Bureau
     stationId: 60013552
     system: EZA-FM
     type: Basic
@@ -113614,13 +113614,13 @@ agents:
     system: G-G78S
     type: Basic
   Vendrenade Ihe:
-    corporation: Intaki Commerce
+    corporation: Syndicate Commerce
     division: Mining
     id: 3015930
     isLocator: false
     level: 3
     name: Vendrenade Ihe
-    station: ZV-72W IX - Moon 1 - Intaki Commerce Trading Post
+    station: ZV-72W IX - Moon 1 - Syndicate Commerce Trading Post
     stationId: 60013399
     system: ZV-72W
     type: Basic
@@ -113647,13 +113647,13 @@ agents:
     system: Vevelonel
     type: Basic
   Venere Tolle:
-    corporation: Intaki Commerce
+    corporation: Syndicate Commerce
     division: Distribution
     id: 3010391
     isLocator: false
     level: 4
     name: Venere Tolle
-    station: PC9-AY III - Intaki Commerce Trading Post
+    station: PC9-AY III - Syndicate Commerce Trading Post
     stationId: 60013387
     system: PC9-AY
     type: Basic
@@ -113790,13 +113790,13 @@ agents:
     system: N5Y-4N
     type: Event
   Vepithou Bekkyere:
-    corporation: Intaki Bank
+    corporation: Syndicate Bank
     division: Distribution
     id: 3010388
     isLocator: false
     level: 2
     name: Vepithou Bekkyere
-    station: D85-VD VII - Intaki Bank Vault
+    station: D85-VD VII - Syndicate Bank Vault
     stationId: 60013378
     system: D85-VD
     type: Basic
@@ -115121,13 +115121,13 @@ agents:
     system: Trossere
     type: Career
   Voge Elleilette:
-    corporation: Intaki Bank
+    corporation: Syndicate Bank
     division: Distribution
     id: 3017122
     isLocator: false
     level: 1
     name: Voge Elleilette
-    station: TXW-EI I - Intaki Bank Depository
+    station: TXW-EI I - Syndicate Bank Depository
     stationId: 60013369
     system: TXW-EI
     type: Storyline
@@ -115220,13 +115220,13 @@ agents:
     system: Poinen
     type: Basic
   Volaert Aulon:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3017951
     isLocator: false
     level: 4
     name: Volaert Aulon
-    station: A-SJ8X VII - Moon 1 - Intaki Syndicate Bureau
+    station: A-SJ8X VII - Moon 1 - State Syndicate Bureau
     stationId: 60013486
     system: A-SJ8X
     type: Basic
@@ -115693,13 +115693,13 @@ agents:
     system: Parts
     type: Basic
   Wafelle Allottive:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3018033
     isLocator: false
     level: 4
     name: Wafelle Allottive
-    station: Poitot V - Moon 14 - Intaki Syndicate Bureau
+    station: Poitot V - Moon 14 - State Syndicate Bureau
     stationId: 60013465
     system: Poitot
     type: Basic
@@ -115792,13 +115792,13 @@ agents:
     system: Ogoten
     type: Event
   Wamecel Odeune:
-    corporation: Intaki Bank
+    corporation: Syndicate Bank
     division: Distribution
     id: 3018210
     isLocator: false
     level: 3
     name: Wamecel Odeune
-    station: D85-VD VII - Intaki Bank Vault
+    station: D85-VD VII - Syndicate Bank Vault
     stationId: 60013378
     system: D85-VD
     type: Basic
@@ -116133,13 +116133,13 @@ agents:
     system: Osoggur
     type: Basic
   Wellalain Mordiene:
-    corporation: Intaki Bank
+    corporation: Syndicate Bank
     division: Distribution
     id: 3018029
     isLocator: false
     level: 4
     name: Wellalain Mordiene
-    station: D85-VD VII - Intaki Bank Vault
+    station: D85-VD VII - Syndicate Bank Vault
     stationId: 60013378
     system: D85-VD
     type: Basic
@@ -116221,13 +116221,13 @@ agents:
     system: Algogille
     type: Event
   Wente Aisnanaert:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3018089
     isLocator: false
     level: 4
     name: Wente Aisnanaert
-    station: A-SJ8X VII - Moon 1 - Intaki Syndicate Bureau
+    station: A-SJ8X VII - Moon 1 - State Syndicate Bureau
     stationId: 60013486
     system: A-SJ8X
     type: Basic
@@ -116639,13 +116639,13 @@ agents:
     system: Yuzier
     type: Basic
   Winulle Vairlitte:
-    corporation: Intaki Bank
+    corporation: Syndicate Bank
     division: Security
     id: 3018121
     isLocator: false
     level: 4
     name: Winulle Vairlitte
-    station: D85-VD VII - Intaki Bank Vault
+    station: D85-VD VII - Syndicate Bank Vault
     stationId: 60013378
     system: D85-VD
     type: Basic
@@ -116749,13 +116749,13 @@ agents:
     system: Amamake
     type: Basic
   Wissier Isschau:
-    corporation: Intaki Syndicate
+    corporation: State Syndicate
     division: Distribution
     id: 3010428
     isLocator: false
     level: 3
     name: Wissier Isschau
-    station: Y9G-KS VI - Moon 14 - Intaki Syndicate Bureau
+    station: Y9G-KS VI - Moon 14 - State Syndicate Bureau
     stationId: 60013498
     system: Y9G-KS
     type: Basic
@@ -117860,13 +117860,13 @@ agents:
     system: Ekura
     type: Basic
   Yddet Aslion:
-    corporation: Intaki Bank
+    corporation: Syndicate Bank
     division: Security
     id: 3018303
     isLocator: false
     level: 3
     name: Yddet Aslion
-    station: D85-VD VII - Intaki Bank Vault
+    station: D85-VD VII - Syndicate Bank Vault
     stationId: 60013378
     system: D85-VD
     type: Basic
@@ -118416,9 +118416,9 @@ agents:
     isLocator: false
     level: 1
     name: Yoasi Bene
-    station: Arzad VIII - 24th Imperial Crusade Logistic Support
+    station: Starkman VIII - 24th Imperial Crusade Logistic Support
     stationId: 60015057
-    system: Arzad
+    system: Starkman
     type: FactionalWarfare
   Yobnasa Sehrnaz:
     corporation: Jovian Directorate
@@ -119565,13 +119565,13 @@ agents:
     system: BWO-UU
     type: Basic
   Zaknar Cente:
-    corporation: Intaki Space Police
+    corporation: Syndicate Space Police
     division: Security
     id: 3018527
     isLocator: false
     level: 4
     name: Zaknar Cente
-    station: Poitot VI - Moon 17 - Intaki Space Police Assembly Plant
+    station: Poitot VI - Moon 17 - Syndicate Space Police Assembly Plant
     stationId: 60013405
     system: Poitot
     type: Event

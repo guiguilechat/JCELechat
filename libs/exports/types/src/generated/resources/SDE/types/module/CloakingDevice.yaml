@@ -100,6 +100,7 @@ types:
     published: true
     requiredskill1: 11579
     requiredskill1level: 1
+    rigsetdreadguristasmodule: 1
     scanresolutionmultiplier: 0.65
     shieldcapacitymultiplier: 1.0
     speedfactor: 1.0
@@ -215,6 +216,7 @@ types:
     published: true
     requiredskill1: 11579
     requiredskill1level: 1
+    rigsetcaldarinavymodule: 1
     scanresolutionmultiplier: 0.65
     shieldcapacitymultiplier: 1.0
     speedfactor: 1.0

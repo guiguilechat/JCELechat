@@ -122,6 +122,7 @@ types:
     requiredskill2: 32797
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsettruesanshamodule: 1
     techlevel: 1
     thermaldamageresistancebonus: -20.0
     volume: 3000.0
@@ -165,6 +166,7 @@ types:
     requiredskill2: 32797
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsetdreadguristasmodule: 1
     techlevel: 1
     thermaldamageresistancebonus: -20.0
     volume: 3000.0
@@ -208,6 +210,7 @@ types:
     requiredskill2: 32797
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsetdominationangelmodule: 1
     techlevel: 1
     thermaldamageresistancebonus: -20.0
     volume: 3000.0

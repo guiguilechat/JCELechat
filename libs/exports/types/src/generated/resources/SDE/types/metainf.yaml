@@ -32488,7 +32488,7 @@ id2group:
   89966: entity/IrregularBattleship
   89991: entity/LargeCollidableStructure
   90004: entity/NPCFrigate
-  90005: entity/IndustrialCommandShip
+  90005: entity/NPCIndustrialCommandShip
   90006: entity/NPCMiningBarge
   90007: entity/NPCFrigate
   90008: skins/PermanentSKIN
@@ -32971,55 +32971,7 @@ id2group:
   91899: entity/FabricatorRogueDroneBattleship
   91902: entity/FabricatorRogueDroneBattlecruiser
   91910: expertsystems/PromotionalExpertSystems
-  91916: implant/Booster
-  91920: implant/Booster
-  91921: implant/Booster
-  91922: implant/Booster
-  91923: implant/Booster
-  91924: implant/Booster
-  91925: implant/Booster
-  91926: implant/Booster
-  91927: implant/Booster
-  91928: implant/Booster
-  91929: implant/Booster
-  91930: implant/Booster
-  91932: implant/Booster
-  91934: implant/Booster
-  91935: implant/Booster
-  91936: implant/Booster
   91938: specialeditionassets/SpecialEditionCommodities
-  91939: implant/Booster
-  91940: implant/Booster
-  91941: implant/Booster
-  91942: implant/Booster
-  91943: implant/Booster
-  91944: implant/Booster
-  91945: implant/Booster
-  91946: implant/Booster
-  91947: implant/Booster
-  91948: implant/Booster
-  91949: implant/Booster
-  91950: implant/Booster
-  91951: implant/Booster
-  91952: implant/Booster
-  91953: implant/Booster
-  91954: implant/Booster
-  91958: implant/Booster
-  91959: implant/Booster
-  91960: implant/Booster
-  91961: implant/Booster
-  91962: implant/Booster
-  91963: implant/Booster
-  91964: implant/Booster
-  91965: implant/Booster
-  91970: implant/Booster
-  91971: implant/Booster
-  91972: implant/Booster
-  91973: implant/Booster
-  91974: implant/Booster
-  91975: implant/Booster
-  91976: implant/Booster
-  91977: implant/Booster
   91986: personalization/ShipSKINDesignElement
   91987: personalization/ShipSKINDesignElement
   92033: drone/HybridDrone
@@ -33105,10 +33057,6 @@ id2group:
   92566: asteroid/Polycrase
   92567: asteroid/Moissanite
   92568: asteroid/Kangite
-  92569: material/Mineral
-  92570: material/Mineral
-  92571: material/Mineral
-  92572: material/Mineral
   92573: personalization/ShipSKINDesignElement
   92574: personalization/ShipSKINDesignElement
   92575: personalization/ShipSKINDesignElement
@@ -33753,7 +33701,15 @@ id2group:
   95530: blueprint/ImplantBlueprints
   95556: module/InertialStabilizer
   95557: specialeditionassets/SpecialEditionCommodities
+  95629: ship/AttackBattlecruiser
+  95630: ship/AttackBattlecruiser
+  95631: ship/AttackBattlecruiser
+  95632: ship/AttackBattlecruiser
   95633: expertsystems/StandardExpertSystems
+  95634: blueprint/BattlecruiserBlueprint
+  95635: blueprint/BattlecruiserBlueprint
+  95636: blueprint/BattlecruiserBlueprint
+  95637: blueprint/BattlecruiserBlueprint
   95640: specialeditionassets/SpecialEditionCommodities
   95647: specialeditionassets/SpecialEditionCommodities
   95648: skins/PermanentSKIN
@@ -33767,6 +33723,14 @@ id2group:
   95656: skins/PermanentSKIN
   95657: specialeditionassets/SpecialEditionCommodities
   95660: entity/IrregularDrone
+  95664: personalization/ShipEmblems
+  95665: personalization/ShipEmblems
+  95666: personalization/ShipEmblems
+  95667: personalization/ShipEmblems
+  95668: personalization/ShipEmblems
+  95669: personalization/ShipEmblems
+  95670: personalization/ShipEmblems
+  95671: personalization/ShipEmblems
   95672: apparel/PortraitBackgrounds
   95673: apparel/PortraitBackgrounds
   95674: apparel/PortraitBackgrounds
@@ -33785,9 +33749,13 @@ id2group:
   95745: personalization/ShipEmblems
   95746: personalization/ShipEmblems
   95747: specialeditionassets/SpecialEditionCommodities
+  95809: module/RigSynchronizer
   95813: personalization/ShipSKINDesignElement
   95903: entity/FWMinmatarRepublicHauler
   95904: entity/FWMinmatarRepublicHauler
+  95989: entity/FWAmarrEmpireHauler
+  95990: entity/FWAmarrEmpireHauler
+  95991: entity/FWAmarrEmpireHauler
   96032: entity/FabricatorRogueDroneDreadnought
   96040: skins/PermanentSKIN
   96041: skins/PermanentSKIN
@@ -33798,17 +33766,52 @@ id2group:
   96046: skins/PermanentSKIN
   96047: skins/PermanentSKIN
   96048: skins/PermanentSKIN
+  96100: skill/Rigging
+  96128: module/RigSynchronizer
+  96129: module/RigSynchronizer
+  96130: module/RigSynchronizer
+  96131: module/RigSynchronizer
+  96132: module/RigSynchronizer
+  96136: module/RigSynchronizer
+  96137: module/RigSynchronizer
+  96138: module/RigSynchronizer
+  96139: module/RigSynchronizer
   96140: skins/PermanentSKIN
   96141: skins/PermanentSKIN
   96142: skins/PermanentSKIN
   96143: skins/PermanentSKIN
+  96144: module/RigSynchronizer
+  96145: module/RigSynchronizer
+  96146: blueprint/RigBlueprint
+  96147: blueprint/RigBlueprint
+  96148: blueprint/RigBlueprint
+  96149: blueprint/RigBlueprint
+  96150: blueprint/RigBlueprint
+  96151: blueprint/RigBlueprint
+  96152: blueprint/RigBlueprint
+  96153: blueprint/RigBlueprint
+  96154: blueprint/RigBlueprint
+  96155: blueprint/RigBlueprint
+  96156: blueprint/RigBlueprint
+  96157: blueprint/RigBlueprint
   96158: skins/PermanentSKIN
   96159: skins/PermanentSKIN
   96160: skins/PermanentSKIN
   96161: skins/PermanentSKIN
+  96162: entity/DeadspaceOverseerSStructure
   96278: entity/SleeperEntities
   96281: entity/RogueDroneEntities
   96284: entity/TriglavianEntities
+  96286: asteroid/Raspite
+  96288: asteroid/Polycrase
+  96289: asteroid/Moissanite
+  96290: asteroid/Kangite
+  96291: asteroid/Raspite
+  96292: asteroid/Polycrase
+  96293: asteroid/Moissanite
+  96294: asteroid/Kangite
+  96298: entity/MissionCONCORDBattleship
+  96301: entity/MissionCONCORDCruiser
   96315: skins/PermanentSKIN
   96316: skins/PermanentSKIN
   96317: skins/PermanentSKIN
@@ -33816,6 +33819,7 @@ id2group:
   96319: skins/PermanentSKIN
   96320: skins/PermanentSKIN
   96321: skins/PermanentSKIN
+  96322: entity/MissionCONCORDFrigate
   96323: entity/SpawnContainer
   96324: entity/SpawnContainer
   96325: expertsystems/StandardExpertSystems
@@ -33830,53 +33834,16 @@ id2group:
   96334: skins/PermanentSKIN
   96335: skins/PermanentSKIN
   96336: specialeditionassets/SpecialEditionCommodities
-  96542: implant/Booster
-  96543: implant/Booster
-  96544: implant/Booster
-  96545: implant/Booster
-  96546: implant/Booster
-  96547: implant/Booster
-  96548: implant/Booster
-  96549: implant/Booster
-  96550: implant/Booster
-  96551: implant/Booster
-  96552: implant/Booster
-  96553: implant/Booster
-  96554: implant/Booster
-  96555: implant/Booster
-  96556: implant/Booster
-  96557: implant/Booster
-  96558: implant/Booster
-  96560: implant/Booster
-  96561: implant/Booster
-  96562: implant/Booster
-  96563: implant/Booster
-  96565: implant/Booster
-  96566: implant/Booster
-  96567: implant/Booster
-  96568: implant/Booster
-  96569: implant/Booster
-  96570: implant/Booster
-  96571: implant/Booster
-  96572: implant/Booster
-  96573: implant/Booster
-  96574: implant/Booster
-  96575: implant/Booster
-  96576: implant/Booster
-  96577: implant/Booster
-  96578: implant/Booster
-  96581: implant/Booster
-  96582: implant/Booster
-  96583: implant/Booster
-  96584: implant/Booster
-  96585: implant/Booster
-  96586: implant/Booster
-  96588: implant/Booster
-  96589: implant/Booster
-  96590: implant/Booster
-  96591: implant/Booster
-  96592: implant/Booster
-  96593: implant/Booster
+  96515: specialeditionassets/SpecialEditionCommodities
+  96516: specialeditionassets/SpecialEditionCommodities
+  96517: specialeditionassets/SpecialEditionCommodities
+  96518: specialeditionassets/SpecialEditionCommodities
+  96541: module/RigSynchronizer
+  96559: module/RigSynchronizer
+  96564: module/RigSynchronizer
+  96587: module/RigSynchronizer
+  96594: module/RigSynchronizer
+  96595: module/RigSynchronizer
   96607: personalization/ShipSKINDesignElement
   96608: personalization/ShipSKINDesignElement
   96609: personalization/ShipSKINDesignElement
@@ -33895,6 +33862,7 @@ id2group:
   96622: personalization/ShipSKINDesignElement
   96623: personalization/ShipSKINDesignElement
   96624: personalization/ShipSKINDesignElement
+  96625: module/RigSynchronizer
   96626: personalization/ShipSKINDesignElement
   96627: personalization/ShipSKINDesignElement
   96628: personalization/ShipSKINDesignElement
@@ -33909,6 +33877,8 @@ id2group:
   96637: personalization/ShipSKINDesignElement
   96638: personalization/ShipSKINDesignElement
   96639: personalization/ShipSKINDesignElement
+  96640: module/RigSynchronizer
+  96641: module/RigSynchronizer
   96642: personalization/ShipSKINDesignElement
   96643: personalization/ShipSKINDesignElement
   96644: personalization/ShipSKINDesignElement
@@ -33957,12 +33927,33 @@ id2group:
   96693: personalization/ShipSKINDesignElement
   96694: personalization/ShipSKINDesignElement
   96695: personalization/ShipSKINDesignElement
+  96696: module/RigSynchronizer
+  96719: module/RigSynchronizer
+  96720: module/RigSynchronizer
+  96723: module/RigSynchronizer
+  96725: module/RigSynchronizer
+  96726: module/RigSynchronizer
   96767: personalization/ShipSKINDesignElement
   96768: personalization/ShipSKINDesignElement
   96769: personalization/ShipSKINDesignElement
   96770: personalization/ShipSKINDesignElement
   96771: personalization/ShipSKINDesignElement
   96772: personalization/ShipSKINDesignElement
+  96774: blueprint/RigBlueprint
+  96775: blueprint/RigBlueprint
+  96776: blueprint/RigBlueprint
+  96777: blueprint/RigBlueprint
+  96778: blueprint/RigBlueprint
+  96779: blueprint/RigBlueprint
+  96780: blueprint/RigBlueprint
+  96781: blueprint/RigBlueprint
+  96782: blueprint/RigBlueprint
+  96783: blueprint/RigBlueprint
+  96784: blueprint/RigBlueprint
+  96785: blueprint/RigBlueprint
+  96786: blueprint/RigBlueprint
+  96787: blueprint/RigBlueprint
+  96788: blueprint/RigBlueprint
   96789: specialeditionassets/SpecialEditionCommodities
   96791: personalization/ShipSKINDesignElement
   96792: personalization/ShipSKINDesignElement
@@ -34080,7 +34071,31 @@ id2group:
   97505: entity/DeadspaceSleeperAwakenedDefender
   97506: entity/DeadspaceSleeperSleeplessDefender
   97507: entity/DeadspaceSleeperEmergentDefender
+  97512: material/Mineral
+  97513: material/Mineral
+  97514: material/Mineral
+  97515: material/Mineral
   97516: specialeditionassets/SpecialEditionCommodities
+  97544: specialeditionassets/SpecialEditionCommodities
+  97545: specialeditionassets/SpecialEditionCommodities
+  97546: specialeditionassets/SpecialEditionCommodities
+  97547: specialeditionassets/SpecialEditionCommodities
+  97548: specialeditionassets/SpecialEditionCommodities
+  97549: specialeditionassets/SpecialEditionCommodities
+  97550: specialeditionassets/SpecialEditionCommodities
+  97551: specialeditionassets/SpecialEditionCommodities
+  97552: specialeditionassets/SpecialEditionCommodities
+  97553: specialeditionassets/SpecialEditionCommodities
+  97554: specialeditionassets/SpecialEditionCommodities
+  97555: specialeditionassets/SpecialEditionCommodities
+  97559: asteroid/Raspite
+  97560: asteroid/Polycrase
+  97561: asteroid/Moissanite
+  97562: asteroid/Kangite
+  97564: asteroid/Raspite
+  97566: asteroid/Polycrase
+  97569: asteroid/Moissanite
+  97570: asteroid/Kangite
   97617: skins/PermanentSKIN
   97618: skins/PermanentSKIN
   97619: skins/PermanentSKIN
@@ -34128,6 +34143,21 @@ id2group:
   97685: blueprint/MutaplasmidBlueprint
   97686: blueprint/MutaplasmidBlueprint
   97687: blueprint/MutaplasmidBlueprint
+  97689: entity/SpawnContainer
+  97690: entity/SpawnContainer
+  97691: entity/SpawnContainer
+  97692: entity/SpawnContainer
+  97693: entity/SpawnContainer
+  97694: entity/SpawnContainer
+  97695: entity/SpawnContainer
+  97696: entity/SpawnContainer
+  97697: entity/SpawnContainer
+  97698: entity/SpawnContainer
+  97699: entity/SpawnContainer
+  97700: entity/SpawnContainer
+  97701: entity/SpawnContainer
+  97702: entity/SpawnContainer
+  97703: entity/SpawnContainer
   97710: module/EnergyNosferatu
   97711: module/EnergyNeutralizer
   97712: module/PrecursorWeapon
@@ -34151,23 +34181,243 @@ id2group:
   97731: specialeditionassets/SpecialEditionCommodities
   97732: specialeditionassets/SpecialEditionCommodities
   97733: specialeditionassets/SpecialEditionCommodities
+  97747: implant/Booster
+  97748: implant/Booster
+  97749: implant/Booster
+  97769: skins/PermanentSKIN
+  97770: skins/PermanentSKIN
+  97771: skins/PermanentSKIN
+  97772: skins/PermanentSKIN
+  97773: skins/PermanentSKIN
+  97774: skins/PermanentSKIN
+  97775: skins/PermanentSKIN
+  97776: skins/PermanentSKIN
+  97777: skins/PermanentSKIN
+  97778: skins/PermanentSKIN
+  97779: skins/PermanentSKIN
+  97780: skins/PermanentSKIN
+  97781: skins/PermanentSKIN
+  97782: skins/PermanentSKIN
+  97783: skins/PermanentSKIN
+  97784: skins/PermanentSKIN
+  97785: skins/PermanentSKIN
+  97786: skins/PermanentSKIN
+  97787: skins/PermanentSKIN
+  97788: skins/PermanentSKIN
   97793: ship/ElectronicAttackShip
+  97808: specialeditionassets/SpecialEditionCommodities
+  97809: specialeditionassets/SpecialEditionCommodities
+  97810: specialeditionassets/SpecialEditionCommodities
+  97811: specialeditionassets/SpecialEditionCommodities
+  97812: specialeditionassets/SpecialEditionCommodities
+  97813: entity/SpawnContainer
+  97814: entity/SpawnContainer
+  97815: entity/SpawnContainer
+  97816: entity/SpawnContainer
+  97817: entity/SpawnContainer
+  97818: entity/SpawnContainer
+  97819: entity/SpawnContainer
+  97820: entity/SpawnContainer
+  97843: entity/HomefrontOperationsEnemyFrigate
+  97844: entity/HomefrontOperationsEnemyFrigate
+  97845: entity/HomefrontOperationsEnemyFrigate
+  97846: entity/HomefrontOperationsEnemyFrigate
+  97847: entity/HomefrontOperationsEnemyFrigate
+  97848: entity/HomefrontOperationsEnemyFrigate
+  97849: entity/HomefrontOperationsEnemyFrigate
+  97850: entity/HomefrontOperationsEnemyFrigate
+  97851: entity/HomefrontOperationsEnemyFrigate
+  97852: entity/HomefrontOperationsEnemyFrigate
+  97853: entity/HomefrontOperationsEnemyFrigate
+  97854: entity/HomefrontOperationsEnemyFrigate
+  97855: entity/HomefrontOperationsEnemyFrigate
+  97856: entity/HomefrontOperationsEnemyFrigate
+  97857: entity/HomefrontOperationsEnemyFrigate
+  97858: entity/HomefrontOperationsEnemyFrigate
+  97859: entity/HomefrontOperationsEnemyFrigate
+  97860: entity/HomefrontOperationsEnemyFrigate
+  97861: entity/HomefrontOperationsEnemyFrigate
+  97862: entity/HomefrontOperationsEnemyFrigate
+  97863: entity/HomefrontOperationsEnemyDestroyer
+  97864: entity/HomefrontOperationsEnemyDestroyer
+  97865: entity/HomefrontOperationsEnemyDestroyer
+  97866: entity/HomefrontOperationsEnemyDestroyer
+  97867: entity/HomefrontOperationsEnemyFrigate
+  97868: entity/HomefrontOperationsEnemyFrigate
+  97869: entity/HomefrontOperationsEnemyFrigate
+  97870: entity/HomefrontOperationsEnemyFrigate
+  97871: entity/HomefrontOperationsEnemyFrigate
+  97872: entity/HomefrontOperationsEnemyFrigate
+  97873: entity/HomefrontOperationsEnemyFrigate
+  97874: entity/HomefrontOperationsEnemyFrigate
+  97875: entity/HomefrontOperationsEnemyFrigate
+  97876: entity/HomefrontOperationsEnemyFrigate
+  97877: entity/HomefrontOperationsEnemyFrigate
+  97878: entity/HomefrontOperationsEnemyFrigate
+  97880: module/Salvager
   97897: apparel/PortraitBackgrounds
+  97898: apparel/PortraitBackgrounds
+  97899: skins/PermanentSKIN
+  97900: skins/PermanentSKIN
+  97901: skins/PermanentSKIN
+  97902: skins/PermanentSKIN
+  97903: skins/PermanentSKIN
   97904: ship/CombatReconShip
+  97916: implant/CyberRigging
+  97917: implant/CyberRigging
+  97918: implant/CyberRigging
+  97919: implant/CyberRigging
+  97920: implant/CyberRigging
+  97921: implant/CyberRigging
+  97922: implant/CyberRigging
+  97923: implant/CyberRigging
+  97924: implant/CyberRigging
+  97925: implant/CyberRigging
+  97935: entity/IrregularBattleship
+  97954: entity/IrregularBattleship
+  97955: module/StasisWeb
+  97956: module/WarpScrambler
+  97957: module/WarpScrambler
+  97974: module/OverdriveInjectorSystem
+  97975: module/ShieldBoostAmplifier
+  97976: module/DroneNavigationComputer
+  97982: module/CapacitorRecharger
+  97985: entity/SpawnContainer
+  97990: entity/SpawnContainer
   97992: entity/LargeCollidableStructure
+  97993: blueprint/WarpScramblerBlueprint
+  97994: blueprint/WarpScramblerBlueprint
+  97995: blueprint/StasisWebBlueprint
+  98134: implant/Booster
+  98135: implant/Booster
+  98136: implant/Booster
+  98137: implant/Booster
   98138: personalization/ShipEmblems
   98139: personalization/ShipEmblems
   98140: personalization/ShipEmblems
   98141: personalization/ShipEmblems
+  98142: deployable/MobileObservatory
+  98143: blueprint/MobileObservatoryBlueprint
   98145: specialeditionassets/SpecialEditionCommodities
   98147: apparel/PortraitBackgrounds
+  98149: entity/IrregularFrigate
+  98150: entity/IrregularFrigate
+  98151: entity/IrregularFrigate
+  98152: entity/IrregularDestroyer
+  98153: entity/IrregularDestroyer
+  98154: entity/IrregularDestroyer
+  98155: entity/IrregularCruiser
+  98156: entity/IrregularCruiser
+  98157: entity/IrregularCruiser
+  98158: entity/IrregularBattlecruiser
+  98159: entity/IrregularBattlecruiser
+  98160: entity/IrregularBattlecruiser
+  98163: entity/LargeCollidableStructure
+  98164: entity/SpawnContainer
+  98165: commodity/LimitedRarities
+  98168: module/Salvager
+  98220: apparel/PortraitBackgrounds
+  98221: apparel/PortraitBackgrounds
+  98222: apparel/PortraitBackgrounds
+  98223: apparel/PortraitBackgrounds
+  98224: specialeditionassets/SpecialEditionCommodities
   98268: skins/PermanentSKIN
   98270: apparel/PortraitBackgrounds
+  98296: personalization/ShipSKINDesignElement
+  98297: personalization/ShipSKINDesignElement
+  98298: personalization/ShipSKINDesignElement
+  98299: personalization/ShipSKINDesignElement
+  98300: personalization/ShipSKINDesignElement
+  98301: personalization/ShipSKINDesignElement
+  98302: personalization/ShipSKINDesignElement
+  98303: personalization/ShipSKINDesignElement
+  98304: personalization/ShipSKINDesignElement
+  98305: personalization/ShipSKINDesignElement
+  98306: personalization/ShipSKINDesignElement
+  98307: personalization/ShipSKINDesignElement
+  98313: personalization/ShipSKINDesignElement
+  98314: personalization/ShipSKINDesignElement
+  98315: personalization/ShipSKINDesignElement
+  98316: personalization/ShipSKINDesignElement
+  98317: personalization/ShipSKINDesignElement
+  98318: personalization/ShipSKINDesignElement
+  98319: personalization/ShipSKINDesignElement
+  98320: personalization/ShipSKINDesignElement
+  98321: personalization/ShipSKINDesignElement
+  98322: personalization/ShipSKINDesignElement
+  98330: personalization/ShipSKINDesignElement
+  98331: personalization/ShipSKINDesignElement
+  98332: personalization/ShipSKINDesignElement
+  98333: personalization/ShipSKINDesignElement
+  98334: personalization/ShipSKINDesignElement
+  98335: personalization/ShipSKINDesignElement
+  98336: personalization/ShipSKINDesignElement
+  98337: personalization/ShipSKINDesignElement
+  98338: personalization/ShipSKINDesignElement
+  98339: personalization/ShipSKINDesignElement
+  98340: personalization/ShipSKINDesignElement
+  98341: personalization/ShipSKINDesignElement
+  98408: implant/Booster
+  98409: implant/Booster
+  98410: implant/Booster
+  98411: implant/Booster
+  98412: implant/Booster
+  98413: implant/Booster
+  98414: implant/Booster
+  98415: implant/Booster
+  98416: implant/Booster
+  98417: implant/Booster
+  98418: implant/Booster
+  98419: implant/Booster
+  98420: implant/Booster
+  98421: implant/Booster
+  98422: implant/Booster
+  98423: implant/Booster
+  98424: implant/Booster
+  98425: implant/Booster
+  98426: implant/Booster
+  98427: implant/Booster
+  98428: implant/Booster
+  98429: implant/Booster
+  98430: implant/Booster
+  98431: implant/Booster
+  98432: implant/Booster
+  98433: implant/Booster
+  98434: implant/Booster
+  98435: implant/Booster
+  98436: implant/Booster
+  98437: implant/Booster
+  98438: implant/Booster
+  98439: implant/Booster
+  98440: implant/Booster
+  98441: implant/Booster
+  98442: implant/Booster
+  98443: implant/Booster
+  98444: implant/Booster
+  98445: implant/Booster
+  98446: implant/Booster
+  98447: implant/Booster
+  98448: implant/Booster
+  98449: implant/Booster
+  98450: implant/Booster
+  98451: implant/Booster
+  98452: implant/Booster
+  98453: implant/Booster
+  98454: implant/Booster
+  98455: implant/Booster
+  98456: specialeditionassets/SpecialEditionCommodities
+  98457: specialeditionassets/SpecialEditionCommodities
+  98458: specialeditionassets/SpecialEditionCommodities
+  98459: specialeditionassets/SpecialEditionCommodities
   98484: skins/PermanentSKIN
   98521: apparel/PortraitBackgrounds
   98522: apparel/PortraitBackgrounds
   98523: apparel/PortraitBackgrounds
   98524: apparel/PortraitBackgrounds
+  98650: skins/PermanentSKIN
+  98651: skins/PermanentSKIN
+  98652: skins/PermanentSKIN
+  98653: skins/PermanentSKIN
   350916: infantry/InfantryWeapons
   351063: infantry/InfantryWeapons
   351071: infantry/InfantryDropsuits

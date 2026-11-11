@@ -25,6 +25,7 @@ import fr.guiguilechat.jcelechat.model.sde.attributes.PowerOutputMultiplier;
 import fr.guiguilechat.jcelechat.model.sde.attributes.Rechargeratebonus;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1Level;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetCaldariNavyModule;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ShieldCapacityMultiplier;
 import fr.guiguilechat.jcelechat.model.sde.attributes.TechLevel;
 import fr.guiguilechat.jcelechat.model.sde.types.Module;
@@ -105,6 +106,10 @@ public class ShieldPowerRelay
     @Stackable(true)
     @DefaultIntValue(0)
     public int requiredskill1level;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetcaldarinavymodule;
     /**
      * Multiplier to the capacity of a shield.
      */
@@ -112,7 +117,7 @@ public class ShieldPowerRelay
     @Stackable(true)
     @DefaultRealValue(1.0)
     public double shieldcapacitymultiplier;
-    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {TechLevel.INSTANCE, Hp.INSTANCE, CapacitorRechargeRateMultiplier.INSTANCE, PowerOutputMultiplier.INSTANCE, Cpu.INSTANCE, Rechargeratebonus.INSTANCE, ShieldCapacityMultiplier.INSTANCE, CapacitorCapacityMultiplier.INSTANCE, RequiredSkill1Level.INSTANCE, RequiredSkill1 .INSTANCE, MetaLevelOld.INSTANCE, MetaGroupID.INSTANCE, Power.INSTANCE })));
+    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {TechLevel.INSTANCE, RigSetCaldariNavyModule.INSTANCE, Hp.INSTANCE, CapacitorRechargeRateMultiplier.INSTANCE, PowerOutputMultiplier.INSTANCE, Cpu.INSTANCE, Rechargeratebonus.INSTANCE, ShieldCapacityMultiplier.INSTANCE, CapacitorCapacityMultiplier.INSTANCE, RequiredSkill1Level.INSTANCE, RequiredSkill1 .INSTANCE, MetaLevelOld.INSTANCE, MetaGroupID.INSTANCE, Power.INSTANCE })));
     public static final ShieldPowerRelay.MetaGroup METAGROUP = new ShieldPowerRelay.MetaGroup();
 
     @Override
@@ -153,6 +158,10 @@ public class ShieldPowerRelay
             case  277 :
             {
                 return requiredskill1level;
+            }
+            case  6313 :
+            {
+                return rigsetcaldarinavymodule;
             }
             case  146 :
             {

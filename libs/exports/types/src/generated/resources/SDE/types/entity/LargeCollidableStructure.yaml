@@ -19843,7 +19843,6 @@ types:
     armoruniformity: 1.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
-    disallowassistance: 1
     emdamageresonance: 1.0
     entityattackrange: 15000
     entitychasemaxdistance: 2500
@@ -19888,7 +19887,6 @@ types:
     armoruniformity: 1.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
-    disallowassistance: 1
     emdamageresonance: 1.0
     entityattackrange: 15000
     entitychasemaxdistance: 2500
@@ -19932,7 +19930,6 @@ types:
     armoruniformity: 1.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
-    disallowassistance: 1
     emdamageresonance: 1.0
     entityattackrange: 15000
     entitychasemaxdistance: 2500
@@ -19976,7 +19973,6 @@ types:
     armoruniformity: 1.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
-    disallowassistance: 1
     emdamageresonance: 1.0
     entityattackrange: 15000
     entitychasemaxdistance: 2500
@@ -20020,7 +20016,6 @@ types:
     armoruniformity: 1.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
-    disallowassistance: 1
     emdamageresonance: 1.0
     entityattackrange: 15000
     entitychasemaxdistance: 2500
@@ -20065,7 +20060,6 @@ types:
     armoruniformity: 1.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
-    disallowassistance: 1
     emdamageresonance: 1.0
     entityattackrange: 15000
     entitychasemaxdistance: 2500
@@ -20109,7 +20103,6 @@ types:
     armoruniformity: 1.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
-    disallowassistance: 1
     emdamageresonance: 1.0
     entityattackrange: 15000
     entitychasemaxdistance: 2500
@@ -20153,7 +20146,6 @@ types:
     armoruniformity: 1.0
     damagemultiplier: 1.0
     damagemultiplierbonusmax: 0.5
-    disallowassistance: 1
     emdamageresonance: 1.0
     entityattackrange: 15000
     entitychasemaxdistance: 2500
@@ -22104,4 +22096,45 @@ types:
     structureuniformity: 1.0
     thermaldamageresonance: 1.0
     volume: 10000000000.0
+    warpscrambleduration: 8000
+  98163:
+    armoremdamageresonance: 1.0
+    armorexplosivedamageresonance: 1.0
+    armorhp: 3000.0
+    armorkineticdamageresonance: 1.0
+    armorthermaldamageresonance: 1.0
+    capacitorcapacity: 500.0
+    damagemultiplier: 1.0
+    damagemultiplierbonusmax: 0.5
+    emdamageresonance: 1.0
+    entityattackrange: 15000
+    entitychasemaxdistance: 2500
+    entityequipmentgroupmax: 1
+    entityflyrange: 500.0
+    entityreactionfactor: 1.0
+    explosivedamageresonance: 1.0
+    falloff: 1.0
+    hp: 5000.0
+    id: 98163
+    kineticdamageresonance: 1.0
+    lootrespawntime: 600000.0
+    mass: 10000.0
+    missileentityflighttimemultiplier: 1.0
+    missileentityvelocitymultiplier: 1.0
+    name: Infestation Rendezvous Cluster
+    optimalsigradius: 1000
+    portionSize: 1
+    published: false
+    radius: 5000.0
+    remotecapacitorimpedance: 1.0
+    remoterepairimpedance: 1.0
+    shieldcapacity: 2000.0
+    shieldemdamageresonance: 1.0
+    shieldexplosivedamageresonance: 1.0
+    shieldkineticdamageresonance: 1.0
+    shieldrechargerate: 8.64E7
+    shieldthermaldamageresonance: 1.0
+    signatureradius: 1000.0
+    structureuniformity: 1.0
+    thermaldamageresonance: 1.0
     warpscrambleduration: 8000

@@ -177,7 +177,7 @@ types:
     shieldthermaldamageresonance: 0.6
     shielduniformity: 0.75
     shipbonus2af: 5.0
-    shipbonuscf: 10.0
+    shipbonuscf: 10
     shipbonuscf2: 15.0
     signatureradius: 41.0
     stasiswebifierresistance: 1.0

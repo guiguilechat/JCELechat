@@ -87,6 +87,7 @@ types:
     published: true
     requiredskill1: 3318
     requiredskill1level: 1
+    rigsetdominationangelmodule: 1
     techlevel: 1
     trackingspeedbonus: 10.0
     volume: 5.0
@@ -182,6 +183,7 @@ types:
     published: true
     requiredskill1: 3318
     requiredskill1level: 1
+    rigsetminmatarfleetmodule: 1
     techlevel: 1
     trackingspeedbonus: 10.0
     volume: 5.0
@@ -201,6 +203,7 @@ types:
     published: true
     requiredskill1: 3318
     requiredskill1level: 1
+    rigsetamarrnavymodule: 1
     techlevel: 1
     trackingspeedbonus: 9.5
     volume: 5.0

@@ -4139,6 +4139,46 @@ types:
     name: Cybele Corporation Emblem
     portionSize: 1
     published: true
+  95664:
+    id: 95664
+    name: Oracle Navy Issue Corporation Emblem
+    portionSize: 1
+    published: true
+  95665:
+    id: 95665
+    name: Oracle Navy Issue Alliance Emblem
+    portionSize: 1
+    published: true
+  95666:
+    id: 95666
+    name: Naga Navy Issue Corporation Emblem
+    portionSize: 1
+    published: true
+  95667:
+    id: 95667
+    name: Naga Navy Issue Alliance Emblem
+    portionSize: 1
+    published: true
+  95668:
+    id: 95668
+    name: Talos Navy Issue Corporation Emblem
+    portionSize: 1
+    published: true
+  95669:
+    id: 95669
+    name: Talos Navy Issue Alliance Emblem
+    portionSize: 1
+    published: true
+  95670:
+    id: 95670
+    name: Tornado Fleet Issue Corporation Emblem
+    portionSize: 1
+    published: true
+  95671:
+    id: 95671
+    name: Tornado Fleet Issue Alliance Emblem
+    portionSize: 1
+    published: true
   95745:
     id: 95745
     name: Akoman Alliance Emblem

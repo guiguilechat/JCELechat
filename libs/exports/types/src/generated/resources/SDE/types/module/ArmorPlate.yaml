@@ -516,6 +516,7 @@ types:
     published: true
     requiredskill1: 3394
     requiredskill1level: 1
+    rigsetamarrnavymodule: 1
     techlevel: 1
     volume: 5.0
   31898:
@@ -533,6 +534,7 @@ types:
     published: true
     requiredskill1: 3394
     requiredskill1level: 1
+    rigsetgallentenavymodule: 1
     techlevel: 1
     volume: 5.0
   31900:
@@ -550,6 +552,7 @@ types:
     published: true
     requiredskill1: 3394
     requiredskill1level: 3
+    rigsetamarrnavymodule: 1
     techlevel: 1
     volume: 20.0
   31902:
@@ -567,6 +570,7 @@ types:
     published: true
     requiredskill1: 3394
     requiredskill1level: 3
+    rigsetgallentenavymodule: 1
     techlevel: 1
     volume: 20.0
   31904:
@@ -584,6 +588,7 @@ types:
     published: true
     requiredskill1: 3394
     requiredskill1level: 2
+    rigsetamarrnavymodule: 1
     techlevel: 1
     volume: 10.0
   31906:
@@ -601,6 +606,7 @@ types:
     published: true
     requiredskill1: 3394
     requiredskill1level: 2
+    rigsetgallentenavymodule: 1
     techlevel: 1
     volume: 10.0
   31908:
@@ -618,6 +624,7 @@ types:
     published: true
     requiredskill1: 3394
     requiredskill1level: 2
+    rigsetamarrnavymodule: 1
     techlevel: 1
     volume: 10.0
   31910:
@@ -635,6 +642,7 @@ types:
     published: true
     requiredskill1: 3394
     requiredskill1level: 2
+    rigsetgallentenavymodule: 1
     techlevel: 1
     volume: 10.0
   31916:
@@ -652,6 +660,7 @@ types:
     published: true
     requiredskill1: 3394
     requiredskill1level: 3
+    rigsetamarrnavymodule: 1
     techlevel: 1
     volume: 20.0
   31918:
@@ -669,6 +678,7 @@ types:
     published: true
     requiredskill1: 3394
     requiredskill1level: 3
+    rigsetgallentenavymodule: 1
     techlevel: 1
     volume: 20.0
   40348:
@@ -772,6 +782,7 @@ types:
     published: true
     requiredskill1: 3394
     requiredskill1level: 4
+    rigsetdarkbloodmodule: 1
     techlevel: 1
     volume: 4000.0
   41458:
@@ -790,6 +801,7 @@ types:
     published: true
     requiredskill1: 3394
     requiredskill1level: 4
+    rigsetshadowserpentismodule: 1
     techlevel: 1
     volume: 4000.0
   47812:

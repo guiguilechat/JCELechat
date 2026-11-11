@@ -95,11 +95,51 @@ types:
     portionSize: 1
     published: true
     volume: 0.1
+  97898:
+    id: 97898
+    marketGroup: 3846
+    mass: 0.5
+    name: Pochven Stabalized Background
+    portionSize: 1
+    published: true
+    volume: 0.1
   98147:
     id: 98147
     marketGroup: 3846
     mass: 0.5
     name: Crimson Totality Background
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98220:
+    id: 98220
+    marketGroup: 3846
+    mass: 0.1
+    name: Fractured Minmatar Background
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98221:
+    id: 98221
+    marketGroup: 3846
+    mass: 0.1
+    name: Fractured Amarr Background
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98222:
+    id: 98222
+    marketGroup: 3846
+    mass: 0.1
+    name: Fractured Caldari Background
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98223:
+    id: 98223
+    marketGroup: 3846
+    mass: 0.1
+    name: Fractured Gallente Background
     portionSize: 1
     published: true
     volume: 0.1

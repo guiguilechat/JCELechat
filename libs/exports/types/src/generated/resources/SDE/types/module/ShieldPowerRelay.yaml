@@ -117,6 +117,7 @@ types:
     rechargeratebonus: -26
     requiredskill1: 3424
     requiredskill1level: 2
+    rigsetcaldarinavymodule: 1
     shieldcapacitymultiplier: 1.0
     techlevel: 1
     volume: 5.0

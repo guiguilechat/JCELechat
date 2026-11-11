@@ -982,6 +982,7 @@ types:
     requiredskill1: 24571
     requiredskill1level: 1
     requiredthermodynamicsskill: 1
+    rigsettruesanshamodule: 1
     shieldbonus: 1100.0
     techlevel: 1
     volume: 4000.0
@@ -1011,6 +1012,7 @@ types:
     requiredskill1: 24571
     requiredskill1level: 1
     requiredthermodynamicsskill: 1
+    rigsetdreadguristasmodule: 1
     shieldbonus: 1300.0
     techlevel: 1
     volume: 4000.0
@@ -1040,6 +1042,7 @@ types:
     requiredskill1: 24571
     requiredskill1level: 1
     requiredthermodynamicsskill: 1
+    rigsetdominationangelmodule: 1
     shieldbonus: 1100.0
     techlevel: 1
     volume: 4000.0
@@ -1179,6 +1182,7 @@ types:
     requiredskill1: 3422
     requiredskill1level: 1
     requiredthermodynamicsskill: 1
+    rigsetcaldarinavymodule: 1
     shieldbonus: 680.0
     techlevel: 1
     volume: 25.0
@@ -1206,6 +1210,7 @@ types:
     requiredskill1: 3422
     requiredskill1level: 1
     requiredthermodynamicsskill: 1
+    rigsetminmatarfleetmodule: 1
     shieldbonus: 510.0
     techlevel: 1
     volume: 25.0

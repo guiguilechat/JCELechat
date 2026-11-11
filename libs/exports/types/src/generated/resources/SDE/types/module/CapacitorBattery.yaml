@@ -237,6 +237,7 @@ types:
     radius: 500.0
     requiredskill1: 3424
     requiredskill1level: 1
+    rigsetminmatarfleetmodule: 1
     techlevel: 1
     volume: 5.0
   41213:
@@ -255,6 +256,7 @@ types:
     radius: 500.0
     requiredskill1: 3424
     requiredskill1level: 1
+    rigsetdominationangelmodule: 1
     techlevel: 1
     volume: 5.0
   41214:
@@ -291,6 +293,7 @@ types:
     radius: 500.0
     requiredskill1: 3424
     requiredskill1level: 1
+    rigsetminmatarfleetmodule: 1
     techlevel: 1
     volume: 10.0
   41216:
@@ -309,6 +312,7 @@ types:
     radius: 500.0
     requiredskill1: 3424
     requiredskill1level: 1
+    rigsetdominationangelmodule: 1
     techlevel: 1
     volume: 10.0
   41217:
@@ -345,6 +349,7 @@ types:
     radius: 500.0
     requiredskill1: 3424
     requiredskill1level: 2
+    rigsetminmatarfleetmodule: 1
     techlevel: 1
     volume: 15.0
   41219:
@@ -363,6 +368,7 @@ types:
     radius: 500.0
     requiredskill1: 3424
     requiredskill1level: 2
+    rigsetdominationangelmodule: 1
     techlevel: 1
     volume: 15.0
   41220:
@@ -453,6 +459,7 @@ types:
     radius: 500.0
     requiredskill1: 3424
     requiredskill1level: 2
+    rigsetdominationangelmodule: 1
     techlevel: 1
     volume: 4000.0
   41488:
@@ -472,6 +479,7 @@ types:
     radius: 500.0
     requiredskill1: 3424
     requiredskill1level: 2
+    rigsetdarkbloodmodule: 1
     techlevel: 1
     volume: 4000.0
   48431:

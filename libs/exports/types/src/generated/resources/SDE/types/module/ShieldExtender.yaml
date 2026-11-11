@@ -318,6 +318,7 @@ types:
     published: true
     requiredskill1: 3425
     requiredskill1level: 1
+    rigsetcaldarinavymodule: 1
     signatureradiusadd: 2
     techlevel: 1
     volume: 5.0
@@ -335,6 +336,7 @@ types:
     published: true
     requiredskill1: 3425
     requiredskill1level: 1
+    rigsetminmatarfleetmodule: 1
     signatureradiusadd: 1
     techlevel: 1
     volume: 5.0
@@ -352,6 +354,7 @@ types:
     published: true
     requiredskill1: 3425
     requiredskill1level: 1
+    rigsetcaldarinavymodule: 1
     signatureradiusadd: 7
     techlevel: 1
     volume: 10.0
@@ -369,6 +372,7 @@ types:
     published: true
     requiredskill1: 3425
     requiredskill1level: 1
+    rigsetminmatarfleetmodule: 1
     signatureradiusadd: 5
     techlevel: 1
     volume: 10.0
@@ -386,6 +390,7 @@ types:
     published: true
     requiredskill1: 3425
     requiredskill1level: 1
+    rigsetcaldarinavymodule: 1
     signatureradiusadd: 25
     techlevel: 1
     volume: 20.0
@@ -403,6 +408,7 @@ types:
     published: true
     requiredskill1: 3425
     requiredskill1level: 1
+    rigsetminmatarfleetmodule: 1
     signatureradiusadd: 20
     techlevel: 1
     volume: 20.0
@@ -506,6 +512,7 @@ types:
     published: true
     requiredskill1: 3425
     requiredskill1level: 1
+    rigsettruesanshamodule: 1
     signatureradiusadd: 800
     techlevel: 1
     volume: 4000.0
@@ -524,6 +531,7 @@ types:
     published: true
     requiredskill1: 3425
     requiredskill1level: 1
+    rigsetdreadguristasmodule: 1
     signatureradiusadd: 800
     techlevel: 1
     volume: 4000.0
@@ -542,6 +550,7 @@ types:
     published: true
     requiredskill1: 3425
     requiredskill1level: 1
+    rigsetdominationangelmodule: 1
     signatureradiusadd: 800
     techlevel: 1
     volume: 4000.0

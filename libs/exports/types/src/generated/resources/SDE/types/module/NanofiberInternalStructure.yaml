@@ -82,6 +82,7 @@ types:
     radius: 50.0
     requiredskill1: 3394
     requiredskill1level: 1
+    rigsetdominationangelmodule: 1
     structurehpmultiplier: 0.85
     techlevel: 1
     volume: 5.0
@@ -100,6 +101,7 @@ types:
     radius: 50.0
     requiredskill1: 3394
     requiredskill1level: 1
+    rigsetminmatarfleetmodule: 1
     structurehpmultiplier: 0.85
     techlevel: 1
     volume: 5.0

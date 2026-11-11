@@ -752,7 +752,7 @@ types:
     miningamount: 64
     miningwastedvolumemultiplier: 1
     miningwasteprobability: 30
-    name: Prototype 'Pluto' Mining Drone
+    name: '''Pluto'' Mining Drone'
     orbitrange: 200
     portionSize: 1
     proximityrange: 250
@@ -807,7 +807,7 @@ types:
     miningamount: 1000
     miningwastedvolumemultiplier: 1
     miningwasteprobability: 30
-    name: Prototype 'Pluto' Ice Harvesting Drone
+    name: '''Pluto'' Ice Harvesting Drone'
     orbitrange: 200
     portionSize: 1
     proximityrange: 250

@@ -6099,3 +6099,246 @@ types:
     published: true
     techlevel: 1
     volume: 0.01
+  96146:
+    id: 96146
+    industryblueprintrank: 5.0
+    name: Small Imperial Navy Synchronizer Blueprint
+    portionSize: 1
+    price: 2000000.0
+    published: true
+    techlevel: 1
+    volume: 0.01
+  96147:
+    id: 96147
+    industryblueprintrank: 5.0
+    name: Medium Imperial Navy Synchronizer Blueprint
+    portionSize: 1
+    price: 2000000.0
+    published: true
+    techlevel: 1
+    volume: 0.01
+  96148:
+    id: 96148
+    industryblueprintrank: 5.0
+    name: Large Imperial Navy Synchronizer Blueprint
+    portionSize: 1
+    price: 2000000.0
+    published: true
+    techlevel: 1
+    volume: 0.01
+  96149:
+    id: 96149
+    industryblueprintrank: 5.0
+    name: Small Caldari Navy Synchronizer Blueprint
+    portionSize: 1
+    price: 2000000.0
+    published: true
+    techlevel: 1
+    volume: 0.01
+  96150:
+    id: 96150
+    industryblueprintrank: 5.0
+    name: Medium Caldari Navy Synchronizer Blueprint
+    portionSize: 1
+    price: 2000000.0
+    published: true
+    techlevel: 1
+    volume: 0.01
+  96151:
+    id: 96151
+    industryblueprintrank: 5.0
+    name: Large Caldari Navy Synchronizer Blueprint
+    portionSize: 1
+    price: 2000000.0
+    published: true
+    techlevel: 1
+    volume: 0.01
+  96152:
+    id: 96152
+    industryblueprintrank: 5.0
+    name: Small Federation Navy Synchronizer Blueprint
+    portionSize: 1
+    price: 2000000.0
+    published: true
+    techlevel: 1
+    volume: 0.01
+  96153:
+    id: 96153
+    industryblueprintrank: 5.0
+    name: Medium Federation Navy Synchronizer Blueprint
+    portionSize: 1
+    price: 2000000.0
+    published: true
+    techlevel: 1
+    volume: 0.01
+  96154:
+    id: 96154
+    industryblueprintrank: 5.0
+    name: Large Federation Navy Synchronizer Blueprint
+    portionSize: 1
+    price: 2000000.0
+    published: true
+    techlevel: 1
+    volume: 0.01
+  96155:
+    id: 96155
+    industryblueprintrank: 5.0
+    name: Small Republic Fleet Synchronizer Blueprint
+    portionSize: 1
+    price: 2000000.0
+    published: true
+    techlevel: 1
+    volume: 0.01
+  96156:
+    id: 96156
+    industryblueprintrank: 5.0
+    name: Medium Republic Fleet Synchronizer Blueprint
+    portionSize: 1
+    price: 2000000.0
+    published: true
+    techlevel: 1
+    volume: 0.01
+  96157:
+    id: 96157
+    industryblueprintrank: 5.0
+    name: Large Republic Fleet Synchronizer Blueprint
+    portionSize: 1
+    price: 2000000.0
+    published: true
+    techlevel: 1
+    volume: 0.01
+  96774:
+    id: 96774
+    industryblueprintrank: 5.0
+    name: Small Dark Blood Synchronizer Blueprint
+    portionSize: 1
+    price: 2000000.0
+    published: true
+    techlevel: 1
+    volume: 0.01
+  96775:
+    id: 96775
+    industryblueprintrank: 5.0
+    name: Medium Dark Blood Synchronizer Blueprint
+    portionSize: 1
+    price: 2000000.0
+    published: true
+    techlevel: 1
+    volume: 0.01
+  96776:
+    id: 96776
+    industryblueprintrank: 5.0
+    name: Large Dark Blood Synchronizer Blueprint
+    portionSize: 1
+    price: 2000000.0
+    published: true
+    techlevel: 1
+    volume: 0.01
+  96777:
+    id: 96777
+    industryblueprintrank: 5.0
+    name: Small True Sansha Synchronizer Blueprint
+    portionSize: 1
+    price: 2000000.0
+    published: true
+    techlevel: 1
+    volume: 0.01
+  96778:
+    id: 96778
+    industryblueprintrank: 5.0
+    name: Medium True Sansha Synchronizer Blueprint
+    portionSize: 1
+    price: 2000000.0
+    published: true
+    techlevel: 1
+    volume: 0.01
+  96779:
+    id: 96779
+    industryblueprintrank: 5.0
+    name: Large True Sansha Synchronizer Blueprint
+    portionSize: 1
+    price: 2000000.0
+    published: true
+    techlevel: 1
+    volume: 0.01
+  96780:
+    id: 96780
+    industryblueprintrank: 5.0
+    name: Small Dread Guristas Synchronizer Blueprint
+    portionSize: 1
+    price: 2000000.0
+    published: true
+    techlevel: 1
+    volume: 0.01
+  96781:
+    id: 96781
+    industryblueprintrank: 5.0
+    name: Medium Dread Guristas Synchronizer Blueprint
+    portionSize: 1
+    price: 2000000.0
+    published: true
+    techlevel: 1
+    volume: 0.01
+  96782:
+    id: 96782
+    industryblueprintrank: 5.0
+    name: Large Dread Guristas Synchronizer Blueprint
+    portionSize: 1
+    price: 2000000.0
+    published: true
+    techlevel: 1
+    volume: 0.01
+  96783:
+    id: 96783
+    industryblueprintrank: 5.0
+    name: Small Shadow Serpentis Synchronizer Blueprint
+    portionSize: 1
+    price: 2000000.0
+    published: true
+    techlevel: 1
+    volume: 0.01
+  96784:
+    id: 96784
+    industryblueprintrank: 5.0
+    name: Medium Shadow Serpentis Synchronizer Blueprint
+    portionSize: 1
+    price: 2000000.0
+    published: true
+    techlevel: 1
+    volume: 0.01
+  96785:
+    id: 96785
+    industryblueprintrank: 5.0
+    name: Large Shadow Serpentis Synchronizer Blueprint
+    portionSize: 1
+    price: 2000000.0
+    published: true
+    techlevel: 1
+    volume: 0.01
+  96786:
+    id: 96786
+    industryblueprintrank: 5.0
+    name: Small Domination Synchronizer Blueprint
+    portionSize: 1
+    price: 2000000.0
+    published: true
+    techlevel: 1
+    volume: 0.01
+  96787:
+    id: 96787
+    industryblueprintrank: 5.0
+    name: Medium Domination Synchronizer Blueprint
+    portionSize: 1
+    price: 2000000.0
+    published: true
+    techlevel: 1
+    volume: 0.01
+  96788:
+    id: 96788
+    industryblueprintrank: 5.0
+    name: Large Domination Synchronizer Blueprint
+    portionSize: 1
+    price: 2000000.0
+    published: true
+    techlevel: 1
+    volume: 0.01

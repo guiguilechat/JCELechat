@@ -45,7 +45,7 @@ types:
     shieldthermaldamageresonance: 0.6
     shielduniformity: 0.75
     signatureradius: 160.0
-    smartbombdamageresistance: 1
+    smartbombdamageresistance: 1.0
     speed: 2200.0
     thermaldamage: 200.0
     trackingspeed: 400.0
@@ -91,7 +91,7 @@ types:
     shieldthermaldamageresonance: 0.6
     shielduniformity: 0.75
     signatureradius: 160.0
-    smartbombdamageresistance: 1
+    smartbombdamageresistance: 1.0
     speed: 1800.0
     thermaldamage: 200.0
     trackingspeed: 400.0
@@ -143,7 +143,7 @@ types:
     shieldthermaldamageresonance: 0.6
     shielduniformity: 0.75
     signatureradius: 160.0
-    smartbombdamageresistance: 1
+    smartbombdamageresistance: 1.0
     speed: 2000.0
     thermaldamage: 240.0
     trackingspeed: 400.0

@@ -26,6 +26,8 @@ import fr.guiguilechat.jcelechat.model.sde.attributes.DisallowTethering;
 import fr.guiguilechat.jcelechat.model.sde.attributes.Duration;
 import fr.guiguilechat.jcelechat.model.sde.attributes.EwCapacitorNeedBonus;
 import fr.guiguilechat.jcelechat.model.sde.attributes.Hp;
+import fr.guiguilechat.jcelechat.model.sde.attributes.ISAFighterExplosionRadiusReductionBonusActive;
+import fr.guiguilechat.jcelechat.model.sde.attributes.ISAFighterExplosionVelocityBonusActive;
 import fr.guiguilechat.jcelechat.model.sde.attributes.MaxGroupActive;
 import fr.guiguilechat.jcelechat.model.sde.attributes.MaxGroupFitted;
 import fr.guiguilechat.jcelechat.model.sde.attributes.MaxTargetRangeMultiplier;
@@ -51,6 +53,14 @@ import org.yaml.snakeyaml.Yaml;
 public class CapitalSensorArray
     extends Module
 {
+    @HighIsGood(false)
+    @Stackable(true)
+    @DefaultRealValue(0.0)
+    public double isafighterexplosionradiusreductionbonusactive;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultRealValue(0.0)
+    public double isafighterexplosionvelocitybonusactive;
     /**
      * 
      */
@@ -240,12 +250,20 @@ public class CapitalSensorArray
     @Stackable(true)
     @DefaultIntValue(0)
     public int warpscramblestrength;
-    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {ScanGravimetricStrengthPercent.INSTANCE, ScanLadarStrengthPercent.INSTANCE, NetworkedSensorArrayDisallowCapitalMicroJump.INSTANCE, ScanMagnetometricStrengthPercent.INSTANCE, CapacitorNeed.INSTANCE, ScanRadarStrengthPercent.INSTANCE, MaxGroupFitted.INSTANCE, Duration.INSTANCE, Hp.INSTANCE, DisallowEarlyDeactivation.INSTANCE, CanCloak.INSTANCE, CanFitShipGroup01 .INSTANCE, CanFitShipGroup02 .INSTANCE, RequiredSkill1Level.INSTANCE, DisallowActivateOnWarp.INSTANCE, MaximumRangeCap.INSTANCE, Power.INSTANCE, SiegeLocalLogisticsCapacitorNeedBonus.INSTANCE, EwCapacitorNeedBonus.INSTANCE, TechLevel.INSTANCE, DisallowTethering.INSTANCE, WarpScrambleStrength.INSTANCE, SiegeLocalLogisticsDurationBonus.INSTANCE, MaxTargetRangeMultiplier.INSTANCE, Cpu.INSTANCE, DisallowDocking.INSTANCE, RequiredSkill1 .INSTANCE, ScanResolutionBonus.INSTANCE, MetaLevelOld.INSTANCE, MaxGroupActive.INSTANCE })));
+    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {ScanGravimetricStrengthPercent.INSTANCE, ScanLadarStrengthPercent.INSTANCE, NetworkedSensorArrayDisallowCapitalMicroJump.INSTANCE, ScanMagnetometricStrengthPercent.INSTANCE, CapacitorNeed.INSTANCE, ScanRadarStrengthPercent.INSTANCE, MaxGroupFitted.INSTANCE, Duration.INSTANCE, Hp.INSTANCE, DisallowEarlyDeactivation.INSTANCE, CanCloak.INSTANCE, ISAFighterExplosionRadiusReductionBonusActive.INSTANCE, ISAFighterExplosionVelocityBonusActive.INSTANCE, CanFitShipGroup01 .INSTANCE, CanFitShipGroup02 .INSTANCE, RequiredSkill1Level.INSTANCE, DisallowActivateOnWarp.INSTANCE, MaximumRangeCap.INSTANCE, Power.INSTANCE, SiegeLocalLogisticsCapacitorNeedBonus.INSTANCE, EwCapacitorNeedBonus.INSTANCE, TechLevel.INSTANCE, DisallowTethering.INSTANCE, WarpScrambleStrength.INSTANCE, SiegeLocalLogisticsDurationBonus.INSTANCE, MaxTargetRangeMultiplier.INSTANCE, Cpu.INSTANCE, DisallowDocking.INSTANCE, RequiredSkill1 .INSTANCE, ScanResolutionBonus.INSTANCE, MetaLevelOld.INSTANCE, MaxGroupActive.INSTANCE })));
     public static final CapitalSensorArray.MetaGroup METAGROUP = new CapitalSensorArray.MetaGroup();
 
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
+            case  6477 :
+            {
+                return isafighterexplosionradiusreductionbonusactive;
+            }
+            case  6478 :
+            {
+                return isafighterexplosionvelocitybonusactive;
+            }
             case  1163 :
             {
                 return cancloak;

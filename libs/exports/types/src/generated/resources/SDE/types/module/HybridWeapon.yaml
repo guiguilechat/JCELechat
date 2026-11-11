@@ -3848,6 +3848,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsetshadowserpentismodule: 1
     slots: 1
     speed: 3250.0
     techlevel: 1
@@ -3887,6 +3888,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsetdreadguristasmodule: 1
     slots: 1
     speed: 3250.0
     techlevel: 1
@@ -3926,6 +3928,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsetshadowserpentismodule: 1
     slots: 1
     speed: 4250.0
     techlevel: 1
@@ -3965,6 +3968,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsetdreadguristasmodule: 1
     slots: 1
     speed: 4250.0
     techlevel: 1
@@ -4004,6 +4008,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 3
     requiredthermodynamicsskill: 1
+    rigsetshadowserpentismodule: 1
     slots: 1
     speed: 4455.0
     techlevel: 1
@@ -4043,6 +4048,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 3
     requiredthermodynamicsskill: 1
+    rigsetdreadguristasmodule: 1
     slots: 1
     speed: 4455.0
     techlevel: 1
@@ -4082,6 +4088,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 3
     requiredthermodynamicsskill: 1
+    rigsetshadowserpentismodule: 1
     slots: 1
     speed: 5825.0
     techlevel: 1
@@ -4121,6 +4128,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 3
     requiredthermodynamicsskill: 1
+    rigsetdreadguristasmodule: 1
     slots: 1
     speed: 5825.0
     techlevel: 1
@@ -4160,6 +4168,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 5
     requiredthermodynamicsskill: 1
+    rigsetshadowserpentismodule: 1
     slots: 1
     speed: 6216.0
     techlevel: 1
@@ -4199,6 +4208,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 5
     requiredthermodynamicsskill: 1
+    rigsetdreadguristasmodule: 1
     slots: 1
     speed: 6216.0
     techlevel: 1
@@ -4238,6 +4248,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 5
     requiredthermodynamicsskill: 1
+    rigsetshadowserpentismodule: 1
     slots: 1
     speed: 8129.0
     techlevel: 1
@@ -4277,6 +4288,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 5
     requiredthermodynamicsskill: 1
+    rigsetdreadguristasmodule: 1
     slots: 1
     speed: 8129.0
     techlevel: 1
@@ -4316,6 +4328,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 3
     requiredthermodynamicsskill: 1
+    rigsetshadowserpentismodule: 1
     slots: 1
     speed: 3565.0
     techlevel: 1
@@ -4355,6 +4368,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 3
     requiredthermodynamicsskill: 1
+    rigsetdreadguristasmodule: 1
     slots: 1
     speed: 3565.0
     techlevel: 1
@@ -4394,6 +4408,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 5
     requiredthermodynamicsskill: 1
+    rigsetshadowserpentismodule: 1
     slots: 1
     speed: 4973.0
     techlevel: 1
@@ -4433,6 +4448,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 5
     requiredthermodynamicsskill: 1
+    rigsetdreadguristasmodule: 1
     slots: 1
     speed: 4973.0
     techlevel: 1
@@ -4472,6 +4488,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 3
     requiredthermodynamicsskill: 1
+    rigsetshadowserpentismodule: 1
     slots: 1
     speed: 3000.0
     techlevel: 1
@@ -4511,6 +4528,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 3
     requiredthermodynamicsskill: 1
+    rigsetshadowserpentismodule: 1
     slots: 1
     speed: 4500.0
     techlevel: 1
@@ -4550,6 +4568,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsetshadowserpentismodule: 1
     slots: 1
     speed: 2000.0
     techlevel: 1
@@ -4589,6 +4608,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsetshadowserpentismodule: 1
     slots: 1
     speed: 3000.0
     techlevel: 1
@@ -4628,6 +4648,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsetshadowserpentismodule: 1
     slots: 1
     speed: 3500.0
     techlevel: 1
@@ -4667,6 +4688,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 5
     requiredthermodynamicsskill: 1
+    rigsetshadowserpentismodule: 1
     slots: 1
     speed: 4500.0
     techlevel: 1
@@ -4706,6 +4728,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 5
     requiredthermodynamicsskill: 1
+    rigsetshadowserpentismodule: 1
     slots: 1
     speed: 6750.0
     techlevel: 1
@@ -4745,6 +4768,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 5
     requiredthermodynamicsskill: 1
+    rigsetshadowserpentismodule: 1
     slots: 1
     speed: 7875.0
     techlevel: 1
@@ -4784,6 +4808,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 3
     requiredthermodynamicsskill: 1
+    rigsetshadowserpentismodule: 1
     slots: 1
     speed: 5250.0
     techlevel: 1
@@ -4823,6 +4848,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsetdreadguristasmodule: 1
     slots: 1
     speed: 2600.0
     techlevel: 1
@@ -4862,6 +4888,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsetshadowserpentismodule: 1
     slots: 1
     speed: 2600.0
     techlevel: 1
@@ -6016,6 +6043,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 5
     requiredthermodynamicsskill: 1
+    rigsetcaldarinavymodule: 1
     slots: 1
     speed: 4973.0
     techlevel: 1
@@ -6055,6 +6083,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 3
     requiredthermodynamicsskill: 1
+    rigsetcaldarinavymodule: 1
     slots: 1
     speed: 3565.0
     techlevel: 1
@@ -6094,6 +6123,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsetcaldarinavymodule: 1
     slots: 1
     speed: 2600.0
     techlevel: 1
@@ -6133,6 +6163,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 5
     requiredthermodynamicsskill: 1
+    rigsetcaldarinavymodule: 1
     slots: 1
     speed: 8129.0
     techlevel: 1
@@ -6172,6 +6203,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 5
     requiredthermodynamicsskill: 1
+    rigsetcaldarinavymodule: 1
     slots: 1
     speed: 6216.0
     techlevel: 1
@@ -6211,6 +6243,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 3
     requiredthermodynamicsskill: 1
+    rigsetcaldarinavymodule: 1
     slots: 1
     speed: 5825.0
     techlevel: 1
@@ -6250,6 +6283,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 3
     requiredthermodynamicsskill: 1
+    rigsetcaldarinavymodule: 1
     slots: 1
     speed: 4455.0
     techlevel: 1
@@ -6289,6 +6323,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsetcaldarinavymodule: 1
     slots: 1
     speed: 4250.0
     techlevel: 1
@@ -6328,6 +6363,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsetcaldarinavymodule: 1
     slots: 1
     speed: 3250.0
     techlevel: 1
@@ -6367,6 +6403,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 5
     requiredthermodynamicsskill: 1
+    rigsetgallentenavymodule: 1
     slots: 1
     speed: 7875.0
     techlevel: 1
@@ -6406,6 +6443,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsetgallentenavymodule: 1
     slots: 1
     speed: 3500.0
     techlevel: 1
@@ -6445,6 +6483,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsetgallentenavymodule: 1
     slots: 1
     speed: 3000.0
     techlevel: 1
@@ -6484,6 +6523,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsetgallentenavymodule: 1
     slots: 1
     speed: 2000.0
     techlevel: 1
@@ -6523,6 +6563,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 5
     requiredthermodynamicsskill: 1
+    rigsetgallentenavymodule: 1
     slots: 1
     speed: 6750.0
     techlevel: 1
@@ -6562,6 +6603,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 3
     requiredthermodynamicsskill: 1
+    rigsetgallentenavymodule: 1
     slots: 1
     speed: 5250.0
     techlevel: 1
@@ -6601,6 +6643,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 3
     requiredthermodynamicsskill: 1
+    rigsetgallentenavymodule: 1
     slots: 1
     speed: 4500.0
     techlevel: 1
@@ -6640,6 +6683,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 3
     requiredthermodynamicsskill: 1
+    rigsetgallentenavymodule: 1
     slots: 1
     speed: 3000.0
     techlevel: 1
@@ -6679,6 +6723,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 5
     requiredthermodynamicsskill: 1
+    rigsetgallentenavymodule: 1
     slots: 1
     speed: 4500.0
     techlevel: 1
@@ -6718,6 +6763,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 5
     requiredthermodynamicsskill: 1
+    rigsetgallentenavymodule: 1
     slots: 1
     speed: 4973.0
     techlevel: 1
@@ -6757,6 +6803,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 3
     requiredthermodynamicsskill: 1
+    rigsetgallentenavymodule: 1
     slots: 1
     speed: 3565.0
     techlevel: 1
@@ -6796,6 +6843,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsetgallentenavymodule: 1
     slots: 1
     speed: 2600.0
     techlevel: 1
@@ -6835,6 +6883,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 5
     requiredthermodynamicsskill: 1
+    rigsetgallentenavymodule: 1
     slots: 1
     speed: 8129.0
     techlevel: 1
@@ -6874,6 +6923,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 5
     requiredthermodynamicsskill: 1
+    rigsetgallentenavymodule: 1
     slots: 1
     speed: 6216.0
     techlevel: 1
@@ -6913,6 +6963,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 3
     requiredthermodynamicsskill: 1
+    rigsetgallentenavymodule: 1
     slots: 1
     speed: 5825.0
     techlevel: 1
@@ -6952,6 +7003,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 3
     requiredthermodynamicsskill: 1
+    rigsetgallentenavymodule: 1
     slots: 1
     speed: 4455.0
     techlevel: 1
@@ -6991,6 +7043,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsetgallentenavymodule: 1
     slots: 1
     speed: 4250.0
     techlevel: 1
@@ -7030,6 +7083,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsetgallentenavymodule: 1
     slots: 1
     speed: 3250.0
     techlevel: 1
@@ -8078,6 +8132,7 @@ types:
     requiredskill3: 3312
     requiredskill3level: 1
     requiredthermodynamicsskill: 1
+    rigsetshadowserpentismodule: 1
     slots: 1
     speed: 5000.0
     techlevel: 1
@@ -8270,6 +8325,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 5
     requiredthermodynamicsskill: 1
+    rigsetshadowserpentismodule: 1
     slots: 1
     speed: 10000.0
     techlevel: 1
@@ -8462,6 +8518,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 5
     requiredthermodynamicsskill: 1
+    rigsetshadowserpentismodule: 1
     slots: 1
     speed: 20000.0
     techlevel: 1

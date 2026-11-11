@@ -30,7 +30,7 @@ types:
     virusstrengthbonus: 10
     volume: 40.0
   45587:
-    armorhpbonusadd: 1000
+    armorhpbonusadd: 1500
     covertcloakcpupenalty: 10000
     covertopsandreconopscloakmoduledelay: 30000
     fitstoshiptype: 29986
@@ -204,7 +204,7 @@ types:
     signatureradius: 10.0
     subsystembonusgallentedefensive: 5.0
     subsystembonusgallentedefensive2: 5
-    subsystembonusmassaddition: -25
+    subsystembonusmassaddition: -37.5
     subsystemslot: 126
     techlevel: 3
     volume: 40.0

@@ -10,7 +10,7 @@ types:
     emdamage: 7.0
     empfieldrange: 15000
     energyneutralizeramount: 1800.0
-    explosiondelay: 7500
+    explosiondelay: 12000
     explosionrange: 15000
     explosivedamage: 7.0
     hp: 50.0
@@ -19,7 +19,7 @@ types:
     launchergroup: 862
     marketGroup: 1015
     mass: 1000.0
-    maxvelocity: 4000.0
+    maxvelocity: 2500.0
     name: Void Bomb
     portionSize: 20
     price: 2500.0

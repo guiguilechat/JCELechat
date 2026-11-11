@@ -76,3 +76,11 @@ types:
     published: true
     techlevel: 1
     volume: 0.01
+  97995:
+    id: 97995
+    industryblueprintrank: 6.0
+    name: Imperial Navy Stasis Webifier Blueprint
+    portionSize: 1
+    published: true
+    techlevel: 1
+    volume: 0.01

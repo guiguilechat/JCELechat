@@ -12994,6 +12994,7 @@ locations:
     - Caldari Border Zone
     - Disier
     - Jonenor
+    - Kiartanne
     - Osnins
     - Sanctum
     - Thoulde
@@ -13002,10 +13003,12 @@ locations:
     - Genesis
     - Sinq Laison
     - The Citadel
+    - Verge Vendor
     adjacentSystems:
     - Bereye
     - Du Annes
     - Grinacanne
+    - Jufvitte
     - Kassigainen
     - Pakhshi
     - Pettinck
@@ -15584,10 +15587,14 @@ locations:
   DS-M4Q:
     adjacentConstellations:
     - 2-M6DE
+    - Urpiken
     - Z-6NQ6
+    adjacentRegions:
+    - Black Rise
     adjacentSystems:
     - 8-JYPM
     - ATY-2U
+    - Ienakkamon
     - MHC-R3
     - ZVN5-H
     centerX: -2.8401198831461862E+17
@@ -23044,10 +23051,10 @@ locations:
     adjacentRegions:
     - The Bleak Lands
     adjacentSystems:
-    - Arzad
     - Huola
     - Mili
     - Oyonata
+    - Starkman
     centerX: -1.5359742808282317E+17
     centerY: !!float '46220436909891784'
     centerZ: -3.590949905987609E+16
@@ -23965,14 +23972,17 @@ locations:
   Kiartanne:
     adjacentConstellations:
     - Ancbeu
+    - Crux
     - Obray
     - Viriette
     - Woenckee
     adjacentRegions:
+    - Essence
     - Placid
     adjacentSystems:
     - Intaki
     - Ouelletta
+    - Renyn
     - Scolluzer
     - Vay
     centerX: -2.422399373428436E+17
@@ -31960,11 +31970,11 @@ locations:
     name: Semou
     region: Devoid
     systems:
-    - Arzad
     - Ezzara
     - Oyeman
     - Raa
     - Sifilar
+    - Starkman
     - Tzvi
   Serthoulde:
     adjacentConstellations:
@@ -34424,15 +34434,18 @@ locations:
     - Vilinnon
   Urpiken:
     adjacentConstellations:
+    - DS-M4Q
     - Inolari
     - Tinnimerci
     - Umamon
     adjacentRegions:
     - Cloud Ring
     - Lonetrek
+    - Syndicate
     adjacentSystems:
     - Karjataimon
     - Martoh
+    - T-LIWS
     - W-4NUU
     centerX: -2.6302707845095693E+17
     centerY: !!float '71655512011768424'

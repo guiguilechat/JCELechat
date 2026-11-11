@@ -265,6 +265,7 @@ types:
     shielduniformity: 0.75
     shipbonuscc: 2.5
     shipbonuscc2: 20.0
+    shipbonuscc3: 5
     shipbonusgc: 5.0
     signatureradius: 135.0
     stasiswebifierresistance: 1.0
@@ -766,7 +767,7 @@ types:
     dronebandwidth: 50
     dronecapacity: 100
     elitebonusheavygunship1: 7.5
-    elitebonusheavygunship2: -7.5
+    elitebonusheavygunship2: -5.0
     emdamageresonance: 0.67
     energywarfareresistance: 1.0
     explosivedamageresonance: 0.67
@@ -828,7 +829,7 @@ types:
     shieldrechargerate: 1250000.0
     shieldthermaldamageresonance: 0.8
     shielduniformity: 0.75
-    shipbonusac: 5.0
+    shipbonusac: 7.5
     shipbonusac2: -5.0
     shipbonuscc: 5.0
     shipbonusgc: 5.0

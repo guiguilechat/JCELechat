@@ -53,3 +53,12 @@ types:
     price: 200000.0
     published: true
     volume: 0.1
+  98165:
+    id: 98165
+    marketGroup: 3737
+    mass: 0.1
+    name: Outbreak Initiation Thread
+    portionSize: 1
+    price: 100000.0
+    published: true
+    volume: 0.01

@@ -1,0 +1,131 @@
+types:
+  97916:
+    id: 97916
+    implantness: 10
+    marketGroup: 3889
+    name: Vigilant Tyrannos 'Xyston' Armor Rigging AR-1020
+    portionSize: 1
+    price: 200000.0
+    published: true
+    requiredskill1: 3411
+    requiredskill1level: 2
+    rigdrawbackbonus: -20
+    techlevel: 1
+    volume: 1.0
+  97917:
+    id: 97917
+    implantness: 10
+    marketGroup: 3889
+    name: Vigilant Tyrannos 'Xyston' Astronautics Rigging AS-1020
+    portionSize: 1
+    price: 200000.0
+    published: true
+    requiredskill1: 3411
+    requiredskill1level: 2
+    rigdrawbackbonus: -20
+    techlevel: 1
+    volume: 1.0
+  97918:
+    id: 97918
+    implantness: 10
+    marketGroup: 3889
+    name: Vigilant Tyrannos 'Xyston' Drones Rigging DR-1020
+    portionSize: 1
+    price: 200000.0
+    published: true
+    requiredskill1: 3411
+    requiredskill1level: 2
+    rigdrawbackbonus: -20
+    techlevel: 1
+    volume: 1.0
+  97919:
+    id: 97919
+    implantness: 10
+    marketGroup: 3889
+    name: Vigilant Tyrannos 'Xyston' Electronic Superiority Rigging ES-1020
+    portionSize: 1
+    price: 200000.0
+    published: true
+    requiredskill1: 3411
+    requiredskill1level: 2
+    rigdrawbackbonus: -20
+    techlevel: 1
+    volume: 1.0
+  97920:
+    id: 97920
+    implantness: 10
+    marketGroup: 3889
+    name: Vigilant Tyrannos 'Xyston' Energy Weapon Rigging EW-1020
+    portionSize: 1
+    price: 200000.0
+    published: true
+    requiredskill1: 3411
+    requiredskill1level: 2
+    rigdrawbackbonus: -20
+    techlevel: 1
+    volume: 1.0
+  97921:
+    id: 97921
+    implantness: 10
+    marketGroup: 3889
+    name: Vigilant Tyrannos 'Xyston' Hybrid Weapon Rigging HW-1020
+    portionSize: 1
+    price: 200000.0
+    published: true
+    requiredskill1: 3411
+    requiredskill1level: 2
+    rigdrawbackbonus: -20
+    techlevel: 1
+    volume: 1.0
+  97922:
+    id: 97922
+    implantness: 10
+    marketGroup: 3889
+    name: Vigilant Tyrannos 'Xyston' Projectile Weapon Rigging PW-1020
+    portionSize: 1
+    price: 200000.0
+    published: true
+    requiredskill1: 3411
+    requiredskill1level: 2
+    rigdrawbackbonus: -20
+    techlevel: 1
+    volume: 1.0
+  97923:
+    id: 97923
+    implantness: 10
+    marketGroup: 3889
+    name: Vigilant Tyrannos 'Xyston' Launcher Rigging LR-1020
+    portionSize: 1
+    price: 200000.0
+    published: true
+    requiredskill1: 3411
+    requiredskill1level: 2
+    rigdrawbackbonus: -20
+    techlevel: 1
+    volume: 1.0
+  97924:
+    id: 97924
+    implantness: 10
+    marketGroup: 3889
+    name: Vigilant Tyrannos 'Xyston' Shield Rigging SH-1020
+    portionSize: 1
+    price: 200000.0
+    published: true
+    requiredskill1: 3411
+    requiredskill1level: 2
+    rigdrawbackbonus: -20
+    techlevel: 1
+    volume: 1.0
+  97925:
+    id: 97925
+    implantness: 10
+    marketGroup: 3889
+    name: Vigilant Tyrannos 'Xyston' Synchronization Rigging SY-1020
+    portionSize: 1
+    price: 200000.0
+    published: true
+    requiredskill1: 3411
+    requiredskill1level: 2
+    rigdrawbackbonus: -20
+    techlevel: 1
+    volume: 1.0

@@ -18,7 +18,7 @@ public class FighterAbilityMissilesExplosionRadius
 
     @Override
     public boolean getHighIsGood() {
-        return true;
+        return false;
     }
 
     @Override

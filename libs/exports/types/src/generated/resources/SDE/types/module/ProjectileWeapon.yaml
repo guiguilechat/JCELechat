@@ -3286,6 +3286,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsetdominationangelmodule: 1
     slots: 1
     speed: 3000.0
     techlevel: 1
@@ -3323,6 +3324,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 5
     requiredthermodynamicsskill: 1
+    rigsetdominationangelmodule: 1
     slots: 1
     speed: 19986.0
     techlevel: 1
@@ -3360,6 +3362,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 5
     requiredthermodynamicsskill: 1
+    rigsetdominationangelmodule: 1
     slots: 1
     speed: 38155.0
     techlevel: 1
@@ -3397,6 +3400,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsetdominationangelmodule: 1
     slots: 1
     speed: 3375.0
     techlevel: 1
@@ -3434,6 +3438,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsetdominationangelmodule: 1
     slots: 1
     speed: 3750.0
     techlevel: 1
@@ -3471,6 +3476,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 3
     requiredthermodynamicsskill: 1
+    rigsetdominationangelmodule: 1
     slots: 1
     speed: 4583.0
     techlevel: 1
@@ -3508,6 +3514,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsetdominationangelmodule: 1
     slots: 1
     speed: 8075.0
     techlevel: 1
@@ -3545,6 +3552,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsetdominationangelmodule: 1
     slots: 1
     speed: 10175.0
     techlevel: 1
@@ -3582,6 +3590,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 3
     requiredthermodynamicsskill: 1
+    rigsetdominationangelmodule: 1
     slots: 1
     speed: 5456.0
     techlevel: 1
@@ -3619,6 +3628,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 3
     requiredthermodynamicsskill: 1
+    rigsetdominationangelmodule: 1
     slots: 1
     speed: 10902.0
     techlevel: 1
@@ -3656,6 +3666,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 3
     requiredthermodynamicsskill: 1
+    rigsetdominationangelmodule: 1
     slots: 1
     speed: 17103.0
     techlevel: 1
@@ -3693,6 +3704,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 5
     requiredthermodynamicsskill: 1
+    rigsetdominationangelmodule: 1
     slots: 1
     speed: 7875.0
     techlevel: 1
@@ -3730,6 +3742,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 3
     requiredthermodynamicsskill: 1
+    rigsetdominationangelmodule: 1
     slots: 1
     speed: 4365.0
     techlevel: 1
@@ -3767,6 +3780,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 5
     requiredthermodynamicsskill: 1
+    rigsetdominationangelmodule: 1
     slots: 1
     speed: 6750.0
     techlevel: 1
@@ -3804,6 +3818,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 5
     requiredthermodynamicsskill: 1
+    rigsetdominationangelmodule: 1
     slots: 1
     speed: 7500.0
     techlevel: 1
@@ -4211,6 +4226,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsetminmatarfleetmodule: 1
     slots: 1
     speed: 3000.0
     techlevel: 1
@@ -4248,6 +4264,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 5
     requiredthermodynamicsskill: 1
+    rigsetminmatarfleetmodule: 1
     slots: 1
     speed: 19986.0
     techlevel: 1
@@ -4285,6 +4302,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 5
     requiredthermodynamicsskill: 1
+    rigsetminmatarfleetmodule: 1
     slots: 1
     speed: 38155.0
     techlevel: 1
@@ -4322,6 +4340,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsetminmatarfleetmodule: 1
     slots: 1
     speed: 3375.0
     techlevel: 1
@@ -4359,6 +4378,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsetminmatarfleetmodule: 1
     slots: 1
     speed: 3750.0
     techlevel: 1
@@ -4396,6 +4416,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 3
     requiredthermodynamicsskill: 1
+    rigsetminmatarfleetmodule: 1
     slots: 1
     speed: 4583.0
     techlevel: 1
@@ -4433,6 +4454,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsetminmatarfleetmodule: 1
     slots: 1
     speed: 8075.0
     techlevel: 1
@@ -4470,6 +4492,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsetminmatarfleetmodule: 1
     slots: 1
     speed: 10175.0
     techlevel: 1
@@ -4507,6 +4530,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 3
     requiredthermodynamicsskill: 1
+    rigsetminmatarfleetmodule: 1
     slots: 1
     speed: 5456.0
     techlevel: 1
@@ -4544,6 +4568,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 3
     requiredthermodynamicsskill: 1
+    rigsetminmatarfleetmodule: 1
     slots: 1
     speed: 10902.0
     techlevel: 1
@@ -4581,6 +4606,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 3
     requiredthermodynamicsskill: 1
+    rigsetminmatarfleetmodule: 1
     slots: 1
     speed: 17103.0
     techlevel: 1
@@ -4618,6 +4644,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 5
     requiredthermodynamicsskill: 1
+    rigsetminmatarfleetmodule: 1
     slots: 1
     speed: 7875.0
     techlevel: 1
@@ -4655,6 +4682,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 3
     requiredthermodynamicsskill: 1
+    rigsetminmatarfleetmodule: 1
     slots: 1
     speed: 4365.0
     techlevel: 1
@@ -4692,6 +4720,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 5
     requiredthermodynamicsskill: 1
+    rigsetminmatarfleetmodule: 1
     slots: 1
     speed: 6750.0
     techlevel: 1
@@ -4729,6 +4758,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 5
     requiredthermodynamicsskill: 1
+    rigsetminmatarfleetmodule: 1
     slots: 1
     speed: 7500.0
     techlevel: 1
@@ -5613,6 +5643,7 @@ types:
     requiredskill3: 3312
     requiredskill3level: 1
     requiredthermodynamicsskill: 1
+    rigsetdominationangelmodule: 1
     slots: 1
     speed: 4000.0
     techlevel: 1
@@ -5795,6 +5826,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 5
     requiredthermodynamicsskill: 1
+    rigsetdominationangelmodule: 1
     slots: 1
     speed: 8000.0
     techlevel: 1
@@ -5977,6 +6009,7 @@ types:
     requiredskill2: 3300
     requiredskill2level: 5
     requiredthermodynamicsskill: 1
+    rigsetdominationangelmodule: 1
     slots: 1
     speed: 30000.0
     techlevel: 1

@@ -173,8 +173,8 @@ public class OffensiveSubsystem
      */
     @HighIsGood(true)
     @Stackable(true)
-    @DefaultIntValue(0)
-    public int subsystembonuscaldarioffensive2;
+    @DefaultRealValue(0.0)
+    public double subsystembonuscaldarioffensive2;
     /**
      * 
      */

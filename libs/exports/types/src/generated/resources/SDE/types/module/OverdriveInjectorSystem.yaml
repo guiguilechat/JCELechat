@@ -78,6 +78,7 @@ types:
     radius: 50.0
     requiredskill1: 3394
     requiredskill1level: 1
+    rigsetdominationangelmodule: 1
     techlevel: 1
     volume: 5.0
   15812:
@@ -95,6 +96,7 @@ types:
     radius: 50.0
     requiredskill1: 3394
     requiredskill1level: 1
+    rigsetminmatarfleetmodule: 1
     techlevel: 1
     volume: 5.0
   21491:
@@ -112,5 +114,27 @@ types:
     radius: 50.0
     requiredskill1: 3394
     requiredskill1level: 1
+    techlevel: 1
+    volume: 5.0
+  97974:
+    capacitorneed: 5.0
+    cargocapacitymultiplier: 0.85
+    disallowrepeatingactivation: 1
+    duration: 20000.0
+    hp: 40.0
+    id: 97974
+    implantbonusvelocity: 8.0
+    marketGroup: 1087
+    mass: 50.0
+    maxtypefitted: 1
+    metalevelold: 25.0
+    moduleaberrantoverdriveactivespeedboostamount: 15
+    modulereactivationdelay: 120000
+    name: '''Vigilant'' Vital Overdrive Injector System'
+    portionSize: 1
+    published: true
+    radius: 50.0
+    requiredskill1: 3394
+    requiredskill1level: 5
     techlevel: 1
     volume: 5.0

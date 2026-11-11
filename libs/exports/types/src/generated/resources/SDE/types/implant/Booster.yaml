@@ -8370,995 +8370,6 @@ types:
     socialbonus: 100
     speedfactor: 1.0
     volume: 1.0
-  91916:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterminingcriticalhitchancebonus: 4
-    boosterness: 14
-    damagemultiplier: 1.0
-    id: 91916
-    marketGroup: 2531
-    maxtargetrangebonus: 2.0
-    name: Imperial Electronics Booster I
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    scanstrengthbonus: 2
-    socialbonus: 100
-    speedfactor: 1.0
-    stasiswebifierresistancebonus: -4
-    volume: 1.0
-  91920:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterminingcriticalhitchancebonus: 4
-    boosterness: 14
-    damagemultiplier: 1.0
-    id: 91920
-    marketGroup: 2531
-    maxtargetrangebonus: 2.0
-    name: State Electronics Booster I
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    scanstrengthbonus: 2
-    sensordampenerresistancebonus: -4
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  91921:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterminingcriticalhitchancebonus: 4
-    boosterness: 14
-    damagemultiplier: 1.0
-    id: 91921
-    marketGroup: 2531
-    name: Federation Electronics Booster I
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    scangravimetricstrengthpercent: 12
-    scanladarstrengthpercent: 12
-    scanmagnetometricstrengthpercent: 12
-    scanradarstrengthpercent: 12
-    scanresolutionbonus: 2.0
-    scanstrengthbonus: 2
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  91922:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterminingcriticalhitchancebonus: 4
-    boosterness: 14
-    damagemultiplier: 1.0
-    id: 91922
-    marketGroup: 2531
-    name: Republic Electronics Booster I
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    scanresolutionbonus: 2.0
-    scanstrengthbonus: 2
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-    weapondisruptionresistancebonus: -4
-  91923:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterminingcriticalhitchancebonus: 8
-    boosterness: 14
-    damagemultiplier: 1.0
-    id: 91923
-    marketGroup: 2531
-    metalevelold: 3.0
-    name: Republic Electronics Booster II
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    scanresolutionbonus: 4.0
-    scanstrengthbonus: 4
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-    weapondisruptionresistancebonus: -8
-  91924:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterminingcriticalhitchancebonus: 12
-    boosterness: 14
-    damagemultiplier: 1.0
-    id: 91924
-    marketGroup: 2531
-    metalevelold: 5.0
-    name: Republic Electronics Booster III
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    scanresolutionbonus: 6.0
-    scanstrengthbonus: 6
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-    weapondisruptionresistancebonus: -12
-  91925:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.4576389
-    boosterminingcriticalhitchancebonus: 8
-    boosterness: 14
-    damagemultiplier: 1.0
-    id: 91925
-    marketGroup: 2531
-    metalevelold: 3.0
-    name: Federation Electronics Booster II
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    scangravimetricstrengthpercent: 24
-    scanladarstrengthpercent: 24
-    scanmagnetometricstrengthpercent: 24
-    scanradarstrengthpercent: 24
-    scanresolutionbonus: 4.0
-    scanstrengthbonus: 4
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  91926:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.4576389
-    boosterminingcriticalhitchancebonus: 12
-    boosterness: 14
-    damagemultiplier: 1.0
-    id: 91926
-    marketGroup: 2531
-    metalevelold: 5.0
-    name: Federation Electronics Booster III
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    scangravimetricstrengthpercent: 36
-    scanladarstrengthpercent: 36
-    scanmagnetometricstrengthpercent: 36
-    scanradarstrengthpercent: 36
-    scanresolutionbonus: 6.0
-    scanstrengthbonus: 6
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  91927:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.4576389
-    boosterminingcriticalhitchancebonus: 8
-    boosterness: 14
-    damagemultiplier: 1.0
-    id: 91927
-    marketGroup: 2531
-    maxtargetrangebonus: 4.0
-    metalevelold: 3.0
-    name: State Electronics Booster II
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    scanstrengthbonus: 4
-    sensordampenerresistancebonus: -8
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  91928:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.4576389
-    boosterminingcriticalhitchancebonus: 12
-    boosterness: 14
-    damagemultiplier: 1.0
-    id: 91928
-    marketGroup: 2531
-    maxtargetrangebonus: 6.0
-    metalevelold: 5.0
-    name: State Electronics Booster III
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    scanstrengthbonus: 6
-    sensordampenerresistancebonus: -12
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  91929:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterminingcriticalhitchancebonus: 8
-    boosterness: 14
-    damagemultiplier: 1.0
-    id: 91929
-    marketGroup: 2531
-    maxtargetrangebonus: 4.0
-    metalevelold: 3.0
-    name: Imperial Electronics Booster II
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    scanstrengthbonus: 4
-    socialbonus: 100
-    speedfactor: 1.0
-    stasiswebifierresistancebonus: -8
-    volume: 1.0
-  91930:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterminingcriticalhitchancebonus: 12
-    boosterness: 14
-    damagemultiplier: 1.0
-    id: 91930
-    marketGroup: 2531
-    maxtargetrangebonus: 6.0
-    metalevelold: 5.0
-    name: Imperial Electronics Booster III
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    scanstrengthbonus: 6
-    socialbonus: 100
-    speedfactor: 1.0
-    stasiswebifierresistancebonus: -12
-    volume: 1.0
-  91932:
-    boosterduration: 7200000.0
-    boosterhackingviruscoherencemodifier: 4
-    boosterlastinjectiondatetime: 20767.458333333332
-    boosterness: 15
-    damagemultiplier: 1.0
-    id: 91932
-    marketGroup: 2790
-    miningwasteprobabilitybonus: -4
-    name: Imperial Defense Booster I
-    nondiminishingskillinjectoruses: 1
-    passiveexplosivedamageresistancebonus: -2
-    passivekineticdamageresistancebonus: -1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  91934:
-    boosterduration: 7200000.0
-    boosterhackingviruscoherencemodifier: 4
-    boosterlastinjectiondatetime: 20767.458333333332
-    boosterness: 15
-    damagemultiplier: 1.0
-    id: 91934
-    marketGroup: 2790
-    miningwasteprobabilitybonus: -4
-    name: State Defense Booster I
-    nondiminishingskillinjectoruses: 1
-    passivekineticdamageresistancebonus: -1
-    passivethermicdamageresistancebonus: -2
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  91935:
-    boosterduration: 7200000.0
-    boosterhackingviruscoherencemodifier: 4
-    boosterlastinjectiondatetime: 20767.458333333332
-    boosterness: 15
-    damagemultiplier: 1.0
-    id: 91935
-    marketGroup: 2790
-    miningwasteprobabilitybonus: -4
-    name: Federation Defense Booster I
-    nondiminishingskillinjectoruses: 1
-    passivekineticdamageresistancebonus: -2
-    passivethermicdamageresistancebonus: -1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  91936:
-    boosterduration: 7200000.0
-    boosterhackingviruscoherencemodifier: 4
-    boosterlastinjectiondatetime: 20767.458333333332
-    boosterness: 15
-    damagemultiplier: 1.0
-    id: 91936
-    marketGroup: 2790
-    miningwasteprobabilitybonus: -4
-    name: Republic Defense Booster I
-    nondiminishingskillinjectoruses: 1
-    passiveemdamageresistancebonus: -2
-    passivethermicdamageresistancebonus: -1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  91939:
-    boosterduration: 7200000.0
-    boosterhackingviruscoherencemodifier: 8
-    boosterlastinjectiondatetime: 20767.4583333
-    boosterness: 15
-    damagemultiplier: 1.0
-    id: 91939
-    marketGroup: 2790
-    metalevelold: 3.0
-    miningwasteprobabilitybonus: -8
-    name: Imperial Defense Booster II
-    nondiminishingskillinjectoruses: 1
-    passiveexplosivedamageresistancebonus: -4
-    passivekineticdamageresistancebonus: -2
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  91940:
-    boosterduration: 7200000.0
-    boosterhackingviruscoherencemodifier: 12
-    boosterlastinjectiondatetime: 20767.4583333
-    boosterness: 15
-    damagemultiplier: 1.0
-    id: 91940
-    marketGroup: 2790
-    metalevelold: 5.0
-    miningwasteprobabilitybonus: -12
-    name: Imperial Defense Booster III
-    nondiminishingskillinjectoruses: 1
-    passiveexplosivedamageresistancebonus: -6
-    passivekineticdamageresistancebonus: -3
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  91941:
-    boosterduration: 7200000.0
-    boosterhackingviruscoherencemodifier: 8
-    boosterlastinjectiondatetime: 20767.458333333332
-    boosterness: 15
-    damagemultiplier: 1.0
-    id: 91941
-    marketGroup: 2790
-    metalevelold: 3.0
-    miningwasteprobabilitybonus: -8
-    name: State Defense Booster II
-    nondiminishingskillinjectoruses: 1
-    passivekineticdamageresistancebonus: -2
-    passivethermicdamageresistancebonus: -4
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  91942:
-    boosterduration: 7200000.0
-    boosterhackingviruscoherencemodifier: 12
-    boosterlastinjectiondatetime: 20767.458333333332
-    boosterness: 15
-    damagemultiplier: 1.0
-    id: 91942
-    marketGroup: 2790
-    metalevelold: 5.0
-    miningwasteprobabilitybonus: -12
-    name: State Defense Booster III
-    nondiminishingskillinjectoruses: 1
-    passivekineticdamageresistancebonus: -3
-    passivethermicdamageresistancebonus: -6
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  91943:
-    boosterduration: 7200000.0
-    boosterhackingviruscoherencemodifier: 12
-    boosterlastinjectiondatetime: 20767.4583333
-    boosterness: 15
-    damagemultiplier: 1.0
-    id: 91943
-    marketGroup: 2790
-    metalevelold: 5.0
-    miningwasteprobabilitybonus: -12
-    name: Federation Defense Booster III
-    nondiminishingskillinjectoruses: 1
-    passivekineticdamageresistancebonus: -6
-    passivethermicdamageresistancebonus: -3
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  91944:
-    boosterduration: 7200000.0
-    boosterhackingviruscoherencemodifier: 8
-    boosterlastinjectiondatetime: 20767.4583333
-    boosterness: 15
-    damagemultiplier: 1.0
-    id: 91944
-    marketGroup: 2790
-    metalevelold: 3.0
-    miningwasteprobabilitybonus: -8
-    name: Federation Defense Booster II
-    nondiminishingskillinjectoruses: 1
-    passivekineticdamageresistancebonus: -4
-    passivethermicdamageresistancebonus: -2
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  91945:
-    boosterduration: 7200000.0
-    boosterhackingviruscoherencemodifier: 8
-    boosterlastinjectiondatetime: 20767.4583333
-    boosterness: 15
-    damagemultiplier: 1.0
-    id: 91945
-    marketGroup: 2790
-    metalevelold: 3.0
-    miningwasteprobabilitybonus: -8
-    name: Republic Defense Booster II
-    nondiminishingskillinjectoruses: 1
-    passiveemdamageresistancebonus: -4
-    passivethermicdamageresistancebonus: -2
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  91946:
-    boosterduration: 7200000.0
-    boosterhackingviruscoherencemodifier: 12
-    boosterlastinjectiondatetime: 20767.4583333
-    boosterness: 15
-    damagemultiplier: 1.0
-    id: 91946
-    marketGroup: 2790
-    metalevelold: 5.0
-    miningwasteprobabilitybonus: -12
-    name: Republic Defense Booster III
-    nondiminishingskillinjectoruses: 1
-    passiveemdamageresistancebonus: -6
-    passivethermicdamageresistancebonus: -3
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  91947:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterminermaxrangebonus: 4
-    boosterness: 16
-    capneedbonus: -3
-    damagemultiplier: 1.0
-    id: 91947
-    marketGroup: 2791
-    name: Imperial Mobility Booster I
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    velocitybonus: 2.0
-    volume: 1.0
-    warpsbonus: 3
-  91948:
-    agilitybonus: -2.0
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterminermaxrangebonus: 4
-    boosterness: 16
-    capneedbonus: -3
-    damagemultiplier: 1.0
-    id: 91948
-    marketGroup: 2791
-    name: State Mobility Booster I
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-    warpsbonus: 3
-  91949:
-    agilitybonus: -2.0
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterminermaxrangebonus: 4
-    boosterness: 16
-    capneedbonus: -3
-    damagemultiplier: 1.0
-    id: 91949
-    marketGroup: 2791
-    name: Federation Mobility Booster I
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-    warpsbonus: 3
-  91950:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterminermaxrangebonus: 4
-    boosterness: 16
-    capneedbonus: -3
-    damagemultiplier: 1.0
-    id: 91950
-    marketGroup: 2791
-    name: Republic Mobility Booster I
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    velocitybonus: 2.0
-    volume: 1.0
-    warpsbonus: 3
-  91951:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.4576389
-    boosterminermaxrangebonus: 12
-    boosterness: 16
-    capneedbonus: -9
-    damagemultiplier: 1.0
-    id: 91951
-    marketGroup: 2791
-    metalevelold: 5.0
-    name: Imperial Mobility Booster III
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    velocitybonus: 6.0
-    volume: 1.0
-    warpsbonus: 9
-  91952:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.4576389
-    boosterminermaxrangebonus: 8
-    boosterness: 16
-    capneedbonus: -6
-    damagemultiplier: 1.0
-    id: 91952
-    marketGroup: 2791
-    metalevelold: 3.0
-    name: Imperial Mobility Booster II
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    velocitybonus: 4.0
-    volume: 1.0
-    warpsbonus: 6
-  91953:
-    agilitybonus: -4.0
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.4576389
-    boosterminermaxrangebonus: 8
-    boosterness: 16
-    capneedbonus: -6
-    damagemultiplier: 1.0
-    id: 91953
-    marketGroup: 2791
-    metalevelold: 3.0
-    name: State Mobility Booster II
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-    warpsbonus: 6
-  91954:
-    agilitybonus: -6.0
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.4576389
-    boosterminermaxrangebonus: 12
-    boosterness: 16
-    capneedbonus: -9
-    damagemultiplier: 1.0
-    id: 91954
-    marketGroup: 2791
-    metalevelold: 5.0
-    name: State Mobility Booster III
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-    warpsbonus: 9
-  91958:
-    agilitybonus: -4.0
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterminermaxrangebonus: 8
-    boosterness: 16
-    capneedbonus: -6
-    damagemultiplier: 1.0
-    id: 91958
-    marketGroup: 2791
-    metalevelold: 3.0
-    name: Federation Mobility Booster II
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-    warpsbonus: 6
-  91959:
-    agilitybonus: -6.0
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterminermaxrangebonus: 12
-    boosterness: 16
-    capneedbonus: -9
-    damagemultiplier: 1.0
-    id: 91959
-    marketGroup: 2791
-    metalevelold: 5.0
-    name: Federation Mobility Booster III
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-    warpsbonus: 9
-  91960:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.4576389
-    boosterminermaxrangebonus: 8
-    boosterness: 16
-    capneedbonus: -6
-    damagemultiplier: 1.0
-    id: 91960
-    marketGroup: 2791
-    metalevelold: 3.0
-    name: Republic Mobility Booster II
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    velocitybonus: 4.0
-    volume: 1.0
-    warpsbonus: 6
-  91961:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.4576389
-    boosterminermaxrangebonus: 12
-    boosterness: 16
-    capneedbonus: -9
-    damagemultiplier: 1.0
-    id: 91961
-    marketGroup: 2791
-    metalevelold: 5.0
-    name: Republic Mobility Booster III
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    velocitybonus: 6.0
-    volume: 1.0
-    warpsbonus: 9
-  91962:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boostermininglasericegasharvesterdurationreductionandcapacitor: -2
-    boosterness: 17
-    damagemultiplier: 1.02
-    damagemultiplierbonus: 2.0
-    durationbonus: -4
-    id: 91962
-    marketGroup: 2792
-    name: Imperial Hardpoint Booster I
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  91963:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boostermininglasericegasharvesterdurationreductionandcapacitor: -2
-    boostermissiledamagebonuspostpercent: 2
-    boosterness: 17
-    damagemultiplier: 1.02
-    durationbonus: -4
-    id: 91963
-    marketGroup: 2792
-    name: State Hardpoint Booster I
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  91964:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boostermininglasericegasharvesterdurationreductionandcapacitor: -2
-    boosterness: 17
-    damagemultiplier: 1.02
-    damagemultiplierbonus: 2.0
-    durationbonus: -4
-    id: 91964
-    marketGroup: 2792
-    name: Federation Hardpoint Booster I
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  91965:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boostermininglasericegasharvesterdurationreductionandcapacitor: -2
-    boostermissiledamagebonuspostpercent: 2
-    boosterness: 17
-    damagemultiplier: 1.02
-    durationbonus: -4
-    id: 91965
-    marketGroup: 2792
-    name: Republic Hardpoint Booster I
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  91970:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boostermininglasericegasharvesterdurationreductionandcapacitor: -4
-    boosterness: 17
-    damagemultiplier: 1.04
-    damagemultiplierbonus: 4.0
-    durationbonus: -8
-    id: 91970
-    marketGroup: 2792
-    metalevelold: 3.0
-    name: Imperial Hardpoint Booster II
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  91971:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boostermininglasericegasharvesterdurationreductionandcapacitor: -6
-    boosterness: 17
-    damagemultiplier: 1.06
-    damagemultiplierbonus: 6.0
-    durationbonus: -12
-    id: 91971
-    marketGroup: 2792
-    metalevelold: 5.0
-    name: Imperial Hardpoint Booster III
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  91972:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boostermininglasericegasharvesterdurationreductionandcapacitor: -4
-    boostermissiledamagebonuspostpercent: 4
-    boosterness: 17
-    damagemultiplier: 1.04
-    durationbonus: -8
-    id: 91972
-    marketGroup: 2792
-    metalevelold: 3.0
-    name: State Hardpoint Booster II
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  91973:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boostermininglasericegasharvesterdurationreductionandcapacitor: -6
-    boostermissiledamagebonuspostpercent: 6
-    boosterness: 17
-    damagemultiplier: 1.06
-    durationbonus: -12
-    id: 91973
-    marketGroup: 2792
-    metalevelold: 5.0
-    name: State Hardpoint Booster III
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  91974:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boostermininglasericegasharvesterdurationreductionandcapacitor: -4
-    boosterness: 17
-    damagemultiplier: 1.04
-    damagemultiplierbonus: 4.0
-    durationbonus: -8
-    id: 91974
-    marketGroup: 2792
-    metalevelold: 3.0
-    name: Federation Hardpoint Booster II
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  91975:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boostermininglasericegasharvesterdurationreductionandcapacitor: -6
-    boosterness: 17
-    damagemultiplier: 1.06
-    damagemultiplierbonus: 6.0
-    durationbonus: -12
-    id: 91975
-    marketGroup: 2792
-    metalevelold: 5.0
-    name: Federation Hardpoint Booster III
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  91976:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boostermininglasericegasharvesterdurationreductionandcapacitor: -4
-    boostermissiledamagebonuspostpercent: 4
-    boosterness: 17
-    damagemultiplier: 1.04
-    durationbonus: -8
-    id: 91976
-    marketGroup: 2792
-    metalevelold: 3.0
-    name: Republic Hardpoint Booster II
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  91977:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boostermininglasericegasharvesterdurationreductionandcapacitor: -6
-    boostermissiledamagebonuspostpercent: 6
-    boosterness: 17
-    damagemultiplier: 1.06
-    durationbonus: -12
-    id: 91977
-    marketGroup: 2792
-    metalevelold: 5.0
-    name: Republic Hardpoint Booster III
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
   93260:
     boosterduration: 7200000.0
     boosterness: 5
@@ -9536,104 +8547,96 @@ types:
     velocitybonus: 6.0
     volume: 1.0
     warpsbonus: 6
-  96542:
+  97747:
     boosterduration: 8.64E7
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterness: 10
-    charismabonus: 4
+    boosterlastinjectiondatetime: 20851.45763888889
+    boosterness: 12
     damagemultiplier: 1.0
     followsjumpclones: 1
-    id: 96542
-    intelligencebonus: 4
-    marketGroup: 2487
-    memorybonus: 4
-    name: Basic 'Radiance' Cerebral Accelerator
+    id: 97747
+    marketGroup: 2530
+    mass: 1.0
+    name: Basic Conquest Glamourex Booster
     nondestructible: 1
     nondiminishingskillinjectoruses: 1
-    perceptionbonus: 4
     portionSize: 1
     price: 32768.0
     published: true
-    requiredskill1: 3402
+    requiredskill1: 3355
     requiredskill1level: 1
-    socialbonus: 100
+    socialbonus: 20
+    socialmutator: 20
     speedfactor: 1.0
     volume: 1.0
-    willpowerbonus: 4
-  96543:
+  97748:
     boosterduration: 8.64E7
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterness: 10
-    charismabonus: 8
+    boosterlastinjectiondatetime: 20851.45763888889
+    boosterness: 12
     damagemultiplier: 1.0
     followsjumpclones: 1
-    id: 96543
-    intelligencebonus: 8
-    marketGroup: 2487
-    memorybonus: 8
-    name: Potent 'Radiance' Cerebral Accelerator
+    id: 97748
+    marketGroup: 2530
+    mass: 1.0
+    name: Potent Conquest Glamourex Booster
     nondestructible: 1
     nondiminishingskillinjectoruses: 1
-    perceptionbonus: 8
     portionSize: 1
     price: 32768.0
     published: true
-    requiredskill1: 3402
+    requiredskill1: 3355
     requiredskill1level: 1
-    socialbonus: 100
+    socialbonus: 50
+    socialmutator: 50
     speedfactor: 1.0
     volume: 1.0
-    willpowerbonus: 8
-  96544:
+  97749:
     boosterduration: 2.592E8
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterness: 10
-    charismabonus: 6
+    boosterlastinjectiondatetime: 20851.45763888889
+    boosterness: 12
     damagemultiplier: 1.0
     followsjumpclones: 1
-    id: 96544
-    intelligencebonus: 6
-    marketGroup: 2487
-    memorybonus: 6
-    name: Extended 'Radiance' Cerebral Accelerator
+    id: 97749
+    marketGroup: 2530
+    mass: 1.0
+    name: Extended Conquest Glamourex Booster
     nondestructible: 1
     nondiminishingskillinjectoruses: 1
-    perceptionbonus: 6
     portionSize: 1
     price: 32768.0
     published: true
-    requiredskill1: 3402
+    requiredskill1: 3355
     requiredskill1level: 1
-    socialbonus: 100
+    socialbonus: 25
+    socialmutator: 25
     speedfactor: 1.0
     volume: 1.0
-    willpowerbonus: 6
-  96545:
+  98134:
+    boosterdirectionalscannerrangebonus: 10
     boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
+    boosterlastinjectiondatetime: 20851.45763888889
     boosterness: 14
     damagemultiplier: 1.0
-    id: 96545
+    id: 98134
     marketGroup: 2531
-    metalevelold: 6.0
-    name: Harvest Anti-Disruptor Booster IV
+    name: SARO Monitoring Booster
     nondiminishingskillinjectoruses: 1
     portionSize: 1
     published: true
     requiredskill1: 3405
     requiredskill1level: 1
+    scanstrengthbonus: 10
     socialbonus: 100
     speedfactor: 1.0
     volume: 1.0
-    weapondisruptionresistancebonus: -24
-  96546:
+  98135:
     boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterness: 14
+    boosterlastinjectiondatetime: 20851.45763888889
+    boosterness: 16
+    boosteroverheatmicrowarpscrambenefits: 20
     damagemultiplier: 1.0
-    id: 96546
-    marketGroup: 2531
-    name: Harvest Anti-Disruptor Booster I
+    id: 98135
+    marketGroup: 2791
+    name: SARO Pursuit Booster
     nondiminishingskillinjectoruses: 1
     portionSize: 1
     published: true
@@ -9642,51 +8645,16 @@ types:
     socialbonus: 100
     speedfactor: 1.0
     volume: 1.0
-    weapondisruptionresistancebonus: -6
-  96547:
+  98136:
+    accessdifficultybonus: 10.0
     boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterness: 14
-    damagemultiplier: 1.0
-    id: 96547
-    marketGroup: 2531
-    name: Harvest Anti-Disruptor Booster II
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-    weapondisruptionresistancebonus: -12
-  96548:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterness: 14
-    damagemultiplier: 1.0
-    id: 96548
-    marketGroup: 2531
-    metalevelold: 5.0
-    name: Harvest Anti-Disruptor Booster III
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-    weapondisruptionresistancebonus: -18
-  96549:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
+    boosterhackingviruscoherencemodifier: 10
+    boosterlastinjectiondatetime: 20851.45763888889
     boosterness: 15
     damagemultiplier: 1.0
-    durationbonus: -3
-    id: 96549
+    id: 98136
     marketGroup: 2790
-    name: Harvest Nosferatu Booster I
+    name: SARO Forensic Booster
     nondiminishingskillinjectoruses: 1
     portionSize: 1
     published: true
@@ -9695,139 +8663,221 @@ types:
     socialbonus: 100
     speedfactor: 1.0
     volume: 1.0
-  96550:
+  98137:
     boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterness: 15
-    damagemultiplier: 1.0
-    durationbonus: -6
-    id: 96550
-    marketGroup: 2790
-    metalevelold: 3.0
-    name: Harvest Nosferatu Booster II
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  96551:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterness: 15
-    damagemultiplier: 1.0
-    durationbonus: -9
-    id: 96551
-    marketGroup: 2790
-    metalevelold: 5.0
-    name: Harvest Nosferatu Booster III
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  96552:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterness: 15
-    damagemultiplier: 1.0
-    durationbonus: -12
-    id: 96552
-    marketGroup: 2790
-    metalevelold: 6.0
-    name: Harvest Nosferatu Booster IV
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  96553:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterness: 16
-    damagemultiplier: 1.0
-    id: 96553
-    marketGroup: 2791
-    name: Harvest Webifier Booster I
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    stasiswebrangeadd: 1000
-    volume: 1.0
-  96554:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterness: 16
-    damagemultiplier: 1.0
-    id: 96554
-    marketGroup: 2791
-    metalevelold: 3.0
-    name: Harvest Webifier Booster II
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    stasiswebrangeadd: 2000
-    volume: 1.0
-  96555:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterness: 16
-    damagemultiplier: 1.0
-    id: 96555
-    marketGroup: 2791
-    metalevelold: 5.0
-    name: Harvest Webifier Booster III
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    stasiswebrangeadd: 3000
-    volume: 1.0
-  96556:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterness: 16
-    damagemultiplier: 1.0
-    id: 96556
-    marketGroup: 2791
-    metalevelold: 6.0
-    name: Harvest Webifier Booster IV
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    stasiswebrangeadd: 4000
-    volume: 1.0
-  96557:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
+    boosterlastinjectiondatetime: 20851.45763888889
     boosterness: 17
-    damagemultiplier: 1.03
-    id: 96557
+    damagemultiplier: 1.0
+    damagemultiplierbonus: 5.0
+    id: 98137
     marketGroup: 2792
-    name: Harvest Damage Booster I
+    name: SARO Enforcement Booster
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    rangeskillbonus: 5
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    volume: 1.0
+  98408:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20851.45763888889
+    boosterminingcriticalhitchancebonus: 4
+    boosterness: 14
+    damagemultiplier: 1.0
+    id: 98408
+    marketGroup: 2531
+    maxtargetrangebonus: 2.0
+    name: Imperial Electronics Booster I
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    scanstrengthbonus: 2
+    socialbonus: 100
+    speedfactor: 1.0
+    stasiswebifierresistancebonus: -4
+    volume: 1.0
+  98409:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20851.45763888889
+    boosterminingcriticalhitchancebonus: 8
+    boosterness: 14
+    damagemultiplier: 1.0
+    id: 98409
+    marketGroup: 2531
+    maxtargetrangebonus: 4.0
+    metalevelold: 3.0
+    name: Imperial Electronics Booster II
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    scanstrengthbonus: 4
+    socialbonus: 100
+    speedfactor: 1.0
+    stasiswebifierresistancebonus: -8
+    volume: 1.0
+  98410:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20851.45763888889
+    boosterminingcriticalhitchancebonus: 12
+    boosterness: 14
+    damagemultiplier: 1.0
+    id: 98410
+    marketGroup: 2531
+    maxtargetrangebonus: 6.0
+    metalevelold: 5.0
+    name: Imperial Electronics Booster III
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    scanstrengthbonus: 6
+    socialbonus: 100
+    speedfactor: 1.0
+    stasiswebifierresistancebonus: -12
+    volume: 1.0
+  98411:
+    boosterduration: 7200000.0
+    boosterhackingviruscoherencemodifier: 4
+    boosterlastinjectiondatetime: 20851.45763888889
+    boosterness: 15
+    damagemultiplier: 1.0
+    id: 98411
+    marketGroup: 2790
+    miningwasteprobabilitybonus: -4
+    name: Imperial Defense Booster I
+    nondiminishingskillinjectoruses: 1
+    passiveexplosivedamageresistancebonus: -2
+    passivekineticdamageresistancebonus: -1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    volume: 1.0
+  98412:
+    boosterduration: 7200000.0
+    boosterhackingviruscoherencemodifier: 8
+    boosterlastinjectiondatetime: 20851.45763888889
+    boosterness: 15
+    damagemultiplier: 1.0
+    id: 98412
+    marketGroup: 2790
+    metalevelold: 3.0
+    miningwasteprobabilitybonus: -8
+    name: Imperial Defense Booster II
+    nondiminishingskillinjectoruses: 1
+    passiveexplosivedamageresistancebonus: -4
+    passivekineticdamageresistancebonus: -2
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    volume: 1.0
+  98413:
+    boosterduration: 7200000.0
+    boosterhackingviruscoherencemodifier: 12
+    boosterlastinjectiondatetime: 20851.45763888889
+    boosterness: 15
+    damagemultiplier: 1.0
+    id: 98413
+    marketGroup: 2790
+    metalevelold: 5.0
+    miningwasteprobabilitybonus: -12
+    name: Imperial Defense Booster III
+    nondiminishingskillinjectoruses: 1
+    passiveexplosivedamageresistancebonus: -6
+    passivekineticdamageresistancebonus: -3
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    volume: 1.0
+  98414:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20851.45763888889
+    boosterminermaxrangebonus: 4
+    boosterness: 16
+    capneedbonus: -3
+    damagemultiplier: 1.0
+    id: 98414
+    marketGroup: 2791
+    name: Imperial Mobility Booster I
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    velocitybonus: 2.0
+    volume: 1.0
+    warpsbonus: 3
+  98415:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20851.45763888889
+    boosterminermaxrangebonus: 8
+    boosterness: 16
+    capneedbonus: -6
+    damagemultiplier: 1.0
+    id: 98415
+    marketGroup: 2791
+    metalevelold: 3.0
+    name: Imperial Mobility Booster II
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    velocitybonus: 4.0
+    volume: 1.0
+    warpsbonus: 6
+  98416:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20851.45763888889
+    boosterminermaxrangebonus: 12
+    boosterness: 16
+    capneedbonus: -9
+    damagemultiplier: 1.0
+    id: 98416
+    marketGroup: 2791
+    metalevelold: 5.0
+    name: Imperial Mobility Booster III
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    velocitybonus: 6.0
+    volume: 1.0
+    warpsbonus: 9
+  98417:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20851.45763888889
+    boostermininglasericegasharvesterdurationreductionandcapacitor: -2
+    boosterness: 17
+    damagemultiplier: 1.02
+    damagemultiplierbonus: 2.0
+    durationbonus: -4
+    id: 98417
+    marketGroup: 2792
+    name: Imperial Hardpoint Booster I
     nondiminishingskillinjectoruses: 1
     portionSize: 1
     published: true
@@ -9836,32 +8886,38 @@ types:
     socialbonus: 100
     speedfactor: 1.0
     volume: 1.0
-  96558:
+  98418:
     boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
+    boosterlastinjectiondatetime: 20851.45763888889
+    boostermininglasericegasharvesterdurationreductionandcapacitor: -4
+    boosterness: 17
+    damagemultiplier: 1.04
+    damagemultiplierbonus: 4.0
+    durationbonus: -8
+    id: 98418
+    marketGroup: 2792
+    metalevelold: 3.0
+    name: Imperial Hardpoint Booster II
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    volume: 1.0
+  98419:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20851.45763888889
+    boostermininglasericegasharvesterdurationreductionandcapacitor: -6
     boosterness: 17
     damagemultiplier: 1.06
-    id: 96558
-    marketGroup: 2792
-    metalevelold: 3.0
-    name: Harvest Damage Booster II
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  96560:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterness: 17
-    damagemultiplier: 1.09
-    id: 96560
+    damagemultiplierbonus: 6.0
+    durationbonus: -12
+    id: 98419
     marketGroup: 2792
     metalevelold: 5.0
-    name: Harvest Damage Booster III
+    name: Imperial Hardpoint Booster III
     nondiminishingskillinjectoruses: 1
     portionSize: 1
     published: true
@@ -9870,177 +8926,80 @@ types:
     socialbonus: 100
     speedfactor: 1.0
     volume: 1.0
-  96561:
+  98420:
     boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterness: 17
-    damagemultiplier: 1.12
-    id: 96561
-    marketGroup: 2792
-    metalevelold: 6.0
-    name: Harvest Damage Booster IV
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  96562:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
+    boosterlastinjectiondatetime: 20851.45763888889
+    boosterminingcriticalhitchancebonus: 4
     boosterness: 14
     damagemultiplier: 1.0
-    energywarfareresistancebonus: -6
-    id: 96562
+    id: 98420
     marketGroup: 2531
-    name: Tetrimon Anti-Drain Booster I
+    maxtargetrangebonus: 2.0
+    name: State Electronics Booster I
     nondiminishingskillinjectoruses: 1
     portionSize: 1
     published: true
     requiredskill1: 3405
     requiredskill1level: 1
+    scanstrengthbonus: 2
+    sensordampenerresistancebonus: -4
     socialbonus: 100
     speedfactor: 1.0
     volume: 1.0
-  96563:
+  98421:
     boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
+    boosterlastinjectiondatetime: 20851.45763888889
+    boosterminingcriticalhitchancebonus: 8
     boosterness: 14
     damagemultiplier: 1.0
-    energywarfareresistancebonus: -12
-    id: 96563
+    id: 98421
     marketGroup: 2531
+    maxtargetrangebonus: 4.0
     metalevelold: 3.0
-    name: Tetrimon Anti-Drain Booster II
+    name: State Electronics Booster II
     nondiminishingskillinjectoruses: 1
     portionSize: 1
     published: true
     requiredskill1: 3405
     requiredskill1level: 1
+    scanstrengthbonus: 4
+    sensordampenerresistancebonus: -8
     socialbonus: 100
     speedfactor: 1.0
     volume: 1.0
-  96565:
+  98422:
     boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
+    boosterlastinjectiondatetime: 20851.45763888889
+    boosterminingcriticalhitchancebonus: 12
     boosterness: 14
     damagemultiplier: 1.0
-    energywarfareresistancebonus: -18
-    id: 96565
+    id: 98422
     marketGroup: 2531
+    maxtargetrangebonus: 6.0
     metalevelold: 5.0
-    name: Tetrimon Anti-Drain Booster III
+    name: State Electronics Booster III
     nondiminishingskillinjectoruses: 1
     portionSize: 1
     published: true
     requiredskill1: 3405
     requiredskill1level: 1
+    scanstrengthbonus: 6
+    sensordampenerresistancebonus: -12
     socialbonus: 100
     speedfactor: 1.0
     volume: 1.0
-  96566:
+  98423:
     boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterness: 14
-    damagemultiplier: 1.0
-    energywarfareresistancebonus: -24
-    id: 96566
-    marketGroup: 2531
-    metalevelold: 6.0
-    name: Tetrimon Anti-Drain Booster IV
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  96567:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
+    boosterhackingviruscoherencemodifier: 4
+    boosterlastinjectiondatetime: 20851.45763888889
     boosterness: 15
-    capacitorcapacitybonus: 3.0
     damagemultiplier: 1.0
-    id: 96567
+    id: 98423
     marketGroup: 2790
-    name: Tetrimon Capacitor Booster I
+    miningwasteprobabilitybonus: -4
+    name: State Defense Booster I
     nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  96568:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterness: 15
-    capacitorcapacitybonus: 6.0
-    damagemultiplier: 1.0
-    id: 96568
-    marketGroup: 2790
-    metalevelold: 3.0
-    name: Tetrimon Capacitor Booster II
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  96569:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterness: 15
-    capacitorcapacitybonus: 9.0
-    damagemultiplier: 1.0
-    id: 96569
-    marketGroup: 2790
-    metalevelold: 5.0
-    name: Tetrimon Capacitor Booster III
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  96570:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterness: 15
-    capacitorcapacitybonus: 12.0
-    damagemultiplier: 1.0
-    id: 96570
-    marketGroup: 2790
-    metalevelold: 6.0
-    name: Tetrimon Capacitor Booster IV
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  96571:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterness: 16
-    damagemultiplier: 1.0
-    id: 96571
-    marketGroup: 2791
-    name: Tetrimon Resistance Booster I
-    nondiminishingskillinjectoruses: 1
-    passiveemdamageresistancebonus: -2
-    passiveexplosivedamageresistancebonus: -2
-    passivekineticdamageresistancebonus: -2
+    passivekineticdamageresistancebonus: -1
     passivethermicdamageresistancebonus: -2
     portionSize: 1
     published: true
@@ -10049,19 +9008,19 @@ types:
     socialbonus: 100
     speedfactor: 1.0
     volume: 1.0
-  96572:
+  98424:
     boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterness: 16
+    boosterhackingviruscoherencemodifier: 8
+    boosterlastinjectiondatetime: 20851.45763888889
+    boosterness: 15
     damagemultiplier: 1.0
-    id: 96572
-    marketGroup: 2791
+    id: 98424
+    marketGroup: 2790
     metalevelold: 3.0
-    name: Tetrimon Resistance Booster II
+    miningwasteprobabilitybonus: -8
+    name: State Defense Booster II
     nondiminishingskillinjectoruses: 1
-    passiveemdamageresistancebonus: -4
-    passiveexplosivedamageresistancebonus: -4
-    passivekineticdamageresistancebonus: -4
+    passivekineticdamageresistancebonus: -2
     passivethermicdamageresistancebonus: -4
     portionSize: 1
     published: true
@@ -10070,19 +9029,19 @@ types:
     socialbonus: 100
     speedfactor: 1.0
     volume: 1.0
-  96573:
+  98425:
     boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterness: 16
+    boosterhackingviruscoherencemodifier: 12
+    boosterlastinjectiondatetime: 20851.45763888889
+    boosterness: 15
     damagemultiplier: 1.0
-    id: 96573
-    marketGroup: 2791
+    id: 98425
+    marketGroup: 2790
     metalevelold: 5.0
-    name: Tetrimon Resistance Booster III
+    miningwasteprobabilitybonus: -12
+    name: State Defense Booster III
     nondiminishingskillinjectoruses: 1
-    passiveemdamageresistancebonus: -6
-    passiveexplosivedamageresistancebonus: -6
-    passivekineticdamageresistancebonus: -6
+    passivekineticdamageresistancebonus: -3
     passivethermicdamageresistancebonus: -6
     portionSize: 1
     published: true
@@ -10091,36 +9050,17 @@ types:
     socialbonus: 100
     speedfactor: 1.0
     volume: 1.0
-  96574:
+  98426:
+    agilitybonus: -2.0
     boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
+    boosterlastinjectiondatetime: 20851.45763888889
+    boosterminermaxrangebonus: 4
     boosterness: 16
+    capneedbonus: -3
     damagemultiplier: 1.0
-    id: 96574
+    id: 98426
     marketGroup: 2791
-    metalevelold: 6.0
-    name: Tetrimon Resistance Booster IV
-    nondiminishingskillinjectoruses: 1
-    passiveemdamageresistancebonus: -8
-    passiveexplosivedamageresistancebonus: -8
-    passivekineticdamageresistancebonus: -8
-    passivethermicdamageresistancebonus: -8
-    portionSize: 1
-    published: true
-    requiredskill1: 3405
-    requiredskill1level: 1
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  96575:
-    boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterness: 17
-    damagemultiplier: 1.0
-    id: 96575
-    marketGroup: 2792
-    maxrangebonus: 3.0
-    name: Tetrimon Precision Booster I
+    name: State Mobility Booster I
     nondiminishingskillinjectoruses: 1
     portionSize: 1
     published: true
@@ -10128,18 +9068,20 @@ types:
     requiredskill1level: 1
     socialbonus: 100
     speedfactor: 1.0
-    trackingspeedbonus: 3.0
     volume: 1.0
-  96576:
+    warpsbonus: 3
+  98427:
+    agilitybonus: -4.0
     boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterness: 17
+    boosterlastinjectiondatetime: 20851.45763888889
+    boosterminermaxrangebonus: 8
+    boosterness: 16
+    capneedbonus: -6
     damagemultiplier: 1.0
-    id: 96576
-    marketGroup: 2792
-    maxrangebonus: 6.0
+    id: 98427
+    marketGroup: 2791
     metalevelold: 3.0
-    name: Tetrimon Precision Booster II
+    name: State Mobility Booster II
     nondiminishingskillinjectoruses: 1
     portionSize: 1
     published: true
@@ -10147,18 +9089,20 @@ types:
     requiredskill1level: 1
     socialbonus: 100
     speedfactor: 1.0
-    trackingspeedbonus: 6.0
     volume: 1.0
-  96577:
+    warpsbonus: 6
+  98428:
+    agilitybonus: -6.0
     boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterness: 17
+    boosterlastinjectiondatetime: 20851.45763888889
+    boosterminermaxrangebonus: 12
+    boosterness: 16
+    capneedbonus: -9
     damagemultiplier: 1.0
-    id: 96577
-    marketGroup: 2792
-    maxrangebonus: 9.0
+    id: 98428
+    marketGroup: 2791
     metalevelold: 5.0
-    name: Tetrimon Precision Booster III
+    name: State Mobility Booster III
     nondiminishingskillinjectoruses: 1
     portionSize: 1
     published: true
@@ -10166,18 +9110,19 @@ types:
     requiredskill1level: 1
     socialbonus: 100
     speedfactor: 1.0
-    trackingspeedbonus: 9.0
     volume: 1.0
-  96578:
+    warpsbonus: 9
+  98429:
     boosterduration: 7200000.0
-    boosterlastinjectiondatetime: 20767.45763888889
+    boosterlastinjectiondatetime: 20851.45763888889
+    boostermininglasericegasharvesterdurationreductionandcapacitor: -2
+    boostermissiledamagebonuspostpercent: 2
     boosterness: 17
-    damagemultiplier: 1.0
-    id: 96578
+    damagemultiplier: 1.02
+    durationbonus: -4
+    id: 98429
     marketGroup: 2792
-    maxrangebonus: 12.0
-    metalevelold: 6.0
-    name: Tetrimon Precision Booster IV
+    name: State Hardpoint Booster I
     nondiminishingskillinjectoruses: 1
     portionSize: 1
     published: true
@@ -10185,202 +9130,543 @@ types:
     requiredskill1level: 1
     socialbonus: 100
     speedfactor: 1.0
-    trackingspeedbonus: 12.0
     volume: 1.0
-  96581:
-    boosterduration: 1.08E7
-    boosterlastinjectiondatetime: 20767.45763888889
+  98430:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20851.45763888889
+    boostermininglasericegasharvesterdurationreductionandcapacitor: -4
+    boostermissiledamagebonuspostpercent: 4
     boosterness: 17
-    damagemultiplier: 1.0
-    damagemultiplierbonus: 4.0
-    id: 96581
-    marketGroup: 2792
-    name: Chemal Tech Turret Booster I
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    socialbonus: 100
-    speedfactor: 1.0
-    trackingspeedbonus: 4.0
-    volume: 1.0
-  96582:
-    boosterduration: 1.08E7
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterness: 17
-    damagemultiplier: 1.0
-    damagemultiplierbonus: 6.0
-    id: 96582
+    damagemultiplier: 1.04
+    durationbonus: -8
+    id: 98430
     marketGroup: 2792
     metalevelold: 3.0
-    name: Chemal Tech Turret Booster II
+    name: State Hardpoint Booster II
     nondiminishingskillinjectoruses: 1
     portionSize: 1
     published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
     socialbonus: 100
     speedfactor: 1.0
-    trackingspeedbonus: 6.0
     volume: 1.0
-  96583:
-    boosterduration: 1.08E7
-    boosterlastinjectiondatetime: 20767.45763888889
+  98431:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20851.45763888889
+    boostermininglasericegasharvesterdurationreductionandcapacitor: -6
+    boostermissiledamagebonuspostpercent: 6
     boosterness: 17
-    damagemultiplier: 1.0
-    damagemultiplierbonus: 8.0
-    id: 96583
+    damagemultiplier: 1.06
+    durationbonus: -12
+    id: 98431
     marketGroup: 2792
     metalevelold: 5.0
-    name: Chemal Tech Turret Booster III
+    name: State Hardpoint Booster III
     nondiminishingskillinjectoruses: 1
     portionSize: 1
     published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
     socialbonus: 100
     speedfactor: 1.0
-    trackingspeedbonus: 8.0
     volume: 1.0
-  96584:
-    boosterduration: 1.08E7
-    boosterlastinjectiondatetime: 20767.45763888889
+  98432:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20851.45763888889
+    boosterminingcriticalhitchancebonus: 4
     boosterness: 14
     damagemultiplier: 1.0
-    id: 96584
+    id: 98432
     marketGroup: 2531
-    maxrangebonus: 10.0
-    miningamountbonus: 4
-    name: Chemal Tech Mining Booster I
+    name: Federation Electronics Booster I
     nondiminishingskillinjectoruses: 1
     portionSize: 1
     published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    scangravimetricstrengthpercent: 12
+    scanladarstrengthpercent: 12
+    scanmagnetometricstrengthpercent: 12
+    scanradarstrengthpercent: 12
+    scanresolutionbonus: 2.0
+    scanstrengthbonus: 2
     socialbonus: 100
     speedfactor: 1.0
     volume: 1.0
-  96585:
-    boosterduration: 1.08E7
-    boosterlastinjectiondatetime: 20767.45763888889
+  98433:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20851.45763888889
+    boosterminingcriticalhitchancebonus: 8
     boosterness: 14
     damagemultiplier: 1.0
-    id: 96585
+    id: 98433
     marketGroup: 2531
-    maxrangebonus: 15.0
     metalevelold: 3.0
-    miningamountbonus: 8
-    name: Chemal Tech Mining Booster II
+    name: Federation Electronics Booster II
     nondiminishingskillinjectoruses: 1
     portionSize: 1
     published: true
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  96586:
-    boosterduration: 1.08E7
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterness: 14
-    damagemultiplier: 1.0
-    id: 96586
-    marketGroup: 2531
-    maxrangebonus: 20.0
-    metalevelold: 5.0
-    miningamountbonus: 12
-    name: Chemal Tech Mining Booster III
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
-    socialbonus: 100
-    speedfactor: 1.0
-    volume: 1.0
-  96588:
-    boosterduration: 1.08E7
-    boosterlastinjectiondatetime: 20767.45763888889
-    boosterness: 15
-    damagemultiplier: 1.0
-    id: 96588
-    marketGroup: 2790
-    name: Chemal Tech Exploration Booster I
-    nondiminishingskillinjectoruses: 1
-    portionSize: 1
-    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    scangravimetricstrengthpercent: 24
+    scanladarstrengthpercent: 24
+    scanmagnetometricstrengthpercent: 24
+    scanradarstrengthpercent: 24
+    scanresolutionbonus: 4.0
     scanstrengthbonus: 4
     socialbonus: 100
     speedfactor: 1.0
-    virusstrengthbonus: 4
     volume: 1.0
-  96589:
-    boosterduration: 1.08E7
-    boosterlastinjectiondatetime: 20767.45763888889
+  98434:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20851.45763888889
+    boosterminingcriticalhitchancebonus: 12
+    boosterness: 14
+    damagemultiplier: 1.0
+    id: 98434
+    marketGroup: 2531
+    metalevelold: 5.0
+    name: Federation Electronics Booster III
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    scangravimetricstrengthpercent: 36
+    scanladarstrengthpercent: 36
+    scanmagnetometricstrengthpercent: 36
+    scanradarstrengthpercent: 36
+    scanresolutionbonus: 6.0
+    scanstrengthbonus: 6
+    socialbonus: 100
+    speedfactor: 1.0
+    volume: 1.0
+  98435:
+    boosterduration: 7200000.0
+    boosterhackingviruscoherencemodifier: 4
+    boosterlastinjectiondatetime: 20851.45763888889
     boosterness: 15
     damagemultiplier: 1.0
-    id: 96589
+    id: 98435
     marketGroup: 2790
-    metalevelold: 3.0
-    name: Chemal Tech Exploration Booster II
+    miningwasteprobabilitybonus: -4
+    name: Federation Defense Booster I
     nondiminishingskillinjectoruses: 1
+    passivekineticdamageresistancebonus: -2
+    passivethermicdamageresistancebonus: -1
     portionSize: 1
     published: true
-    scanstrengthbonus: 8
+    requiredskill1: 3405
+    requiredskill1level: 1
     socialbonus: 100
     speedfactor: 1.0
-    virusstrengthbonus: 6
     volume: 1.0
-  96590:
-    boosterduration: 1.08E7
-    boosterlastinjectiondatetime: 20767.45763888889
+  98436:
+    boosterduration: 7200000.0
+    boosterhackingviruscoherencemodifier: 8
+    boosterlastinjectiondatetime: 20851.45763888889
     boosterness: 15
     damagemultiplier: 1.0
-    id: 96590
+    id: 98436
+    marketGroup: 2790
+    metalevelold: 3.0
+    miningwasteprobabilitybonus: -8
+    name: Federation Defense Booster II
+    nondiminishingskillinjectoruses: 1
+    passivekineticdamageresistancebonus: -4
+    passivethermicdamageresistancebonus: -2
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    volume: 1.0
+  98437:
+    boosterduration: 7200000.0
+    boosterhackingviruscoherencemodifier: 12
+    boosterlastinjectiondatetime: 20851.45763888889
+    boosterness: 15
+    damagemultiplier: 1.0
+    id: 98437
     marketGroup: 2790
     metalevelold: 5.0
-    name: Chemal Tech Exploration Booster III
+    miningwasteprobabilitybonus: -12
+    name: Federation Defense Booster III
     nondiminishingskillinjectoruses: 1
+    passivekineticdamageresistancebonus: -6
+    passivethermicdamageresistancebonus: -3
     portionSize: 1
     published: true
-    scanstrengthbonus: 12
+    requiredskill1: 3405
+    requiredskill1level: 1
     socialbonus: 100
     speedfactor: 1.0
-    virusstrengthbonus: 8
     volume: 1.0
-  96591:
-    boosterduration: 1.08E7
-    boosterlastinjectiondatetime: 20767.45763888889
+  98438:
+    agilitybonus: -2.0
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20851.45763888889
+    boosterminermaxrangebonus: 4
     boosterness: 16
+    capneedbonus: -3
     damagemultiplier: 1.0
-    durationskillbonus: -4
-    id: 96591
+    id: 98438
     marketGroup: 2791
-    name: Chemal Tech Repair Booster I
+    name: Federation Mobility Booster I
     nondiminishingskillinjectoruses: 1
     portionSize: 1
     published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
     socialbonus: 100
     speedfactor: 1.0
     volume: 1.0
-  96592:
-    boosterduration: 1.08E7
-    boosterlastinjectiondatetime: 20767.45763888889
+    warpsbonus: 3
+  98439:
+    agilitybonus: -4.0
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20851.45763888889
+    boosterminermaxrangebonus: 8
     boosterness: 16
+    capneedbonus: -6
     damagemultiplier: 1.0
-    durationskillbonus: -8
-    id: 96592
+    id: 98439
     marketGroup: 2791
     metalevelold: 3.0
-    name: Chemal Tech Repair Booster II
+    name: Federation Mobility Booster II
     nondiminishingskillinjectoruses: 1
     portionSize: 1
     published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
     socialbonus: 100
     speedfactor: 1.0
     volume: 1.0
-  96593:
-    boosterduration: 1.08E7
-    boosterlastinjectiondatetime: 20767.45763888889
+    warpsbonus: 6
+  98440:
+    agilitybonus: -6.0
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20851.45763888889
+    boosterminermaxrangebonus: 12
     boosterness: 16
+    capneedbonus: -9
     damagemultiplier: 1.0
-    durationskillbonus: -12
-    id: 96593
+    id: 98440
     marketGroup: 2791
     metalevelold: 5.0
-    name: Chemal Tech Repair Booster III
+    name: Federation Mobility Booster III
     nondiminishingskillinjectoruses: 1
     portionSize: 1
     published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    volume: 1.0
+    warpsbonus: 9
+  98441:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20851.45763888889
+    boostermininglasericegasharvesterdurationreductionandcapacitor: -2
+    boosterness: 17
+    damagemultiplier: 1.02
+    damagemultiplierbonus: 2.0
+    durationbonus: -4
+    id: 98441
+    marketGroup: 2792
+    name: Federation Hardpoint Booster I
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    volume: 1.0
+  98442:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20851.45763888889
+    boostermininglasericegasharvesterdurationreductionandcapacitor: -4
+    boosterness: 17
+    damagemultiplier: 1.04
+    damagemultiplierbonus: 4.0
+    durationbonus: -8
+    id: 98442
+    marketGroup: 2792
+    metalevelold: 3.0
+    name: Federation Hardpoint Booster II
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    volume: 1.0
+  98443:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20851.45763888889
+    boostermininglasericegasharvesterdurationreductionandcapacitor: -6
+    boosterness: 17
+    damagemultiplier: 1.06
+    damagemultiplierbonus: 6.0
+    durationbonus: -12
+    id: 98443
+    marketGroup: 2792
+    metalevelold: 5.0
+    name: Federation Hardpoint Booster III
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    volume: 1.0
+  98444:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20851.45763888889
+    boosterminingcriticalhitchancebonus: 4
+    boosterness: 14
+    damagemultiplier: 1.0
+    id: 98444
+    marketGroup: 2531
+    name: Republic Electronics Booster I
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    scanresolutionbonus: 2.0
+    scanstrengthbonus: 2
+    socialbonus: 100
+    speedfactor: 1.0
+    volume: 1.0
+    weapondisruptionresistancebonus: -4
+  98445:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20851.45763888889
+    boosterminingcriticalhitchancebonus: 8
+    boosterness: 14
+    damagemultiplier: 1.0
+    id: 98445
+    marketGroup: 2531
+    metalevelold: 3.0
+    name: Republic Electronics Booster II
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    scanresolutionbonus: 4.0
+    scanstrengthbonus: 4
+    socialbonus: 100
+    speedfactor: 1.0
+    volume: 1.0
+    weapondisruptionresistancebonus: -8
+  98446:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20851.45763888889
+    boosterminingcriticalhitchancebonus: 12
+    boosterness: 14
+    damagemultiplier: 1.0
+    id: 98446
+    marketGroup: 2531
+    metalevelold: 5.0
+    name: Republic Electronics Booster III
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    scanresolutionbonus: 6.0
+    scanstrengthbonus: 6
+    socialbonus: 100
+    speedfactor: 1.0
+    volume: 1.0
+    weapondisruptionresistancebonus: -12
+  98447:
+    boosterduration: 7200000.0
+    boosterhackingviruscoherencemodifier: 4
+    boosterlastinjectiondatetime: 20851.45763888889
+    boosterness: 15
+    damagemultiplier: 1.0
+    id: 98447
+    marketGroup: 2790
+    miningwasteprobabilitybonus: -4
+    name: Republic Defense Booster I
+    nondiminishingskillinjectoruses: 1
+    passiveemdamageresistancebonus: -2
+    passivethermicdamageresistancebonus: -1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    volume: 1.0
+  98448:
+    boosterduration: 7200000.0
+    boosterhackingviruscoherencemodifier: 8
+    boosterlastinjectiondatetime: 20851.45763888889
+    boosterness: 15
+    damagemultiplier: 1.0
+    id: 98448
+    marketGroup: 2790
+    metalevelold: 3.0
+    miningwasteprobabilitybonus: -8
+    name: Republic Defense Booster II
+    nondiminishingskillinjectoruses: 1
+    passiveemdamageresistancebonus: -4
+    passivethermicdamageresistancebonus: -2
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    volume: 1.0
+  98449:
+    boosterduration: 7200000.0
+    boosterhackingviruscoherencemodifier: 12
+    boosterlastinjectiondatetime: 20851.45763888889
+    boosterness: 15
+    damagemultiplier: 1.0
+    id: 98449
+    marketGroup: 2790
+    metalevelold: 5.0
+    miningwasteprobabilitybonus: -12
+    name: Republic Defense Booster III
+    nondiminishingskillinjectoruses: 1
+    passiveemdamageresistancebonus: -6
+    passivethermicdamageresistancebonus: -3
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    volume: 1.0
+  98450:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20851.45763888889
+    boosterminermaxrangebonus: 4
+    boosterness: 16
+    capneedbonus: -3
+    damagemultiplier: 1.0
+    id: 98450
+    marketGroup: 2791
+    name: Republic Mobility Booster I
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    velocitybonus: 2.0
+    volume: 1.0
+    warpsbonus: 3
+  98451:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20851.45763888889
+    boosterminermaxrangebonus: 8
+    boosterness: 16
+    capneedbonus: -6
+    damagemultiplier: 1.0
+    id: 98451
+    marketGroup: 2791
+    metalevelold: 3.0
+    name: Republic Mobility Booster II
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    velocitybonus: 4.0
+    volume: 1.0
+    warpsbonus: 6
+  98452:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20851.45763888889
+    boosterminermaxrangebonus: 12
+    boosterness: 16
+    capneedbonus: -9
+    damagemultiplier: 1.0
+    id: 98452
+    marketGroup: 2791
+    metalevelold: 5.0
+    name: Republic Mobility Booster III
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    velocitybonus: 6.0
+    volume: 1.0
+    warpsbonus: 9
+  98453:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20851.45763888889
+    boostermininglasericegasharvesterdurationreductionandcapacitor: -2
+    boostermissiledamagebonuspostpercent: 2
+    boosterness: 17
+    damagemultiplier: 1.02
+    durationbonus: -4
+    id: 98453
+    marketGroup: 2792
+    name: Republic Hardpoint Booster I
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    volume: 1.0
+  98454:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20851.45763888889
+    boostermininglasericegasharvesterdurationreductionandcapacitor: -4
+    boostermissiledamagebonuspostpercent: 4
+    boosterness: 17
+    damagemultiplier: 1.04
+    durationbonus: -8
+    id: 98454
+    marketGroup: 2792
+    metalevelold: 3.0
+    name: Republic Hardpoint Booster II
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    volume: 1.0
+  98455:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20851.45763888889
+    boostermininglasericegasharvesterdurationreductionandcapacitor: -6
+    boostermissiledamagebonuspostpercent: 6
+    boosterness: 17
+    damagemultiplier: 1.06
+    durationbonus: -12
+    id: 98455
+    marketGroup: 2792
+    metalevelold: 5.0
+    name: Republic Hardpoint Booster III
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
     socialbonus: 100
     speedfactor: 1.0
     volume: 1.0

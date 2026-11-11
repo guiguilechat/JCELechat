@@ -68,6 +68,7 @@ types:
     published: true
     requiredskill1: 3432
     requiredskill1level: 1
+    rigsetdreadguristasmodule: 1
     techlevel: 1
     volume: 5.0
   14232:
@@ -83,6 +84,7 @@ types:
     published: true
     requiredskill1: 3432
     requiredskill1level: 1
+    rigsetshadowserpentismodule: 1
     techlevel: 1
     volume: 5.0
   14768:
@@ -218,6 +220,7 @@ types:
     published: true
     requiredskill1: 3432
     requiredskill1level: 1
+    rigsetcaldarinavymodule: 1
     techlevel: 1
     volume: 5.0
   15677:
@@ -233,6 +236,7 @@ types:
     published: true
     requiredskill1: 3432
     requiredskill1level: 1
+    rigsetgallentenavymodule: 1
     techlevel: 1
     volume: 5.0
   20567:

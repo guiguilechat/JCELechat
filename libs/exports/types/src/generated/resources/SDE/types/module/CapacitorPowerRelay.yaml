@@ -99,6 +99,7 @@ types:
     radius: 500.0
     requiredskill1: 3424
     requiredskill1level: 2
+    rigsetdarkbloodmodule: 1
     shieldboostmultiplier: -8.0
     techlevel: 1
     volume: 5.0
@@ -117,6 +118,7 @@ types:
     radius: 500.0
     requiredskill1: 3424
     requiredskill1level: 2
+    rigsettruesanshamodule: 1
     shieldboostmultiplier: -8.0
     techlevel: 1
     volume: 5.0
@@ -315,6 +317,7 @@ types:
     radius: 500.0
     requiredskill1: 3424
     requiredskill1level: 2
+    rigsetamarrnavymodule: 1
     shieldboostmultiplier: -8.0
     techlevel: 1
     volume: 5.0

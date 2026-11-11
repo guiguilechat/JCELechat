@@ -176,6 +176,7 @@ types:
     requiredskill1: 3433
     requiredskill1level: 1
     requiredthermodynamicsskill: 1
+    rigsetshadowserpentismodule: 1
     techlevel: 1
     trackingspeedbonus: 17.5
     volume: 5.0
@@ -207,6 +208,7 @@ types:
     requiredskill1: 3433
     requiredskill1level: 1
     requiredthermodynamicsskill: 1
+    rigsetgallentenavymodule: 1
     techlevel: 1
     trackingspeedbonus: 17.5
     volume: 5.0

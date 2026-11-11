@@ -1,13 +1,13 @@
 package fr.guiguilechat.jcelechat.model.sde.attributes;
 
-import fr.guiguilechat.jcelechat.model.sde.RealAttribute;
+import fr.guiguilechat.jcelechat.model.sde.IntAttribute;
 
 
 /**
  * Thermal Damage
  */
 public class FighterAbilityMissilesDamageTherm
-    extends RealAttribute
+    extends IntAttribute
 {
     public static final FighterAbilityMissilesDamageTherm INSTANCE = new FighterAbilityMissilesDamageTherm();
 

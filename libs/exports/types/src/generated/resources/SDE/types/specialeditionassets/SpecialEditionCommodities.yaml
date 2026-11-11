@@ -3477,7 +3477,7 @@ types:
   81166:
     cpumultiplier: 1.0
     id: 81166
-    name: Soldier of Fortune Career Crate
+    name: Soldier Career Crate
     portionSize: 1
     published: true
     volume: 4.0
@@ -4790,6 +4790,46 @@ types:
     portionSize: 1
     published: true
     volume: 4.0
+  96515:
+    cpumultiplier: 1.0
+    id: 96515
+    marketGroup: 3887
+    mass: 1.0
+    name: Imperial Light Token
+    portionSize: 1
+    price: 100000.0
+    published: true
+    volume: 0.001
+  96516:
+    cpumultiplier: 1.0
+    id: 96516
+    marketGroup: 3887
+    mass: 1.0
+    name: Federal Equilibrium Token
+    portionSize: 1
+    price: 100000.0
+    published: true
+    volume: 0.001
+  96517:
+    cpumultiplier: 1.0
+    id: 96517
+    marketGroup: 3887
+    mass: 1.0
+    name: State Security Token
+    portionSize: 1
+    price: 100000.0
+    published: true
+    volume: 0.001
+  96518:
+    cpumultiplier: 1.0
+    id: 96518
+    marketGroup: 3887
+    mass: 1.0
+    name: Republic Silence Token
+    portionSize: 1
+    price: 100000.0
+    published: true
+    volume: 0.001
   96789:
     cpumultiplier: 1.0
     id: 96789
@@ -4823,6 +4863,114 @@ types:
     portionSize: 1
     published: true
     volume: 1.0
+  97544:
+    cpumultiplier: 1.0
+    id: 97544
+    marketGroup: 3887
+    mass: 1.0
+    name: Thermoelectric Flux Log
+    portionSize: 1
+    published: true
+    volume: 0.1
+  97545:
+    cpumultiplier: 1.0
+    id: 97545
+    marketGroup: 3887
+    mass: 1.0
+    name: Shield Failover Report
+    portionSize: 1
+    published: true
+    volume: 0.1
+  97546:
+    cpumultiplier: 1.0
+    id: 97546
+    marketGroup: 3887
+    mass: 1.0
+    name: Rogue Anoikis Telemetry
+    portionSize: 1
+    published: true
+    volume: 0.1
+  97547:
+    cpumultiplier: 1.0
+    id: 97547
+    marketGroup: 3887
+    mass: 1.0
+    name: Stereo-Collapse Signal
+    portionSize: 1
+    published: true
+    volume: 0.1
+  97548:
+    cpumultiplier: 1.0
+    id: 97548
+    marketGroup: 3887
+    mass: 1.0
+    name: Republic Strategic Intel
+    portionSize: 1
+    published: true
+    volume: 0.1
+  97549:
+    cpumultiplier: 1.0
+    id: 97549
+    marketGroup: 3887
+    mass: 1.0
+    name: Federation Strategic Intel
+    portionSize: 1
+    published: true
+    volume: 0.1
+  97550:
+    cpumultiplier: 1.0
+    id: 97550
+    marketGroup: 3887
+    mass: 1.0
+    name: State Strategic Intel
+    portionSize: 1
+    published: true
+    volume: 0.1
+  97551:
+    cpumultiplier: 1.0
+    id: 97551
+    marketGroup: 3887
+    mass: 1.0
+    name: Imperial Strategic Intel
+    portionSize: 1
+    published: true
+    volume: 0.1
+  97552:
+    cpumultiplier: 1.0
+    id: 97552
+    marketGroup: 3887
+    mass: 1.0
+    name: Hyperspherical Housing
+    portionSize: 1
+    published: true
+    volume: 0.1
+  97553:
+    cpumultiplier: 1.0
+    id: 97553
+    marketGroup: 3887
+    mass: 1.0
+    name: Hyper-Field Projector
+    portionSize: 1
+    published: true
+    volume: 0.1
+  97554:
+    cpumultiplier: 1.0
+    id: 97554
+    marketGroup: 3887
+    mass: 1.0
+    name: Pulse-Mimic Circuitry
+    portionSize: 1
+    published: true
+    volume: 0.1
+  97555:
+    cpumultiplier: 1.0
+    id: 97555
+    marketGroup: 3887
+    mass: 1.0
+    name: Hyper-Step Connector
+    portionSize: 1
+    published: true
+    volume: 0.1
   97649:
     cpumultiplier: 1.0
     id: 97649
@@ -4950,11 +5098,90 @@ types:
     portionSize: 1
     published: true
     volume: 1.0
+  97808:
+    cpumultiplier: 1.0
+    id: 97808
+    marketGroup: 3887
+    name: Amarr Conquest SKINR Crate
+    portionSize: 1
+    published: true
+    volume: 1.0
+  97809:
+    cpumultiplier: 1.0
+    id: 97809
+    marketGroup: 3887
+    name: Caldari Conquest SKINR Crate
+    portionSize: 1
+    published: true
+    volume: 1.0
+  97810:
+    cpumultiplier: 1.0
+    id: 97810
+    marketGroup: 3887
+    name: Gallente Conquest SKINR Crate
+    portionSize: 1
+    published: true
+    volume: 1.0
+  97811:
+    cpumultiplier: 1.0
+    id: 97811
+    marketGroup: 3887
+    name: Minmatar Conquest SKINR Crate
+    portionSize: 1
+    published: true
+    volume: 1.0
+  97812:
+    cpumultiplier: 1.0
+    id: 97812
+    marketGroup: 3887
+    name: Conquest Glamourex Booster Crate
+    portionSize: 1
+    published: true
+    volume: 1.0
   98145:
     cpumultiplier: 1.0
     id: 98145
     marketGroup: 3836
     name: Blood Raider Blueprint Crate
+    portionSize: 1
+    published: true
+    volume: 1.0
+  98224:
+    cpumultiplier: 1.0
+    id: 98224
+    marketGroup: 3887
+    name: Fractured Background Crate
+    portionSize: 1
+    published: true
+  98456:
+    cpumultiplier: 1.0
+    id: 98456
+    marketGroup: 3887
+    name: Amarr Conquest Booster Crate
+    portionSize: 1
+    published: true
+    volume: 1.0
+  98457:
+    cpumultiplier: 1.0
+    id: 98457
+    marketGroup: 3887
+    name: Caldari Conquest Booster Crate
+    portionSize: 1
+    published: true
+    volume: 1.0
+  98458:
+    cpumultiplier: 1.0
+    id: 98458
+    marketGroup: 3887
+    name: Gallente Conquest Booster Crate
+    portionSize: 1
+    published: true
+    volume: 1.0
+  98459:
+    cpumultiplier: 1.0
+    id: 98459
+    marketGroup: 3887
+    name: Minmatar Conquest Booster Crate
     portionSize: 1
     published: true
     volume: 1.0

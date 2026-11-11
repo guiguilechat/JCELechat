@@ -364,8 +364,8 @@ public class ElectronicAttackShip
      */
     @HighIsGood(true)
     @Stackable(true)
-    @DefaultRealValue(0.0)
-    public double shipbonuscf;
+    @DefaultIntValue(0)
+    public int shipbonuscf;
     /**
      * 
      */

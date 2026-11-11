@@ -8,3 +8,11 @@ types:
     price: 140000000.0
     published: true
     volume: 0.01
+  98143:
+    id: 98143
+    industryblueprintrank: 40.0
+    name: SARO Mobile Observatory Blueprint
+    portionSize: 1
+    price: 140000000.0
+    published: true
+    volume: 0.01

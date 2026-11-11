@@ -21,6 +21,7 @@ import fr.guiguilechat.jcelechat.model.sde.attributes.MetaLevelOld;
 import fr.guiguilechat.jcelechat.model.sde.attributes.Power;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1Level;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetMinmatarFleetModule;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ShieldRechargeRateMultiplier;
 import fr.guiguilechat.jcelechat.model.sde.attributes.TechLevel;
 import fr.guiguilechat.jcelechat.model.sde.types.Module;
@@ -73,6 +74,10 @@ public class ShieldRecharger
     @Stackable(true)
     @DefaultIntValue(0)
     public int requiredskill1level;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetminmatarfleetmodule;
     /**
      * Multiplier to a recharge rate time.
      */
@@ -80,7 +85,7 @@ public class ShieldRecharger
     @Stackable(true)
     @DefaultRealValue(1.0)
     public double shieldrechargeratemultiplier;
-    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {Cpu.INSTANCE, RequiredSkill1Level.INSTANCE, ShieldRechargeRateMultiplier.INSTANCE, RequiredSkill1 .INSTANCE, TechLevel.INSTANCE, Hp.INSTANCE, MetaLevelOld.INSTANCE, MetaGroupID.INSTANCE, Power.INSTANCE })));
+    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {Cpu.INSTANCE, RequiredSkill1Level.INSTANCE, ShieldRechargeRateMultiplier.INSTANCE, RequiredSkill1 .INSTANCE, TechLevel.INSTANCE, Hp.INSTANCE, MetaLevelOld.INSTANCE, RigSetMinmatarFleetModule.INSTANCE, MetaGroupID.INSTANCE, Power.INSTANCE })));
     public static final ShieldRecharger.MetaGroup METAGROUP = new ShieldRecharger.MetaGroup();
 
     @Override
@@ -105,6 +110,10 @@ public class ShieldRecharger
             case  277 :
             {
                 return requiredskill1level;
+            }
+            case  6315 :
+            {
+                return rigsetminmatarfleetmodule;
             }
             case  134 :
             {

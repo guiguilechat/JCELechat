@@ -77,6 +77,7 @@ types:
     published: true
     requiredskill1: 23606
     requiredskill1level: 1
+    rigsetdreadguristasmodule: 1
     techlevel: 1
     trackingspeedbonus: 10.0
     volume: 5.0
@@ -98,6 +99,7 @@ types:
     published: true
     requiredskill1: 23606
     requiredskill1level: 1
+    rigsetamarrnavymodule: 1
     techlevel: 1
     trackingspeedbonus: 10.0
     volume: 5.0

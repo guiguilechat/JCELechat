@@ -91,6 +91,7 @@ types:
     requiredskill3: 20314
     requiredskill3level: 1
     requiredthermodynamicsskill: 1
+    rigsetdreadguristasmodule: 1
     slots: 1
     speed: 24738.0
     techlevel: 1

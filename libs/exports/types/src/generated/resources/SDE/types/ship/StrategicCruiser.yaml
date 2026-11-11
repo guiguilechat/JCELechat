@@ -137,13 +137,13 @@ types:
     maxpassengers: 800
     maxsubsystems: 5
     maxtargetrange: 70000.0
-    maxvelocity: 185.0
+    maxvelocity: 200.0
     metalevelold: 5.0
     mintargetveldmgmultiplier: 0.25
     name: Legion
     packagedVolume: 5000.0
     portionSize: 1
-    poweroutput: 625.0
+    poweroutput: 650.0
     powertospeed: 1
     price: 300000000.0
     propulsiongraphicid: 394
@@ -270,7 +270,7 @@ types:
     shielduniformity: 0.75
     shipbonusstrategiccruisergallente1: -5
     shipbonusstrategiccruisergallente2: 10
-    signatureradius: 190.0
+    signatureradius: 165.0
     specialsubsystemholdcapacity: 120
     stasiswebifierresistance: 1.0
     structureuniformity: 1.0

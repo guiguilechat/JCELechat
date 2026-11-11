@@ -1,10 +1,10 @@
 package fr.guiguilechat.jcelechat.model.sde.attributes;
 
-import fr.guiguilechat.jcelechat.model.sde.IntAttribute;
+import fr.guiguilechat.jcelechat.model.sde.RealAttribute;
 
 
 public class SubsystemBonusMassAddition
-    extends IntAttribute
+    extends RealAttribute
 {
     public static final SubsystemBonusMassAddition INSTANCE = new SubsystemBonusMassAddition();
 

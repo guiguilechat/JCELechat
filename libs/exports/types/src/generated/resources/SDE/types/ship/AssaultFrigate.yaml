@@ -186,7 +186,7 @@ types:
     agility: 4.264
     armoremdamageresonance: 0.5
     armorexplosivedamageresonance: 0.2
-    armorhp: 816.0
+    armorhp: 1016.0
     armorkineticdamageresonance: 0.375
     armorthermaldamageresonance: 0.65
     armoruniformity: 0.75
@@ -197,7 +197,7 @@ types:
     elitebonusassaultships1: 75
     elitebonusescorts: 10
     elitebonusgunship1: -4.0
-    elitebonusgunship2: -5.0
+    elitebonusgunship2: 3.0
     emdamageresonance: 0.67
     energywarfareresistance: 1.0
     explosivedamageresonance: 0.67
@@ -241,7 +241,7 @@ types:
     propulsiongraphicid: 394
     published: true
     radius: 40.0
-    rechargerate: 187500.0
+    rechargerate: 140625.0
     requiredskill1: 3331
     requiredskill1level: 5
     requiredskill2: 12095
@@ -252,7 +252,7 @@ types:
     scanresolution: 655.0
     scanspeed: 2000
     sensordampenerresistance: 1.0
-    shieldcapacity: 664.0
+    shieldcapacity: 464.0
     shieldemdamageresonance: 1.0
     shieldexplosivedamageresonance: 0.125
     shieldkineticdamageresonance: 0.3
@@ -447,7 +447,8 @@ types:
     shieldthermaldamageresonance: 0.2
     shielduniformity: 0.75
     shipbonus2af: 5.0
-    shipbonuscf: 7.5
+    shipbonus3cf: 10
+    shipbonuscf: 5
     shipbonuscf2: -5.0
     signatureradius: 39.0
     stasiswebifierresistance: 1.0
@@ -541,7 +542,7 @@ types:
     shieldthermaldamageresonance: 0.2
     shielduniformity: 0.75
     shipbonus2af: 5.0
-    shipbonuscf: -4.0
+    shipbonuscf: -4
     shipbonuscf2: 15.0
     signatureradius: 37.0
     stasiswebifierresistance: 1.0
@@ -1106,7 +1107,7 @@ types:
     shipbonus2af: 5.0
     shipbonusatf1: -50
     shipbonusatf2: 115
-    shipbonuscf: -4.0
+    shipbonuscf: -4
     shipbonuscf2: 20.0
     shipbonusrole7: 200.0
     signatureradius: 37.0

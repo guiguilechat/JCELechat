@@ -14,6 +14,7 @@ import fr.guiguilechat.jcelechat.model.sde.annotations.DefaultIntValue;
 import fr.guiguilechat.jcelechat.model.sde.annotations.DefaultRealValue;
 import fr.guiguilechat.jcelechat.model.sde.annotations.HighIsGood;
 import fr.guiguilechat.jcelechat.model.sde.annotations.Stackable;
+import fr.guiguilechat.jcelechat.model.sde.attributes.AcademyItem;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ArmorEmDamageResonance;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ArmorExplosiveDamageResonance;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ArmorKineticDamageResonance;
@@ -32,6 +33,7 @@ import fr.guiguilechat.jcelechat.model.sde.attributes.CapacitorNeed;
 import fr.guiguilechat.jcelechat.model.sde.attributes.Cpu;
 import fr.guiguilechat.jcelechat.model.sde.attributes.DisallowRepeatingActivation;
 import fr.guiguilechat.jcelechat.model.sde.attributes.Duration;
+import fr.guiguilechat.jcelechat.model.sde.attributes.EquivalentStandardItem;
 import fr.guiguilechat.jcelechat.model.sde.attributes.Hp;
 import fr.guiguilechat.jcelechat.model.sde.attributes.HullEmDamageResonance;
 import fr.guiguilechat.jcelechat.model.sde.attributes.HullExplosiveDamageResonance;
@@ -46,6 +48,7 @@ import fr.guiguilechat.jcelechat.model.sde.attributes.Power;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1Level;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ResistanceMultiplier;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetShadowSerpentisModule;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ShieldEmDamageResonance;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ShieldExplosiveDamageResonance;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ShieldKineticDamageResonance;
@@ -58,6 +61,10 @@ import org.yaml.snakeyaml.Yaml;
 public class DamageControl
     extends Module
 {
+    @HighIsGood(false)
+    @Stackable(false)
+    @DefaultIntValue(0)
+    public int academyitem;
     /**
      * Multiplies EM damage taken by Armor. 
      */
@@ -182,6 +189,13 @@ public class DamageControl
     @DefaultRealValue(0.0)
     public double duration;
     /**
+     * Used by AIR Academy types to indicate which T1 item they are equivalent to
+     */
+    @HighIsGood(false)
+    @Stackable(false)
+    @DefaultIntValue(0)
+    public int equivalentstandarditem;
+    /**
      * 
      */
     @HighIsGood(false)
@@ -273,6 +287,10 @@ public class DamageControl
     @Stackable(true)
     @DefaultRealValue(0.0)
     public double resistancemultiplier;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetshadowserpentismodule;
     /**
      * Multiplies EM damage taken by shield
      */
@@ -301,12 +319,16 @@ public class DamageControl
     @Stackable(false)
     @DefaultRealValue(1.0)
     public double shieldthermaldamageresonance;
-    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {CapacitorNeed.INSTANCE, MaxGroupFitted.INSTANCE, Duration.INSTANCE, Hp.INSTANCE, ArmorEmDamageResonance.INSTANCE, ArmorExplosiveDamageResonance.INSTANCE, ArmorKineticDamageResonance.INSTANCE, ArmorThermalDamageResonance.INSTANCE, HullEmDamageResonance.INSTANCE, ShieldEmDamageResonance.INSTANCE, HullExplosiveDamageResonance.INSTANCE, ShieldExplosiveDamageResonance.INSTANCE, HullKineticDamageResonance.INSTANCE, CanFitShipGroup05 .INSTANCE, ShieldKineticDamageResonance.INSTANCE, HullThermalDamageResonance.INSTANCE, ShieldThermalDamageResonance.INSTANCE, CanFitShipGroup01 .INSTANCE, CanFitShipGroup02 .INSTANCE, CanFitShipGroup03 .INSTANCE, RequiredSkill1Level.INSTANCE, CanFitShipGroup04 .INSTANCE, CanFitShipType1 .INSTANCE, CanFitShipGroup06 .INSTANCE, CanFitShipGroup07 .INSTANCE, MetaGroupID.INSTANCE, ModuleReactivationDelay.INSTANCE, Power.INSTANCE, TechLevel.INSTANCE, CanFitShipGroup11 .INSTANCE, BreacherPodActivatedDamageReceivedPercentage.INSTANCE, Cpu.INSTANCE, RequiredSkill1 .INSTANCE, DisallowRepeatingActivation.INSTANCE, MetaLevelOld.INSTANCE, ResistanceMultiplier.INSTANCE, MaxGroupActive.INSTANCE })));
+    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {CapacitorNeed.INSTANCE, MaxGroupFitted.INSTANCE, Duration.INSTANCE, Hp.INSTANCE, ArmorEmDamageResonance.INSTANCE, ArmorExplosiveDamageResonance.INSTANCE, ArmorKineticDamageResonance.INSTANCE, ArmorThermalDamageResonance.INSTANCE, HullEmDamageResonance.INSTANCE, ShieldEmDamageResonance.INSTANCE, HullExplosiveDamageResonance.INSTANCE, ShieldExplosiveDamageResonance.INSTANCE, HullKineticDamageResonance.INSTANCE, CanFitShipGroup05 .INSTANCE, ShieldKineticDamageResonance.INSTANCE, HullThermalDamageResonance.INSTANCE, ShieldThermalDamageResonance.INSTANCE, CanFitShipGroup01 .INSTANCE, CanFitShipGroup02 .INSTANCE, CanFitShipGroup03 .INSTANCE, RequiredSkill1Level.INSTANCE, CanFitShipGroup04 .INSTANCE, CanFitShipType1 .INSTANCE, CanFitShipGroup06 .INSTANCE, CanFitShipGroup07 .INSTANCE, MetaGroupID.INSTANCE, ModuleReactivationDelay.INSTANCE, Power.INSTANCE, TechLevel.INSTANCE, RigSetShadowSerpentisModule.INSTANCE, CanFitShipGroup11 .INSTANCE, BreacherPodActivatedDamageReceivedPercentage.INSTANCE, Cpu.INSTANCE, AcademyItem.INSTANCE, RequiredSkill1 .INSTANCE, DisallowRepeatingActivation.INSTANCE, EquivalentStandardItem.INSTANCE, MetaLevelOld.INSTANCE, ResistanceMultiplier.INSTANCE, MaxGroupActive.INSTANCE })));
     public static final DamageControl.MetaGroup METAGROUP = new DamageControl.MetaGroup();
 
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
+            case  6325 :
+            {
+                return academyitem;
+            }
             case  267 :
             {
                 return armoremdamageresonance;
@@ -379,6 +401,10 @@ public class DamageControl
             {
                 return duration;
             }
+            case  6326 :
+            {
+                return equivalentstandarditem;
+            }
             case  974 :
             {
                 return hullemdamageresonance;
@@ -426,6 +452,10 @@ public class DamageControl
             case  2746 :
             {
                 return resistancemultiplier;
+            }
+            case  6375 :
+            {
+                return rigsetshadowserpentismodule;
             }
             case  271 :
             {

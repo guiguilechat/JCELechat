@@ -14,14 +14,24 @@ import fr.guiguilechat.jcelechat.model.sde.annotations.DefaultIntValue;
 import fr.guiguilechat.jcelechat.model.sde.annotations.DefaultRealValue;
 import fr.guiguilechat.jcelechat.model.sde.annotations.HighIsGood;
 import fr.guiguilechat.jcelechat.model.sde.annotations.Stackable;
+import fr.guiguilechat.jcelechat.model.sde.attributes.CapacitorNeed;
 import fr.guiguilechat.jcelechat.model.sde.attributes.Cpu;
+import fr.guiguilechat.jcelechat.model.sde.attributes.DisallowRepeatingActivation;
+import fr.guiguilechat.jcelechat.model.sde.attributes.Duration;
 import fr.guiguilechat.jcelechat.model.sde.attributes.HeatDamageBonus;
 import fr.guiguilechat.jcelechat.model.sde.attributes.Hp;
+import fr.guiguilechat.jcelechat.model.sde.attributes.MaxTypeFitted;
 import fr.guiguilechat.jcelechat.model.sde.attributes.MetaGroupID;
 import fr.guiguilechat.jcelechat.model.sde.attributes.MetaLevelOld;
+import fr.guiguilechat.jcelechat.model.sde.attributes.ModuleAberrantShieldBoostAmplifierShieldBoosterBonusEffect;
+import fr.guiguilechat.jcelechat.model.sde.attributes.ModuleReactivationDelay;
 import fr.guiguilechat.jcelechat.model.sde.attributes.Power;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1Level;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetCaldariNavyModule;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetDominationAngelModule;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetDreadGuristasModule;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetMinmatarFleetModule;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ShieldBoostMultiplier;
 import fr.guiguilechat.jcelechat.model.sde.attributes.TechLevel;
 import fr.guiguilechat.jcelechat.model.sde.types.Module;
@@ -32,6 +42,13 @@ public class ShieldBoostAmplifier
     extends Module
 {
     /**
+     * The amount of charge used from the capacitor for a module activation.
+     */
+    @HighIsGood(false)
+    @Stackable(true)
+    @DefaultRealValue(0.0)
+    public double capacitorneed;
+    /**
      * CPU need of module
      */
     @HighIsGood(false)
@@ -39,12 +56,33 @@ public class ShieldBoostAmplifier
     @DefaultRealValue(0.0)
     public double cpu;
     /**
+     * If set, this module cannot be activated and made to autorepeat.
+     */
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int disallowrepeatingactivation;
+    /**
+     * Length of activation time.
+     */
+    @HighIsGood(false)
+    @Stackable(true)
+    @DefaultRealValue(0.0)
+    public double duration;
+    /**
      * 
      */
     @HighIsGood(true)
     @Stackable(true)
     @DefaultIntValue(0)
     public int heatdamagebonus;
+    /**
+     * 
+     */
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int maxtypefitted;
     /**
      * Authoring has been moved to FSD.
      * meta group of type
@@ -60,6 +98,17 @@ public class ShieldBoostAmplifier
     @Stackable(true)
     @DefaultIntValue(0)
     public int metagroupid;
+    @HighIsGood(true)
+    @Stackable(false)
+    @DefaultRealValue(0.0)
+    public double moduleaberrantshieldboostamplifiershieldboosterbonuseffect;
+    /**
+     * Amount of time that has to be waited after the deactivation of this module until it can be reactivated.
+     */
+    @HighIsGood(false)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int modulereactivationdelay;
     /**
      * current power need
      */
@@ -81,6 +130,22 @@ public class ShieldBoostAmplifier
     @Stackable(true)
     @DefaultIntValue(0)
     public int requiredskill1level;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetcaldarinavymodule;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetdominationangelmodule;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetdreadguristasmodule;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetminmatarfleetmodule;
     /**
      * 
      */
@@ -88,23 +153,47 @@ public class ShieldBoostAmplifier
     @Stackable(true)
     @DefaultRealValue(0.0)
     public double shieldboostmultiplier;
-    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {Cpu.INSTANCE, ShieldBoostMultiplier.INSTANCE, RequiredSkill1Level.INSTANCE, RequiredSkill1 .INSTANCE, TechLevel.INSTANCE, Hp.INSTANCE, MetaLevelOld.INSTANCE, MetaGroupID.INSTANCE, HeatDamageBonus.INSTANCE, Power.INSTANCE })));
+    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {ShieldBoostMultiplier.INSTANCE, RigSetDreadGuristasModule.INSTANCE, CapacitorNeed.INSTANCE, TechLevel.INSTANCE, RigSetDominationAngelModule.INSTANCE, RigSetCaldariNavyModule.INSTANCE, Duration.INSTANCE, Hp.INSTANCE, RigSetMinmatarFleetModule.INSTANCE, Cpu.INSTANCE, ModuleAberrantShieldBoostAmplifierShieldBoosterBonusEffect.INSTANCE, RequiredSkill1Level.INSTANCE, RequiredSkill1 .INSTANCE, DisallowRepeatingActivation.INSTANCE, MetaLevelOld.INSTANCE, MetaGroupID.INSTANCE, HeatDamageBonus.INSTANCE, ModuleReactivationDelay.INSTANCE, Power.INSTANCE, MaxTypeFitted.INSTANCE })));
     public static final ShieldBoostAmplifier.MetaGroup METAGROUP = new ShieldBoostAmplifier.MetaGroup();
 
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
+            case  6 :
+            {
+                return capacitorneed;
+            }
             case  50 :
             {
                 return cpu;
+            }
+            case  1014 :
+            {
+                return disallowrepeatingactivation;
+            }
+            case  73 :
+            {
+                return duration;
             }
             case  1213 :
             {
                 return heatdamagebonus;
             }
+            case  2431 :
+            {
+                return maxtypefitted;
+            }
             case  1692 :
             {
                 return metagroupid;
+            }
+            case  6482 :
+            {
+                return moduleaberrantshieldboostamplifiershieldboosterbonuseffect;
+            }
+            case  669 :
+            {
+                return modulereactivationdelay;
             }
             case  30 :
             {
@@ -117,6 +206,22 @@ public class ShieldBoostAmplifier
             case  277 :
             {
                 return requiredskill1level;
+            }
+            case  6313 :
+            {
+                return rigsetcaldarinavymodule;
+            }
+            case  6376 :
+            {
+                return rigsetdominationangelmodule;
+            }
+            case  6374 :
+            {
+                return rigsetdreadguristasmodule;
+            }
+            case  6315 :
+            {
+                return rigsetminmatarfleetmodule;
             }
             case  548 :
             {

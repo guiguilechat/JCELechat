@@ -1,13 +1,13 @@
 package fr.guiguilechat.jcelechat.model.sde.attributes;
 
-import fr.guiguilechat.jcelechat.model.sde.RealAttribute;
+import fr.guiguilechat.jcelechat.model.sde.IntAttribute;
 
 
 /**
  * Explosive Damage
  */
 public class FighterAbilityAttackMissileDamageExp
-    extends RealAttribute
+    extends IntAttribute
 {
     public static final FighterAbilityAttackMissileDamageExp INSTANCE = new FighterAbilityAttackMissileDamageExp();
 

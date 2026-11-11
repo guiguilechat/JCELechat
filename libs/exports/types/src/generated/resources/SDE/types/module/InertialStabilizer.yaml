@@ -93,6 +93,7 @@ types:
     published: true
     requiredskill1: 3394
     requiredskill1level: 1
+    rigsetdominationangelmodule: 1
     signatureradiusbonus: 7.0
     techlevel: 1
     volume: 5.0
@@ -109,6 +110,7 @@ types:
     published: true
     requiredskill1: 3394
     requiredskill1level: 1
+    rigsetshadowserpentismodule: 1
     signatureradiusbonus: 10.0
     techlevel: 1
     volume: 5.0

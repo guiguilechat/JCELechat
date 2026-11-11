@@ -220,7 +220,7 @@ types:
     maxpassengers: 450
     maxrangebonus: 50.0
     maxtargetrange: 33000.0
-    maxvelocity: 265.0
+    maxvelocity: 275.0
     medslots: 2
     mintargetveldmgmultiplier: 0.25
     name: Catalyst

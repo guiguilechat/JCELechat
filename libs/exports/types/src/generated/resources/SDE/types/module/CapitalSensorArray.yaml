@@ -48,6 +48,8 @@ types:
     duration: 120000.0
     hp: 99999.0
     id: 90475
+    isafighterexplosionradiusreductionbonusactive: 0.9
+    isafighterexplosionvelocitybonusactive: 1.2
     marketGroup: 671
     mass: 1000.0
     maxgroupactive: 1

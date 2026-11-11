@@ -142,6 +142,7 @@ types:
     requiredskill1: 3428
     requiredskill1level: 1
     requiredthermodynamicsskill: 1
+    rigsetshadowserpentismodule: 1
     scangravimetricstrengthpercent: 50
     scanladarstrengthpercent: 50
     scanmagnetometricstrengthpercent: 50
@@ -297,6 +298,7 @@ types:
     requiredskill1: 3428
     requiredskill1level: 1
     requiredthermodynamicsskill: 1
+    rigsetgallentenavymodule: 1
     scangravimetricstrengthpercent: 50
     scanladarstrengthpercent: 50
     scanmagnetometricstrengthpercent: 50

@@ -8,6 +8,7 @@ types:
     mass: 1.0
     metagroupid: 3
     metalevelold: 6.0
+    moduleaberrantcaprechargerbonuseffect: 1.0
     name: '''Basic'' Capacitor Recharger'
     portionSize: 1
     power: 1
@@ -23,6 +24,7 @@ types:
     id: 1195
     marketGroup: 665
     mass: 1.0
+    moduleaberrantcaprechargerbonuseffect: 1.0
     name: Cap Recharger I
     portionSize: 1
     power: 1
@@ -39,6 +41,7 @@ types:
     marketGroup: 665
     mass: 1.0
     metalevelold: 5.0
+    moduleaberrantcaprechargerbonuseffect: 1.0
     name: Cap Recharger II
     portionSize: 1
     power: 1
@@ -55,6 +58,7 @@ types:
     marketGroup: 665
     mass: 1.0
     metalevelold: 1.0
+    moduleaberrantcaprechargerbonuseffect: 1.0
     name: Eutectic Compact Cap Recharger
     portionSize: 1
     power: 1
@@ -72,12 +76,14 @@ types:
     mass: 1.0
     metagroupid: 4
     metalevelold: 8.0
+    moduleaberrantcaprechargerbonuseffect: 1.0
     name: True Sansha Cap Recharger
     portionSize: 1
     power: 1
     published: true
     requiredskill1: 3424
     requiredskill1level: 2
+    rigsettruesanshamodule: 1
     techlevel: 1
     volume: 5.0
   14142:
@@ -89,12 +95,14 @@ types:
     mass: 1.0
     metagroupid: 4
     metalevelold: 8.0
+    moduleaberrantcaprechargerbonuseffect: 1.0
     name: Dark Blood Cap Recharger
     portionSize: 1
     power: 1
     published: true
     requiredskill1: 3424
     requiredskill1level: 2
+    rigsetdarkbloodmodule: 1
     techlevel: 1
     volume: 5.0
   15788:
@@ -106,6 +114,7 @@ types:
     mass: 1.0
     metagroupid: 4
     metalevelold: 8.0
+    moduleaberrantcaprechargerbonuseffect: 1.0
     name: Ammatar Navy Cap Recharger
     portionSize: 1
     power: 1
@@ -123,6 +132,7 @@ types:
     mass: 1.0
     metagroupid: 5
     metalevelold: 11.0
+    moduleaberrantcaprechargerbonuseffect: 1.0
     name: Brokara's Modified Cap Recharger
     portionSize: 1
     power: 1
@@ -140,6 +150,7 @@ types:
     mass: 1.0
     metagroupid: 5
     metalevelold: 12.0
+    moduleaberrantcaprechargerbonuseffect: 1.0
     name: Selynne's Modified Cap Recharger
     portionSize: 1
     power: 1
@@ -157,6 +168,7 @@ types:
     mass: 1.0
     metagroupid: 5
     metalevelold: 13.0
+    moduleaberrantcaprechargerbonuseffect: 1.0
     name: Vizan's Modified Cap Recharger
     portionSize: 1
     power: 1
@@ -174,6 +186,7 @@ types:
     mass: 1.0
     metagroupid: 5
     metalevelold: 14.0
+    moduleaberrantcaprechargerbonuseffect: 1.0
     name: Chelm's Modified Cap Recharger
     portionSize: 1
     power: 1
@@ -191,12 +204,14 @@ types:
     mass: 1.0
     metagroupid: 4
     metalevelold: 8.0
+    moduleaberrantcaprechargerbonuseffect: 1.0
     name: Imperial Navy Cap Recharger
     portionSize: 1
     power: 1
     published: true
     requiredskill1: 3424
     requiredskill1level: 2
+    rigsetamarrnavymodule: 1
     techlevel: 1
     volume: 5.0
   21816:
@@ -208,6 +223,7 @@ types:
     mass: 1.0
     metagroupid: 5
     metalevelold: 11.0
+    moduleaberrantcaprechargerbonuseffect: 1.0
     name: Tairei's Modified Cap Recharger
     portionSize: 1
     power: 1
@@ -225,6 +241,7 @@ types:
     mass: 1.0
     metagroupid: 5
     metalevelold: 12.0
+    moduleaberrantcaprechargerbonuseffect: 1.0
     name: Raysere's Modified Cap Recharger
     portionSize: 1
     power: 1
@@ -242,6 +259,7 @@ types:
     mass: 1.0
     metagroupid: 5
     metalevelold: 13.0
+    moduleaberrantcaprechargerbonuseffect: 1.0
     name: Ahremen's Modified Cap Recharger
     portionSize: 1
     power: 1
@@ -259,6 +277,7 @@ types:
     mass: 1.0
     metagroupid: 5
     metalevelold: 14.0
+    moduleaberrantcaprechargerbonuseffect: 1.0
     name: Draclira's Modified Cap Recharger
     portionSize: 1
     power: 1
@@ -276,6 +295,7 @@ types:
     mass: 1.0
     metagroupid: 3
     metalevelold: 6.0
+    moduleaberrantcaprechargerbonuseffect: 1.0
     name: '''Palisade'' Cap Recharger I'
     portionSize: 1
     power: 1
@@ -293,7 +313,29 @@ types:
     mass: 1.0
     metagroupid: 4
     metalevelold: 8.0
+    moduleaberrantcaprechargerbonuseffect: 1.0
     name: Khanid Navy Cap Recharger
+    portionSize: 1
+    power: 1
+    published: true
+    requiredskill1: 3424
+    requiredskill1level: 2
+    techlevel: 1
+    volume: 5.0
+  97982:
+    capacitorneed: 1.0
+    capacitorrechargeratemultiplier: 0.88
+    cpu: 10.0
+    disallowrepeatingactivation: 1
+    duration: 20000.0
+    hp: 40.0
+    id: 97982
+    marketGroup: 665
+    mass: 1.0
+    maxtypefitted: 1
+    moduleaberrantcaprechargerbonuseffect: 0.75
+    modulereactivationdelay: 120000
+    name: '''Vigilant'' Vital Cap Recharger'
     portionSize: 1
     power: 1
     published: true

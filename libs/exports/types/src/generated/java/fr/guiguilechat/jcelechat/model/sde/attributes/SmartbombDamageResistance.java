@@ -1,10 +1,10 @@
 package fr.guiguilechat.jcelechat.model.sde.attributes;
 
-import fr.guiguilechat.jcelechat.model.sde.IntAttribute;
+import fr.guiguilechat.jcelechat.model.sde.RealAttribute;
 
 
 public class SmartbombDamageResistance
-    extends IntAttribute
+    extends RealAttribute
 {
     public static final SmartbombDamageResistance INSTANCE = new SmartbombDamageResistance();
 

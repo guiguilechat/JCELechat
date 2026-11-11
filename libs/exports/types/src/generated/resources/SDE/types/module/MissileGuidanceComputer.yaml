@@ -108,6 +108,7 @@ types:
     requiredskill1: 12441
     requiredskill1level: 1
     requiredthermodynamicsskill: 1
+    rigsetcaldarinavymodule: 1
     techlevel: 1
     volume: 5.0
   94064:
@@ -136,5 +137,6 @@ types:
     requiredskill1: 12441
     requiredskill1level: 1
     requiredthermodynamicsskill: 1
+    rigsetminmatarfleetmodule: 1
     techlevel: 1
     volume: 5.0

@@ -211,6 +211,7 @@ types:
     requiredskill1: 3423
     requiredskill1level: 1
     requiredthermodynamicsskill: 1
+    rigsetdarkbloodmodule: 1
     techlevel: 1
     volume: 5.0
   14150:
@@ -236,6 +237,7 @@ types:
     requiredskill1: 3423
     requiredskill1level: 1
     requiredthermodynamicsskill: 1
+    rigsettruesanshamodule: 1
     techlevel: 1
     volume: 5.0
   14152:
@@ -261,6 +263,7 @@ types:
     requiredskill1: 3423
     requiredskill1level: 3
     requiredthermodynamicsskill: 1
+    rigsetdarkbloodmodule: 1
     techlevel: 1
     volume: 5.0
   14154:
@@ -286,6 +289,7 @@ types:
     requiredskill1: 3423
     requiredskill1level: 3
     requiredthermodynamicsskill: 1
+    rigsettruesanshamodule: 1
     techlevel: 1
     volume: 5.0
   14156:
@@ -311,6 +315,7 @@ types:
     requiredskill1: 3423
     requiredskill1level: 2
     requiredthermodynamicsskill: 1
+    rigsetdarkbloodmodule: 1
     techlevel: 1
     volume: 5.0
   14158:
@@ -336,6 +341,7 @@ types:
     requiredskill1: 3423
     requiredskill1level: 2
     requiredthermodynamicsskill: 1
+    rigsettruesanshamodule: 1
     techlevel: 1
     volume: 5.0
   14816:
@@ -636,6 +642,7 @@ types:
     requiredskill1: 3423
     requiredskill1level: 1
     requiredthermodynamicsskill: 1
+    rigsetamarrnavymodule: 1
     techlevel: 1
     volume: 5.0
   15883:
@@ -661,6 +668,7 @@ types:
     requiredskill1: 3423
     requiredskill1level: 2
     requiredthermodynamicsskill: 1
+    rigsetamarrnavymodule: 1
     techlevel: 1
     volume: 5.0
   15885:
@@ -686,6 +694,7 @@ types:
     requiredskill1: 3423
     requiredskill1level: 3
     requiredthermodynamicsskill: 1
+    rigsetamarrnavymodule: 1
     techlevel: 1
     volume: 5.0
   16497:
@@ -1237,6 +1246,7 @@ types:
     requiredskill1: 3423
     requiredskill1level: 4
     requiredthermodynamicsskill: 1
+    rigsettruesanshamodule: 1
     techlevel: 1
     volume: 4000.0
   40670:
@@ -1264,6 +1274,7 @@ types:
     requiredskill1: 3423
     requiredskill1level: 4
     requiredthermodynamicsskill: 1
+    rigsetdarkbloodmodule: 1
     techlevel: 1
     volume: 4000.0
   48419:

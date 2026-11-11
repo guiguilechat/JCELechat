@@ -108,6 +108,7 @@ types:
     requiredskill2: 3319
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsetcaldarinavymodule: 1
     slots: 1
     speed: 4540.0
     techlevel: 1
@@ -194,6 +195,7 @@ types:
     requiredskill2: 3319
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsetdominationangelmodule: 1
     slots: 1
     speed: 5030.0
     techlevel: 1
@@ -224,6 +226,7 @@ types:
     requiredskill2: 3319
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsetdreadguristasmodule: 1
     slots: 1
     speed: 4540.0
     techlevel: 1
@@ -404,6 +407,7 @@ types:
     requiredskill2: 3319
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsetminmatarfleetmodule: 1
     slots: 1
     speed: 5030.0
     techlevel: 1
@@ -524,6 +528,7 @@ types:
     requiredskill2: 3319
     requiredskill2level: 1
     requiredthermodynamicsskill: 1
+    rigsettruesanshamodule: 1
     slots: 1
     speed: 5030.0
     techlevel: 1
