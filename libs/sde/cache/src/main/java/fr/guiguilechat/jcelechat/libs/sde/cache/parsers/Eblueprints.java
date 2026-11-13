@@ -25,10 +25,6 @@ public class Eblueprints {
 	// file structure
 	//
 
-	/**
-	 * self. Should be removed
-	 */
-	public int blueprintTypeID;
 	/** max runs of a copied bpc */
 	public int maxProductionLimit;
 
@@ -143,27 +139,12 @@ public class Eblueprints {
 
 	//
 
-	@Override
-	public boolean equals(Object obj) {
-		if (obj != null && obj.getClass() == Eblueprints.class) {
-			return ((Eblueprints) obj).blueprintTypeID == blueprintTypeID;
-		}
-		return false;
-	}
-
-	@Override
-	public int hashCode() {
-		return blueprintTypeID;
-	}
-
-	//
-
 	public static void main(String[] args) {
 		var loaded = LOADER.yaml().load();
 		System.out.println("loaded : " + loaded.size());
 		var first = loaded.entrySet().iterator().next().getValue();
 		System.out.println(
-				"first : id=" + first.blueprintTypeID + " maxproduction=" + first.maxProductionLimit);
+				"first : maxproduction=" + first.maxProductionLimit);
 	}
 
 }

@@ -40,16 +40,16 @@ public class SDEBlueprintTranslator {
 				.flatMap(crp -> crp.corporationTrades.keySet().stream())
 				.collect(Collectors.toSet());
 		for (Entry<Integer, Eblueprints> e : Eblueprints.LOADER.yaml().load().entrySet()) {
-			EveType bpType = TypeIndex.getType(e.getValue().blueprintTypeID);
+			EveType bpType = TypeIndex.getType(e.getKey());
 			if (bpType == null) {
-				log.warn("skipping null-type bp id=" + e.getValue().blueprintTypeID + ", likely not published");
+				log.warn("skipping null-type bp id=" + e.getKey() + ", likely not published");
 				continue;
 			}
 			if (!bpType.published) {
 				log.debug("skipping unpublished bp " + bpType.name + "(" + bpType.id + ")");
 				continue;
 			}
-			Blueprint translated = makeBlueprint(e.getValue());
+			Blueprint translated = makeBlueprint(e.getValue(), e.getKey());
 			// don't process a BP that lacks any activity
 			if (translated.copying == null || translated.invention == null || translated.manufacturing == null
 					|| translated.reaction == null
@@ -79,7 +79,7 @@ public class SDEBlueprintTranslator {
 				continue;
 			}
 			translated.seeded = seededItems.contains(translated.id) && !translated.name().endsWith("II Blueprint");
-			targetBPs.put(e.getValue().blueprintTypeID, translated);
+			targetBPs.put(e.getKey(), translated);
 			addUsages(translated, usages);
 		}
 
@@ -112,9 +112,9 @@ public class SDEBlueprintTranslator {
 		}
 	}
 
-	Blueprint makeBlueprint(Eblueprints bp) {
+	Blueprint makeBlueprint(Eblueprints bp, int id) {
 		Blueprint bp2 = new Blueprint();
-		bp2.id = bp.blueprintTypeID;
+		bp2.id = id;
 		bp2.maxCopyRuns = bp.maxProductionLimit;
 		bp2.copying = convertActivity(bp.activities.copying);
 		bp2.invention = convertActivity(bp.activities.invention);
@@ -228,6 +228,7 @@ public class SDEBlueprintTranslator {
 			for (MaterialReq<?> m : materials) {
 				if (m == null) {
 					log.warn("null material in list of bp id=" + bpoID + " : " + materials);
+					throw new NullPointerException();
 				}
 				IndustryUsage u = usages.computeIfAbsent(m.id, _ -> new IndustryUsage());
 				categorizer.apply(u).add(bpoID);

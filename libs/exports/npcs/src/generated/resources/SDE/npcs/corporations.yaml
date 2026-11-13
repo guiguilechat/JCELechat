@@ -1521,6 +1521,9 @@ corporations:
     - 19384
     - 19396
     - 19524
+    - 19696
+    - 19697
+    - 19698
     name: Amarr Navy
   Amarr Templars:
     faction: Amarr Empire
@@ -4910,10 +4913,6 @@ corporations:
     - 19387
     - 19399
     - 19524
-    - 19689
-    - 19690
-    - 19691
-    - 19692
     name: Caldari Navy
   Caldari Provisions:
     concordRate: 0.8
@@ -7012,10 +7011,6 @@ corporations:
     - 19387
     - 19399
     - 19524
-    - 19689
-    - 19690
-    - 19691
-    - 19692
     name: Corporate Police Force
   Court Chamberlain:
     concordRate: 0.8
@@ -13259,10 +13254,6 @@ corporations:
     - 19387
     - 19399
     - 19524
-    - 19689
-    - 19690
-    - 19691
-    - 19692
     name: Home Guard
   House of Records:
     concordRate: 0.8
@@ -13869,6 +13860,9 @@ corporations:
     - 19384
     - 19396
     - 19524
+    - 19696
+    - 19697
+    - 19698
     name: Imperial Academy
   Imperial Armaments:
     concordRate: 0.8
@@ -15135,10 +15129,6 @@ corporations:
     - 19387
     - 19399
     - 19524
-    - 19689
-    - 19690
-    - 19691
-    - 19692
     name: Internal Security
   Interplanetary Media Network:
     faction: EverMore
@@ -15597,10 +15587,6 @@ corporations:
     - 19387
     - 19399
     - 19524
-    - 19689
-    - 19690
-    - 19691
-    - 19692
     name: Ishukone Watch
   Isuuaya Tactical:
     faction: Caldari State
@@ -17114,10 +17100,6 @@ corporations:
     - 19387
     - 19399
     - 19524
-    - 19689
-    - 19690
-    - 19691
-    - 19692
     name: Lai Dai Protection Service
   Malakim Zealots:
     faction: Angel Cartel
@@ -18403,6 +18385,9 @@ corporations:
     - 19441
     - 19442
     - 19524
+    - 19696
+    - 19697
+    - 19698
     name: Ministry of Internal Order
   Ministry of War:
     concordRate: 0.8
@@ -18727,6 +18712,9 @@ corporations:
     - 19384
     - 19396
     - 19524
+    - 19696
+    - 19697
+    - 19698
     name: Ministry of War
   Minmatar Mining Corporation:
     concordRate: 0.8
@@ -21577,10 +21565,6 @@ corporations:
     - 19387
     - 19399
     - 19524
-    - 19689
-    - 19690
-    - 19691
-    - 19692
     name: Peace and Order Unit
   Pend Insurance:
     concordRate: 0.8
@@ -25783,6 +25767,9 @@ corporations:
     - 19384
     - 19396
     - 19524
+    - 19696
+    - 19697
+    - 19698
     name: Sarum Family
   Satori-Horigu Epistemics:
     faction: Deathless Circle
@@ -27454,10 +27441,6 @@ corporations:
     - 19387
     - 19399
     - 19524
-    - 19689
-    - 19690
-    - 19691
-    - 19692
     name: Spacelane Patrol
   Starkmanir Council:
     faction: Minmatar Republic
@@ -27891,6 +27874,10 @@ corporations:
     - 19654
     - 19655
     - 19656
+    - 19689
+    - 19690
+    - 19691
+    - 19692
     name: State Protectorate
     warfare: Caldari State
   State Syndicate:
@@ -28455,10 +28442,6 @@ corporations:
     - 19387
     - 19399
     - 19524
-    - 19689
-    - 19690
-    - 19691
-    - 19692
     name: State War Academy
   State and Region Bank:
     concordRate: 0.8
@@ -32829,10 +32812,6 @@ corporations:
     - 19387
     - 19399
     - 19524
-    - 19689
-    - 19690
-    - 19691
-    - 19692
     name: Wiyrkomi Peace Corps
   X-Sense:
     faction: The Society of Conscious Thought

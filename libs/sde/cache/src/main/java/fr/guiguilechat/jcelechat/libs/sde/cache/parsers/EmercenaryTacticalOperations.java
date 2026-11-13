@@ -22,7 +22,6 @@ public class EmercenaryTacticalOperations {
 	public int anarchyImpact;
 	public LinkedHashMap<String, String> description = new LinkedHashMap<>();
 	public int developmentImpact;
-	public int dungeonID;
 	public int infomorphBonus;
 	public LinkedHashMap<String, String> name = new LinkedHashMap<>();
 

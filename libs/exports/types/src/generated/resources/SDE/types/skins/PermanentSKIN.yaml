@@ -41445,24 +41445,28 @@ types:
     volume: 0.01
   98650:
     id: 98650
+    marketGroup: 2103
     name: Oracle Navy Issue Mandate of Faith SKIN
     portionSize: 1
     published: true
     volume: 0.01
   98651:
     id: 98651
+    marketGroup: 2103
     name: Naga Navy Issue State Regulator SKIN
     portionSize: 1
     published: true
     volume: 0.01
   98652:
     id: 98652
+    marketGroup: 2103
     name: Talos Navy Issue Presidential Agent SKIN
     portionSize: 1
     published: true
     volume: 0.01
   98653:
     id: 98653
+    marketGroup: 2103
     name: Tornado Fleet Issue Stark Strategist SKIN
     portionSize: 1
     published: true

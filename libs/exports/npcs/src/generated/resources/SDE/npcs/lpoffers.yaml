@@ -45862,7 +45862,7 @@ offers:
       id: 97957
       quantity: 5
     requirements:
-      isk: 62400000
+      isk: 120000000
       items:
       - id: 34
         quantity: 2510
@@ -45884,7 +45884,7 @@ offers:
       id: 97956
       quantity: 5
     requirements:
-      isk: 62400000
+      isk: 120000000
       items:
       - id: 34
         quantity: 2510
@@ -45906,7 +45906,7 @@ offers:
       id: 97955
       quantity: 5
     requirements:
-      isk: 31200000
+      isk: 150000000
       items:
       - id: 34
         quantity: 4310
@@ -46107,3 +46107,65 @@ offers:
       - id: 28576
         quantity: 50
       lp: 100000
+  19696:
+    bpid: 97995
+    bpruns: 5
+    id: 19696
+    name: 5* Imperial Navy Stasis Webifier(BPC)
+    product:
+      id: 97955
+      quantity: 5
+    requirements:
+      isk: 150000000
+      items:
+      - id: 34
+        quantity: 4310
+      - id: 35
+        quantity: 3960
+      - id: 36
+        quantity: 2645
+      lp: 110000
+  19697:
+    bpid: 97994
+    bpruns: 5
+    id: 19697
+    name: 5* Imperial Navy Warp Scrambler(BPC)
+    product:
+      id: 97956
+      quantity: 5
+    requirements:
+      isk: 120000000
+      items:
+      - id: 34
+        quantity: 2510
+      - id: 35
+        quantity: 1485
+      - id: 36
+        quantity: 1670
+      - id: 37
+        quantity: 985
+      - id: 39
+        quantity: 20
+      lp: 350000
+  19698:
+    bpid: 97993
+    bpruns: 5
+    id: 19698
+    name: 5* Imperial Navy Warp Disruptor(BPC)
+    product:
+      id: 97957
+      quantity: 5
+    requirements:
+      isk: 120000000
+      items:
+      - id: 34
+        quantity: 2510
+      - id: 35
+        quantity: 1485
+      - id: 36
+        quantity: 1670
+      - id: 37
+        quantity: 985
+      - id: 39
+        quantity: 20
+      lp: 350000

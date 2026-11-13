@@ -18,7 +18,6 @@ public class EskinLicenses {
 
 	public int duration;
 	public boolean isSingleUse;
-	public int licenseTypeID;
 	public int skinID;
 
 	//
