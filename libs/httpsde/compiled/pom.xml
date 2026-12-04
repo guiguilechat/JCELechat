@@ -1,0 +1,67 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+	<modelVersion>4.0.0</modelVersion>
+	<parent>
+		<groupId>fr.guiguilechat.jcelechat.libs</groupId>
+		<artifactId>httpsde</artifactId>
+		<version>8.0.2</version>
+	</parent>
+	<groupId>fr.guiguilechat.jcelechat.libs.httpsde</groupId>
+	<artifactId>compiled</artifactId>
+	<name>LIB HTTPSDE compiled</name>
+	<description>EvE HTTPSDE compiled libs</description>
+	<dependencies>
+		<!-- required to load java8 dates directly-->
+		<!-- <dependency>-->
+		<!-- <groupId>com.fasterxml.jackson.datatype</groupId>-->
+		<!-- <artifactId>jackson-datatype-jsr310</artifactId>-->
+		<!-- </dependency>-->
+	</dependencies>
+	<profiles>
+		<profile>
+			<id>buildccp</id>
+			<build>
+				<plugins>
+					<plugin>
+						<artifactId>maven-clean-plugin</artifactId>
+						<configuration>
+							<filesets>
+								<fileset>
+									<directory>src/generated/java</directory>
+								</fileset>
+							</filesets>
+						</configuration>
+					</plugin>
+					<plugin>
+						<groupId>com.helger.jcodemodel</groupId>
+						<artifactId>jcodemodel-maven-plugin</artifactId>
+						<configuration>
+							<!-- default package is root one. this sets the root package to the module's -->
+							<rootPackage>${project.groupId}.${project.artifactId}</rootPackage>
+						</configuration>
+						<executions>
+							<execution>
+								<id>generate source</id>
+								<goals>
+									<goal>generate-source</goal>
+								</goals>
+								<configuration>
+									<params>
+
+									</params>
+									<source>https://sde.evetech.net/tranquility/20261202T110648Z/</source>
+								</configuration>
+							</execution>
+						</executions>
+						<dependencies>
+							<dependency>
+								<groupId>fr.guiguilechat.jcelechat.libs.httpsde</groupId>
+								<artifactId>compiler</artifactId>
+								<version>${project.version}</version>
+							</dependency>
+						</dependencies>
+					</plugin>
+				</plugins>
+			</build>
+		</profile>
+	</profiles>
+</project>

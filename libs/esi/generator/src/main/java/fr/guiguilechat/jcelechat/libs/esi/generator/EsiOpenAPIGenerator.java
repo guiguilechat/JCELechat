@@ -22,6 +22,15 @@ public class EsiOpenAPIGenerator implements ICodeModelBuilder {
 
 	private String rootPackage = "";
 
+	@Override
+	public @Nullable String getRootPackage() {
+		return rootPackage;
+	}
+
+	@Override
+	public void setRootPackage(@Nullable String rootPackage) {
+		this.rootPackage = rootPackage;
+	}
 
 	@Override
 	public void build(JCodeModel model, @NonNull ISourcedInputStream source) throws JCodeModelException {
@@ -39,16 +48,6 @@ public class EsiOpenAPIGenerator implements ICodeModelBuilder {
 		}
 		System.err.println("received openapi");
 		new OpenApiCompiler(oai, model, rootPackage).compile();
-	}
-
-	@Override
-	public @Nullable String getRootPackage() {
-		return rootPackage;
-	}
-
-	@Override
-	public void setRootPackage(@Nullable String rootPackage) {
-		this.rootPackage = rootPackage;
 	}
 
 }

@@ -1,0 +1,72 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+	<modelVersion>4.0.0</modelVersion>
+	<parent>
+		<groupId>fr.guiguilechat.jcelechat.libs</groupId>
+		<artifactId>httpsde</artifactId>
+		<version>8.0.2</version>
+	</parent>
+	<groupId>fr.guiguilechat.jcelechat.libs.httpsde</groupId>
+	<artifactId>compiler</artifactId>
+	<name>LIB HTTPSDE compiler</name>
+	<description>A JCM generator to produce a datasource model for Eve HTTPSDE.
+
+	</description>
+	<dependencies>
+		<!-- to do later ?-->
+		<!-- <dependency>-->
+		<!-- <groupId>fr.guiguilechat.jcelechat.libs.httpsde</groupId>-->
+		<!-- <artifactId>commons</artifactId>-->
+		<!-- </dependency>-->
+		<dependency>
+			<groupId>com.helger.jcodemodel</groupId>
+			<artifactId>jcodemodel-maven-plugin</artifactId>
+			<scope>provided</scope>
+		</dependency>
+		<dependency>
+			<groupId>com.fasterxml.jackson.core</groupId>
+			<artifactId>jackson-databind</artifactId>
+		</dependency>
+		<dependency>
+			<groupId>tools.jackson.module</groupId>
+			<artifactId>jackson-module-jsonSchema</artifactId>
+		</dependency>
+
+		<!-- required to load java8 dates directly-->
+		<!-- <dependency>-->
+		<!-- <groupId>com.fasterxml.jackson.datatype</groupId>-->
+		<!-- <artifactId>jackson-datatype-jsr310</artifactId>-->
+		<!-- </dependency>-->
+		<dependency>
+			<groupId>org.projectlombok</groupId>
+			<artifactId>lombok</artifactId>
+			<optional>true</optional>
+		</dependency>
+	</dependencies>
+	<build>
+		<plugins>
+			<plugin>
+				<groupId>org.apache.maven.plugins</groupId>
+				<artifactId>maven-compiler-plugin</artifactId>
+				<configuration>
+					<annotationProcessorPaths>
+						<path>
+							<groupId>org.projectlombok</groupId>
+							<artifactId>lombok</artifactId>
+							<version>${lombok.version}</version>
+						</path>
+						<path>
+							<groupId>com.helger.jcodemodel</groupId>
+							<artifactId>jcodemodel-maven-plugin</artifactId>
+							<version>${jcodemodel.version}</version>
+						</path>
+					</annotationProcessorPaths>
+					<annotationProcessors>
+						<annotationProcessor>com.helger.jcodemodel.plugin.maven.generators.JCMGenProcessor</annotationProcessor>
+						<annotationProcessor>lombok.launch.AnnotationProcessorHider$AnnotationProcessor</annotationProcessor>
+						<annotationProcessor>lombok.launch.AnnotationProcessorHider$ClaimingProcessor</annotationProcessor>
+					</annotationProcessors>
+				</configuration>
+			</plugin>
+		</plugins>
+	</build>
+</project>

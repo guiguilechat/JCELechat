@@ -1,0 +1,3 @@
+#!/bin/bash
+
+mvn -T2C -ntp install -pl fr.guiguilechat.jcelechat.libs.httpsde:compiled -am -P buildccp

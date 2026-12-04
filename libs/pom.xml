@@ -18,8 +18,8 @@
 		<module>everef</module>
 		<module>formula</module>
 		<module>gameclient</module>
+		<module>httpsde</module>
 		<module>mer</module>
-<!--		<module>routesolver</module>-->
 		<module>sde</module>
 		<module>spring</module>
 	</modules>
