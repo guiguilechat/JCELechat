@@ -4871,7 +4871,7 @@ types:
     name: Thermoelectric Flux Log
     portionSize: 1
     published: true
-    volume: 0.1
+    volume: 0.01
   97545:
     cpumultiplier: 1.0
     id: 97545
@@ -4880,7 +4880,7 @@ types:
     name: Shield Failover Report
     portionSize: 1
     published: true
-    volume: 0.1
+    volume: 0.01
   97546:
     cpumultiplier: 1.0
     id: 97546
@@ -4889,7 +4889,7 @@ types:
     name: Rogue Anoikis Telemetry
     portionSize: 1
     published: true
-    volume: 0.1
+    volume: 0.01
   97547:
     cpumultiplier: 1.0
     id: 97547
@@ -4898,7 +4898,7 @@ types:
     name: Stereo-Collapse Signal
     portionSize: 1
     published: true
-    volume: 0.1
+    volume: 0.01
   97548:
     cpumultiplier: 1.0
     id: 97548
@@ -4907,7 +4907,7 @@ types:
     name: Republic Strategic Intel
     portionSize: 1
     published: true
-    volume: 0.1
+    volume: 0.01
   97549:
     cpumultiplier: 1.0
     id: 97549
@@ -4916,7 +4916,7 @@ types:
     name: Federation Strategic Intel
     portionSize: 1
     published: true
-    volume: 0.1
+    volume: 0.01
   97550:
     cpumultiplier: 1.0
     id: 97550
@@ -4925,7 +4925,7 @@ types:
     name: State Strategic Intel
     portionSize: 1
     published: true
-    volume: 0.1
+    volume: 0.01
   97551:
     cpumultiplier: 1.0
     id: 97551
@@ -4934,7 +4934,7 @@ types:
     name: Imperial Strategic Intel
     portionSize: 1
     published: true
-    volume: 0.1
+    volume: 0.01
   97552:
     cpumultiplier: 1.0
     id: 97552
@@ -4943,7 +4943,7 @@ types:
     name: Hyperspherical Housing
     portionSize: 1
     published: true
-    volume: 0.1
+    volume: 0.01
   97553:
     cpumultiplier: 1.0
     id: 97553
@@ -4952,7 +4952,7 @@ types:
     name: Hyper-Field Projector
     portionSize: 1
     published: true
-    volume: 0.1
+    volume: 0.01
   97554:
     cpumultiplier: 1.0
     id: 97554
@@ -4961,7 +4961,7 @@ types:
     name: Pulse-Mimic Circuitry
     portionSize: 1
     published: true
-    volume: 0.1
+    volume: 0.01
   97555:
     cpumultiplier: 1.0
     id: 97555
@@ -4970,7 +4970,7 @@ types:
     name: Hyper-Step Connector
     portionSize: 1
     published: true
-    volume: 0.1
+    volume: 0.01
   97649:
     cpumultiplier: 1.0
     id: 97649

@@ -6,6 +6,7 @@ import java.io.InputStream;
 import java.io.Reader;
 import java.net.URI;
 import java.net.http.HttpClient;
+import java.net.http.HttpClient.Redirect;
 import java.net.http.HttpRequest;
 import java.net.http.HttpResponse;
 import java.net.http.HttpResponse.BodyHandlers;
@@ -65,7 +66,11 @@ public class ServerInfo {
 		HttpRequest request =
 				HttpRequest.newBuilder(resourceURI)
 						.build();
-			HttpResponse<InputStream> response = HttpClient.newHttpClient().send(request, BodyHandlers.ofInputStream());
+		HttpResponse<InputStream> response =
+				HttpClient
+						.newBuilder()
+						.followRedirects(Redirect.ALWAYS)
+						.build().send(request, BodyHandlers.ofInputStream());
 			return decodeIfNeeded(response);
 		} catch (IOException | InterruptedException e) {
 			throw new RuntimeException(e);

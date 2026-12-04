@@ -94,7 +94,7 @@ types:
     portionSize: 1
     price: 10000.0
     published: true
-    volume: 0.01
+    volume: 0.001
   97513:
     id: 97513
     marketGroup: 3848
@@ -102,7 +102,7 @@ types:
     portionSize: 1
     price: 10000.0
     published: true
-    volume: 0.01
+    volume: 0.001
   97514:
     id: 97514
     marketGroup: 3848
@@ -110,7 +110,7 @@ types:
     portionSize: 1
     price: 10000.0
     published: true
-    volume: 0.01
+    volume: 0.001
   97515:
     id: 97515
     marketGroup: 3848
@@ -118,4 +118,4 @@ types:
     portionSize: 1
     price: 10000.0
     published: true
-    volume: 0.01
+    volume: 0.001

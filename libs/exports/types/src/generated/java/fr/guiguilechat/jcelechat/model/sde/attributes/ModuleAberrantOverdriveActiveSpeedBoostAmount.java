@@ -30,7 +30,7 @@ public class ModuleAberrantOverdriveActiveSpeedBoostAmount
 
     @Override
     public boolean getStackable() {
-        return false;
+        return true;
     }
 
     @Override

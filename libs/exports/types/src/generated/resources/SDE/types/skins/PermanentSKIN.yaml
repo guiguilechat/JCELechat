@@ -41432,6 +41432,7 @@ types:
     volume: 0.01
   98268:
     id: 98268
+    marketGroup: 3567
     name: Akoman Sanguinary Savant SKIN
     portionSize: 1
     published: true
@@ -41440,6 +41441,51 @@ types:
     id: 98484
     marketGroup: 2119
     name: Amarr Victory SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  98599:
+    id: 98599
+    marketGroup: 2031
+    name: Succubus Empyrean Outlaws SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  98600:
+    id: 98600
+    marketGroup: 2030
+    name: Phantasm Empyrean Outlaws SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  98601:
+    id: 98601
+    marketGroup: 1963
+    name: Nightmare Empyrean Outlaws SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  98602:
+    id: 98602
+    name: Immolator Empyrean Outlaws SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  98603:
+    id: 98603
+    name: Zirnitra Empyrean Outlaws SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  98604:
+    id: 98604
+    name: Drekavac Empyrean Outlaws SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  98605:
+    id: 98605
+    name: Kikimora Empyrean Outlaws SKIN
     portionSize: 1
     published: true
     volume: 0.01
@@ -41468,6 +41514,118 @@ types:
     id: 98653
     marketGroup: 2103
     name: Tornado Fleet Issue Stark Strategist SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  98655:
+    id: 98655
+    marketGroup: 2059
+    name: Malediction Copper Lightning SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  98656:
+    id: 98656
+    marketGroup: 3892
+    name: Gaia Copper Lightning SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  98657:
+    id: 98657
+    marketGroup: 2353
+    name: Ibis Copper Lightning SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  98658:
+    id: 98658
+    marketGroup: 3813
+    name: Pioneer Copper Lightning SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  98659:
+    id: 98659
+    marketGroup: 2030
+    name: Orthrus Copper Lightning SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  98660:
+    id: 98660
+    marketGroup: 1963
+    name: Barghest Copper Lightning SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  98661:
+    id: 98661
+    marketGroup: 2312
+    name: Gnosis Copper Lightning SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99265:
+    id: 99265
+    marketGroup: 2007
+    name: Sigil Mabebu Exchange SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99266:
+    id: 99266
+    marketGroup: 2088
+    name: Prorator Mabebu Exchange SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99267:
+    id: 99267
+    marketGroup: 2008
+    name: Badger Mabebu Exchange SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99268:
+    id: 99268
+    marketGroup: 2089
+    name: Crane Mabebu Exchange SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99269:
+    id: 99269
+    marketGroup: 2009
+    name: Iteron Mark V Mabebu Exchange SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99270:
+    id: 99270
+    marketGroup: 2009
+    name: Nereus Mabebu Exchange SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99271:
+    id: 99271
+    marketGroup: 2091
+    name: Prowler Mabebu Exchange SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99272:
+    id: 99272
+    marketGroup: 2010
+    name: Wreathe Mabebu Exchange SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99273:
+    id: 99273
+    marketGroup: 3746
+    name: Avalanche Mabebu Exchange SKIN
     portionSize: 1
     published: true
     volume: 0.01

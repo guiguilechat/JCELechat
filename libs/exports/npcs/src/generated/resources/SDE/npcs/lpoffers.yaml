@@ -44996,15 +44996,15 @@ offers:
       - id: 25605
         quantity: 60
       - id: 30019
-        quantity: 900
+        quantity: 600
       - id: 30021
-        quantity: 1500
+        quantity: 1000
       - id: 30024
-        quantity: 900
+        quantity: 600
       - id: 30252
-        quantity: 300
+        quantity: 200
       - id: 30254
-        quantity: 1500
+        quantity: 1000
       - id: 30304
         quantity: 1000
       - id: 30305
@@ -45036,15 +45036,15 @@ offers:
       - id: 25605
         quantity: 300
       - id: 30019
-        quantity: 4500
+        quantity: 3000
       - id: 30021
-        quantity: 7500
+        quantity: 5000
       - id: 30024
-        quantity: 4500
+        quantity: 3000
       - id: 30252
-        quantity: 1500
+        quantity: 1000
       - id: 30254
-        quantity: 7500
+        quantity: 5000
       - id: 30304
         quantity: 5000
       - id: 30305
@@ -45076,15 +45076,15 @@ offers:
       - id: 25605
         quantity: 1500
       - id: 30019
-        quantity: 22500
+        quantity: 15000
       - id: 30021
-        quantity: 37500
+        quantity: 25000
       - id: 30024
-        quantity: 22500
+        quantity: 15000
       - id: 30252
-        quantity: 7500
+        quantity: 5000
       - id: 30254
-        quantity: 37500
+        quantity: 25000
       - id: 30304
         quantity: 25000
       - id: 30305
@@ -45116,15 +45116,15 @@ offers:
       - id: 25606
         quantity: 60
       - id: 30019
-        quantity: 900
+        quantity: 600
       - id: 30021
-        quantity: 1500
+        quantity: 1000
       - id: 30024
-        quantity: 900
+        quantity: 600
       - id: 30252
-        quantity: 300
+        quantity: 200
       - id: 30254
-        quantity: 1500
+        quantity: 1000
       - id: 30304
         quantity: 1000
       - id: 30305
@@ -45156,15 +45156,15 @@ offers:
       - id: 25606
         quantity: 300
       - id: 30019
-        quantity: 4500
+        quantity: 3000
       - id: 30021
-        quantity: 7500
+        quantity: 5000
       - id: 30024
-        quantity: 4500
+        quantity: 3000
       - id: 30252
-        quantity: 1500
+        quantity: 1000
       - id: 30254
-        quantity: 7500
+        quantity: 5000
       - id: 30304
         quantity: 5000
       - id: 30305
@@ -45196,15 +45196,15 @@ offers:
       - id: 25606
         quantity: 1500
       - id: 30019
-        quantity: 22500
+        quantity: 15000
       - id: 30021
-        quantity: 37500
+        quantity: 25000
       - id: 30024
-        quantity: 22500
+        quantity: 15000
       - id: 30252
-        quantity: 7500
+        quantity: 5000
       - id: 30254
-        quantity: 37500
+        quantity: 25000
       - id: 30304
         quantity: 25000
       - id: 30305
@@ -45356,15 +45356,15 @@ offers:
       - id: 25604
         quantity: 50
       - id: 30019
-        quantity: 900
+        quantity: 600
       - id: 30021
-        quantity: 1500
+        quantity: 1000
       - id: 30024
-        quantity: 900
+        quantity: 600
       - id: 30252
-        quantity: 300
+        quantity: 200
       - id: 30254
-        quantity: 1500
+        quantity: 1000
       - id: 30304
         quantity: 1000
       - id: 30305
@@ -45396,15 +45396,15 @@ offers:
       - id: 25604
         quantity: 250
       - id: 30019
-        quantity: 4500
+        quantity: 3000
       - id: 30021
-        quantity: 7500
+        quantity: 5000
       - id: 30024
-        quantity: 4500
+        quantity: 3000
       - id: 30252
-        quantity: 1500
+        quantity: 1000
       - id: 30254
-        quantity: 7500
+        quantity: 5000
       - id: 30304
         quantity: 5000
       - id: 30305
@@ -45436,15 +45436,15 @@ offers:
       - id: 25604
         quantity: 1250
       - id: 30019
-        quantity: 22500
+        quantity: 15000
       - id: 30021
-        quantity: 37500
+        quantity: 25000
       - id: 30024
-        quantity: 22500
+        quantity: 15000
       - id: 30252
-        quantity: 7500
+        quantity: 5000
       - id: 30254
-        quantity: 37500
+        quantity: 25000
       - id: 30304
         quantity: 25000
       - id: 30305
@@ -45898,15 +45898,15 @@ offers:
         quantity: 20
       lp: 240000
   19688:
-    bpid: 97995
+    bpid: 98846
     bpruns: 5
     id: 19688
     name: 5* Imperial Navy Stasis Webifier(BPC)
     product:
-      id: 97955
+      id: 98845
       quantity: 5
     requirements:
-      isk: 150000000
+      isk: 375000000
       items:
       - id: 34
         quantity: 4310
@@ -45914,7 +45914,7 @@ offers:
         quantity: 3960
       - id: 36
         quantity: 2645
-      lp: 60000
+      lp: 150000
   19689:
     id: 19689
     name: 20* Focused Void Bomb
@@ -46108,15 +46108,15 @@ offers:
         quantity: 50
       lp: 100000
   19696:
-    bpid: 97995
+    bpid: 98846
     bpruns: 5
     id: 19696
     name: 5* Imperial Navy Stasis Webifier(BPC)
     product:
-      id: 97955
+      id: 98845
       quantity: 5
     requirements:
-      isk: 150000000
+      isk: 375000000
       items:
       - id: 34
         quantity: 4310
@@ -46124,7 +46124,7 @@ offers:
         quantity: 3960
       - id: 36
         quantity: 2645
-      lp: 110000
+      lp: 270000
   19697:
     bpid: 97994
     bpruns: 5
@@ -46169,3 +46169,13 @@ offers:
       - id: 39
         quantity: 20
       lp: 350000
+  19699:
+    id: 19699
+    name: Imperial Navy Stasis Webifier
+    product:
+      id: 98845
+      quantity: 1
+    requirements:
+      items:
+      - id: 97955
+        quantity: 2

@@ -1,10 +1,10 @@
 package fr.guiguilechat.jcelechat.model.sde.attributes;
 
-import fr.guiguilechat.jcelechat.model.sde.RealAttribute;
+import fr.guiguilechat.jcelechat.model.sde.IntAttribute;
 
 
 public class ModuleAberrantShieldBoostAmplifierShieldBoosterBonusEffect
-    extends RealAttribute
+    extends IntAttribute
 {
     public static final ModuleAberrantShieldBoostAmplifierShieldBoosterBonusEffect INSTANCE = new ModuleAberrantShieldBoostAmplifierShieldBoosterBonusEffect();
 
@@ -30,7 +30,7 @@ public class ModuleAberrantShieldBoostAmplifierShieldBoosterBonusEffect
 
     @Override
     public boolean getStackable() {
-        return false;
+        return true;
     }
 
     @Override

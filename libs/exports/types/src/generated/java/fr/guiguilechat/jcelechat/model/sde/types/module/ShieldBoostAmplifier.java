@@ -99,9 +99,9 @@ public class ShieldBoostAmplifier
     @DefaultIntValue(0)
     public int metagroupid;
     @HighIsGood(true)
-    @Stackable(false)
-    @DefaultRealValue(0.0)
-    public double moduleaberrantshieldboostamplifiershieldboosterbonuseffect;
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int moduleaberrantshieldboostamplifiershieldboosterbonuseffect;
     /**
      * Amount of time that has to be waited after the deactivation of this module until it can be reactivated.
      */

@@ -1,12 +1,12 @@
 package fr.guiguilechat.jcelechat.model.sde.attributes;
 
-import fr.guiguilechat.jcelechat.model.sde.RealAttribute;
+import fr.guiguilechat.jcelechat.model.sde.IntAttribute;
 
 
-public class ModuleAberrantCapRechargerBonusEffect
-    extends RealAttribute
+public class ModuleAberrantCapRechargerBonusEffectFAKE
+    extends IntAttribute
 {
-    public static final ModuleAberrantCapRechargerBonusEffect INSTANCE = new ModuleAberrantCapRechargerBonusEffect();
+    public static final ModuleAberrantCapRechargerBonusEffectFAKE INSTANCE = new ModuleAberrantCapRechargerBonusEffectFAKE();
 
     @Override
     public int getId() {
@@ -15,7 +15,7 @@ public class ModuleAberrantCapRechargerBonusEffect
 
     @Override
     public boolean getHighIsGood() {
-        return false;
+        return true;
     }
 
     @Override
@@ -35,6 +35,6 @@ public class ModuleAberrantCapRechargerBonusEffect
 
     @Override
     public String toString() {
-        return "ModuleAberrantCapRechargerBonusEffect";
+        return "ModuleAberrantCapRechargerBonusEffectFAKE";
     }
 }

@@ -30,7 +30,7 @@ public class ModuleAberrantDroneNavigationComputerBonusEffect
 
     @Override
     public boolean getStackable() {
-        return false;
+        return true;
     }
 
     @Override

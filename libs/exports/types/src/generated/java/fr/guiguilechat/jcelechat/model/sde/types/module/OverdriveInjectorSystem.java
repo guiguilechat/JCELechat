@@ -108,7 +108,7 @@ public class OverdriveInjectorSystem
     @DefaultIntValue(0)
     public int metagroupid;
     @HighIsGood(true)
-    @Stackable(false)
+    @Stackable(true)
     @DefaultIntValue(0)
     public int moduleaberrantoverdriveactivespeedboostamount;
     /**

@@ -8,7 +8,8 @@ types:
     mass: 1.0
     metagroupid: 3
     metalevelold: 6.0
-    moduleaberrantcaprechargerbonuseffect: 1.0
+    moduleaberrantcapacitorrechargeratepostassignmenthidden: 1.0
+    moduleaberrantcaprechargerbonuseffectfake: 1
     name: '''Basic'' Capacitor Recharger'
     portionSize: 1
     power: 1
@@ -24,7 +25,8 @@ types:
     id: 1195
     marketGroup: 665
     mass: 1.0
-    moduleaberrantcaprechargerbonuseffect: 1.0
+    moduleaberrantcapacitorrechargeratepostassignmenthidden: 1.0
+    moduleaberrantcaprechargerbonuseffectfake: 1
     name: Cap Recharger I
     portionSize: 1
     power: 1
@@ -41,7 +43,8 @@ types:
     marketGroup: 665
     mass: 1.0
     metalevelold: 5.0
-    moduleaberrantcaprechargerbonuseffect: 1.0
+    moduleaberrantcapacitorrechargeratepostassignmenthidden: 1.0
+    moduleaberrantcaprechargerbonuseffectfake: 1
     name: Cap Recharger II
     portionSize: 1
     power: 1
@@ -58,7 +61,8 @@ types:
     marketGroup: 665
     mass: 1.0
     metalevelold: 1.0
-    moduleaberrantcaprechargerbonuseffect: 1.0
+    moduleaberrantcapacitorrechargeratepostassignmenthidden: 1.0
+    moduleaberrantcaprechargerbonuseffectfake: 1
     name: Eutectic Compact Cap Recharger
     portionSize: 1
     power: 1
@@ -76,7 +80,8 @@ types:
     mass: 1.0
     metagroupid: 4
     metalevelold: 8.0
-    moduleaberrantcaprechargerbonuseffect: 1.0
+    moduleaberrantcapacitorrechargeratepostassignmenthidden: 1.0
+    moduleaberrantcaprechargerbonuseffectfake: 1
     name: True Sansha Cap Recharger
     portionSize: 1
     power: 1
@@ -95,7 +100,8 @@ types:
     mass: 1.0
     metagroupid: 4
     metalevelold: 8.0
-    moduleaberrantcaprechargerbonuseffect: 1.0
+    moduleaberrantcapacitorrechargeratepostassignmenthidden: 1.0
+    moduleaberrantcaprechargerbonuseffectfake: 1
     name: Dark Blood Cap Recharger
     portionSize: 1
     power: 1
@@ -114,7 +120,8 @@ types:
     mass: 1.0
     metagroupid: 4
     metalevelold: 8.0
-    moduleaberrantcaprechargerbonuseffect: 1.0
+    moduleaberrantcapacitorrechargeratepostassignmenthidden: 1.0
+    moduleaberrantcaprechargerbonuseffectfake: 1
     name: Ammatar Navy Cap Recharger
     portionSize: 1
     power: 1
@@ -132,7 +139,8 @@ types:
     mass: 1.0
     metagroupid: 5
     metalevelold: 11.0
-    moduleaberrantcaprechargerbonuseffect: 1.0
+    moduleaberrantcapacitorrechargeratepostassignmenthidden: 1.0
+    moduleaberrantcaprechargerbonuseffectfake: 1
     name: Brokara's Modified Cap Recharger
     portionSize: 1
     power: 1
@@ -150,7 +158,8 @@ types:
     mass: 1.0
     metagroupid: 5
     metalevelold: 12.0
-    moduleaberrantcaprechargerbonuseffect: 1.0
+    moduleaberrantcapacitorrechargeratepostassignmenthidden: 1.0
+    moduleaberrantcaprechargerbonuseffectfake: 1
     name: Selynne's Modified Cap Recharger
     portionSize: 1
     power: 1
@@ -168,7 +177,8 @@ types:
     mass: 1.0
     metagroupid: 5
     metalevelold: 13.0
-    moduleaberrantcaprechargerbonuseffect: 1.0
+    moduleaberrantcapacitorrechargeratepostassignmenthidden: 1.0
+    moduleaberrantcaprechargerbonuseffectfake: 1
     name: Vizan's Modified Cap Recharger
     portionSize: 1
     power: 1
@@ -186,7 +196,8 @@ types:
     mass: 1.0
     metagroupid: 5
     metalevelold: 14.0
-    moduleaberrantcaprechargerbonuseffect: 1.0
+    moduleaberrantcapacitorrechargeratepostassignmenthidden: 1.0
+    moduleaberrantcaprechargerbonuseffectfake: 1
     name: Chelm's Modified Cap Recharger
     portionSize: 1
     power: 1
@@ -204,7 +215,8 @@ types:
     mass: 1.0
     metagroupid: 4
     metalevelold: 8.0
-    moduleaberrantcaprechargerbonuseffect: 1.0
+    moduleaberrantcapacitorrechargeratepostassignmenthidden: 1.0
+    moduleaberrantcaprechargerbonuseffectfake: 1
     name: Imperial Navy Cap Recharger
     portionSize: 1
     power: 1
@@ -223,7 +235,8 @@ types:
     mass: 1.0
     metagroupid: 5
     metalevelold: 11.0
-    moduleaberrantcaprechargerbonuseffect: 1.0
+    moduleaberrantcapacitorrechargeratepostassignmenthidden: 1.0
+    moduleaberrantcaprechargerbonuseffectfake: 1
     name: Tairei's Modified Cap Recharger
     portionSize: 1
     power: 1
@@ -241,7 +254,8 @@ types:
     mass: 1.0
     metagroupid: 5
     metalevelold: 12.0
-    moduleaberrantcaprechargerbonuseffect: 1.0
+    moduleaberrantcapacitorrechargeratepostassignmenthidden: 1.0
+    moduleaberrantcaprechargerbonuseffectfake: 1
     name: Raysere's Modified Cap Recharger
     portionSize: 1
     power: 1
@@ -259,7 +273,8 @@ types:
     mass: 1.0
     metagroupid: 5
     metalevelold: 13.0
-    moduleaberrantcaprechargerbonuseffect: 1.0
+    moduleaberrantcapacitorrechargeratepostassignmenthidden: 1.0
+    moduleaberrantcaprechargerbonuseffectfake: 1
     name: Ahremen's Modified Cap Recharger
     portionSize: 1
     power: 1
@@ -277,7 +292,8 @@ types:
     mass: 1.0
     metagroupid: 5
     metalevelold: 14.0
-    moduleaberrantcaprechargerbonuseffect: 1.0
+    moduleaberrantcapacitorrechargeratepostassignmenthidden: 1.0
+    moduleaberrantcaprechargerbonuseffectfake: 1
     name: Draclira's Modified Cap Recharger
     portionSize: 1
     power: 1
@@ -295,7 +311,8 @@ types:
     mass: 1.0
     metagroupid: 3
     metalevelold: 6.0
-    moduleaberrantcaprechargerbonuseffect: 1.0
+    moduleaberrantcapacitorrechargeratepostassignmenthidden: 1.0
+    moduleaberrantcaprechargerbonuseffectfake: 1
     name: '''Palisade'' Cap Recharger I'
     portionSize: 1
     power: 1
@@ -313,7 +330,8 @@ types:
     mass: 1.0
     metagroupid: 4
     metalevelold: 8.0
-    moduleaberrantcaprechargerbonuseffect: 1.0
+    moduleaberrantcapacitorrechargeratepostassignmenthidden: 1.0
+    moduleaberrantcaprechargerbonuseffectfake: 1
     name: Khanid Navy Cap Recharger
     portionSize: 1
     power: 1
@@ -333,7 +351,8 @@ types:
     marketGroup: 665
     mass: 1.0
     maxtypefitted: 1
-    moduleaberrantcaprechargerbonuseffect: 0.75
+    moduleaberrantcapacitorrechargeratepostassignmenthidden: 0.64
+    moduleaberrantcaprechargerbonuseffectfake: 3
     modulereactivationdelay: 120000
     name: '''Vigilant'' Vital Cap Recharger'
     portionSize: 1

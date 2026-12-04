@@ -409,6 +409,7 @@ corporations:
     - 19686
     - 19687
     - 19688
+    - 19699
     name: 24th Imperial Crusade
     warfare: Amarr Empire
   AEGIS:
@@ -1524,6 +1525,7 @@ corporations:
     - 19696
     - 19697
     - 19698
+    - 19699
     name: Amarr Navy
   Amarr Templars:
     faction: Amarr Empire
@@ -13863,6 +13865,7 @@ corporations:
     - 19696
     - 19697
     - 19698
+    - 19699
     name: Imperial Academy
   Imperial Armaments:
     concordRate: 0.8
@@ -18388,6 +18391,7 @@ corporations:
     - 19696
     - 19697
     - 19698
+    - 19699
     name: Ministry of Internal Order
   Ministry of War:
     concordRate: 0.8
@@ -18715,6 +18719,7 @@ corporations:
     - 19696
     - 19697
     - 19698
+    - 19699
     name: Ministry of War
   Minmatar Mining Corporation:
     concordRate: 0.8
@@ -25770,6 +25775,7 @@ corporations:
     - 19696
     - 19697
     - 19698
+    - 19699
     name: Sarum Family
   Satori-Horigu Epistemics:
     faction: Deathless Circle

@@ -422,7 +422,7 @@ types:
     id: 97975
     marketGroup: 613
     maxtypefitted: 1
-    moduleaberrantshieldboostamplifiershieldboosterbonuseffect: 43.2
+    moduleaberrantshieldboostamplifiershieldboosterbonuseffect: 3
     modulereactivationdelay: 120000
     name: '''Vigilant'' Vital Shield Boost Amplifier'
     portionSize: 1

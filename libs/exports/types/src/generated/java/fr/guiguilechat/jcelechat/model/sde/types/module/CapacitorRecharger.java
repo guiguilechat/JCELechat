@@ -25,7 +25,8 @@ import fr.guiguilechat.jcelechat.model.sde.attributes.Hp;
 import fr.guiguilechat.jcelechat.model.sde.attributes.MaxTypeFitted;
 import fr.guiguilechat.jcelechat.model.sde.attributes.MetaGroupID;
 import fr.guiguilechat.jcelechat.model.sde.attributes.MetaLevelOld;
-import fr.guiguilechat.jcelechat.model.sde.attributes.ModuleAberrantCapRechargerBonusEffect;
+import fr.guiguilechat.jcelechat.model.sde.attributes.ModuleAberrantCapRechargerBonusEffectFAKE;
+import fr.guiguilechat.jcelechat.model.sde.attributes.ModuleAberrantCapacitorRechargeRatePostAssignmentHidden;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ModuleReactivationDelay;
 import fr.guiguilechat.jcelechat.model.sde.attributes.Power;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1;
@@ -41,6 +42,14 @@ import org.yaml.snakeyaml.Yaml;
 public class CapacitorRecharger
     extends Module
 {
+    /**
+     * Amount of time taken to fully recharge the capacitor.
+     * This is a HIDDEN postAssignment Attribute - We need to do some bad things to get a 0.88x multiplier to be a 0.64x multiplier. This seemed to be the cleanest way without dividing the number by 1.375 or making a new dogma attribute with postPercentage that wouldn't be as strong. This is probably the easiest way to not confuse future game designers and balancers
+     */
+    @HighIsGood(false)
+    @Stackable(true)
+    @DefaultRealValue(1.0)
+    public double moduleaberrantcapacitorrechargeratepostassignmenthidden;
     @HighIsGood(false)
     @Stackable(false)
     @DefaultIntValue(0)
@@ -109,10 +118,10 @@ public class CapacitorRecharger
     @Stackable(true)
     @DefaultIntValue(0)
     public int metagroupid;
-    @HighIsGood(false)
+    @HighIsGood(true)
     @Stackable(true)
-    @DefaultRealValue(1.0)
-    public double moduleaberrantcaprechargerbonuseffect;
+    @DefaultIntValue(1)
+    public int moduleaberrantcaprechargerbonuseffectfake;
     /**
      * Amount of time that has to be waited after the deactivation of this module until it can be reactivated.
      */
@@ -153,12 +162,16 @@ public class CapacitorRecharger
     @Stackable(true)
     @DefaultIntValue(0)
     public int rigsettruesanshamodule;
-    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {RigSetDarkBloodModule.INSTANCE, RigSetTrueSanshaModule.INSTANCE, CapacitorNeed.INSTANCE, TechLevel.INSTANCE, RigSetAmarrNavyModule.INSTANCE, Duration.INSTANCE, Hp.INSTANCE, CapacitorRechargeRateMultiplier.INSTANCE, Cpu.INSTANCE, ModuleAberrantCapRechargerBonusEffect.INSTANCE, RequiredSkill1Level.INSTANCE, AcademyItem.INSTANCE, RequiredSkill1 .INSTANCE, EquivalentStandardItem.INSTANCE, DisallowRepeatingActivation.INSTANCE, MetaLevelOld.INSTANCE, MetaGroupID.INSTANCE, ModuleReactivationDelay.INSTANCE, Power.INSTANCE, MaxTypeFitted.INSTANCE })));
+    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {RigSetDarkBloodModule.INSTANCE, RigSetTrueSanshaModule.INSTANCE, CapacitorNeed.INSTANCE, TechLevel.INSTANCE, RigSetAmarrNavyModule.INSTANCE, Duration.INSTANCE, Hp.INSTANCE, CapacitorRechargeRateMultiplier.INSTANCE, Cpu.INSTANCE, ModuleAberrantCapRechargerBonusEffectFAKE.INSTANCE, RequiredSkill1Level.INSTANCE, AcademyItem.INSTANCE, RequiredSkill1 .INSTANCE, EquivalentStandardItem.INSTANCE, DisallowRepeatingActivation.INSTANCE, MetaLevelOld.INSTANCE, MetaGroupID.INSTANCE, ModuleReactivationDelay.INSTANCE, ModuleAberrantCapacitorRechargeRatePostAssignmentHidden.INSTANCE, Power.INSTANCE, MaxTypeFitted.INSTANCE })));
     public static final CapacitorRecharger.MetaGroup METAGROUP = new CapacitorRecharger.MetaGroup();
 
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
+            case  6557 :
+            {
+                return moduleaberrantcapacitorrechargeratepostassignmenthidden;
+            }
             case  6325 :
             {
                 return academyitem;
@@ -197,7 +210,7 @@ public class CapacitorRecharger
             }
             case  6484 :
             {
-                return moduleaberrantcaprechargerbonuseffect;
+                return moduleaberrantcaprechargerbonuseffectfake;
             }
             case  669 :
             {

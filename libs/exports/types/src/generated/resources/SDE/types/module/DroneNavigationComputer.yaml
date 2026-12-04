@@ -174,7 +174,7 @@ types:
     marketGroup: 938
     mass: 200.0
     maxtypefitted: 1
-    moduleaberrantdronenavigationcomputerbonuseffect: 36
+    moduleaberrantdronenavigationcomputerbonuseffect: 3
     modulereactivationdelay: 120000
     name: '''Vigilant'' Vital Drone Navigation Computer'
     portionSize: 1
