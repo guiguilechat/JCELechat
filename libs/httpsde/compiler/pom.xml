@@ -12,11 +12,10 @@
 
 	</description>
 	<dependencies>
-		<!-- to do later ?-->
-		<!-- <dependency>-->
-		<!-- <groupId>fr.guiguilechat.jcelechat.libs.httpsde</groupId>-->
-		<!-- <artifactId>commons</artifactId>-->
-		<!-- </dependency>-->
+		 <dependency>
+		 <groupId>fr.guiguilechat.jcelechat.libs.httpsde</groupId>
+		 <artifactId>common</artifactId>
+		 </dependency>
 		<dependency>
 			<groupId>com.helger.jcodemodel</groupId>
 			<artifactId>jcodemodel-maven-plugin</artifactId>

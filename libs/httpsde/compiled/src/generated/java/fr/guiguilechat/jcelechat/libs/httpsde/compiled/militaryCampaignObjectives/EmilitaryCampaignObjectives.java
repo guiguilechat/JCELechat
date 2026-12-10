@@ -1,0 +1,74 @@
+package fr.guiguilechat.jcelechat.libs.httpsde.compiled.militaryCampaignObjectives;
+
+import java.math.BigDecimal;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
+
+public class EmilitaryCampaignObjectives
+    extends ACataloged
+{
+    public String objectiveID;
+    public EmilitaryCampaignObjectives.Annotations annotations;
+    public String campaignID;
+    public String careerPath;
+    public Object[] contentTags;
+    public EmilitaryCampaignObjectives.Configuration contributionMethodConfiguration;
+    public EmilitaryCampaignObjectives.Issuer issuer;
+    public long maxProgressPerParticipant;
+    public long presentingCharacterID;
+    public EmilitaryCampaignObjectives.Rewards rewards;
+    public EmilitaryCampaignObjectives.Localized subtitle;
+    public long targetProgress;
+    public EmilitaryCampaignObjectives.Localized title;
+
+    public class Annotations {
+        public int requiredEnlistmentWithFactionID;
+        public EmilitaryCampaignObjectives.Localized restrictionTooltip;
+        public EmilitaryCampaignObjectives.Localized warning1;
+        public EmilitaryCampaignObjectives.Localized warning2;
+        public EmilitaryCampaignObjectives.Localized warning3;
+        public EmilitaryCampaignObjectives.Localized warning4;
+        public EmilitaryCampaignObjectives.Localized warning5;
+        public EmilitaryCampaignObjectives.Localized warning6;
+    }
+
+    public class Configuration {
+        public String name;
+        public Object[] parameters;
+    }
+
+    public class Issuer {
+        public int allianceID;
+        public long characterID;
+        public int corporationID;
+        public int factionID;
+    }
+
+    public class Localized {
+        public String de;
+        public String en;
+        public String es;
+        public String fr;
+        public String ja;
+        public String ko;
+        public String ru;
+        public String zh;
+    }
+
+    public class Reward {
+        public long amountPerInterval;
+        public EmilitaryCampaignObjectives.Issuer issuer;
+        public int progressInterval;
+    }
+
+    public class Rewards {
+        public EmilitaryCampaignObjectives.Reward isk;
+        public EmilitaryCampaignObjectives.Reward lp;
+        public EmilitaryCampaignObjectives.Standing standing;
+    }
+
+    public class Standing {
+        public BigDecimal gainPercentPerInterval;
+        public EmilitaryCampaignObjectives.Issuer issuer;
+        public int progressInterval;
+    }
+}

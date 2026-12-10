@@ -1,0 +1,62 @@
+package fr.guiguilechat.jcelechat.libs.httpsde.compiled.missions;
+
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
+
+public class Emissions
+    extends ACataloged
+{
+    public int missionID;
+    public int agentTypeID;
+    public int corporationID;
+    public Emissions.MissionsCourierMission courierMission;
+    public int expirationTime;
+    public Object[] extraStandings;
+    public int factionID;
+    public boolean hasStandingRewards;
+    public int initialAgentGiftQuantity;
+    public int initialAgentGiftTypeID;
+    public Emissions.MissionsKillMission killMission;
+    public Object[] messages;
+    public Emissions.MissionsMissionRewards missionRewards;
+    public Emissions.Localized name;
+
+    public class Localized {
+        public String de;
+        public String en;
+        public String es;
+        public String fr;
+        public String ja;
+        public String ko;
+        public String ru;
+        public String zh;
+    }
+
+    public class MissionsCourierMission {
+        public int objectiveQuantity;
+        public boolean objectiveSingleton;
+        public int objectiveTypeID;
+    }
+
+    public class MissionsKillMission {
+        public int dropItemInMissionContainer;
+        public int dungeonID;
+        public int objectiveQuantity;
+        public int objectiveTypeID;
+    }
+
+    public class MissionsMissionRewards {
+        public Emissions.MissionsMissionRewardsBonusReward bonusReward;
+        public int bonusTimeInterval;
+        public Emissions.MissionsMissionRewardsReward reward;
+    }
+
+    public class MissionsMissionRewardsBonusReward {
+        public int rewardQuantity;
+        public int rewardTypeID;
+    }
+
+    public class MissionsMissionRewardsReward {
+        public int rewardQuantity;
+        public int rewardTypeID;
+    }
+}

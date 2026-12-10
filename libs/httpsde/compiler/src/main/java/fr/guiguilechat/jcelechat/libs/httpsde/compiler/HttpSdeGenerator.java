@@ -34,8 +34,8 @@ public class HttpSdeGenerator implements ICodeModelBuilder {
 		ObjectMapper mapper = new ObjectMapper();
 		try {
 			RootSchema root = mapper.readerFor(RootSchema.class).readValue(source.inputStream());
-			HttpSdeCompiler compiler = new HttpSdeCompiler(getRootPackage());
-			compiler.apply(model, root);
+			HttpSdeCompiler compiler = new HttpSdeCompiler(model, root, getRootPackage());
+			compiler.generateJCM();
 		} catch (IOException e) {
 			throw new RuntimeException(e);
 		}

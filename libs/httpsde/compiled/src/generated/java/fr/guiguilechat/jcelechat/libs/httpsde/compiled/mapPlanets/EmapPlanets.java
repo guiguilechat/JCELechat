@@ -1,0 +1,62 @@
+package fr.guiguilechat.jcelechat.libs.httpsde.compiled.mapPlanets;
+
+import java.math.BigDecimal;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
+
+public class EmapPlanets
+    extends ACataloged
+{
+    public int planetID;
+    public Object[] asteroidBeltIDs;
+    public EmapPlanets.MapPlanetsAttributes attributes;
+    public int celestialIndex;
+    public Object[] moonIDs;
+    public EmapPlanets.Localized uniqueName;
+    public Object[] npcStationIDs;
+    public int orbitID;
+    public EmapPlanets.MapPlanetsPosition position;
+    public long radius;
+    public int solarSystemID;
+    public EmapPlanets.MapPlanetsStatistics statistics;
+    public int typeID;
+
+    public class Localized {
+        public String de;
+        public String en;
+        public String es;
+        public String fr;
+        public String ja;
+        public String ko;
+        public String ru;
+        public String zh;
+    }
+
+    public class MapPlanetsAttributes {
+        public int heightMap1;
+        public int heightMap2;
+        public boolean population;
+        public int shaderPreset;
+    }
+
+    public class MapPlanetsPosition {
+        public BigDecimal x;
+        public BigDecimal y;
+        public BigDecimal z;
+    }
+
+    public class MapPlanetsStatistics {
+        public BigDecimal density;
+        public BigDecimal eccentricity;
+        public BigDecimal escapeVelocity;
+        public boolean locked;
+        public BigDecimal massDust;
+        public BigDecimal massGas;
+        public BigDecimal orbitPeriod;
+        public BigDecimal orbitRadius;
+        public BigDecimal pressure;
+        public BigDecimal rotationRate;
+        public String spectralClass;
+        public BigDecimal surfaceGravity;
+        public BigDecimal temperature;
+    }
+}

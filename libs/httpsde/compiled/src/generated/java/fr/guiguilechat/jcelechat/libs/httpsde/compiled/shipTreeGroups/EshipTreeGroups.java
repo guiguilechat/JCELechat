@@ -1,0 +1,28 @@
+package fr.guiguilechat.jcelechat.libs.httpsde.compiled.shipTreeGroups;
+
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
+
+public class EshipTreeGroups
+    extends ACataloged
+{
+    public int groupID;
+    public EshipTreeGroups.Localized description;
+    public Object[] elements;
+    public String icon;
+    public String iconLarge;
+    public String iconSmall;
+    public String iconSmallNPC;
+    public EshipTreeGroups.Localized name;
+    public Object[] preReqSkills;
+
+    public class Localized {
+        public String de;
+        public String en;
+        public String es;
+        public String fr;
+        public String ja;
+        public String ko;
+        public String ru;
+        public String zh;
+    }
+}

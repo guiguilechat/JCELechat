@@ -1,0 +1,25 @@
+package fr.guiguilechat.jcelechat.libs.httpsde.compiled.npcCorporationDivisions;
+
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
+
+public class EnpcCorporationDivisions
+    extends ACataloged
+{
+    public int divisionID;
+    public EnpcCorporationDivisions.Localized description;
+    public String displayName;
+    public String internalName;
+    public EnpcCorporationDivisions.Localized leaderTypeName;
+    public EnpcCorporationDivisions.Localized name;
+
+    public class Localized {
+        public String de;
+        public String en;
+        public String es;
+        public String fr;
+        public String ja;
+        public String ko;
+        public String ru;
+        public String zh;
+    }
+}
