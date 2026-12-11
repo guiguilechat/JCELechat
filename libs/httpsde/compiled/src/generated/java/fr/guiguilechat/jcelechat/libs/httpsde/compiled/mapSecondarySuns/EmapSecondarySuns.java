@@ -2,10 +2,15 @@ package fr.guiguilechat.jcelechat.libs.httpsde.compiled.mapSecondarySuns;
 
 import java.math.BigDecimal;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 
 public class EmapSecondarySuns
     extends ACataloged
 {
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/mapSecondarySuns.schema.json";
+    /**
+     * PK field
+     */
     public int sunID;
     public int effectBeaconTypeID;
     public EmapSecondarySuns.MapSecondarySunsPosition position;
@@ -16,5 +21,22 @@ public class EmapSecondarySuns
         public BigDecimal x;
         public BigDecimal y;
         public BigDecimal z;
+    }
+
+    private volatile Etypes type;
+
+    public Etypes type() {
+        Etypes ret = this.type;
+        if (ret == null) {
+            synchronized (this)
+            {
+                ret = this.type;
+                if (ret == null) {
+                    ret = catalog().types().byId(typeID);
+                    this.type = ret;
+                }
+            }
+        }
+        return ret;
     }
 }

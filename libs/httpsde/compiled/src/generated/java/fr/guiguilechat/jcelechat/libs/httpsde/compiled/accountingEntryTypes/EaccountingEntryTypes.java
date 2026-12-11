@@ -5,6 +5,10 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 public class EaccountingEntryTypes
     extends ACataloged
 {
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/accountingEntryTypes.schema.json";
+    /**
+     * PK field
+     */
     public int accountingEntryTypeID;
     public EaccountingEntryTypes.Localized description;
     public String internalName;

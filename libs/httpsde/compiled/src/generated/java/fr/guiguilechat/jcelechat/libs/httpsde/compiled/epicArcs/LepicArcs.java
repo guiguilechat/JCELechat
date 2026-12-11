@@ -1,24 +1,31 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.epicArcs;
 
-import fr.guiguilechat.jcelechat.libs.httpsde.common.ACachedLinesFetcher;
+import fr.guiguilechat.jcelechat.libs.httpsde.common.caches.IntegerIndexCache;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.SDECatalog;
 
 public class LepicArcs
-    extends ACachedLinesFetcher<EepicArcs>
+    extends IntegerIndexCache<EepicArcs>
 {
     private final SDECatalog datasource;
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261210T110753Z/epicArcs.schema.json";
 
     public LepicArcs(SDECatalog datasource) {
         super(EepicArcs.class);
         this.datasource = datasource;
     }
 
+    protected int extractId(EepicArcs object) {
+        return (object.epicArcID);
+    }
+
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261210T110753Z/epicArcs.jsonl";
+        return "https://sde.evetech.net/tranquility/20261211T110725Z/epicArcs.jsonl";
     }
 
     public SDECatalog datasource() {
         return datasource;
+    }
+
+    protected void postCreate(EepicArcs o) {
+        o.catalog(datasource);
     }
 }

@@ -1,24 +1,31 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.cloneGrades;
 
-import fr.guiguilechat.jcelechat.libs.httpsde.common.ACachedLinesFetcher;
+import fr.guiguilechat.jcelechat.libs.httpsde.common.caches.IntegerIndexCache;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.SDECatalog;
 
 public class LcloneGrades
-    extends ACachedLinesFetcher<EcloneGrades>
+    extends IntegerIndexCache<EcloneGrades>
 {
     private final SDECatalog datasource;
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261210T110753Z/cloneGrades.schema.json";
 
     public LcloneGrades(SDECatalog datasource) {
         super(EcloneGrades.class);
         this.datasource = datasource;
     }
 
+    protected int extractId(EcloneGrades object) {
+        return (object.cloneGradeID);
+    }
+
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261210T110753Z/cloneGrades.jsonl";
+        return "https://sde.evetech.net/tranquility/20261211T110725Z/cloneGrades.jsonl";
     }
 
     public SDECatalog datasource() {
         return datasource;
+    }
+
+    protected void postCreate(EcloneGrades o) {
+        o.catalog(datasource);
     }
 }

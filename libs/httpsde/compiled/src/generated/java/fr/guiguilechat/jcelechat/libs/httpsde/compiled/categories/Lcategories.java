@@ -1,24 +1,31 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.categories;
 
-import fr.guiguilechat.jcelechat.libs.httpsde.common.ACachedLinesFetcher;
+import fr.guiguilechat.jcelechat.libs.httpsde.common.caches.IntegerIndexCache;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.SDECatalog;
 
 public class Lcategories
-    extends ACachedLinesFetcher<Ecategories>
+    extends IntegerIndexCache<Ecategories>
 {
     private final SDECatalog datasource;
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261210T110753Z/categories.schema.json";
 
     public Lcategories(SDECatalog datasource) {
         super(Ecategories.class);
         this.datasource = datasource;
     }
 
+    protected int extractId(Ecategories object) {
+        return (object.categoryID);
+    }
+
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261210T110753Z/categories.jsonl";
+        return "https://sde.evetech.net/tranquility/20261211T110725Z/categories.jsonl";
     }
 
     public SDECatalog datasource() {
         return datasource;
+    }
+
+    protected void postCreate(Ecategories o) {
+        o.catalog(datasource);
     }
 }

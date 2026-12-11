@@ -26,9 +26,7 @@ public abstract class ACachedLinesFetcher <T>{
 
 	protected abstract String fetchURL();
 
-	public void postCreate(T created) {
-	}
-
+	protected abstract void postCreate(T created);
 
 	private final static long TIMEOUT_S = 12;
 	
@@ -46,7 +44,6 @@ public abstract class ACachedLinesFetcher <T>{
 	private List<T> fetched = null;
 	
 	protected boolean needFetch() {
-		// TODO check time etc. to refresh
 		return fetched==null;
 	}
 	

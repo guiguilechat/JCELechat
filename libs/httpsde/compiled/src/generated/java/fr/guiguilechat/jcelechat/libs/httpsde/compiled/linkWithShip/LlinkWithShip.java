@@ -1,24 +1,31 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.linkWithShip;
 
-import fr.guiguilechat.jcelechat.libs.httpsde.common.ACachedLinesFetcher;
+import fr.guiguilechat.jcelechat.libs.httpsde.common.caches.IntegerIndexCache;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.SDECatalog;
 
 public class LlinkWithShip
-    extends ACachedLinesFetcher<ElinkWithShip>
+    extends IntegerIndexCache<ElinkWithShip>
 {
     private final SDECatalog datasource;
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261210T110753Z/linkWithShip.schema.json";
 
     public LlinkWithShip(SDECatalog datasource) {
         super(ElinkWithShip.class);
         this.datasource = datasource;
     }
 
+    protected int extractId(ElinkWithShip object) {
+        return (object.typeID);
+    }
+
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261210T110753Z/linkWithShip.jsonl";
+        return "https://sde.evetech.net/tranquility/20261211T110725Z/linkWithShip.jsonl";
     }
 
     public SDECatalog datasource() {
         return datasource;
+    }
+
+    protected void postCreate(ElinkWithShip o) {
+        o.catalog(datasource);
     }
 }

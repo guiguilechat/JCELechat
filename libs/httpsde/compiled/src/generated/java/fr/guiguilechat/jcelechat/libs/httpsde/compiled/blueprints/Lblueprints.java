@@ -1,24 +1,31 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.blueprints;
 
-import fr.guiguilechat.jcelechat.libs.httpsde.common.ACachedLinesFetcher;
+import fr.guiguilechat.jcelechat.libs.httpsde.common.caches.IntegerIndexCache;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.SDECatalog;
 
 public class Lblueprints
-    extends ACachedLinesFetcher<Eblueprints>
+    extends IntegerIndexCache<Eblueprints>
 {
     private final SDECatalog datasource;
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261210T110753Z/blueprints.schema.json";
 
     public Lblueprints(SDECatalog datasource) {
         super(Eblueprints.class);
         this.datasource = datasource;
     }
 
+    protected int extractId(Eblueprints object) {
+        return (object.blueprintTypeID);
+    }
+
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261210T110753Z/blueprints.jsonl";
+        return "https://sde.evetech.net/tranquility/20261211T110725Z/blueprints.jsonl";
     }
 
     public SDECatalog datasource() {
         return datasource;
+    }
+
+    protected void postCreate(Eblueprints o) {
+        o.catalog(datasource);
     }
 }

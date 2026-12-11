@@ -2,10 +2,15 @@ package fr.guiguilechat.jcelechat.libs.httpsde.compiled.dogmaAttributes;
 
 import java.math.BigDecimal;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.icons.Eicons;
 
 public class EdogmaAttributes
     extends ACataloged
 {
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/dogmaAttributes.schema.json";
+    /**
+     * PK field
+     */
     public int attributeID;
     public int attributeCategoryID;
     public int chargeRechargeTimeID;
@@ -34,5 +39,22 @@ public class EdogmaAttributes
         public String ko;
         public String ru;
         public String zh;
+    }
+
+    private volatile Eicons icon;
+
+    public Eicons icon() {
+        Eicons ret = this.icon;
+        if (ret == null) {
+            synchronized (this)
+            {
+                ret = this.icon;
+                if (ret == null) {
+                    ret = catalog().icons().byId(iconID);
+                    this.icon = ret;
+                }
+            }
+        }
+        return ret;
     }
 }

@@ -10,10 +10,10 @@
 	<name>LIB HTTPSDE compiled</name>
 	<description>EvE HTTPSDE compiled libs</description>
 	<dependencies>
-		 <dependency>
-		 <groupId>fr.guiguilechat.jcelechat.libs.httpsde</groupId>
-		 <artifactId>common</artifactId>
-		 </dependency>
+		<dependency>
+			<groupId>fr.guiguilechat.jcelechat.libs.httpsde</groupId>
+			<artifactId>common</artifactId>
+		</dependency>
 		<!-- required to load java8 dates directly-->
 		<!-- <dependency>-->
 		<!-- <groupId>com.fasterxml.jackson.datatype</groupId>-->
@@ -72,7 +72,13 @@
 								</goals>
 								<configuration>
 									<params>
-
+										<tablePkTag>x-sde-key</tablePkTag>
+										<tableCrossFields>
+										categoryID:integer:categories:category
+										groupID:integer:groups:group
+										iconID:integer:icons:icon
+										typeID:integer:types:type
+										</tableCrossFields>
 									</params>
 									<source>https://sde.evetech.net/tranquility/latest/</source>
 								</configuration>

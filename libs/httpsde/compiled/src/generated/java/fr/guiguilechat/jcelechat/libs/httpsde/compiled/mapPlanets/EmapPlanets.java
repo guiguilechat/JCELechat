@@ -2,10 +2,15 @@ package fr.guiguilechat.jcelechat.libs.httpsde.compiled.mapPlanets;
 
 import java.math.BigDecimal;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 
 public class EmapPlanets
     extends ACataloged
 {
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/mapPlanets.schema.json";
+    /**
+     * PK field
+     */
     public int planetID;
     public Object[] asteroidBeltIDs;
     public EmapPlanets.MapPlanetsAttributes attributes;
@@ -58,5 +63,22 @@ public class EmapPlanets
         public String spectralClass;
         public BigDecimal surfaceGravity;
         public BigDecimal temperature;
+    }
+
+    private volatile Etypes type;
+
+    public Etypes type() {
+        Etypes ret = this.type;
+        if (ret == null) {
+            synchronized (this)
+            {
+                ret = this.type;
+                if (ret == null) {
+                    ret = catalog().types().byId(typeID);
+                    this.type = ret;
+                }
+            }
+        }
+        return ret;
     }
 }

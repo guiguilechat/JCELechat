@@ -10,6 +10,7 @@ import com.fasterxml.jackson.annotation.JsonAnySetter;
 /// common for root schema and property schema
 public class JsonProperty {
 
+	/// retrieve all the non-standard properties
 	@JsonAnySetter
 	public final LinkedHashMap<String, Object> _extras = new LinkedHashMap<>();
 

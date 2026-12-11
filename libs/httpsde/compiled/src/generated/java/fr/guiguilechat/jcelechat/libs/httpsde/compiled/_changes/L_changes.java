@@ -7,7 +7,6 @@ public class L_changes
     extends ACachedLinesFetcher<E_changes>
 {
     private final SDECatalog datasource;
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261210T110753Z/_changes.schema.json";
 
     public L_changes(SDECatalog datasource) {
         super(E_changes.class);
@@ -15,10 +14,14 @@ public class L_changes
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261210T110753Z/_changes.jsonl";
+        return "https://sde.evetech.net/tranquility/20261211T110725Z/_changes.jsonl";
     }
 
     public SDECatalog datasource() {
         return datasource;
+    }
+
+    protected void postCreate(E_changes o) {
+        o.catalog(datasource);
     }
 }

@@ -6,6 +6,10 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 public class ElinkWithShip
     extends ACataloged
 {
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/linkWithShip.schema.json";
+    /**
+     * PK field
+     */
     public int typeID;
     public boolean applyPvpFlag;
     public boolean canRelink;

@@ -1,24 +1,31 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.certificates;
 
-import fr.guiguilechat.jcelechat.libs.httpsde.common.ACachedLinesFetcher;
+import fr.guiguilechat.jcelechat.libs.httpsde.common.caches.IntegerIndexCache;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.SDECatalog;
 
 public class Lcertificates
-    extends ACachedLinesFetcher<Ecertificates>
+    extends IntegerIndexCache<Ecertificates>
 {
     private final SDECatalog datasource;
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261210T110753Z/certificates.schema.json";
 
     public Lcertificates(SDECatalog datasource) {
         super(Ecertificates.class);
         this.datasource = datasource;
     }
 
+    protected int extractId(Ecertificates object) {
+        return (object.certificateID);
+    }
+
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261210T110753Z/certificates.jsonl";
+        return "https://sde.evetech.net/tranquility/20261211T110725Z/certificates.jsonl";
     }
 
     public SDECatalog datasource() {
         return datasource;
+    }
+
+    protected void postCreate(Ecertificates o) {
+        o.catalog(datasource);
     }
 }

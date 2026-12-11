@@ -6,6 +6,10 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 public class EmapRegions
     extends ACataloged
 {
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/mapRegions.schema.json";
+    /**
+     * PK field
+     */
     public int regionID;
     public Object[] constellationIDs;
     public EmapRegions.Localized description;

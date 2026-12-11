@@ -1,24 +1,31 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.corporationRoleGroups;
 
-import fr.guiguilechat.jcelechat.libs.httpsde.common.ACachedLinesFetcher;
+import fr.guiguilechat.jcelechat.libs.httpsde.common.caches.IntegerIndexCache;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.SDECatalog;
 
 public class LcorporationRoleGroups
-    extends ACachedLinesFetcher<EcorporationRoleGroups>
+    extends IntegerIndexCache<EcorporationRoleGroups>
 {
     private final SDECatalog datasource;
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261210T110753Z/corporationRoleGroups.schema.json";
 
     public LcorporationRoleGroups(SDECatalog datasource) {
         super(EcorporationRoleGroups.class);
         this.datasource = datasource;
     }
 
+    protected int extractId(EcorporationRoleGroups object) {
+        return (object.roleGroupID);
+    }
+
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261210T110753Z/corporationRoleGroups.jsonl";
+        return "https://sde.evetech.net/tranquility/20261211T110725Z/corporationRoleGroups.jsonl";
     }
 
     public SDECatalog datasource() {
         return datasource;
+    }
+
+    protected void postCreate(EcorporationRoleGroups o) {
+        o.catalog(datasource);
     }
 }

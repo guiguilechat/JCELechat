@@ -11,21 +11,27 @@ import java.net.http.HttpResponse;
 import java.net.http.HttpResponse.BodyHandlers;
 import java.util.LinkedHashMap;
 import java.util.Map.Entry;
+import java.util.function.BiConsumer;
 import java.util.zip.GZIPInputStream;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.helger.jcodemodel.AbstractJClass;
 import com.helger.jcodemodel.AbstractJType;
 import com.helger.jcodemodel.JDefinedClass;
+import com.helger.jcodemodel.JExpr;
+import com.helger.jcodemodel.JFieldVar;
 import com.helger.jcodemodel.JMod;
 import com.helger.jcodemodel.JPackage;
 import com.helger.jcodemodel.exceptions.JCodeModelException;
+import com.helger.jcodemodel.patterns.JLazy;
 
 import fr.guiguilechat.jcelechat.libs.httpsde.compiler.HttpSdeCompiler;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiler.HttpSdeCompiler.CrossResourceName;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiler.root.TableSpec;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiler.table.schema.JsonArrayItems;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiler.table.schema.JsonProperty;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiler.table.schema.JsonSchema;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiler.table.schema.JsonType;
 import lombok.AccessLevel;
 import lombok.Getter;
 import lombok.RequiredArgsConstructor;
@@ -109,22 +115,73 @@ public class TableCompiler {
 		try {
 			JDefinedClass tableClass = classPackage()._class(JMod.PUBLIC, "E" + name);
 			tableClass._extends(compiler.aDataSourcedClass());
-
 			return tableClass;
 		} catch (JCodeModelException e) {
 			throw new RuntimeException(e);
 		}
 	}
 
-	public void addFields() {
-		addFields(tableClass(), schema());
+	/// the table property that is the primary key for indexing, searching them. Key
+	/// is name, value is description.
+	@Getter(lazy = true)
+	private final Entry<String, JsonProperty> pkProperty = makePkProperty();
+
+	protected Entry<String, JsonProperty> makePkProperty() {
+		if (compiler().tablePkTag() != null) {
+			Object pkFieldObj = schema()._extras.get(compiler().tablePkTag());
+			String pkFieldName = pkFieldObj == null ? null : pkFieldObj.toString();
+			if (pkFieldName != null && !pkFieldName.isBlank()) {
+				for (Entry<String, JsonProperty> e : schema().properties.entrySet()) {
+					if (e.getKey().equals(pkFieldName)) {
+						return e;
+					}
+				}
+				System.err.println("could not find pk property for name " + pkFieldName + "in table " + name);
+			}
+		}
+		return null;
 	}
+
+	/// call the consumer if a primary key property is set.
+	public void ifPkProperty(BiConsumer<String, JsonProperty> consumer) {
+		Entry<String, JsonProperty> pkData = pkProperty();
+		if (pkData != null) {
+			consumer.accept(pkData.getKey(), pkData.getValue());
+		}
+	}
+
+	public void addFields() {
+		schemaURL();
+		addFields(tableClass(), schema());
+		ifPkProperty((fieldName, _) -> {
+			JFieldVar f = tableClass().fields().get(fieldName);
+			if (f != null) {
+				applyPk(f);
+			}
+		});
+	}
+
+	@Getter(lazy = true)
+	private final JFieldVar schemaURL =
+			tableClass().field(JMod.PUBLIC_STATIC_FINAL, ref(String.class), "SCHEMAURL",
+					JExpr.lit(specification().jsonl.recordSchemaUrl));
 
 	protected void addFields(JDefinedClass cl, JsonProperty prop) {
 		for (Entry<String, JsonProperty> fieldEntry : prop.properties.entrySet()) {
 			String fieldName = fieldEntry.getKey();
 			JsonProperty fieldData = fieldEntry.getValue();
-			cl.field(JMod.PUBLIC, resolveType(cl, fieldData, fieldName), fieldName);
+			JFieldVar field = cl.field(JMod.PUBLIC, resolveType(cl, fieldData, fieldName), fieldName);
+			if (prop.format != null && !prop.format.isBlank()) {
+				field.javadoc().add("format : " + prop.format);
+			}
+			CrossResourceName crn = crossField(fieldName, fieldData.type);
+			if (crn != null) {
+				System.out.println("cross field " + cl.name() + "." + fieldName + " → " + crn.resourceName());
+				new JLazy(cl, compiler().resourceType(crn.resourceName()), crn.fieldName())
+						.init(JExpr.invoke(compiler().datasourceFieldName()).invoke(crn.resourceName()).invoke("byId")
+								.arg(field))
+				;
+			}
 		}
 	}
 
@@ -178,6 +235,25 @@ public class TableCompiler {
 
 	protected AbstractJType resolvePropertyType(JDefinedClass parent, JsonProperty prop, String fieldName) {
 		return _ref(Object.class);
+	}
+
+	/// find out if a property should also be a reference to a cross resource, using
+	/// PK and cross fields.
+	protected CrossResourceName crossField(String propertyName, JsonType propertyType) {
+		if (propertyName == null || propertyType == null) {
+			return null;
+		}
+		Entry<String, JsonProperty> pkData = pkProperty();
+		// PK property is not cross field
+		if (pkData != null && pkData.getKey().equals(propertyName)) {
+			return null;
+		} else {
+			return compiler().crossField(propertyName, propertyType.name().toLowerCase());
+		}
+	}
+
+	protected void applyPk(JFieldVar pkField) {
+		pkField.javadoc().add("PK field");
 	}
 
 	public void addLoader() {

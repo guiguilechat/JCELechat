@@ -1,24 +1,31 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.skinLicenses;
 
-import fr.guiguilechat.jcelechat.libs.httpsde.common.ACachedLinesFetcher;
+import fr.guiguilechat.jcelechat.libs.httpsde.common.caches.IntegerIndexCache;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.SDECatalog;
 
 public class LskinLicenses
-    extends ACachedLinesFetcher<EskinLicenses>
+    extends IntegerIndexCache<EskinLicenses>
 {
     private final SDECatalog datasource;
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261210T110753Z/skinLicenses.schema.json";
 
     public LskinLicenses(SDECatalog datasource) {
         super(EskinLicenses.class);
         this.datasource = datasource;
     }
 
+    protected int extractId(EskinLicenses object) {
+        return (object.licenseTypeID);
+    }
+
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261210T110753Z/skinLicenses.jsonl";
+        return "https://sde.evetech.net/tranquility/20261211T110725Z/skinLicenses.jsonl";
     }
 
     public SDECatalog datasource() {
         return datasource;
+    }
+
+    protected void postCreate(EskinLicenses o) {
+        o.catalog(datasource);
     }
 }

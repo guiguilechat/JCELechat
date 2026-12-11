@@ -6,6 +6,10 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 public class EmilitaryCampaignObjectives
     extends ACataloged
 {
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/militaryCampaignObjectives.schema.json";
+    /**
+     * PK field
+     */
     public String objectiveID;
     public EmilitaryCampaignObjectives.Annotations annotations;
     public String campaignID;

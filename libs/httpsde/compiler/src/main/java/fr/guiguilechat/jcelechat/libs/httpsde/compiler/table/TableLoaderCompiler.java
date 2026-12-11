@@ -1,5 +1,7 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiler.table;
 
+import java.util.Map.Entry;
+
 import com.helger.jcodemodel.AbstractJClass;
 import com.helger.jcodemodel.AbstractJType;
 import com.helger.jcodemodel.JDefinedClass;
@@ -7,11 +9,15 @@ import com.helger.jcodemodel.JExpr;
 import com.helger.jcodemodel.JFieldVar;
 import com.helger.jcodemodel.JMethod;
 import com.helger.jcodemodel.JMod;
+import com.helger.jcodemodel.JVar;
 import com.helger.jcodemodel.exceptions.JCodeModelException;
 
 import fr.guiguilechat.jcelechat.libs.httpsde.common.ACachedLinesFetcher;
+import fr.guiguilechat.jcelechat.libs.httpsde.common.caches.IntegerIndexCache;
+import fr.guiguilechat.jcelechat.libs.httpsde.common.caches.LongIndexCache;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiler.HttpSdeCompiler;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiler.root.TableSpec;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiler.table.schema.JsonProperty;
 import lombok.Getter;
 import lombok.RequiredArgsConstructor;
 import lombok.experimental.Accessors;
@@ -49,7 +55,38 @@ public class TableLoaderCompiler {
 	protected JDefinedClass makeLoaderClass() {
 		try {
 			JDefinedClass jdc = tableClass()._package()._class(JMod.PUBLIC, "L" + table().name());
-			jdc._extends(ref(ACachedLinesFetcher.class).narrow(table().tableClass()));
+
+			AbstractJClass parentClass = null;
+			Entry<String, JsonProperty> e = table().pkProperty();
+			if (e != null) {
+				switch (e.getValue().type) {
+				case INTEGER -> {
+					switch (e.getValue().format) {
+					case "int64" -> {
+						JMethod m = jdc.method(JMod.PROTECTED, _ref(long.class), "extractId");
+						JVar objParam = m.param(tableClass(), "object");
+						m.body()._return(JExpr.direct(objParam.name() + "." + e.getKey()));
+						parentClass = ref(LongIndexCache.class);
+					}
+					default -> {
+						JMethod m = jdc.method(JMod.PROTECTED, _ref(int.class), "extractId");
+						JVar objParam = m.param(tableClass(), "object");
+						m.body()._return(JExpr.direct(objParam.name() + "." + e.getKey()));
+						parentClass = ref(IntegerIndexCache.class);
+					}
+					}
+				}
+				default -> {
+					System.out.println(table().name() + " unknown pk type " + e.getValue().type);
+					parentClass = ref(ACachedLinesFetcher.class);
+				}
+				}
+			} else {
+				System.out.println(table().name() + " no pk found");
+				parentClass = ref(ACachedLinesFetcher.class);
+			}
+			jdc._extends(parentClass.narrow(table().tableClass()));
+
 			JMethod fetchURL = jdc.method(JMod.PROTECTED, ref(String.class), "fetchURL");
 			fetchURL.body()._return(JExpr.lit(specification().jsonl.url));
 			return jdc;
@@ -83,6 +120,16 @@ public class TableLoaderCompiler {
 	}
 
 	@Getter(lazy = true)
+	private final JMethod postCreate = makePostCreate();
+
+	protected JMethod makePostCreate() {
+		JMethod ret = loaderClass().method(JMod.PROTECTED, compiler().model().VOID, "postCreate");
+		JVar created = ret.param(table().tableClass(), "o");
+		ret.body().add(JExpr.invoke(created, compiler().datasourceFieldName()).arg(datasourceField()));
+		return ret;
+	}
+
+	@Getter(lazy = true)
 	private final JMethod refInDatasource = makeRefInDatasource();
 
 	protected JMethod makeRefInDatasource() {
@@ -100,8 +147,8 @@ public class TableLoaderCompiler {
 	public void addDataSource() {
 		constructor();
 		datasourceGetter();
+		postCreate();
 		refInDatasource();
-		schemaURL();
 	}
 
 	// @Getter(lazy = true)
@@ -110,9 +157,5 @@ public class TableLoaderCompiler {
 	// "RESOURCEURL",
 	// JExpr.lit(specification().jsonl.url));
 	//
-	@Getter(lazy = true)
-	private final JFieldVar schemaURL =
-			loaderClass().field(JMod.PUBLIC_STATIC_FINAL, ref(String.class), "SCHEMAURL",
-					JExpr.lit(specification().jsonl.recordSchemaUrl));
 
 }

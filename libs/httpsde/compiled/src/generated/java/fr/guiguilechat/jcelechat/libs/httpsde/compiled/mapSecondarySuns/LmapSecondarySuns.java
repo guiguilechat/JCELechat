@@ -1,24 +1,31 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.mapSecondarySuns;
 
-import fr.guiguilechat.jcelechat.libs.httpsde.common.ACachedLinesFetcher;
+import fr.guiguilechat.jcelechat.libs.httpsde.common.caches.IntegerIndexCache;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.SDECatalog;
 
 public class LmapSecondarySuns
-    extends ACachedLinesFetcher<EmapSecondarySuns>
+    extends IntegerIndexCache<EmapSecondarySuns>
 {
     private final SDECatalog datasource;
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261210T110753Z/mapSecondarySuns.schema.json";
 
     public LmapSecondarySuns(SDECatalog datasource) {
         super(EmapSecondarySuns.class);
         this.datasource = datasource;
     }
 
+    protected int extractId(EmapSecondarySuns object) {
+        return (object.sunID);
+    }
+
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261210T110753Z/mapSecondarySuns.jsonl";
+        return "https://sde.evetech.net/tranquility/20261211T110725Z/mapSecondarySuns.jsonl";
     }
 
     public SDECatalog datasource() {
         return datasource;
+    }
+
+    protected void postCreate(EmapSecondarySuns o) {
+        o.catalog(datasource);
     }
 }

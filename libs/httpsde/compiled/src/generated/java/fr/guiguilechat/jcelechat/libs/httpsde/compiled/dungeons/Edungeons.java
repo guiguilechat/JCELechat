@@ -5,6 +5,10 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 public class Edungeons
     extends ACataloged
 {
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/dungeons.schema.json";
+    /**
+     * PK field
+     */
     public int dungeonID;
     public Object[] allowedShipsList;
     public int archetypeID;

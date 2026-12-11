@@ -7,7 +7,6 @@ public class LcharacterTitles
     extends ACachedLinesFetcher<EcharacterTitles>
 {
     private final SDECatalog datasource;
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261210T110753Z/characterTitles.schema.json";
 
     public LcharacterTitles(SDECatalog datasource) {
         super(EcharacterTitles.class);
@@ -15,10 +14,14 @@ public class LcharacterTitles
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261210T110753Z/characterTitles.jsonl";
+        return "https://sde.evetech.net/tranquility/20261211T110725Z/characterTitles.jsonl";
     }
 
     public SDECatalog datasource() {
         return datasource;
+    }
+
+    protected void postCreate(EcharacterTitles o) {
+        o.catalog(datasource);
     }
 }

@@ -4,7 +4,6 @@ import java.util.ArrayList;
 import java.util.LinkedHashMap;
 import java.util.Map.Entry;
 
-import com.helger.jcodemodel.AbstractJType;
 import com.helger.jcodemodel.JCodeModel;
 import com.helger.jcodemodel.JDefinedClass;
 import com.helger.jcodemodel.JExpr;
@@ -20,6 +19,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiler.table.TableCompiler;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiler.table.schema.JsonProperty;
 import lombok.Getter;
 import lombok.RequiredArgsConstructor;
+import lombok.Setter;
 import lombok.experimental.Accessors;
 
 /// stateful builder
@@ -53,10 +53,12 @@ public class HttpSdeCompiler {
 	@Getter(lazy = true)
 	private final JDefinedClass aDataSourcedClass = makeADataSourcedClass();
 
+	private String datasourceFieldName = "catalog";
+
 	protected JDefinedClass makeADataSourcedClass() {
 		try {
 			JDefinedClass jdc = rootPackage()._class(JMod.PUBLIC | JMod.ABSTRACT, "ACataloged");
-			JFieldVar datasourceField = jdc.field(JMod.PRIVATE, dataSourceClass(), "catalog");
+			JFieldVar datasourceField = jdc.field(JMod.PRIVATE, dataSourceClass(), datasourceFieldName);
 
 			// datasource getter
 			jdc.method(JMod.PUBLIC, dataSourceClass(), "catalog").body()._return(datasourceField);
@@ -74,7 +76,7 @@ public class HttpSdeCompiler {
 	private final LinkedHashMap<String, TableCompiler> tableData = new LinkedHashMap<>();
 
 	/// get the class representing a root resource.
-	public AbstractJType resourceType(String resourceName) {
+	public JDefinedClass resourceType(String resourceName) {
 		return tableData().get(resourceName).tableClass();
 	}
 
@@ -140,6 +142,35 @@ public class HttpSdeCompiler {
 	protected void processTable(TableCompiler tc) {
 			tc.addFields();
 			tc.addLoader();
+	}
+
+	/// if present, the tag set on a table to specify the primary key field.
+	@Getter
+	@Setter
+	private String tablePkTag = "";
+
+	public static record FieldNameType(String propertyName, String propertyType) {
+
+	}
+
+	public static record CrossResourceName(String resourceName, String fieldName) {
+
+	}
+
+	private LinkedHashMap<FieldNameType, CrossResourceName> crossFields = new LinkedHashMap<>();
+
+	public void addCrossField(String propertyName, String propertyType, String resourceName, String fieldName) {
+		FieldNameType k = new FieldNameType(propertyName, propertyType.toLowerCase());
+		if (crossFields.containsKey(k)) {
+			throw new IllegalArgumentException("cross field already defined for key " + k);
+		}
+		crossFields().put(k, new CrossResourceName(resourceName, fieldName));
+	}
+
+	/// @return a cross field specification if present, or null if none.
+	public CrossResourceName crossField(String propertyName, String propertyType) {
+		CrossResourceName ret = crossFields.get(new FieldNameType(propertyName, propertyType));
+		return ret;
 	}
 
 }

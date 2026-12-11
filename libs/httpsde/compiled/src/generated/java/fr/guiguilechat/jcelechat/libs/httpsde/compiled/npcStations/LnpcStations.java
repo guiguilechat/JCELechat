@@ -1,24 +1,31 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.npcStations;
 
-import fr.guiguilechat.jcelechat.libs.httpsde.common.ACachedLinesFetcher;
+import fr.guiguilechat.jcelechat.libs.httpsde.common.caches.IntegerIndexCache;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.SDECatalog;
 
 public class LnpcStations
-    extends ACachedLinesFetcher<EnpcStations>
+    extends IntegerIndexCache<EnpcStations>
 {
     private final SDECatalog datasource;
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261210T110753Z/npcStations.schema.json";
 
     public LnpcStations(SDECatalog datasource) {
         super(EnpcStations.class);
         this.datasource = datasource;
     }
 
+    protected int extractId(EnpcStations object) {
+        return (object.stationID);
+    }
+
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261210T110753Z/npcStations.jsonl";
+        return "https://sde.evetech.net/tranquility/20261211T110725Z/npcStations.jsonl";
     }
 
     public SDECatalog datasource() {
         return datasource;
+    }
+
+    protected void postCreate(EnpcStations o) {
+        o.catalog(datasource);
     }
 }

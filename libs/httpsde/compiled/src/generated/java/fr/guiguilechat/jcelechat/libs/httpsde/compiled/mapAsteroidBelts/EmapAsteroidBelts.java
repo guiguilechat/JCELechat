@@ -2,10 +2,15 @@ package fr.guiguilechat.jcelechat.libs.httpsde.compiled.mapAsteroidBelts;
 
 import java.math.BigDecimal;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 
 public class EmapAsteroidBelts
     extends ACataloged
 {
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/mapAsteroidBelts.schema.json";
+    /**
+     * PK field
+     */
     public int asteroidBeltID;
     public int celestialIndex;
     public EmapAsteroidBelts.Localized uniqueName;
@@ -47,5 +52,22 @@ public class EmapAsteroidBelts
         public String spectralClass;
         public BigDecimal surfaceGravity;
         public BigDecimal temperature;
+    }
+
+    private volatile Etypes type;
+
+    public Etypes type() {
+        Etypes ret = this.type;
+        if (ret == null) {
+            synchronized (this)
+            {
+                ret = this.type;
+                if (ret == null) {
+                    ret = catalog().types().byId(typeID);
+                    this.type = ret;
+                }
+            }
+        }
+        return ret;
     }
 }

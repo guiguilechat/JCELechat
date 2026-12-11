@@ -1,24 +1,31 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.metaGroups;
 
-import fr.guiguilechat.jcelechat.libs.httpsde.common.ACachedLinesFetcher;
+import fr.guiguilechat.jcelechat.libs.httpsde.common.caches.IntegerIndexCache;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.SDECatalog;
 
 public class LmetaGroups
-    extends ACachedLinesFetcher<EmetaGroups>
+    extends IntegerIndexCache<EmetaGroups>
 {
     private final SDECatalog datasource;
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261210T110753Z/metaGroups.schema.json";
 
     public LmetaGroups(SDECatalog datasource) {
         super(EmetaGroups.class);
         this.datasource = datasource;
     }
 
+    protected int extractId(EmetaGroups object) {
+        return (object.metaGroupID);
+    }
+
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261210T110753Z/metaGroups.jsonl";
+        return "https://sde.evetech.net/tranquility/20261211T110725Z/metaGroups.jsonl";
     }
 
     public SDECatalog datasource() {
         return datasource;
+    }
+
+    protected void postCreate(EmetaGroups o) {
+        o.catalog(datasource);
     }
 }

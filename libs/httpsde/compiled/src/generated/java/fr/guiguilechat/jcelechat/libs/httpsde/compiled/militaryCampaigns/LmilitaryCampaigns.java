@@ -7,7 +7,6 @@ public class LmilitaryCampaigns
     extends ACachedLinesFetcher<EmilitaryCampaigns>
 {
     private final SDECatalog datasource;
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261210T110753Z/militaryCampaigns.schema.json";
 
     public LmilitaryCampaigns(SDECatalog datasource) {
         super(EmilitaryCampaigns.class);
@@ -15,10 +14,14 @@ public class LmilitaryCampaigns
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261210T110753Z/militaryCampaigns.jsonl";
+        return "https://sde.evetech.net/tranquility/20261211T110725Z/militaryCampaigns.jsonl";
     }
 
     public SDECatalog datasource() {
         return datasource;
+    }
+
+    protected void postCreate(EmilitaryCampaigns o) {
+        o.catalog(datasource);
     }
 }

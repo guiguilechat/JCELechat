@@ -5,6 +5,10 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 public class EindustryModifierSources
     extends ACataloged
 {
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/industryModifierSources.schema.json";
+    /**
+     * PK field
+     */
     public int typeID;
     public EindustryModifierSources.Activity copying;
     public EindustryModifierSources.Activity invention;

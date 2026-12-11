@@ -1,24 +1,31 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.landmarks;
 
-import fr.guiguilechat.jcelechat.libs.httpsde.common.ACachedLinesFetcher;
+import fr.guiguilechat.jcelechat.libs.httpsde.common.caches.IntegerIndexCache;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.SDECatalog;
 
 public class Llandmarks
-    extends ACachedLinesFetcher<Elandmarks>
+    extends IntegerIndexCache<Elandmarks>
 {
     private final SDECatalog datasource;
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261210T110753Z/landmarks.schema.json";
 
     public Llandmarks(SDECatalog datasource) {
         super(Elandmarks.class);
         this.datasource = datasource;
     }
 
+    protected int extractId(Elandmarks object) {
+        return (object.landmarkID);
+    }
+
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261210T110753Z/landmarks.jsonl";
+        return "https://sde.evetech.net/tranquility/20261211T110725Z/landmarks.jsonl";
     }
 
     public SDECatalog datasource() {
         return datasource;
+    }
+
+    protected void postCreate(Elandmarks o) {
+        o.catalog(datasource);
     }
 }
