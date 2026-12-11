@@ -15,6 +15,7 @@ import com.helger.jcodemodel.exceptions.JCodeModelException;
 import fr.guiguilechat.jcelechat.libs.httpsde.common.ACachedLinesFetcher;
 import fr.guiguilechat.jcelechat.libs.httpsde.common.caches.IntegerIndexCache;
 import fr.guiguilechat.jcelechat.libs.httpsde.common.caches.LongIndexCache;
+import fr.guiguilechat.jcelechat.libs.httpsde.common.caches.StringIndexCache;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiler.HttpSdeCompiler;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiler.root.TableSpec;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiler.table.schema.JsonProperty;
@@ -75,6 +76,12 @@ public class TableLoaderCompiler {
 						parentClass = ref(IntegerIndexCache.class);
 					}
 					}
+				}
+				case STRING -> {
+					JMethod m = jdc.method(JMod.PROTECTED, _ref(String.class), "extractId");
+					JVar objParam = m.param(tableClass(), "object");
+					m.body()._return(JExpr.direct(objParam.name() + "." + e.getKey()));
+					parentClass = ref(StringIndexCache.class);
 				}
 				default -> {
 					System.out.println(table().name() + " unknown pk type " + e.getValue().type);

@@ -1,16 +1,20 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.militaryCampaignObjectives;
 
-import fr.guiguilechat.jcelechat.libs.httpsde.common.ACachedLinesFetcher;
+import fr.guiguilechat.jcelechat.libs.httpsde.common.caches.StringIndexCache;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.SDECatalog;
 
 public class LmilitaryCampaignObjectives
-    extends ACachedLinesFetcher<EmilitaryCampaignObjectives>
+    extends StringIndexCache<EmilitaryCampaignObjectives>
 {
     private final SDECatalog datasource;
 
     public LmilitaryCampaignObjectives(SDECatalog datasource) {
         super(EmilitaryCampaignObjectives.class);
         this.datasource = datasource;
+    }
+
+    protected String extractId(EmilitaryCampaignObjectives object) {
+        return (object.objectiveID);
     }
 
     protected String fetchURL() {
