@@ -3,6 +3,7 @@ package fr.guiguilechat.jcelechat.libs.httpsde.compiled.npcCharacters;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ancestries.Eancestries;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.bloodlines.Ebloodlines;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.races.Eraces;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 
 public class EnpcCharacters
@@ -97,6 +98,23 @@ public class EnpcCharacters
                 if (ret == null) {
                     ret = catalog().bloodlines().byId(bloodlineID);
                     this.bloodline = ret;
+                }
+            }
+        }
+        return ret;
+    }
+
+    private volatile Eraces race;
+
+    public Eraces race() {
+        Eraces ret = this.race;
+        if (ret == null) {
+            synchronized (this)
+            {
+                ret = this.race;
+                if (ret == null) {
+                    ret = catalog().races().byId(raceID);
+                    this.race = ret;
                 }
             }
         }

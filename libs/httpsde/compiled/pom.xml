@@ -84,9 +84,14 @@
 										factionID:integer:factions:faction
 										groupID:integer:groups:group
 										iconID:integer:icons:icon
+										marketGroupID:integer:marketGroups:marketGroup
+										metaGroupID:integer:metaGroups:metaGroup
+										raceID:integer:races:race
 										regionID:integer:mapRegions:region
+										shipTreeGroupID:integer:shipTreeGroups:shipTreeGroup
 										solarSystemID:integer:mapSolarSystems:solarSystem
 										typeID:integer:types:type
+										variationParentTypeID:integer:types:variationParentType
 										</tableCrossFields>
 									</params>
 									<source>https://sde.evetech.net/tranquility/latest/</source>

@@ -2,6 +2,7 @@ package fr.guiguilechat.jcelechat.libs.httpsde.compiled.bloodlines;
 
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.icons.Eicons;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.races.Eraces;
 
 public class Ebloodlines
     extends ACataloged
@@ -44,6 +45,23 @@ public class Ebloodlines
                 if (ret == null) {
                     ret = catalog().icons().byId(iconID);
                     this.icon = ret;
+                }
+            }
+        }
+        return ret;
+    }
+
+    private volatile Eraces race;
+
+    public Eraces race() {
+        Eraces ret = this.race;
+        if (ret == null) {
+            synchronized (this)
+            {
+                ret = this.race;
+                if (ret == null) {
+                    ret = catalog().races().byId(raceID);
+                    this.race = ret;
                 }
             }
         }

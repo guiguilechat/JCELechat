@@ -2,6 +2,7 @@ package fr.guiguilechat.jcelechat.libs.httpsde.compiled.stationOperations;
 
 import java.math.BigDecimal;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.races.Eraces;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 
 public class EstationOperations
@@ -39,6 +40,23 @@ public class EstationOperations
     public class StationOperationsStationTypes {
         public int raceID;
         public int typeID;
+
+        private volatile Eraces race;
+
+        public Eraces race() {
+            Eraces ret = this.race;
+            if (ret == null) {
+                synchronized (this)
+                {
+                    ret = this.race;
+                    if (ret == null) {
+                        ret = catalog().races().byId(raceID);
+                        this.race = ret;
+                    }
+                }
+            }
+            return ret;
+        }
 
         private volatile Etypes type;
 

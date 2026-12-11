@@ -5,6 +5,10 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.factions.Efactions;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.groups.Egroups;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.icons.Eicons;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.marketGroups.EmarketGroups;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.metaGroups.EmetaGroups;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.races.Eraces;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.shipTreeGroups.EshipTreeGroups;
 
 public class Etypes
     extends ACataloged
@@ -95,6 +99,91 @@ public class Etypes
                 if (ret == null) {
                     ret = catalog().icons().byId(iconID);
                     this.icon = ret;
+                }
+            }
+        }
+        return ret;
+    }
+
+    private volatile EmarketGroups marketGroup;
+
+    public EmarketGroups marketGroup() {
+        EmarketGroups ret = this.marketGroup;
+        if (ret == null) {
+            synchronized (this)
+            {
+                ret = this.marketGroup;
+                if (ret == null) {
+                    ret = catalog().marketGroups().byId(marketGroupID);
+                    this.marketGroup = ret;
+                }
+            }
+        }
+        return ret;
+    }
+
+    private volatile EmetaGroups metaGroup;
+
+    public EmetaGroups metaGroup() {
+        EmetaGroups ret = this.metaGroup;
+        if (ret == null) {
+            synchronized (this)
+            {
+                ret = this.metaGroup;
+                if (ret == null) {
+                    ret = catalog().metaGroups().byId(metaGroupID);
+                    this.metaGroup = ret;
+                }
+            }
+        }
+        return ret;
+    }
+
+    private volatile Eraces race;
+
+    public Eraces race() {
+        Eraces ret = this.race;
+        if (ret == null) {
+            synchronized (this)
+            {
+                ret = this.race;
+                if (ret == null) {
+                    ret = catalog().races().byId(raceID);
+                    this.race = ret;
+                }
+            }
+        }
+        return ret;
+    }
+
+    private volatile EshipTreeGroups shipTreeGroup;
+
+    public EshipTreeGroups shipTreeGroup() {
+        EshipTreeGroups ret = this.shipTreeGroup;
+        if (ret == null) {
+            synchronized (this)
+            {
+                ret = this.shipTreeGroup;
+                if (ret == null) {
+                    ret = catalog().shipTreeGroups().byId(shipTreeGroupID);
+                    this.shipTreeGroup = ret;
+                }
+            }
+        }
+        return ret;
+    }
+
+    private volatile Etypes variationParentType;
+
+    public Etypes variationParentType() {
+        Etypes ret = this.variationParentType;
+        if (ret == null) {
+            synchronized (this)
+            {
+                ret = this.variationParentType;
+                if (ret == null) {
+                    ret = catalog().types().byId(variationParentTypeID);
+                    this.variationParentType = ret;
                 }
             }
         }
