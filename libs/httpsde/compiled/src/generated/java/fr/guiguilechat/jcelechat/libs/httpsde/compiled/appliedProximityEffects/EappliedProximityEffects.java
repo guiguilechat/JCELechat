@@ -1,5 +1,6 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.appliedProximityEffects;
 
+import java.math.BigDecimal;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 
 public class EappliedProximityEffects
@@ -10,7 +11,12 @@ public class EappliedProximityEffects
      * PK field
      */
     public int typeID;
-    public Object[] dbuffs;
+    public EappliedProximityEffects.AppliedProximityEffectsDbuffs[] dbuffs;
     public int delaySeconds;
     public int radius;
+
+    public class AppliedProximityEffectsDbuffs {
+        public int dbuffID;
+        public BigDecimal value;
+    }
 }

@@ -1,6 +1,8 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.blueprints;
 
+import java.math.BigDecimal;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 
 public class Eblueprints
     extends ACataloged
@@ -14,8 +16,8 @@ public class Eblueprints
     public int maxProductionLimit;
 
     public class Activity {
-        public Object[] materials;
-        public Object[] skills;
+        public Eblueprints.Material[] materials;
+        public Eblueprints.Skill[] skills;
         public int time;
     }
 
@@ -29,16 +31,105 @@ public class Eblueprints
     }
 
     public class InventionActivity {
-        public Object[] materials;
-        public Object[] products;
-        public Object[] skills;
+        public Eblueprints.Material[] materials;
+        public Eblueprints.InventionProduct[] products;
+        public Eblueprints.Skill[] skills;
         public int time;
     }
 
+    public class InventionProduct {
+        public BigDecimal probability;
+        public int quantity;
+        public int typeID;
+
+        private volatile Etypes type;
+
+        public Etypes type() {
+            Etypes ret = this.type;
+            if (ret == null) {
+                synchronized (this)
+                {
+                    ret = this.type;
+                    if (ret == null) {
+                        ret = catalog().types().byId(typeID);
+                        this.type = ret;
+                    }
+                }
+            }
+            return ret;
+        }
+    }
+
+    public class Material {
+        public int quantity;
+        public int typeID;
+
+        private volatile Etypes type;
+
+        public Etypes type() {
+            Etypes ret = this.type;
+            if (ret == null) {
+                synchronized (this)
+                {
+                    ret = this.type;
+                    if (ret == null) {
+                        ret = catalog().types().byId(typeID);
+                        this.type = ret;
+                    }
+                }
+            }
+            return ret;
+        }
+    }
+
+    public class Product {
+        public int quantity;
+        public int typeID;
+
+        private volatile Etypes type;
+
+        public Etypes type() {
+            Etypes ret = this.type;
+            if (ret == null) {
+                synchronized (this)
+                {
+                    ret = this.type;
+                    if (ret == null) {
+                        ret = catalog().types().byId(typeID);
+                        this.type = ret;
+                    }
+                }
+            }
+            return ret;
+        }
+    }
+
     public class ProductionActivity {
-        public Object[] materials;
-        public Object[] products;
-        public Object[] skills;
+        public Eblueprints.Material[] materials;
+        public Eblueprints.Product[] products;
+        public Eblueprints.Skill[] skills;
         public int time;
+    }
+
+    public class Skill {
+        public int level;
+        public int typeID;
+
+        private volatile Etypes type;
+
+        public Etypes type() {
+            Etypes ret = this.type;
+            if (ret == null) {
+                synchronized (this)
+                {
+                    ret = this.type;
+                    if (ret == null) {
+                        ret = catalog().types().byId(typeID);
+                        this.type = ret;
+                    }
+                }
+            }
+            return ret;
+        }
     }
 }

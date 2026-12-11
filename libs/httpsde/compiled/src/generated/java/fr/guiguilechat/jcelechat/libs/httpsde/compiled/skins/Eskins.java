@@ -14,7 +14,7 @@ public class Eskins
     public String internalName;
     public boolean isStructureSkin;
     public int skinMaterialID;
-    public Object[] types;
+    public int[] types;
     public boolean visibleSerenity;
     public boolean visibleTranquility;
 }

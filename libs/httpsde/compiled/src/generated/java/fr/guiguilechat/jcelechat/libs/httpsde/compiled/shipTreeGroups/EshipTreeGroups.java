@@ -11,13 +11,13 @@ public class EshipTreeGroups
      */
     public int groupID;
     public EshipTreeGroups.Localized description;
-    public Object[] elements;
+    public EshipTreeGroups.ShipTreeGroupsElements[] elements;
     public String icon;
     public String iconLarge;
     public String iconSmall;
     public String iconSmallNPC;
     public EshipTreeGroups.Localized name;
-    public Object[] preReqSkills;
+    public EshipTreeGroups.ShipTreeGroupsPreReqSkills[] preReqSkills;
 
     public class Localized {
         public String de;
@@ -28,5 +28,21 @@ public class EshipTreeGroups
         public String ko;
         public String ru;
         public String zh;
+    }
+
+    public class ShipTreeGroupsElements {
+        public int position;
+        public int elementID;
+    }
+
+    public class ShipTreeGroupsPreReqSkills {
+        public int factionID;
+        public EshipTreeGroups.ShipTreeGroupsPreReqSkillsSkills[] skills;
+    }
+
+    public class ShipTreeGroupsPreReqSkillsSkills {
+        public int skillTypeID;
+        public boolean display;
+        public int level;
     }
 }

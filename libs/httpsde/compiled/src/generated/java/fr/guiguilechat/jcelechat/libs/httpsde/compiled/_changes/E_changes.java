@@ -10,5 +10,22 @@ public class E_changes
      * PK field
      */
     public String comparedWith;
-    public Object[] tables;
+    public E_changes.Table[] tables;
+
+    public class Keys {
+        public long[] ints;
+        public String[] strings;
+    }
+
+    public class Table {
+        public String table;
+        public E_changes.Keys added;
+        public E_changes.Keys removed;
+        public E_changes.Keys changed;
+        public E_changes.Keys changedLocalization;
+        public boolean fileAdded;
+        public boolean fileRemoved;
+        public boolean fileRenamed;
+        public boolean schemaChanged;
+    }
 }

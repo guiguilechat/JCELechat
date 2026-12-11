@@ -1,6 +1,7 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.npcCharacters;
 
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 
 public class EnpcCharacters
     extends ACataloged
@@ -23,7 +24,7 @@ public class EnpcCharacters
     public int specialityID;
     public boolean gender;
     public EnpcCharacters.Localized name;
-    public Object[] skills;
+    public EnpcCharacters.NpcCharactersSkills[] skills;
     public String startDate;
     public boolean uniqueName;
 
@@ -43,5 +44,26 @@ public class EnpcCharacters
         public int divisionID;
         public boolean isLocator;
         public int level;
+    }
+
+    public class NpcCharactersSkills {
+        public int typeID;
+
+        private volatile Etypes type;
+
+        public Etypes type() {
+            Etypes ret = this.type;
+            if (ret == null) {
+                synchronized (this)
+                {
+                    ret = this.type;
+                    if (ret == null) {
+                        ret = catalog().types().byId(typeID);
+                        this.type = ret;
+                    }
+                }
+            }
+            return ret;
+        }
     }
 }

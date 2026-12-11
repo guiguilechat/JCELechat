@@ -12,12 +12,12 @@ public class EtypeLists
     public int typeListID;
     public EtypeLists.Localized displayDescription;
     public EtypeLists.Localized displayName;
-    public Object[] excludedCategoryIDs;
-    public Object[] excludedGroupIDs;
-    public Object[] excludedTypeIDs;
-    public Object[] includedCategoryIDs;
-    public Object[] includedGroupIDs;
-    public Object[] includedTypeIDs;
+    public int[] excludedCategoryIDs;
+    public int[] excludedGroupIDs;
+    public int[] excludedTypeIDs;
+    public int[] includedCategoryIDs;
+    public int[] includedGroupIDs;
+    public int[] includedTypeIDs;
     public String name;
 
     public class Localized {

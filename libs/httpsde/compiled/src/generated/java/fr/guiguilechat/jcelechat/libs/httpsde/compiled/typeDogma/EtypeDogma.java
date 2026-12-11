@@ -1,5 +1,6 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.typeDogma;
 
+import java.math.BigDecimal;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 
 public class EtypeDogma
@@ -10,6 +11,16 @@ public class EtypeDogma
      * PK field
      */
     public int typeID;
-    public Object[] dogmaAttributes;
-    public Object[] dogmaEffects;
+    public EtypeDogma.TypeDogmaDogmaAttributes[] dogmaAttributes;
+    public EtypeDogma.TypeDogmaDogmaEffects[] dogmaEffects;
+
+    public class TypeDogmaDogmaAttributes {
+        public int attributeID;
+        public BigDecimal value;
+    }
+
+    public class TypeDogmaDogmaEffects {
+        public int effectID;
+        public boolean isDefault;
+    }
 }

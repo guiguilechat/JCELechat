@@ -10,6 +10,17 @@ public class EtypeMaterials
      * PK field
      */
     public int typeID;
-    public Object[] materials;
-    public Object[] randomizedMaterials;
+    public EtypeMaterials.TypeMaterialsMaterials[] materials;
+    public EtypeMaterials.TypeMaterialsRandomizedMaterials[] randomizedMaterials;
+
+    public class TypeMaterialsMaterials {
+        public int materialTypeID;
+        public int quantity;
+    }
+
+    public class TypeMaterialsRandomizedMaterials {
+        public int materialTypeID;
+        public int quantityMax;
+        public int quantityMin;
+    }
 }

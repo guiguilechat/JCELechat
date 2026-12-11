@@ -14,8 +14,15 @@ public class EepicArcs
     public int arcRestartInterval;
     public int factionID;
     public int iconID;
-    public Object[] missions;
+    public EepicArcs.EpicArcsMissions[] missions;
     public EepicArcs.Localized name;
+
+    public class EpicArcsMissions {
+        public int missionID;
+        public int agentID;
+        public int failMissionID;
+        public int[] nextMissions;
+    }
 
     public class Localized {
         public String de;

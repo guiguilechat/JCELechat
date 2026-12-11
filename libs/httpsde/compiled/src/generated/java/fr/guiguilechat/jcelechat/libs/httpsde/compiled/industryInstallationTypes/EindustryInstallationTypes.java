@@ -10,5 +10,9 @@ public class EindustryInstallationTypes
      * PK field
      */
     public int typeID;
-    public Object[] assemblyLines;
+    public EindustryInstallationTypes.IndustryInstallationTypesAssemblyLines[] assemblyLines;
+
+    public class IndustryInstallationTypesAssemblyLines {
+        public int assemblyLineID;
+    }
 }

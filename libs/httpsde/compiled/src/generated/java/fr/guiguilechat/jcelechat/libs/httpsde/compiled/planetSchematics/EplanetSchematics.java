@@ -1,6 +1,7 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.planetSchematics;
 
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 
 public class EplanetSchematics
     extends ACataloged
@@ -12,8 +13,8 @@ public class EplanetSchematics
     public int schematicID;
     public int cycleTime;
     public EplanetSchematics.Localized name;
-    public Object[] pins;
-    public Object[] types;
+    public int[] pins;
+    public EplanetSchematics.PlanetSchematicsTypes[] types;
 
     public class Localized {
         public String de;
@@ -24,5 +25,28 @@ public class EplanetSchematics
         public String ko;
         public String ru;
         public String zh;
+    }
+
+    public class PlanetSchematicsTypes {
+        public int typeID;
+        public boolean isInput;
+        public int quantity;
+
+        private volatile Etypes type;
+
+        public Etypes type() {
+            Etypes ret = this.type;
+            if (ret == null) {
+                synchronized (this)
+                {
+                    ret = this.type;
+                    if (ret == null) {
+                        ret = catalog().types().byId(typeID);
+                        this.type = ret;
+                    }
+                }
+            }
+            return ret;
+        }
     }
 }

@@ -11,7 +11,7 @@ public class EshipTreeFactions
      */
     public int factionID;
     public EshipTreeFactions.Localized description;
-    public Object[] elements;
+    public EshipTreeFactions.ShipTreeFactionsElements[] elements;
     public String icon;
 
     public class Localized {
@@ -23,5 +23,10 @@ public class EshipTreeFactions
         public String ko;
         public String ru;
         public String zh;
+    }
+
+    public class ShipTreeFactionsElements {
+        public int position;
+        public int elementID;
     }
 }

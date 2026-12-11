@@ -1,6 +1,7 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.cloneGrades;
 
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 
 public class EcloneGrades
     extends ACataloged
@@ -11,5 +12,27 @@ public class EcloneGrades
      */
     public int cloneGradeID;
     public String name;
-    public Object[] skills;
+    public EcloneGrades.CloneGradesSkills[] skills;
+
+    public class CloneGradesSkills {
+        public int typeID;
+        public int level;
+
+        private volatile Etypes type;
+
+        public Etypes type() {
+            Etypes ret = this.type;
+            if (ret == null) {
+                synchronized (this)
+                {
+                    ret = this.type;
+                    if (ret == null) {
+                        ret = catalog().types().byId(typeID);
+                        this.type = ret;
+                    }
+                }
+            }
+            return ret;
+        }
+    }
 }

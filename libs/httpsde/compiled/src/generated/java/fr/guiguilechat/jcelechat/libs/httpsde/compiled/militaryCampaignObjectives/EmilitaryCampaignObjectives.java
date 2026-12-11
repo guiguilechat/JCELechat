@@ -14,7 +14,7 @@ public class EmilitaryCampaignObjectives
     public EmilitaryCampaignObjectives.Annotations annotations;
     public String campaignID;
     public String careerPath;
-    public Object[] contentTags;
+    public String[] contentTags;
     public EmilitaryCampaignObjectives.Configuration contributionMethodConfiguration;
     public EmilitaryCampaignObjectives.Issuer issuer;
     public long maxProgressPerParticipant;
@@ -37,7 +37,7 @@ public class EmilitaryCampaignObjectives
 
     public class Configuration {
         public String name;
-        public Object[] parameters;
+        public EmilitaryCampaignObjectives.Parameter[] parameters;
     }
 
     public class Issuer {
@@ -56,6 +56,20 @@ public class EmilitaryCampaignObjectives
         public String ko;
         public String ru;
         public String zh;
+    }
+
+    public class Matcher {
+        public EmilitaryCampaignObjectives.MatcherValues[] values;
+    }
+
+    public class MatcherValues {
+        public String valueType;
+        public String[] values;
+    }
+
+    public class Parameter {
+        public String key;
+        public EmilitaryCampaignObjectives.Matcher matcher;
     }
 
     public class Reward {

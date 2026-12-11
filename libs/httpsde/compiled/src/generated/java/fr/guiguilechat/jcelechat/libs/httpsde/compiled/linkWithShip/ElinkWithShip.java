@@ -15,7 +15,7 @@ public class ElinkWithShip
     public boolean canRelink;
     public BigDecimal characterEnergyCost;
     public int dbuffPostLinkDuration;
-    public Object[] dbuffs;
+    public ElinkWithShip.LinkWithShipDbuffs[] dbuffs;
     public boolean generateCynoInhibitor;
     public boolean keepDbuffDurationOnLinkBreak;
     public int linkDuration;
@@ -24,4 +24,9 @@ public class ElinkWithShip
     public int maxLinkRange;
     public boolean omegaOnly;
     public BigDecimal solarsystemInterferenceCost;
+
+    public class LinkWithShipDbuffs {
+        public int dbuffID;
+        public BigDecimal value;
+    }
 }

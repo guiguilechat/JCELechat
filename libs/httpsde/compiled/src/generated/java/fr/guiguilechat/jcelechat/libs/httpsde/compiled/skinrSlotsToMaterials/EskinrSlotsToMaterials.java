@@ -10,5 +10,10 @@ public class EskinrSlotsToMaterials
      * PK field
      */
     public int factionID;
-    public Object[] slots;
+    public EskinrSlotsToMaterials.SkinrSlotsToMaterialsSlots[] slots;
+
+    public class SkinrSlotsToMaterialsSlots {
+        public int materialID;
+        public int slotID;
+    }
 }

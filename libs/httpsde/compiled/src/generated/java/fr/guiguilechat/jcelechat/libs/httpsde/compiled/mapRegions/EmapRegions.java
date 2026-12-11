@@ -11,7 +11,7 @@ public class EmapRegions
      * PK field
      */
     public int regionID;
-    public Object[] constellationIDs;
+    public int[] constellationIDs;
     public EmapRegions.Localized description;
     public int factionID;
     public EmapRegions.Localized name;

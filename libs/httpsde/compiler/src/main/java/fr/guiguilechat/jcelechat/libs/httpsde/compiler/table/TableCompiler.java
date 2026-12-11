@@ -14,12 +14,14 @@ import java.util.Map.Entry;
 import java.util.function.BiConsumer;
 import java.util.zip.GZIPInputStream;
 
+import com.fasterxml.jackson.annotation.JsonAlias;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.helger.jcodemodel.AbstractJClass;
 import com.helger.jcodemodel.AbstractJType;
 import com.helger.jcodemodel.JDefinedClass;
 import com.helger.jcodemodel.JExpr;
 import com.helger.jcodemodel.JFieldVar;
+import com.helger.jcodemodel.JJavaName;
 import com.helger.jcodemodel.JMod;
 import com.helger.jcodemodel.JPackage;
 import com.helger.jcodemodel.exceptions.JCodeModelException;
@@ -170,7 +172,15 @@ public class TableCompiler {
 		for (Entry<String, JsonProperty> fieldEntry : prop.properties.entrySet()) {
 			String fieldName = fieldEntry.getKey();
 			JsonProperty fieldData = fieldEntry.getValue();
-			JFieldVar field = cl.field(JMod.PUBLIC, resolveType(cl, fieldData, fieldName), fieldName);
+			String fieldAlias = fieldName;
+			// check name validity
+			if (!JJavaName.isJavaIdentifier(fieldName)) {
+				fieldName = "_" + fieldName;
+			}
+			JFieldVar field = cl.field(JMod.PUBLIC, resolveType(cl, fieldName, fieldData), fieldName);
+			if (!fieldAlias.equals(fieldName)) {
+				field.annotate(JsonAlias.class).param(fieldAlias);
+			}
 			if (prop.format != null && !prop.format.isBlank()) {
 				field.javadoc().add("format : " + prop.format);
 			}
@@ -185,18 +195,18 @@ public class TableCompiler {
 		}
 	}
 
-	protected AbstractJType resolveType(JDefinedClass parent, JsonProperty prop, String fieldName) {
-		if (prop.$ref != null) {
-			return resolveRef(parent, prop.$ref);
+	protected AbstractJType resolveType(JDefinedClass parent, String fieldName, JsonProperty fieldData) {
+		if (fieldData.$ref != null) {
+			return resolveRef(parent, fieldData.$ref);
 		}
-		return switch (prop.type) {
-		case ARRAY -> resolveArrayType(parent, prop.items);
+		return switch (fieldData.type) {
+		case ARRAY -> resolveArrayType(parent, fieldData.items, fieldName);
 		case BOOLEAN -> _ref(boolean.class);
-		case INTEGER -> resolveIntegerType(prop.format);
+		case INTEGER -> resolveIntegerType(fieldData.format);
 		case NUMBER -> _ref(BigDecimal.class);
-		case OBJECT -> resolvePropertyType(parent, prop, fieldName);
+		case OBJECT -> resolveObjectType(parent, fieldData, fieldName);
 		case STRING -> _ref(String.class);
-		default -> throw new IllegalArgumentException("Unexpected value: " + prop.type);
+		default -> throw new IllegalArgumentException("Unexpected value: " + fieldData.type);
 		};
 	}
 
@@ -229,12 +239,19 @@ public class TableCompiler {
 		}
 	}
 
-	protected AbstractJType resolveArrayType(JDefinedClass parent, JsonArrayItems items) {
-		return _ref(Object.class).array();
+	protected AbstractJType resolveArrayType(JDefinedClass parent, JsonArrayItems items, String fieldName) {
+		AbstractJType componentType = resolveType(parent, fieldName, items);
+		return componentType.array();
 	}
 
-	protected AbstractJType resolvePropertyType(JDefinedClass parent, JsonProperty prop, String fieldName) {
-		return _ref(Object.class);
+	protected AbstractJType resolveObjectType(JDefinedClass parent, JsonProperty prop, String fieldName) {
+		try {
+			JDefinedClass cl = parent._class(JMod.PUBLIC, "O" + fieldName);
+			addFields(cl, prop);
+			return cl;
+		} catch (JCodeModelException e) {
+			throw new RuntimeException(e);
+		}
 	}
 
 	/// find out if a property should also be a reference to a cross resource, using

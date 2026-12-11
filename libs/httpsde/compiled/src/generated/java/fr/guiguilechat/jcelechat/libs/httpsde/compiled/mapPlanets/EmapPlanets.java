@@ -12,12 +12,12 @@ public class EmapPlanets
      * PK field
      */
     public int planetID;
-    public Object[] asteroidBeltIDs;
+    public int[] asteroidBeltIDs;
     public EmapPlanets.MapPlanetsAttributes attributes;
     public int celestialIndex;
-    public Object[] moonIDs;
+    public int[] moonIDs;
     public EmapPlanets.Localized uniqueName;
-    public Object[] npcStationIDs;
+    public int[] npcStationIDs;
     public int orbitID;
     public EmapPlanets.MapPlanetsPosition position;
     public long radius;

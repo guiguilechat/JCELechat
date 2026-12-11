@@ -2,6 +2,7 @@ package fr.guiguilechat.jcelechat.libs.httpsde.compiled.certificates;
 
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.groups.Egroups;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 
 public class Ecertificates
     extends ACataloged
@@ -14,8 +15,34 @@ public class Ecertificates
     public Ecertificates.Localized description;
     public int groupID;
     public Ecertificates.Localized name;
-    public Object[] recommendedFor;
-    public Object[] skillTypes;
+    public int[] recommendedFor;
+    public Ecertificates.CertificatesSkillTypes[] skillTypes;
+
+    public class CertificatesSkillTypes {
+        public int typeID;
+        public int advanced;
+        public int basic;
+        public int elite;
+        public int improved;
+        public int standard;
+
+        private volatile Etypes type;
+
+        public Etypes type() {
+            Etypes ret = this.type;
+            if (ret == null) {
+                synchronized (this)
+                {
+                    ret = this.type;
+                    if (ret == null) {
+                        ret = catalog().types().byId(typeID);
+                        this.type = ret;
+                    }
+                }
+            }
+            return ret;
+        }
+    }
 
     public class Localized {
         public String de;

@@ -17,7 +17,7 @@ public class Efactions
     public String flatLogo;
     public String flatLogoWithName;
     public int iconID;
-    public Object[] memberRaces;
+    public int[] memberRaces;
     public int militiaCorporationID;
     public Efactions.Localized name;
     public Efactions.Localized shortDescription;

@@ -1,5 +1,6 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.stationStandingsRestrictions;
 
+import java.math.BigDecimal;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 
 public class EstationStandingsRestrictions
@@ -10,5 +11,10 @@ public class EstationStandingsRestrictions
      * PK field
      */
     public int id;
-    public Object[] services;
+    public EstationStandingsRestrictions.StationStandingsRestrictionsServices[] services;
+
+    public class StationStandingsRestrictionsServices {
+        public int serviceID;
+        public BigDecimal standing;
+    }
 }

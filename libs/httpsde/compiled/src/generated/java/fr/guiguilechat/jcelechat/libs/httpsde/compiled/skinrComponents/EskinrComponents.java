@@ -1,6 +1,7 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.skinrComponents;
 
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 
 public class EskinrComponents
     extends ACataloged
@@ -10,7 +11,7 @@ public class EskinrComponents
      * PK field
      */
     public int componentID;
-    public Object[] associatedTypeIds;
+    public EskinrComponents.SkinrComponentsAssociatedTypeIDs[] associatedTypeIds;
     public int category;
     public String finish;
     public String iconFile;
@@ -31,6 +32,28 @@ public class EskinrComponents
         public String ko;
         public String ru;
         public String zh;
+    }
+
+    public class SkinrComponentsAssociatedTypeIDs {
+        public int licenseUsesGranted;
+        public int typeID;
+
+        private volatile Etypes type;
+
+        public Etypes type() {
+            Etypes ret = this.type;
+            if (ret == null) {
+                synchronized (this)
+                {
+                    ret = this.type;
+                    if (ret == null) {
+                        ret = catalog().types().byId(typeID);
+                        this.type = ret;
+                    }
+                }
+            }
+            return ret;
+        }
     }
 
     public class SkinrComponentsSequenceBinder {

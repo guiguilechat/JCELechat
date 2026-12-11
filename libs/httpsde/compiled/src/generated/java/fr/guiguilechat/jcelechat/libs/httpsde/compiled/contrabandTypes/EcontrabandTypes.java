@@ -1,5 +1,6 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.contrabandTypes;
 
+import java.math.BigDecimal;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 
 public class EcontrabandTypes
@@ -10,5 +11,13 @@ public class EcontrabandTypes
      * PK field
      */
     public int typeID;
-    public Object[] factions;
+    public EcontrabandTypes.ContrabandTypesFactions[] factions;
+
+    public class ContrabandTypesFactions {
+        public int factionID;
+        public BigDecimal attackMinSec;
+        public BigDecimal confiscateMinSec;
+        public BigDecimal fineByValue;
+        public BigDecimal standingLoss;
+    }
 }

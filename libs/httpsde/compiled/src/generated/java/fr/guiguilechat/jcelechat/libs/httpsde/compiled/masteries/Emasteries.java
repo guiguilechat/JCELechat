@@ -10,5 +10,10 @@ public class Emasteries
      * PK field
      */
     public int typeID;
-    public Object[] levels;
+    public Emasteries.MasteriesLevels[] levels;
+
+    public class MasteriesLevels {
+        public int level;
+        public int[] certificateIDs;
+    }
 }

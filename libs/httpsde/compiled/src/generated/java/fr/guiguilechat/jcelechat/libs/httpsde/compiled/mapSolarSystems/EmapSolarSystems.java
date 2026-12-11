@@ -14,15 +14,15 @@ public class EmapSolarSystems
     public boolean border;
     public int constellationID;
     public boolean corridor;
-    public Object[] disallowedAnchorCategories;
-    public Object[] disallowedAnchorGroups;
+    public int[] disallowedAnchorCategories;
+    public int[] disallowedAnchorGroups;
     public int factionID;
     public boolean fringe;
     public boolean hub;
     public boolean international;
     public BigDecimal luminosity;
     public EmapSolarSystems.Localized name;
-    public Object[] planetIDs;
+    public int[] planetIDs;
     public EmapSolarSystems.MapSolarSystemsPosition position;
     public EmapSolarSystems.MapSolarSystemsPosition2D position2D;
     public BigDecimal radius;
@@ -31,7 +31,7 @@ public class EmapSolarSystems
     public String securityClass;
     public BigDecimal securityStatus;
     public int starID;
-    public Object[] stargateIDs;
+    public int[] stargateIDs;
     public String visualEffect;
     public int wormholeClassID;
 

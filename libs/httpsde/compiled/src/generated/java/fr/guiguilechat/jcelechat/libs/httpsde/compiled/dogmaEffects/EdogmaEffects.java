@@ -1,6 +1,7 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.dogmaEffects;
 
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.groups.Egroups;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.icons.Eicons;
 
 public class EdogmaEffects
@@ -26,7 +27,7 @@ public class EdogmaEffects
     public boolean isAssistance;
     public boolean isOffensive;
     public boolean isWarpSafe;
-    public Object[] modifierInfo;
+    public EdogmaEffects.DogmaEffectsModifierInfo[] modifierInfo;
     public String name;
     public int npcActivationChanceAttributeID;
     public int npcUsageChanceAttributeID;
@@ -36,6 +37,34 @@ public class EdogmaEffects
     public boolean rangeChance;
     public int resistanceAttributeID;
     public int trackingSpeedAttributeID;
+
+    public class DogmaEffectsModifierInfo {
+        public String domain;
+        public int effectID;
+        public String func;
+        public int groupID;
+        public int modifiedAttributeID;
+        public int modifyingAttributeID;
+        public int operation;
+        public int skillTypeID;
+
+        private volatile Egroups group;
+
+        public Egroups group() {
+            Egroups ret = this.group;
+            if (ret == null) {
+                synchronized (this)
+                {
+                    ret = this.group;
+                    if (ret == null) {
+                        ret = catalog().groups().byId(groupID);
+                        this.group = ret;
+                    }
+                }
+            }
+            return ret;
+        }
+    }
 
     public class Localized {
         public String de;

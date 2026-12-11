@@ -10,5 +10,10 @@ public class EskinrTierThresholds
      * PK field
      */
     public int infoBubbleGroupID;
-    public Object[] tiers;
+    public EskinrTierThresholds.SkinrTierThresholdsTiers[] tiers;
+
+    public class SkinrTierThresholdsTiers {
+        public int level;
+        public int maxPoints;
+    }
 }

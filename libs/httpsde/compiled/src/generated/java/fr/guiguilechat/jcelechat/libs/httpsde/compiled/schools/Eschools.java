@@ -11,7 +11,7 @@ public class Eschools
      * PK field
      */
     public int schoolID;
-    public Object[] careerAgents;
+    public int[] careerAgents;
     public int careerID;
     public Eschools.Localized characterDescription;
     public int corporationID;
@@ -20,7 +20,7 @@ public class Eschools
     public boolean isStarterSpaceSchool;
     public Eschools.Localized name;
     public int raceID;
-    public Object[] startingStations;
+    public int[] startingStations;
     public Eschools.Localized title;
 
     public class Localized {

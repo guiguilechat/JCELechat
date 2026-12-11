@@ -15,7 +15,7 @@ public class EmapConstellations
     public EmapConstellations.Localized name;
     public EmapConstellations.MapConstellationsPosition position;
     public int regionID;
-    public Object[] solarSystemIDs;
+    public int[] solarSystemIDs;
     public int wormholeClassID;
 
     public class Localized {

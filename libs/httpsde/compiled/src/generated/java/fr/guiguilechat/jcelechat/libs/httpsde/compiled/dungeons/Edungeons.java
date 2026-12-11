@@ -10,7 +10,7 @@ public class Edungeons
      * PK field
      */
     public int dungeonID;
-    public Object[] allowedShipsList;
+    public int[] allowedShipsList;
     public int archetypeID;
     public Edungeons.Localized description;
     public int factionID;

@@ -10,10 +10,15 @@ public class EexpertSystems
      * PK field
      */
     public int typeID;
-    public Object[] associatedShipTypes;
+    public int[] associatedShipTypes;
     public int durationDays;
     public boolean hidden;
     public String internalName;
     public boolean retired;
-    public Object[] skillsGranted;
+    public EexpertSystems.ExpertSystemsSkillsGranted[] skillsGranted;
+
+    public class ExpertSystemsSkillsGranted {
+        public int typeID;
+        public int level;
+    }
 }

@@ -10,7 +10,7 @@ public class EindustryTargetFilters
      * PK field
      */
     public int targetFilterID;
-    public Object[] categoryIDs;
-    public Object[] groupIDs;
+    public int[] categoryIDs;
+    public int[] groupIDs;
     public String name;
 }

@@ -1,6 +1,7 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.dbuffCollections;
 
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.groups.Egroups;
 
 public class EdbuffCollections
     extends ACataloged
@@ -13,12 +14,47 @@ public class EdbuffCollections
     public String aggregateMode;
     public String developerDescription;
     public EdbuffCollections.Localized displayName;
-    public Object[] itemModifiers;
-    public Object[] locationGroupModifiers;
-    public Object[] locationModifiers;
-    public Object[] locationRequiredSkillModifiers;
+    public EdbuffCollections.DbuffCollectionsItemModifiers[] itemModifiers;
+    public EdbuffCollections.DbuffCollectionsLocationGroupModifiers[] locationGroupModifiers;
+    public EdbuffCollections.DbuffCollectionsLocationModifiers[] locationModifiers;
+    public EdbuffCollections.DbuffCollectionsLocationRequiredSkillModifiers[] locationRequiredSkillModifiers;
     public String operationName;
     public String showOutputValueInUI;
+
+    public class DbuffCollectionsItemModifiers {
+        public int dogmaAttributeID;
+    }
+
+    public class DbuffCollectionsLocationGroupModifiers {
+        public int dogmaAttributeID;
+        public int groupID;
+
+        private volatile Egroups group;
+
+        public Egroups group() {
+            Egroups ret = this.group;
+            if (ret == null) {
+                synchronized (this)
+                {
+                    ret = this.group;
+                    if (ret == null) {
+                        ret = catalog().groups().byId(groupID);
+                        this.group = ret;
+                    }
+                }
+            }
+            return ret;
+        }
+    }
+
+    public class DbuffCollectionsLocationModifiers {
+        public int dogmaAttributeID;
+    }
+
+    public class DbuffCollectionsLocationRequiredSkillModifiers {
+        public int dogmaAttributeID;
+        public int skillID;
+    }
 
     public class Localized {
         public String de;

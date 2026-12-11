@@ -14,7 +14,7 @@ public class Egraphics
     public String iconFolder;
     public String sofFactionName;
     public String sofHullName;
-    public Object[] sofLayout;
+    public String[] sofLayout;
     public int sofMaterialSetID;
     public String sofRaceName;
 }

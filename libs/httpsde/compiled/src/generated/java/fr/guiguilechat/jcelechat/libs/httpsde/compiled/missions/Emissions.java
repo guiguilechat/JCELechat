@@ -1,5 +1,6 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.missions;
 
+import java.math.BigDecimal;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 
 public class Emissions
@@ -14,13 +15,13 @@ public class Emissions
     public int corporationID;
     public Emissions.MissionsCourierMission courierMission;
     public int expirationTime;
-    public Object[] extraStandings;
+    public Emissions.MissionsExtraStandings[] extraStandings;
     public int factionID;
     public boolean hasStandingRewards;
     public int initialAgentGiftQuantity;
     public int initialAgentGiftTypeID;
     public Emissions.MissionsKillMission killMission;
-    public Object[] messages;
+    public Emissions.MissionsMessages[] messages;
     public Emissions.MissionsMissionRewards missionRewards;
     public Emissions.Localized name;
 
@@ -41,11 +42,21 @@ public class Emissions
         public int objectiveTypeID;
     }
 
+    public class MissionsExtraStandings {
+        public int factionID;
+        public BigDecimal standing;
+    }
+
     public class MissionsKillMission {
         public int dropItemInMissionContainer;
         public int dungeonID;
         public int objectiveQuantity;
         public int objectiveTypeID;
+    }
+
+    public class MissionsMessages {
+        public String kind;
+        public Emissions.Localized text;
     }
 
     public class MissionsMissionRewards {

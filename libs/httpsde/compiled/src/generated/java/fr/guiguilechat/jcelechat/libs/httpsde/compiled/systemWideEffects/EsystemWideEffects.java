@@ -1,5 +1,6 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.systemWideEffects;
 
+import java.math.BigDecimal;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 
 public class EsystemWideEffects
@@ -10,7 +11,12 @@ public class EsystemWideEffects
      * PK field
      */
     public int typeID;
-    public Object[] dbuffs;
+    public EsystemWideEffects.SystemWideEffectsDbuffs[] dbuffs;
     public int eligibleTypeListID;
     public int environmentTypeID;
+
+    public class SystemWideEffectsDbuffs {
+        public int dbuffID;
+        public BigDecimal value;
+    }
 }

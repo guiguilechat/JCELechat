@@ -10,5 +10,10 @@ public class EskinrComponentPointValues
      * PK field
      */
     public int categoryID;
-    public Object[] rarities;
+    public EskinrComponentPointValues.SkinrComponentPointValuesRarities[] rarities;
+
+    public class SkinrComponentPointValuesRarities {
+        public int rarityID;
+        public int points;
+    }
 }

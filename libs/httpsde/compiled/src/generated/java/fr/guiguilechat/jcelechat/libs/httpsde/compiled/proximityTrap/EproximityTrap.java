@@ -1,5 +1,6 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.proximityTrap;
 
+import java.math.BigDecimal;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 
 public class EproximityTrap
@@ -11,11 +12,16 @@ public class EproximityTrap
      */
     public int typeID;
     public int dbuffDuration;
-    public Object[] dbuffs;
+    public EproximityTrap.ProximityTrapDbuffs[] dbuffs;
     public int forceDecloakDuration;
     public int resetDelay;
     public boolean showPerimeterLights;
     public int triggerDelay;
     public int triggerFilterTypeListID;
     public int triggerRange;
+
+    public class ProximityTrapDbuffs {
+        public int dbuffID;
+        public BigDecimal value;
+    }
 }

@@ -1,5 +1,6 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.typeBonus;
 
+import java.math.BigDecimal;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.icons.Eicons;
 
@@ -12,9 +13,40 @@ public class EtypeBonus
      */
     public int typeID;
     public int iconID;
-    public Object[] miscBonuses;
-    public Object[] roleBonuses;
-    public Object[] types;
+    public EtypeBonus.TypeBonusMiscBonuses[] miscBonuses;
+    public EtypeBonus.Bonus[] roleBonuses;
+    public EtypeBonus.TypeBonusTypes[] types;
+
+    public class Bonus {
+        public BigDecimal bonus;
+        public EtypeBonus.Localized bonusText;
+        public int importance;
+        public int unitID;
+    }
+
+    public class Localized {
+        public String de;
+        public String en;
+        public String es;
+        public String fr;
+        public String ja;
+        public String ko;
+        public String ru;
+        public String zh;
+    }
+
+    public class TypeBonusMiscBonuses {
+        public BigDecimal bonus;
+        public EtypeBonus.Localized bonusText;
+        public int importance;
+        public boolean isPositive;
+        public int unitID;
+    }
+
+    public class TypeBonusTypes {
+        public int typeID;
+        public EtypeBonus.Bonus[] bonuses;
+    }
 
     private volatile Eicons icon;
 

@@ -11,5 +11,18 @@ public class E_schemaChangelog
      */
     public long afterBuildNumber;
     public String date;
-    public Object[] tables;
+    public E_schemaChangelog.ChangedTable[] tables;
+
+    public class ChangedField {
+        public String field;
+        public String change;
+        public String renamedFrom;
+    }
+
+    public class ChangedTable {
+        public String table;
+        public String change;
+        public String renamedFrom;
+        public E_schemaChangelog.ChangedField[] fields;
+    }
 }

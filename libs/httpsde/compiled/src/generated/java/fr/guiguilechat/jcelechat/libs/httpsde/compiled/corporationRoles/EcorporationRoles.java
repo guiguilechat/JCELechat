@@ -12,7 +12,7 @@ public class EcorporationRoles
     public int roleID;
     public EcorporationRoles.Localized description;
     public EcorporationRoles.Localized name;
-    public Object[] roleGroupIDs;
+    public int[] roleGroupIDs;
     public String shortName;
 
     public class Localized {

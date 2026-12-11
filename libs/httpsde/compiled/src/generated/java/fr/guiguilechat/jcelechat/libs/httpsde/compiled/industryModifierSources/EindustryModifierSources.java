@@ -18,18 +18,27 @@ public class EindustryModifierSources
     public EindustryModifierSources.Activity researchTime;
 
     public class Activity {
-        public Object[] cost;
-        public Object[] time;
+        public EindustryModifierSources.Modifier[] cost;
+        public EindustryModifierSources.Modifier[] time;
+    }
+
+    public class FilteredModifier {
+        public int dogmaAttributeID;
+        public int filterID;
     }
 
     public class ManufacturingActivity {
-        public Object[] cost;
-        public Object[] material;
-        public Object[] time;
+        public EindustryModifierSources.Modifier[] cost;
+        public EindustryModifierSources.FilteredModifier[] material;
+        public EindustryModifierSources.FilteredModifier[] time;
+    }
+
+    public class Modifier {
+        public int dogmaAttributeID;
     }
 
     public class ReactionActivity {
-        public Object[] material;
-        public Object[] time;
+        public EindustryModifierSources.FilteredModifier[] material;
+        public EindustryModifierSources.FilteredModifier[] time;
     }
 }

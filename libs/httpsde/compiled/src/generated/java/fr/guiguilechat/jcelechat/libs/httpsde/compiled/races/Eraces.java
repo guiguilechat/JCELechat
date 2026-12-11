@@ -2,6 +2,7 @@ package fr.guiguilechat.jcelechat.libs.httpsde.compiled.races;
 
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.icons.Eicons;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 
 public class Eraces
     extends ACataloged
@@ -15,7 +16,7 @@ public class Eraces
     public int iconID;
     public Eraces.Localized name;
     public int shipTypeID;
-    public Object[] skills;
+    public Eraces.RacesSkills[] skills;
 
     public class Localized {
         public String de;
@@ -26,6 +27,28 @@ public class Eraces
         public String ko;
         public String ru;
         public String zh;
+    }
+
+    public class RacesSkills {
+        public int typeID;
+        public int level;
+
+        private volatile Etypes type;
+
+        public Etypes type() {
+            Etypes ret = this.type;
+            if (ret == null) {
+                synchronized (this)
+                {
+                    ret = this.type;
+                    if (ret == null) {
+                        ret = catalog().types().byId(typeID);
+                        this.type = ret;
+                    }
+                }
+            }
+            return ret;
+        }
     }
 
     private volatile Eicons icon;

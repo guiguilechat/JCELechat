@@ -1,5 +1,6 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.dynamicItemAttributes;
 
+import java.math.BigDecimal;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 
 public class EdynamicItemAttributes
@@ -10,6 +11,18 @@ public class EdynamicItemAttributes
      * PK field
      */
     public int typeID;
-    public Object[] attributeIDs;
-    public Object[] inputOutputMapping;
+    public EdynamicItemAttributes.DynamicItemAttributesAttributeIDs[] attributeIDs;
+    public EdynamicItemAttributes.DynamicItemAttributesInputOutputMapping[] inputOutputMapping;
+
+    public class DynamicItemAttributesAttributeIDs {
+        public int attributeID;
+        public boolean highIsGood;
+        public BigDecimal max;
+        public BigDecimal min;
+    }
+
+    public class DynamicItemAttributesInputOutputMapping {
+        public int[] applicableTypes;
+        public int resultingType;
+    }
 }

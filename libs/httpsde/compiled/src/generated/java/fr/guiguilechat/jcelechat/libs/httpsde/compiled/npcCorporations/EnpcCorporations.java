@@ -3,6 +3,7 @@ package fr.guiguilechat.jcelechat.libs.httpsde.compiled.npcCorporations;
 import java.math.BigDecimal;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.icons.Eicons;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 
 public class EnpcCorporations
     extends ACataloged
@@ -12,22 +13,22 @@ public class EnpcCorporations
      * PK field
      */
     public int corporationID;
-    public Object[] allowedMemberRaces;
+    public int[] allowedMemberRaces;
     public int ceoID;
-    public Object[] corporationTrades;
+    public EnpcCorporations.NpcCorporationsCorporationTrades[] corporationTrades;
     public boolean deleted;
     public EnpcCorporations.Localized description;
-    public Object[] divisions;
+    public EnpcCorporations.NpcCorporationsDivisions[] divisions;
     public int enemyID;
-    public Object[] exchangeRates;
+    public EnpcCorporations.NpcCorporationsExchangeRates[] exchangeRates;
     public String extent;
     public int factionID;
     public int friendID;
     public boolean hasPlayerPersonnelManager;
     public int iconID;
     public int initialPrice;
-    public Object[] investors;
-    public Object[] lpOfferTables;
+    public EnpcCorporations.NpcCorporationsInvestors[] investors;
+    public int[] lpOfferTables;
     public int mainActivityID;
     public int memberLimit;
     public BigDecimal minSecurity;
@@ -54,6 +55,45 @@ public class EnpcCorporations
         public String ko;
         public String ru;
         public String zh;
+    }
+
+    public class NpcCorporationsCorporationTrades {
+        public int typeID;
+        public BigDecimal value;
+
+        private volatile Etypes type;
+
+        public Etypes type() {
+            Etypes ret = this.type;
+            if (ret == null) {
+                synchronized (this)
+                {
+                    ret = this.type;
+                    if (ret == null) {
+                        ret = catalog().types().byId(typeID);
+                        this.type = ret;
+                    }
+                }
+            }
+            return ret;
+        }
+    }
+
+    public class NpcCorporationsDivisions {
+        public int divisionID;
+        public int divisionNumber;
+        public int leaderID;
+        public int size;
+    }
+
+    public class NpcCorporationsExchangeRates {
+        public int corporationID;
+        public BigDecimal rate;
+    }
+
+    public class NpcCorporationsInvestors {
+        public int corporationID;
+        public int shares;
     }
 
     private volatile Eicons icon;

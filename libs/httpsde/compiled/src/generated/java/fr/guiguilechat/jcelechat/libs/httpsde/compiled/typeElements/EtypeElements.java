@@ -10,5 +10,10 @@ public class EtypeElements
      * PK field
      */
     public int typeID;
-    public Object[] elements;
+    public EtypeElements.TypeElementsElements[] elements;
+
+    public class TypeElementsElements {
+        public int position;
+        public int elementID;
+    }
 }

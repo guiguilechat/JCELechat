@@ -15,7 +15,7 @@ public class EmapMoons
     public EmapMoons.MapMoonsAttributes attributes;
     public int celestialIndex;
     public EmapMoons.Localized uniqueName;
-    public Object[] npcStationIDs;
+    public int[] npcStationIDs;
     public int orbitID;
     public int orbitIndex;
     public EmapMoons.MapMoonsPosition position;

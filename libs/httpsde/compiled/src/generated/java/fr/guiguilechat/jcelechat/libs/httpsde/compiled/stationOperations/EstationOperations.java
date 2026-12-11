@@ -2,6 +2,7 @@ package fr.guiguilechat.jcelechat.libs.httpsde.compiled.stationOperations;
 
 import java.math.BigDecimal;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 
 public class EstationOperations
     extends ACataloged
@@ -21,8 +22,8 @@ public class EstationOperations
     public EstationOperations.Localized operationName;
     public BigDecimal ratio;
     public BigDecimal researchFactor;
-    public Object[] services;
-    public Object[] stationTypes;
+    public int[] services;
+    public EstationOperations.StationOperationsStationTypes[] stationTypes;
 
     public class Localized {
         public String de;
@@ -33,5 +34,27 @@ public class EstationOperations
         public String ko;
         public String ru;
         public String zh;
+    }
+
+    public class StationOperationsStationTypes {
+        public int raceID;
+        public int typeID;
+
+        private volatile Etypes type;
+
+        public Etypes type() {
+            Etypes ret = this.type;
+            if (ret == null) {
+                synchronized (this)
+                {
+                    ret = this.type;
+                    if (ret == null) {
+                        ret = catalog().types().byId(typeID);
+                        this.type = ret;
+                    }
+                }
+            }
+            return ret;
+        }
     }
 }

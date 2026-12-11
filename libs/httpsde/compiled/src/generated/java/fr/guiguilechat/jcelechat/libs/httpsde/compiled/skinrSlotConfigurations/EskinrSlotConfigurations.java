@@ -11,8 +11,8 @@ public class EskinrSlotConfigurations
      */
     public int id;
     public boolean allowAllShips;
-    public Object[] config;
+    public int[] config;
     public String name;
     public int priority;
-    public Object[] ships;
+    public int[] ships;
 }

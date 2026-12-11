@@ -10,7 +10,7 @@ public class EskinrSlots
      * PK field
      */
     public int slotID;
-    public Object[] allowedDesignComponentCategories;
+    public int[] allowedDesignComponentCategories;
     public int category;
     public EskinrSlots.Localized name;
 
