@@ -2,6 +2,7 @@ package fr.guiguilechat.jcelechat.libs.httpsde.compiled.mapStargates;
 
 import java.math.BigDecimal;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.mapSolarSystems.EmapSolarSystems;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 
 public class EmapStargates
@@ -20,12 +21,46 @@ public class EmapStargates
     public class MapStargatesDestination {
         public int solarSystemID;
         public int stargateID;
+
+        private volatile EmapSolarSystems solarSystem;
+
+        public EmapSolarSystems solarSystem() {
+            EmapSolarSystems ret = this.solarSystem;
+            if (ret == null) {
+                synchronized (this)
+                {
+                    ret = this.solarSystem;
+                    if (ret == null) {
+                        ret = catalog().mapSolarSystems().byId(solarSystemID);
+                        this.solarSystem = ret;
+                    }
+                }
+            }
+            return ret;
+        }
     }
 
     public class MapStargatesPosition {
         public BigDecimal x;
         public BigDecimal y;
         public BigDecimal z;
+    }
+
+    private volatile EmapSolarSystems solarSystem;
+
+    public EmapSolarSystems solarSystem() {
+        EmapSolarSystems ret = this.solarSystem;
+        if (ret == null) {
+            synchronized (this)
+            {
+                ret = this.solarSystem;
+                if (ret == null) {
+                    ret = catalog().mapSolarSystems().byId(solarSystemID);
+                    this.solarSystem = ret;
+                }
+            }
+        }
+        return ret;
     }
 
     private volatile Etypes type;

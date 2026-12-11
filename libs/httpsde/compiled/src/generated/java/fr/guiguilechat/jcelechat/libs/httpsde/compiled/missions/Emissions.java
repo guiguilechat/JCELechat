@@ -2,6 +2,7 @@ package fr.guiguilechat.jcelechat.libs.httpsde.compiled.missions;
 
 import java.math.BigDecimal;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.dungeons.Edungeons;
 
 public class Emissions
     extends ACataloged
@@ -52,6 +53,23 @@ public class Emissions
         public int dungeonID;
         public int objectiveQuantity;
         public int objectiveTypeID;
+
+        private volatile Edungeons dungeon;
+
+        public Edungeons dungeon() {
+            Edungeons ret = this.dungeon;
+            if (ret == null) {
+                synchronized (this)
+                {
+                    ret = this.dungeon;
+                    if (ret == null) {
+                        ret = catalog().dungeons().byId(dungeonID);
+                        this.dungeon = ret;
+                    }
+                }
+            }
+            return ret;
+        }
     }
 
     public class MissionsMessages {

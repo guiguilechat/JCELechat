@@ -3,6 +3,7 @@ package fr.guiguilechat.jcelechat.libs.httpsde.compiled.npcCorporations;
 import java.math.BigDecimal;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.icons.Eicons;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.mapSolarSystems.EmapSolarSystems;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 
 public class EnpcCorporations
@@ -107,6 +108,23 @@ public class EnpcCorporations
                 if (ret == null) {
                     ret = catalog().icons().byId(iconID);
                     this.icon = ret;
+                }
+            }
+        }
+        return ret;
+    }
+
+    private volatile EmapSolarSystems solarSystem;
+
+    public EmapSolarSystems solarSystem() {
+        EmapSolarSystems ret = this.solarSystem;
+        if (ret == null) {
+            synchronized (this)
+            {
+                ret = this.solarSystem;
+                if (ret == null) {
+                    ret = catalog().mapSolarSystems().byId(solarSystemID);
+                    this.solarSystem = ret;
                 }
             }
         }

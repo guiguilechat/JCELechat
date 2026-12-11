@@ -75,8 +75,12 @@
 										<tablePkTag>x-sde-key</tablePkTag>
 										<tableCrossFields>
 										categoryID:integer:categories:category
+										constellationID:integer:mapConstellations:constellation
+										dungeonID:integer:dungeons:dungeon
 										groupID:integer:groups:group
 										iconID:integer:icons:icon
+										regionID:integer:mapRegions:region
+										solarSystemID:integer:mapSolarSystems:solarSystem
 										typeID:integer:types:type
 										</tableCrossFields>
 									</params>

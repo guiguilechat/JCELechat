@@ -2,6 +2,7 @@ package fr.guiguilechat.jcelechat.libs.httpsde.compiled.mapConstellations;
 
 import java.math.BigDecimal;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.mapRegions.EmapRegions;
 
 public class EmapConstellations
     extends ACataloged
@@ -33,5 +34,22 @@ public class EmapConstellations
         public BigDecimal x;
         public BigDecimal y;
         public BigDecimal z;
+    }
+
+    private volatile EmapRegions region;
+
+    public EmapRegions region() {
+        EmapRegions ret = this.region;
+        if (ret == null) {
+            synchronized (this)
+            {
+                ret = this.region;
+                if (ret == null) {
+                    ret = catalog().mapRegions().byId(regionID);
+                    this.region = ret;
+                }
+            }
+        }
+        return ret;
     }
 }
