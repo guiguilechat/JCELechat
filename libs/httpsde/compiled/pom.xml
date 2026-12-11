@@ -76,7 +76,9 @@
 										<tableCrossFields>
 										agentID:integer:npcCharacters:agent
 										ancestryID:integer:ancestries:ancestry
+										bloodlineID:integer:bloodlines:bloodline
 										categoryID:integer:categories:category
+										compressedTypeID:integer:types:compressedType
 										constellationID:integer:mapConstellations:constellation
 										dungeonID:integer:dungeons:dungeon
 										factionID:integer:factions:faction

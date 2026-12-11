@@ -1,6 +1,7 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.compressibleTypes;
 
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 
 public class EcompressibleTypes
     extends ACataloged
@@ -11,4 +12,21 @@ public class EcompressibleTypes
      */
     public int typeID;
     public int compressedTypeID;
+
+    private volatile Etypes compressedType;
+
+    public Etypes compressedType() {
+        Etypes ret = this.compressedType;
+        if (ret == null) {
+            synchronized (this)
+            {
+                ret = this.compressedType;
+                if (ret == null) {
+                    ret = catalog().types().byId(compressedTypeID);
+                    this.compressedType = ret;
+                }
+            }
+        }
+        return ret;
+    }
 }

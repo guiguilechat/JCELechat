@@ -2,6 +2,7 @@ package fr.guiguilechat.jcelechat.libs.httpsde.compiled.npcCharacters;
 
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ancestries.Eancestries;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.bloodlines.Ebloodlines;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 
 public class EnpcCharacters
@@ -79,6 +80,23 @@ public class EnpcCharacters
                 if (ret == null) {
                     ret = catalog().ancestries().byId(ancestryID);
                     this.ancestry = ret;
+                }
+            }
+        }
+        return ret;
+    }
+
+    private volatile Ebloodlines bloodline;
+
+    public Ebloodlines bloodline() {
+        Ebloodlines ret = this.bloodline;
+        if (ret == null) {
+            synchronized (this)
+            {
+                ret = this.bloodline;
+                if (ret == null) {
+                    ret = catalog().bloodlines().byId(bloodlineID);
+                    this.bloodline = ret;
                 }
             }
         }

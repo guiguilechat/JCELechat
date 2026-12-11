@@ -1,6 +1,7 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.ancestries;
 
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.bloodlines.Ebloodlines;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.icons.Eicons;
 
 public class Eancestries
@@ -31,6 +32,23 @@ public class Eancestries
         public String ko;
         public String ru;
         public String zh;
+    }
+
+    private volatile Ebloodlines bloodline;
+
+    public Ebloodlines bloodline() {
+        Ebloodlines ret = this.bloodline;
+        if (ret == null) {
+            synchronized (this)
+            {
+                ret = this.bloodline;
+                if (ret == null) {
+                    ret = catalog().bloodlines().byId(bloodlineID);
+                    this.bloodline = ret;
+                }
+            }
+        }
+        return ret;
     }
 
     private volatile Eicons icon;
