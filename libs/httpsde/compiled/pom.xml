@@ -74,6 +74,8 @@
 									<params>
 										<tablePkTag>x-sde-key</tablePkTag>
 										<tableCrossFields>
+										agentID:integer:npcCharacters:agent
+										ancestryID:integer:ancestries:ancestry
 										categoryID:integer:categories:category
 										constellationID:integer:mapConstellations:constellation
 										dungeonID:integer:dungeons:dungeon

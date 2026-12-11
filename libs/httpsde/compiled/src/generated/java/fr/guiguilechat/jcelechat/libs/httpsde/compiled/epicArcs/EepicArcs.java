@@ -3,6 +3,7 @@ package fr.guiguilechat.jcelechat.libs.httpsde.compiled.epicArcs;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.factions.Efactions;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.icons.Eicons;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.npcCharacters.EnpcCharacters;
 
 public class EepicArcs
     extends ACataloged
@@ -23,6 +24,23 @@ public class EepicArcs
         public int agentID;
         public int failMissionID;
         public int[] nextMissions;
+
+        private volatile EnpcCharacters agent;
+
+        public EnpcCharacters agent() {
+            EnpcCharacters ret = this.agent;
+            if (ret == null) {
+                synchronized (this)
+                {
+                    ret = this.agent;
+                    if (ret == null) {
+                        ret = catalog().npcCharacters().byId(agentID);
+                        this.agent = ret;
+                    }
+                }
+            }
+            return ret;
+        }
     }
 
     public class Localized {
