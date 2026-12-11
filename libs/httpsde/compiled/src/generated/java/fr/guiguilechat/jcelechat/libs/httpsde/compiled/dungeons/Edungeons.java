@@ -1,6 +1,7 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.dungeons;
 
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.factions.Efactions;
 
 public class Edungeons
     extends ACataloged
@@ -26,5 +27,22 @@ public class Edungeons
         public String ko;
         public String ru;
         public String zh;
+    }
+
+    private volatile Efactions faction;
+
+    public Efactions faction() {
+        Efactions ret = this.faction;
+        if (ret == null) {
+            synchronized (this)
+            {
+                ret = this.faction;
+                if (ret == null) {
+                    ret = catalog().factions().byId(factionID);
+                    this.faction = ret;
+                }
+            }
+        }
+        return ret;
     }
 }

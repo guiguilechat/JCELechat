@@ -3,6 +3,7 @@ package fr.guiguilechat.jcelechat.libs.httpsde.compiled.missions;
 import java.math.BigDecimal;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.dungeons.Edungeons;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.factions.Efactions;
 
 public class Emissions
     extends ACataloged
@@ -46,6 +47,23 @@ public class Emissions
     public class MissionsExtraStandings {
         public int factionID;
         public BigDecimal standing;
+
+        private volatile Efactions faction;
+
+        public Efactions faction() {
+            Efactions ret = this.faction;
+            if (ret == null) {
+                synchronized (this)
+                {
+                    ret = this.faction;
+                    if (ret == null) {
+                        ret = catalog().factions().byId(factionID);
+                        this.faction = ret;
+                    }
+                }
+            }
+            return ret;
+        }
     }
 
     public class MissionsKillMission {
@@ -91,5 +109,22 @@ public class Emissions
     public class MissionsMissionRewardsReward {
         public int rewardQuantity;
         public int rewardTypeID;
+    }
+
+    private volatile Efactions faction;
+
+    public Efactions faction() {
+        Efactions ret = this.faction;
+        if (ret == null) {
+            synchronized (this)
+            {
+                ret = this.faction;
+                if (ret == null) {
+                    ret = catalog().factions().byId(factionID);
+                    this.faction = ret;
+                }
+            }
+        }
+        return ret;
     }
 }

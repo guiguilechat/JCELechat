@@ -2,6 +2,7 @@ package fr.guiguilechat.jcelechat.libs.httpsde.compiled.mapSolarSystems;
 
 import java.math.BigDecimal;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.factions.Efactions;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.mapConstellations.EmapConstellations;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.mapRegions.EmapRegions;
 
@@ -70,6 +71,23 @@ public class EmapSolarSystems
                 if (ret == null) {
                     ret = catalog().mapConstellations().byId(constellationID);
                     this.constellation = ret;
+                }
+            }
+        }
+        return ret;
+    }
+
+    private volatile Efactions faction;
+
+    public Efactions faction() {
+        Efactions ret = this.faction;
+        if (ret == null) {
+            synchronized (this)
+            {
+                ret = this.faction;
+                if (ret == null) {
+                    ret = catalog().factions().byId(factionID);
+                    this.faction = ret;
                 }
             }
         }

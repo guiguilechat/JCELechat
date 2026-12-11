@@ -77,6 +77,7 @@
 										categoryID:integer:categories:category
 										constellationID:integer:mapConstellations:constellation
 										dungeonID:integer:dungeons:dungeon
+										factionID:integer:factions:faction
 										groupID:integer:groups:group
 										iconID:integer:icons:icon
 										regionID:integer:mapRegions:region

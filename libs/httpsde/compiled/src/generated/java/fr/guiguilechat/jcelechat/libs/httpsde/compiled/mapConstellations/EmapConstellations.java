@@ -2,6 +2,7 @@ package fr.guiguilechat.jcelechat.libs.httpsde.compiled.mapConstellations;
 
 import java.math.BigDecimal;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.factions.Efactions;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.mapRegions.EmapRegions;
 
 public class EmapConstellations
@@ -34,6 +35,23 @@ public class EmapConstellations
         public BigDecimal x;
         public BigDecimal y;
         public BigDecimal z;
+    }
+
+    private volatile Efactions faction;
+
+    public Efactions faction() {
+        Efactions ret = this.faction;
+        if (ret == null) {
+            synchronized (this)
+            {
+                ret = this.faction;
+                if (ret == null) {
+                    ret = catalog().factions().byId(factionID);
+                    this.faction = ret;
+                }
+            }
+        }
+        return ret;
     }
 
     private volatile EmapRegions region;

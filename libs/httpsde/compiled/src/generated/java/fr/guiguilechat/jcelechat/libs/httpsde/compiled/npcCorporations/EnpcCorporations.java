@@ -2,6 +2,7 @@ package fr.guiguilechat.jcelechat.libs.httpsde.compiled.npcCorporations;
 
 import java.math.BigDecimal;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.factions.Efactions;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.icons.Eicons;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.mapSolarSystems.EmapSolarSystems;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
@@ -95,6 +96,23 @@ public class EnpcCorporations
     public class NpcCorporationsInvestors {
         public int corporationID;
         public int shares;
+    }
+
+    private volatile Efactions faction;
+
+    public Efactions faction() {
+        Efactions ret = this.faction;
+        if (ret == null) {
+            synchronized (this)
+            {
+                ret = this.faction;
+                if (ret == null) {
+                    ret = catalog().factions().byId(factionID);
+                    this.faction = ret;
+                }
+            }
+        }
+        return ret;
     }
 
     private volatile Eicons icon;

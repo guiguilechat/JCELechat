@@ -1,6 +1,7 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.shipTreeGroups;
 
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.factions.Efactions;
 
 public class EshipTreeGroups
     extends ACataloged
@@ -38,6 +39,23 @@ public class EshipTreeGroups
     public class ShipTreeGroupsPreReqSkills {
         public int factionID;
         public EshipTreeGroups.ShipTreeGroupsPreReqSkillsSkills[] skills;
+
+        private volatile Efactions faction;
+
+        public Efactions faction() {
+            Efactions ret = this.faction;
+            if (ret == null) {
+                synchronized (this)
+                {
+                    ret = this.faction;
+                    if (ret == null) {
+                        ret = catalog().factions().byId(factionID);
+                        this.faction = ret;
+                    }
+                }
+            }
+            return ret;
+        }
     }
 
     public class ShipTreeGroupsPreReqSkillsSkills {
