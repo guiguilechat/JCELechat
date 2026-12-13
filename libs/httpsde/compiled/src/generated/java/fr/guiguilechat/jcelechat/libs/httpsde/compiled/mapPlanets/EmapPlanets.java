@@ -1,8 +1,11 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.mapPlanets;
 
 import java.math.BigDecimal;
+import java.util.List;
+import java.util.stream.IntStream;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.mapSolarSystems.EmapSolarSystems;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.npcStations.EnpcStations;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 
 public class EmapPlanets
@@ -64,6 +67,23 @@ public class EmapPlanets
         public String spectralClass;
         public BigDecimal surfaceGravity;
         public BigDecimal temperature;
+    }
+
+    private volatile List<EnpcStations> npcStations;
+
+    public List<EnpcStations> npcStations() {
+        List<EnpcStations> ret = this.npcStations;
+        if (ret == null) {
+            synchronized (this)
+            {
+                ret = this.npcStations;
+                if (ret == null) {
+                    ret = IntStream.of(npcStationIDs).mapToObj(catalog().npcStations()::byId).toList();
+                    this.npcStations = ret;
+                }
+            }
+        }
+        return ret;
     }
 
     private volatile EmapSolarSystems solarSystem;

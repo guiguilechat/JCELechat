@@ -1,6 +1,9 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.expertSystems;
 
+import java.util.List;
+import java.util.stream.IntStream;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 
 public class EexpertSystems
     extends ACataloged
@@ -20,5 +23,22 @@ public class EexpertSystems
     public class ExpertSystemsSkillsGranted {
         public int typeID;
         public int level;
+    }
+
+    private volatile List<Etypes> associatedShips;
+
+    public List<Etypes> associatedShips() {
+        List<Etypes> ret = this.associatedShips;
+        if (ret == null) {
+            synchronized (this)
+            {
+                ret = this.associatedShips;
+                if (ret == null) {
+                    ret = IntStream.of(associatedShipTypes).mapToObj(catalog().types()::byId).toList();
+                    this.associatedShips = ret;
+                }
+            }
+        }
+        return ret;
     }
 }

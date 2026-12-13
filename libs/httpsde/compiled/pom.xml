@@ -77,7 +77,7 @@
 										abilityID:integer:fighterAbilities:ability
 										agentID:integer:npcCharacters:agent
 										ancestryID:integer:ancestries:ancestry
-										associatedShipTypes:integer:types:associatedShipTypes
+										associatedShipTypes:integer:types:associatedShips
 										attributeID:integer:dogmaAttributes:attribute
 										bloodlineID:integer:bloodlines:bloodline
 										categoryID:integer:categories:category
@@ -100,6 +100,7 @@
 										marketGroupID:integer:marketGroups:marketGroup
 										materialTypeID:integer:typeMaterials:materialType
 										metaGroupID:integer:metaGroups:metaGroup
+										npcStationIDs:integer:npcStations:npcStations
 										raceID:integer:races:race
 										regionID:integer:mapRegions:region
 										shipTreeGroupID:integer:shipTreeGroups:shipTreeGroup
