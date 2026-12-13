@@ -1,6 +1,7 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.shipTreeFactions;
 
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.factions.Efactions;
 
 public class EshipTreeFactions
     extends ACataloged
@@ -28,5 +29,22 @@ public class EshipTreeFactions
     public class ShipTreeFactionsElements {
         public int position;
         public int elementID;
+    }
+
+    private volatile Efactions faction;
+
+    public Efactions faction() {
+        Efactions ret = this.faction;
+        if (ret == null) {
+            synchronized (this)
+            {
+                ret = this.faction;
+                if (ret == null) {
+                    ret = catalog().factions().byId(factionID);
+                    this.faction = ret;
+                }
+            }
+        }
+        return ret;
     }
 }

@@ -3,6 +3,7 @@ package fr.guiguilechat.jcelechat.libs.httpsde.compiled.systemWideEffects;
 import java.math.BigDecimal;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.dbuffCollections.EdbuffCollections;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 
 public class EsystemWideEffects
     extends ACataloged
@@ -36,5 +37,22 @@ public class EsystemWideEffects
             }
             return ret;
         }
+    }
+
+    private volatile Etypes type;
+
+    public Etypes type() {
+        Etypes ret = this.type;
+        if (ret == null) {
+            synchronized (this)
+            {
+                ret = this.type;
+                if (ret == null) {
+                    ret = catalog().types().byId(typeID);
+                    this.type = ret;
+                }
+            }
+        }
+        return ret;
     }
 }

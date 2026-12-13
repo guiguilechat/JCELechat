@@ -4,6 +4,7 @@ import java.math.BigDecimal;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.dogmaUnits.EdogmaUnits;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.icons.Eicons;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 
 public class EtypeBonus
     extends ACataloged
@@ -81,6 +82,40 @@ public class EtypeBonus
     public class TypeBonusTypes {
         public int typeID;
         public EtypeBonus.Bonus[] bonuses;
+
+        private volatile Etypes type;
+
+        public Etypes type() {
+            Etypes ret = this.type;
+            if (ret == null) {
+                synchronized (this)
+                {
+                    ret = this.type;
+                    if (ret == null) {
+                        ret = catalog().types().byId(typeID);
+                        this.type = ret;
+                    }
+                }
+            }
+            return ret;
+        }
+    }
+
+    private volatile Etypes type;
+
+    public Etypes type() {
+        Etypes ret = this.type;
+        if (ret == null) {
+            synchronized (this)
+            {
+                ret = this.type;
+                if (ret == null) {
+                    ret = catalog().types().byId(typeID);
+                    this.type = ret;
+                }
+            }
+        }
+        return ret;
     }
 
     private volatile Eicons icon;

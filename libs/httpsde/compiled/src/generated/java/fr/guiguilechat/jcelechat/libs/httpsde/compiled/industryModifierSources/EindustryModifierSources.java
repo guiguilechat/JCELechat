@@ -1,6 +1,7 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.industryModifierSources;
 
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 
 public class EindustryModifierSources
     extends ACataloged
@@ -40,5 +41,22 @@ public class EindustryModifierSources
     public class ReactionActivity {
         public EindustryModifierSources.FilteredModifier[] material;
         public EindustryModifierSources.FilteredModifier[] time;
+    }
+
+    private volatile Etypes type;
+
+    public Etypes type() {
+        Etypes ret = this.type;
+        if (ret == null) {
+            synchronized (this)
+            {
+                ret = this.type;
+                if (ret == null) {
+                    ret = catalog().types().byId(typeID);
+                    this.type = ret;
+                }
+            }
+        }
+        return ret;
     }
 }

@@ -2,6 +2,7 @@ package fr.guiguilechat.jcelechat.libs.httpsde.compiled.shipTreeGroups;
 
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.factions.Efactions;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.groups.Egroups;
 
 public class EshipTreeGroups
     extends ACataloged
@@ -62,5 +63,22 @@ public class EshipTreeGroups
         public int skillTypeID;
         public boolean display;
         public int level;
+    }
+
+    private volatile Egroups group;
+
+    public Egroups group() {
+        Egroups ret = this.group;
+        if (ret == null) {
+            synchronized (this)
+            {
+                ret = this.group;
+                if (ret == null) {
+                    ret = catalog().groups().byId(groupID);
+                    this.group = ret;
+                }
+            }
+        }
+        return ret;
     }
 }

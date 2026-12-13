@@ -2,6 +2,7 @@ package fr.guiguilechat.jcelechat.libs.httpsde.compiled.metenoxMoonDrill;
 
 import java.math.BigDecimal;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 
 public class EmetenoxMoonDrill
     extends ACataloged
@@ -14,4 +15,21 @@ public class EmetenoxMoonDrill
     public int miningCycleTime;
     public BigDecimal miningEfficiency;
     public int reagentsConsumedPerCycle;
+
+    private volatile Etypes type;
+
+    public Etypes type() {
+        Etypes ret = this.type;
+        if (ret == null) {
+            synchronized (this)
+            {
+                ret = this.type;
+                if (ret == null) {
+                    ret = catalog().types().byId(typeID);
+                    this.type = ret;
+                }
+            }
+        }
+        return ret;
+    }
 }

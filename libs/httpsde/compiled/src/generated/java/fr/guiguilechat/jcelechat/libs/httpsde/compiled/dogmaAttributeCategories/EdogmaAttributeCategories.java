@@ -1,6 +1,7 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.dogmaAttributeCategories;
 
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.categories.Ecategories;
 
 public class EdogmaAttributeCategories
     extends ACataloged
@@ -12,4 +13,21 @@ public class EdogmaAttributeCategories
     public int categoryID;
     public String description;
     public String name;
+
+    private volatile Ecategories category;
+
+    public Ecategories category() {
+        Ecategories ret = this.category;
+        if (ret == null) {
+            synchronized (this)
+            {
+                ret = this.category;
+                if (ret == null) {
+                    ret = catalog().categories().byId(categoryID);
+                    this.category = ret;
+                }
+            }
+        }
+        return ret;
+    }
 }

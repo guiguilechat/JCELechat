@@ -4,6 +4,7 @@ import java.math.BigDecimal;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.dogmaAttributes.EdogmaAttributes;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.dogmaEffects.EdogmaEffects;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 
 public class EtypeDogma
     extends ACataloged
@@ -58,5 +59,22 @@ public class EtypeDogma
             }
             return ret;
         }
+    }
+
+    private volatile Etypes type;
+
+    public Etypes type() {
+        Etypes ret = this.type;
+        if (ret == null) {
+            synchronized (this)
+            {
+                ret = this.type;
+                if (ret == null) {
+                    ret = catalog().types().byId(typeID);
+                    this.type = ret;
+                }
+            }
+        }
+        return ret;
     }
 }

@@ -3,6 +3,7 @@ package fr.guiguilechat.jcelechat.libs.httpsde.compiled.controlTowerResources;
 import java.math.BigDecimal;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.factions.Efactions;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 
 public class EcontrolTowerResources
     extends ACataloged
@@ -37,5 +38,22 @@ public class EcontrolTowerResources
             }
             return ret;
         }
+    }
+
+    private volatile Etypes type;
+
+    public Etypes type() {
+        Etypes ret = this.type;
+        if (ret == null) {
+            synchronized (this)
+            {
+                ret = this.type;
+                if (ret == null) {
+                    ret = catalog().types().byId(typeID);
+                    this.type = ret;
+                }
+            }
+        }
+        return ret;
     }
 }

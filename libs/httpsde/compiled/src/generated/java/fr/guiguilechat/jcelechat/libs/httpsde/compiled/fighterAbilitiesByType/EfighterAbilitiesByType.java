@@ -2,6 +2,7 @@ package fr.guiguilechat.jcelechat.libs.httpsde.compiled.fighterAbilitiesByType;
 
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.fighterAbilities.EfighterAbilities;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 
 public class EfighterAbilitiesByType
     extends ACataloged
@@ -83,5 +84,22 @@ public class EfighterAbilitiesByType
     public class FighterAbilitiesByTypeAbilitySlot2Charges {
         public int chargeCount;
         public int rearmTimeSeconds;
+    }
+
+    private volatile Etypes type;
+
+    public Etypes type() {
+        Etypes ret = this.type;
+        if (ret == null) {
+            synchronized (this)
+            {
+                ret = this.type;
+                if (ret == null) {
+                    ret = catalog().types().byId(typeID);
+                    this.type = ret;
+                }
+            }
+        }
+        return ret;
     }
 }

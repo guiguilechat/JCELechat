@@ -284,13 +284,18 @@ public class TableCompiler {
 		if (propertyName == null || propertyType == null) {
 			return null;
 		}
-		Entry<String, JsonProperty> pkData = pkProperty();
-		// PK property is not cross field
-		if (pkData != null && pkData.getKey().equals(propertyName)) {
-			return null;
-		} else {
-			return compiler().crossField(propertyName, propertyType.name().toLowerCase());
+		CrossResourceName ret = compiler().crossField(propertyName, propertyType.name().toLowerCase());
+		if (ret == null) {
+			return ret;
 		}
+		Entry<String, JsonProperty> pkData = pkProperty();
+		// PK property is not cross field, unless refering a different resource
+		if (pkData != null
+				&& pkData.getKey().equals(propertyName)
+				&& ret.resourceName().equals(name())) {
+			return null;
+		}
+		return ret;
 	}
 
 	protected void applyPk(JFieldVar pkField) {

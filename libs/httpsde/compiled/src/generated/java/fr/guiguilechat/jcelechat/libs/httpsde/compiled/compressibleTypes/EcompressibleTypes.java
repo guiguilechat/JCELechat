@@ -13,6 +13,23 @@ public class EcompressibleTypes
     public int typeID;
     public int compressedTypeID;
 
+    private volatile Etypes type;
+
+    public Etypes type() {
+        Etypes ret = this.type;
+        if (ret == null) {
+            synchronized (this)
+            {
+                ret = this.type;
+                if (ret == null) {
+                    ret = catalog().types().byId(typeID);
+                    this.type = ret;
+                }
+            }
+        }
+        return ret;
+    }
+
     private volatile Etypes compressedType;
 
     public Etypes compressedType() {

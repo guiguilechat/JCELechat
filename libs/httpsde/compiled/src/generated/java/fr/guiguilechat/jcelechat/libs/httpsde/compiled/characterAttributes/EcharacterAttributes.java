@@ -1,6 +1,7 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.characterAttributes;
 
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.dogmaAttributes.EdogmaAttributes;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.icons.Eicons;
 
 public class EcharacterAttributes
@@ -26,6 +27,23 @@ public class EcharacterAttributes
         public String ko;
         public String ru;
         public String zh;
+    }
+
+    private volatile EdogmaAttributes attribute;
+
+    public EdogmaAttributes attribute() {
+        EdogmaAttributes ret = this.attribute;
+        if (ret == null) {
+            synchronized (this)
+            {
+                ret = this.attribute;
+                if (ret == null) {
+                    ret = catalog().dogmaAttributes().byId(attributeID);
+                    this.attribute = ret;
+                }
+            }
+        }
+        return ret;
     }
 
     private volatile Eicons icon;

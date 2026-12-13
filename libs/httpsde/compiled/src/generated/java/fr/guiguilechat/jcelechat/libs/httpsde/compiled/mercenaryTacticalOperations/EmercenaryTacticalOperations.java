@@ -1,6 +1,7 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.mercenaryTacticalOperations;
 
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.dungeons.Edungeons;
 
 public class EmercenaryTacticalOperations
     extends ACataloged
@@ -25,5 +26,22 @@ public class EmercenaryTacticalOperations
         public String ko;
         public String ru;
         public String zh;
+    }
+
+    private volatile Edungeons dungeon;
+
+    public Edungeons dungeon() {
+        Edungeons ret = this.dungeon;
+        if (ret == null) {
+            synchronized (this)
+            {
+                ret = this.dungeon;
+                if (ret == null) {
+                    ret = catalog().dungeons().byId(dungeonID);
+                    this.dungeon = ret;
+                }
+            }
+        }
+        return ret;
     }
 }
