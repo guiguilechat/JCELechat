@@ -77,7 +77,11 @@ public class HttpSdeCompiler {
 
 	/// get the class representing a root resource.
 	public JDefinedClass resourceType(String resourceName) {
-		return tableData().get(resourceName).tableClass();
+		TableCompiler t = tableData().get(resourceName);
+		if (t == null) {
+			throw new NullPointerException("no matching resource for name " + resourceName);
+		}
+		return t.tableClass();
 	}
 
 	///

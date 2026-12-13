@@ -2,6 +2,7 @@ package fr.guiguilechat.jcelechat.libs.httpsde.compiled.typeBonus;
 
 import java.math.BigDecimal;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.dogmaUnits.EdogmaUnits;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.icons.Eicons;
 
 public class EtypeBonus
@@ -22,6 +23,23 @@ public class EtypeBonus
         public EtypeBonus.Localized bonusText;
         public int importance;
         public int unitID;
+
+        private volatile EdogmaUnits unit;
+
+        public EdogmaUnits unit() {
+            EdogmaUnits ret = this.unit;
+            if (ret == null) {
+                synchronized (this)
+                {
+                    ret = this.unit;
+                    if (ret == null) {
+                        ret = catalog().dogmaUnits().byId(unitID);
+                        this.unit = ret;
+                    }
+                }
+            }
+            return ret;
+        }
     }
 
     public class Localized {
@@ -41,6 +59,23 @@ public class EtypeBonus
         public int importance;
         public boolean isPositive;
         public int unitID;
+
+        private volatile EdogmaUnits unit;
+
+        public EdogmaUnits unit() {
+            EdogmaUnits ret = this.unit;
+            if (ret == null) {
+                synchronized (this)
+                {
+                    ret = this.unit;
+                    if (ret == null) {
+                        ret = catalog().dogmaUnits().byId(unitID);
+                        this.unit = ret;
+                    }
+                }
+            }
+            return ret;
+        }
     }
 
     public class TypeBonusTypes {

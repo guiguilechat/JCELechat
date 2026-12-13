@@ -2,6 +2,7 @@ package fr.guiguilechat.jcelechat.libs.httpsde.compiled.dogmaAttributes;
 
 import java.math.BigDecimal;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.dogmaUnits.EdogmaUnits;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.icons.Eicons;
 
 public class EdogmaAttributes
@@ -52,6 +53,23 @@ public class EdogmaAttributes
                 if (ret == null) {
                     ret = catalog().icons().byId(iconID);
                     this.icon = ret;
+                }
+            }
+        }
+        return ret;
+    }
+
+    private volatile EdogmaUnits unit;
+
+    public EdogmaUnits unit() {
+        EdogmaUnits ret = this.unit;
+        if (ret == null) {
+            synchronized (this)
+            {
+                ret = this.unit;
+                if (ret == null) {
+                    ret = catalog().dogmaUnits().byId(unitID);
+                    this.unit = ret;
                 }
             }
         }

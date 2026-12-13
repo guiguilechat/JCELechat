@@ -2,6 +2,7 @@ package fr.guiguilechat.jcelechat.libs.httpsde.compiled.dynamicItemAttributes;
 
 import java.math.BigDecimal;
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.dogmaAttributes.EdogmaAttributes;
 
 public class EdynamicItemAttributes
     extends ACataloged
@@ -19,6 +20,23 @@ public class EdynamicItemAttributes
         public boolean highIsGood;
         public BigDecimal max;
         public BigDecimal min;
+
+        private volatile EdogmaAttributes attribute;
+
+        public EdogmaAttributes attribute() {
+            EdogmaAttributes ret = this.attribute;
+            if (ret == null) {
+                synchronized (this)
+                {
+                    ret = this.attribute;
+                    if (ret == null) {
+                        ret = catalog().dogmaAttributes().byId(attributeID);
+                        this.attribute = ret;
+                    }
+                }
+            }
+            return ret;
+        }
     }
 
     public class DynamicItemAttributesInputOutputMapping {

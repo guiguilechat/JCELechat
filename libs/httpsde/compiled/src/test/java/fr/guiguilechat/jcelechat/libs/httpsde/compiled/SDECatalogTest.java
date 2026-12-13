@@ -18,6 +18,7 @@ public class SDECatalogTest {
 				.println(tritanium.name.en + " found with volume " + tritanium.volume + " in group " + tritanium.group().name.en
 				+ " in cat " + tritanium.group().category().name.en);
 
+
 	}
 
 }

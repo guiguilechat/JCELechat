@@ -1,6 +1,7 @@
 package fr.guiguilechat.jcelechat.libs.httpsde.compiled.fighterAbilitiesByType;
 
 import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
+import fr.guiguilechat.jcelechat.libs.httpsde.compiled.fighterAbilities.EfighterAbilities;
 
 public class EfighterAbilitiesByType
     extends ACataloged
@@ -16,16 +17,67 @@ public class EfighterAbilitiesByType
 
     public class FighterAbilitiesByTypeAbilitySlot0 {
         public int abilityID;
+
+        private volatile EfighterAbilities ability;
+
+        public EfighterAbilities ability() {
+            EfighterAbilities ret = this.ability;
+            if (ret == null) {
+                synchronized (this)
+                {
+                    ret = this.ability;
+                    if (ret == null) {
+                        ret = catalog().fighterAbilities().byId(abilityID);
+                        this.ability = ret;
+                    }
+                }
+            }
+            return ret;
+        }
     }
 
     public class FighterAbilitiesByTypeAbilitySlot1 {
         public int abilityID;
         public int cooldownSeconds;
+
+        private volatile EfighterAbilities ability;
+
+        public EfighterAbilities ability() {
+            EfighterAbilities ret = this.ability;
+            if (ret == null) {
+                synchronized (this)
+                {
+                    ret = this.ability;
+                    if (ret == null) {
+                        ret = catalog().fighterAbilities().byId(abilityID);
+                        this.ability = ret;
+                    }
+                }
+            }
+            return ret;
+        }
     }
 
     public class FighterAbilitiesByTypeAbilitySlot2 {
         public int abilityID;
         public EfighterAbilitiesByType.FighterAbilitiesByTypeAbilitySlot2Charges charges;
+
+        private volatile EfighterAbilities ability;
+
+        public EfighterAbilities ability() {
+            EfighterAbilities ret = this.ability;
+            if (ret == null) {
+                synchronized (this)
+                {
+                    ret = this.ability;
+                    if (ret == null) {
+                        ret = catalog().fighterAbilities().byId(abilityID);
+                        this.ability = ret;
+                    }
+                }
+            }
+            return ret;
+        }
     }
 
     public class FighterAbilitiesByTypeAbilitySlot2Charges {

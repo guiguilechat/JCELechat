@@ -74,23 +74,39 @@
 									<params>
 										<tablePkTag>x-sde-key</tablePkTag>
 										<tableCrossFields>
+										abilityID:integer:fighterAbilities:ability
 										agentID:integer:npcCharacters:agent
 										ancestryID:integer:ancestries:ancestry
+										associatedShipTypes:integer:types:associatedShipTypes
+										attributeID:integer:dogmaAttributes:attribute
 										bloodlineID:integer:bloodlines:bloodline
 										categoryID:integer:categories:category
+										categoryIDs:integer:categories:categories
 										compressedTypeID:integer:types:compressedType
 										constellationID:integer:mapConstellations:constellation
+										dbuffID:integer:dbuffCollections:dbuff
 										dungeonID:integer:dungeons:dungeon
+										effectID:integer:dogmaEffects:effect
+										excludedCategoryIDs:integer:categories:excludedCategories
+										excludedGroupIDs:integer:groups:excludedGroups
+										excludedTypeIDs:integer:types:excludedTypes
 										factionID:integer:factions:faction
 										groupID:integer:groups:group
+										groupIDs:integer:groups:groups
 										iconID:integer:icons:icon
+										includedCategoryIDs:integer:categories:includedCategories
+										includedGroupIDs:integer:groups:includedGroups
+										includedTypeIDs:integer:types:includedTypes
 										marketGroupID:integer:marketGroups:marketGroup
+										materialTypeID:integer:typeMaterials:materialType
 										metaGroupID:integer:metaGroups:metaGroup
 										raceID:integer:races:race
 										regionID:integer:mapRegions:region
 										shipTreeGroupID:integer:shipTreeGroups:shipTreeGroup
 										solarSystemID:integer:mapSolarSystems:solarSystem
 										typeID:integer:types:type
+										typeIDs:integer:types:types
+										unitID:integer:dogmaUnits:unit
 										variationParentTypeID:integer:types:variationParentType
 										</tableCrossFields>
 									</params>

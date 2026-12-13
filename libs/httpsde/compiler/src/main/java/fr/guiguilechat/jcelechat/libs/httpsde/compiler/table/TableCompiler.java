@@ -10,20 +10,16 @@ import java.net.http.HttpRequest;
 import java.net.http.HttpResponse;
 import java.net.http.HttpResponse.BodyHandlers;
 import java.util.LinkedHashMap;
+import java.util.List;
 import java.util.Map.Entry;
 import java.util.function.BiConsumer;
+import java.util.stream.IntStream;
+import java.util.stream.Stream;
 import java.util.zip.GZIPInputStream;
 
 import com.fasterxml.jackson.annotation.JsonAlias;
 import com.fasterxml.jackson.databind.ObjectMapper;
-import com.helger.jcodemodel.AbstractJClass;
-import com.helger.jcodemodel.AbstractJType;
-import com.helger.jcodemodel.JDefinedClass;
-import com.helger.jcodemodel.JExpr;
-import com.helger.jcodemodel.JFieldVar;
-import com.helger.jcodemodel.JJavaName;
-import com.helger.jcodemodel.JMod;
-import com.helger.jcodemodel.JPackage;
+import com.helger.jcodemodel.*;
 import com.helger.jcodemodel.exceptions.JCodeModelException;
 import com.helger.jcodemodel.patterns.JLazy;
 
@@ -172,6 +168,8 @@ public class TableCompiler {
 		for (Entry<String, JsonProperty> fieldEntry : prop.properties.entrySet()) {
 			String fieldName = fieldEntry.getKey();
 			JsonProperty fieldData = fieldEntry.getValue();
+			/// alias to be used by json parser. not same as name for
+			/// reserved/invalid identifiers
 			String fieldAlias = fieldName;
 			// check name validity
 			if (!JJavaName.isJavaIdentifier(fieldName)) {
@@ -184,13 +182,39 @@ public class TableCompiler {
 			if (prop.format != null && !prop.format.isBlank()) {
 				field.javadoc().add("format : " + prop.format);
 			}
-			CrossResourceName crn = crossField(fieldName, fieldData.type);
-			if (crn != null) {
-				System.out.println("cross field " + cl.name() + "." + fieldName + " → " + crn.resourceName());
-				new JLazy(cl, compiler().resourceType(crn.resourceName()), crn.fieldName())
-						.init(JExpr.invoke(compiler().datasourceFieldName()).invoke(crn.resourceName()).invoke("byId")
-								.arg(field))
-				;
+
+			if (fieldData.type == JsonType.ARRAY) {
+				CrossResourceName crn = crossField(fieldName, fieldData.items.type);
+				if (crn != null) {
+					System.out.println("crossarray\t" + cl.name() + "." + fieldName + " → " + crn.resourceName());
+					// List<ResType> crossName
+					JLazy jl =
+							new JLazy(cl, ref(List.class).narrow(compiler().resourceType(crn.resourceName())), crn.fieldName());
+					record Streaming(AbstractJClass StreamClass, String mapMethodName) {
+					}
+					Streaming streaming = switch (fieldData.items.type) {
+					case INTEGER -> new Streaming(ref(IntStream.class), "mapToObj");
+					default -> new Streaming(ref(Stream.class), "map");
+					};
+					JInvocation init =
+							// Stream.of(propertyName)
+							streaming.StreamClass().staticInvoke("of").arg(field)
+									// .map(catalog().resourceName()::byId)
+									.invoke(streaming.mapMethodName()).arg(
+											new JLambdaMethodRef(JExpr.invoke(compiler().datasourceFieldName()).invoke(crn.resourceName()),
+													"byId"))
+									// .toList()
+									.invoke("toList");
+					jl.init(init);
+				}
+			} else {
+				CrossResourceName crn = crossField(fieldName, fieldData.type);
+				if (crn != null) {
+					System.out.println("crossfield\t" + cl.name() + "." + fieldName + " → " + crn.resourceName());
+					new JLazy(cl, compiler().resourceType(crn.resourceName()), crn.fieldName())
+							.init(JExpr.invoke(compiler().datasourceFieldName()).invoke(crn.resourceName()).invoke("byId")
+									.arg(field));
+				}
 			}
 		}
 	}

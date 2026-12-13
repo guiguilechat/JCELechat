@@ -16,11 +16,45 @@ public class EtypeMaterials
     public class TypeMaterialsMaterials {
         public int materialTypeID;
         public int quantity;
+
+        private volatile EtypeMaterials materialType;
+
+        public EtypeMaterials materialType() {
+            EtypeMaterials ret = this.materialType;
+            if (ret == null) {
+                synchronized (this)
+                {
+                    ret = this.materialType;
+                    if (ret == null) {
+                        ret = catalog().typeMaterials().byId(materialTypeID);
+                        this.materialType = ret;
+                    }
+                }
+            }
+            return ret;
+        }
     }
 
     public class TypeMaterialsRandomizedMaterials {
         public int materialTypeID;
         public int quantityMax;
         public int quantityMin;
+
+        private volatile EtypeMaterials materialType;
+
+        public EtypeMaterials materialType() {
+            EtypeMaterials ret = this.materialType;
+            if (ret == null) {
+                synchronized (this)
+                {
+                    ret = this.materialType;
+                    if (ret == null) {
+                        ret = catalog().typeMaterials().byId(materialTypeID);
+                        this.materialType = ret;
+                    }
+                }
+            }
+            return ret;
+        }
     }
 }
