@@ -18,7 +18,7 @@ public class LexpertSystems
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261211T110725Z/expertSystems.jsonl";
+        return "https://sde.evetech.net/tranquility/20261216T110833Z/expertSystems.jsonl";
     }
 
     public SDECatalog datasource() {

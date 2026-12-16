@@ -6,7 +6,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.factions.Efactions;
 public class EshipTreeFactions
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/shipTreeFactions.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/shipTreeFactions.schema.json";
     /**
      * PK field
      */
@@ -14,6 +14,16 @@ public class EshipTreeFactions
     public EshipTreeFactions.Localized description;
     public EshipTreeFactions.ShipTreeFactionsElements[] elements;
     public String icon;
+
+    @Override
+    public int hashCode() {
+        return (int) factionID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EshipTreeFactions) obj).factionID == factionID;
+    }
 
     public class Localized {
         public String de;

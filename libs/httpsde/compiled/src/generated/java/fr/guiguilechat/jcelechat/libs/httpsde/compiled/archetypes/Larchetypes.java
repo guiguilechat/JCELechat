@@ -18,7 +18,7 @@ public class Larchetypes
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261211T110725Z/archetypes.jsonl";
+        return "https://sde.evetech.net/tranquility/20261216T110833Z/archetypes.jsonl";
     }
 
     public SDECatalog datasource() {

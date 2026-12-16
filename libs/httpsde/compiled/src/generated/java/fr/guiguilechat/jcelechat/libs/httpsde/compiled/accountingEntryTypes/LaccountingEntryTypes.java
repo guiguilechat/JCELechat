@@ -18,7 +18,7 @@ public class LaccountingEntryTypes
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261211T110725Z/accountingEntryTypes.jsonl";
+        return "https://sde.evetech.net/tranquility/20261216T110833Z/accountingEntryTypes.jsonl";
     }
 
     public SDECatalog datasource() {

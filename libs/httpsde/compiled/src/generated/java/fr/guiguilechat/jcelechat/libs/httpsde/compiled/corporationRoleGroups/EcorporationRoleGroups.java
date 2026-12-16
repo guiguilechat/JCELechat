@@ -5,7 +5,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 public class EcorporationRoleGroups
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/corporationRoleGroups.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/corporationRoleGroups.schema.json";
     /**
      * PK field
      */
@@ -15,6 +15,16 @@ public class EcorporationRoleGroups
     public boolean isDivisional;
     public boolean isLocational;
     public EcorporationRoleGroups.Localized name;
+
+    @Override
+    public int hashCode() {
+        return (int) roleGroupID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EcorporationRoleGroups) obj).roleGroupID == roleGroupID;
+    }
 
     public class Localized {
         public String de;

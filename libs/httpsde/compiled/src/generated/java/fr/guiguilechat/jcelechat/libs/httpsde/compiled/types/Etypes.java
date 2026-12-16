@@ -13,7 +13,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.shipTreeGroups.EshipTreeG
 public class Etypes
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/types.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/types.schema.json";
     /**
      * PK field
      */
@@ -42,6 +42,16 @@ public class Etypes
     public int techLevel;
     public int variationParentTypeID;
     public BigDecimal volume;
+
+    @Override
+    public int hashCode() {
+        return (int) typeID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((Etypes) obj).typeID == typeID;
+    }
 
     public class Localized {
         public String de;

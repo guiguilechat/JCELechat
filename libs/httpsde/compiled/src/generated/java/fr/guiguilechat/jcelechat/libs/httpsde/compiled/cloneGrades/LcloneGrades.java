@@ -18,7 +18,7 @@ public class LcloneGrades
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261211T110725Z/cloneGrades.jsonl";
+        return "https://sde.evetech.net/tranquility/20261216T110833Z/cloneGrades.jsonl";
     }
 
     public SDECatalog datasource() {

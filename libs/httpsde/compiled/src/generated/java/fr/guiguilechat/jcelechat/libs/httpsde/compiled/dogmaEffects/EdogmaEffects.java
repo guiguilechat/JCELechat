@@ -7,7 +7,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.icons.Eicons;
 public class EdogmaEffects
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/dogmaEffects.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/dogmaEffects.schema.json";
     /**
      * PK field
      */
@@ -37,6 +37,16 @@ public class EdogmaEffects
     public boolean rangeChance;
     public int resistanceAttributeID;
     public int trackingSpeedAttributeID;
+
+    @Override
+    public int hashCode() {
+        return (int) effectID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EdogmaEffects) obj).effectID == effectID;
+    }
 
     public class DogmaEffectsModifierInfo {
         public String domain;

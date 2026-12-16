@@ -8,12 +8,22 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 public class EcontrabandTypes
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/contrabandTypes.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/contrabandTypes.schema.json";
     /**
      * PK field
      */
     public int typeID;
     public EcontrabandTypes.ContrabandTypesFactions[] factions;
+
+    @Override
+    public int hashCode() {
+        return (int) typeID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EcontrabandTypes) obj).typeID == typeID;
+    }
 
     public class ContrabandTypesFactions {
         public int factionID;

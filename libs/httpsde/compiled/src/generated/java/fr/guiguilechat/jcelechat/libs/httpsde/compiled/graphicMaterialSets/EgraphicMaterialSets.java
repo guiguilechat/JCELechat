@@ -6,7 +6,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 public class EgraphicMaterialSets
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/graphicMaterialSets.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/graphicMaterialSets.schema.json";
     /**
      * PK field
      */
@@ -26,6 +26,16 @@ public class EgraphicMaterialSets
     public String sofFactionName;
     public String sofPatternName;
     public String sofRaceHint;
+
+    @Override
+    public int hashCode() {
+        return (int) materialSetID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EgraphicMaterialSets) obj).materialSetID == materialSetID;
+    }
 
     public class Color {
         public BigDecimal r;

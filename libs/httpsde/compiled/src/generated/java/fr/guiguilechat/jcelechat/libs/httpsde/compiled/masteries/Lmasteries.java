@@ -18,7 +18,7 @@ public class Lmasteries
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261211T110725Z/masteries.jsonl";
+        return "https://sde.evetech.net/tranquility/20261216T110833Z/masteries.jsonl";
     }
 
     public SDECatalog datasource() {

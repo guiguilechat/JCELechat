@@ -11,7 +11,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 public class EmapMoons
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/mapMoons.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/mapMoons.schema.json";
     /**
      * PK field
      */
@@ -27,6 +27,16 @@ public class EmapMoons
     public int solarSystemID;
     public EmapMoons.MapMoonsStatistics statistics;
     public int typeID;
+
+    @Override
+    public int hashCode() {
+        return (int) moonID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EmapMoons) obj).moonID == moonID;
+    }
 
     public class Localized {
         public String de;

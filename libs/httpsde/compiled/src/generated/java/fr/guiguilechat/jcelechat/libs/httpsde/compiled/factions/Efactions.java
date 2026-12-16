@@ -8,7 +8,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.mapSolarSystems.EmapSolar
 public class Efactions
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/factions.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/factions.schema.json";
     /**
      * PK field
      */
@@ -25,6 +25,16 @@ public class Efactions
     public BigDecimal sizeFactor;
     public int solarSystemID;
     public boolean uniqueName;
+
+    @Override
+    public int hashCode() {
+        return (int) factionID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((Efactions) obj).factionID == factionID;
+    }
 
     public class Localized {
         public String de;

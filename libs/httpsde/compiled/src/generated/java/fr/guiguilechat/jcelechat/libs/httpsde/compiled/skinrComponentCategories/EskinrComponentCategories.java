@@ -6,12 +6,22 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.categories.Ecategories;
 public class EskinrComponentCategories
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/skinrComponentCategories.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/skinrComponentCategories.schema.json";
     /**
      * PK field
      */
     public int categoryID;
     public String name;
+
+    @Override
+    public int hashCode() {
+        return (int) categoryID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EskinrComponentCategories) obj).categoryID == categoryID;
+    }
 
     private volatile Ecategories category;
 

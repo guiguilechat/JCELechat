@@ -6,7 +6,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 public class EindustryModifierSources
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/industryModifierSources.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/industryModifierSources.schema.json";
     /**
      * PK field
      */
@@ -17,6 +17,16 @@ public class EindustryModifierSources
     public EindustryModifierSources.ReactionActivity reaction;
     public EindustryModifierSources.Activity researchMaterial;
     public EindustryModifierSources.Activity researchTime;
+
+    @Override
+    public int hashCode() {
+        return (int) typeID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EindustryModifierSources) obj).typeID == typeID;
+    }
 
     public class Activity {
         public EindustryModifierSources.Modifier[] cost;

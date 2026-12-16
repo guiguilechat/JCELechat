@@ -9,7 +9,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.groups.Egroups;
 public class EindustryTargetFilters
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/industryTargetFilters.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/industryTargetFilters.schema.json";
     /**
      * PK field
      */
@@ -17,6 +17,16 @@ public class EindustryTargetFilters
     public int[] categoryIDs;
     public int[] groupIDs;
     public String name;
+
+    @Override
+    public int hashCode() {
+        return (int) targetFilterID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EindustryTargetFilters) obj).targetFilterID == targetFilterID;
+    }
 
     private volatile List<Ecategories> categories;
 

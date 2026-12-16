@@ -11,7 +11,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 public class EnpcCorporations
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/npcCorporations.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/npcCorporations.schema.json";
     /**
      * PK field
      */
@@ -48,6 +48,16 @@ public class EnpcCorporations
     public BigDecimal taxRate;
     public String tickerName;
     public boolean uniqueName;
+
+    @Override
+    public int hashCode() {
+        return (int) corporationID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EnpcCorporations) obj).corporationID == corporationID;
+    }
 
     public class Localized {
         public String de;

@@ -7,7 +7,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 public class Ecertificates
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/certificates.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/certificates.schema.json";
     /**
      * PK field
      */
@@ -17,6 +17,16 @@ public class Ecertificates
     public Ecertificates.Localized name;
     public int[] recommendedFor;
     public Ecertificates.CertificatesSkillTypes[] skillTypes;
+
+    @Override
+    public int hashCode() {
+        return (int) certificateID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((Ecertificates) obj).certificateID == certificateID;
+    }
 
     public class CertificatesSkillTypes {
         public int typeID;

@@ -18,7 +18,7 @@ public class LstationStandingsRestrictions
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261211T110725Z/stationStandingsRestrictions.jsonl";
+        return "https://sde.evetech.net/tranquility/20261216T110833Z/stationStandingsRestrictions.jsonl";
     }
 
     public SDECatalog datasource() {

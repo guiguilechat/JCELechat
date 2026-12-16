@@ -8,7 +8,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.groups.Egroups;
 public class EindustryAssemblyLines
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/industryAssemblyLines.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/industryAssemblyLines.schema.json";
     /**
      * PK field
      */
@@ -22,6 +22,16 @@ public class EindustryAssemblyLines
     public EindustryAssemblyLines.IndustryAssemblyLinesDetailsPerGroup[] detailsPerGroup;
     public EindustryAssemblyLines.IndustryAssemblyLinesDetailsPerTypeList[] detailsPerTypeList;
     public String name;
+
+    @Override
+    public int hashCode() {
+        return (int) assemblyLineID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EindustryAssemblyLines) obj).assemblyLineID == assemblyLineID;
+    }
 
     public class IndustryAssemblyLinesDetailsPerCategory {
         public int categoryID;

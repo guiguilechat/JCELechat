@@ -6,7 +6,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.groups.Egroups;
 public class EdbuffCollections
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/dbuffCollections.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/dbuffCollections.schema.json";
     /**
      * PK field
      */
@@ -20,6 +20,16 @@ public class EdbuffCollections
     public EdbuffCollections.DbuffCollectionsLocationRequiredSkillModifiers[] locationRequiredSkillModifiers;
     public String operationName;
     public String showOutputValueInUI;
+
+    @Override
+    public int hashCode() {
+        return (int) dbuffCollectionID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EdbuffCollections) obj).dbuffCollectionID == dbuffCollectionID;
+    }
 
     public class DbuffCollectionsItemModifiers {
         public int dogmaAttributeID;

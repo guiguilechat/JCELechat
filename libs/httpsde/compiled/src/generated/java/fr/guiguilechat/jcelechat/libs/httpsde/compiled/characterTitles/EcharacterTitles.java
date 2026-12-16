@@ -5,12 +5,22 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 public class EcharacterTitles
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/characterTitles.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/characterTitles.schema.json";
     /**
      * PK field
      */
     public String titleID;
     public EcharacterTitles.Localized name;
+
+    @Override
+    public int hashCode() {
+        return titleID.hashCode();
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EcharacterTitles) obj).titleID.equals(titleID);
+    }
 
     public class Localized {
         public String de;

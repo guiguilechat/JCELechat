@@ -6,7 +6,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 public class EsovereigntyUpgrades
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/sovereigntyUpgrades.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/sovereigntyUpgrades.schema.json";
     /**
      * PK field
      */
@@ -17,6 +17,16 @@ public class EsovereigntyUpgrades
     public int power_production;
     public int workforce_allocation;
     public int workforce_production;
+
+    @Override
+    public int hashCode() {
+        return (int) typeID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EsovereigntyUpgrades) obj).typeID == typeID;
+    }
 
     public class SovereigntyUpgradesFuel {
         public int hourly_upkeep;

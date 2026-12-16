@@ -18,7 +18,7 @@ public class LstationOperations
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261211T110725Z/stationOperations.jsonl";
+        return "https://sde.evetech.net/tranquility/20261216T110833Z/stationOperations.jsonl";
     }
 
     public SDECatalog datasource() {

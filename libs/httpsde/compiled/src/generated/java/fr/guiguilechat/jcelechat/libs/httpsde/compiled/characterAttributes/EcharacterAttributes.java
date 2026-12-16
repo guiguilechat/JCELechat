@@ -7,7 +7,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.icons.Eicons;
 public class EcharacterAttributes
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/characterAttributes.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/characterAttributes.schema.json";
     /**
      * PK field
      */
@@ -17,6 +17,16 @@ public class EcharacterAttributes
     public EcharacterAttributes.Localized name;
     public String notes;
     public String shortDescription;
+
+    @Override
+    public int hashCode() {
+        return (int) attributeID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EcharacterAttributes) obj).attributeID == attributeID;
+    }
 
     public class Localized {
         public String de;

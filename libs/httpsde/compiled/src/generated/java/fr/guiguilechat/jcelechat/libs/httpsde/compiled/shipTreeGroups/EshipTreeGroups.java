@@ -7,7 +7,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.groups.Egroups;
 public class EshipTreeGroups
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/shipTreeGroups.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/shipTreeGroups.schema.json";
     /**
      * PK field
      */
@@ -20,6 +20,16 @@ public class EshipTreeGroups
     public String iconSmallNPC;
     public EshipTreeGroups.Localized name;
     public EshipTreeGroups.ShipTreeGroupsPreReqSkills[] preReqSkills;
+
+    @Override
+    public int hashCode() {
+        return (int) groupID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EshipTreeGroups) obj).groupID == groupID;
+    }
 
     public class Localized {
         public String de;

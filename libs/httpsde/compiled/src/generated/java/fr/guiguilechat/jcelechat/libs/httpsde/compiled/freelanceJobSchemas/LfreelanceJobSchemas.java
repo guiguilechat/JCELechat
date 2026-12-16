@@ -18,7 +18,7 @@ public class LfreelanceJobSchemas
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261211T110725Z/freelanceJobSchemas.jsonl";
+        return "https://sde.evetech.net/tranquility/20261216T110833Z/freelanceJobSchemas.jsonl";
     }
 
     public SDECatalog datasource() {

@@ -7,7 +7,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.races.Eraces;
 public class Ebloodlines
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/bloodlines.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/bloodlines.schema.json";
     /**
      * PK field
      */
@@ -22,6 +22,16 @@ public class Ebloodlines
     public int perception;
     public int raceID;
     public int willpower;
+
+    @Override
+    public int hashCode() {
+        return (int) bloodlineID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((Ebloodlines) obj).bloodlineID == bloodlineID;
+    }
 
     public class Localized {
         public String de;

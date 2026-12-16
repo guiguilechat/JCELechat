@@ -6,13 +6,23 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 public class EtypeMaterials
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/typeMaterials.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/typeMaterials.schema.json";
     /**
      * PK field
      */
     public int typeID;
     public EtypeMaterials.TypeMaterialsMaterials[] materials;
     public EtypeMaterials.TypeMaterialsRandomizedMaterials[] randomizedMaterials;
+
+    @Override
+    public int hashCode() {
+        return (int) typeID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EtypeMaterials) obj).typeID == typeID;
+    }
 
     public class TypeMaterialsMaterials {
         public int materialTypeID;

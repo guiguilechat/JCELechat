@@ -6,7 +6,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.icons.Eicons;
 public class EmarketGroups
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/marketGroups.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/marketGroups.schema.json";
     /**
      * PK field
      */
@@ -16,6 +16,16 @@ public class EmarketGroups
     public int iconID;
     public EmarketGroups.Localized name;
     public int parentGroupID;
+
+    @Override
+    public int hashCode() {
+        return (int) marketGroupID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EmarketGroups) obj).marketGroupID == marketGroupID;
+    }
 
     public class Localized {
         public String de;

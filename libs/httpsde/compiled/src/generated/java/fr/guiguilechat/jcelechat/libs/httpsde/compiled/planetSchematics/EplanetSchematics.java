@@ -6,7 +6,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 public class EplanetSchematics
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/planetSchematics.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/planetSchematics.schema.json";
     /**
      * PK field
      */
@@ -15,6 +15,16 @@ public class EplanetSchematics
     public EplanetSchematics.Localized name;
     public int[] pins;
     public EplanetSchematics.PlanetSchematicsTypes[] types;
+
+    @Override
+    public int hashCode() {
+        return (int) schematicID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EplanetSchematics) obj).schematicID == schematicID;
+    }
 
     public class Localized {
         public String de;

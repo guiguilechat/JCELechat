@@ -7,7 +7,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.icons.Eicons;
 public class Eancestries
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/ancestries.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/ancestries.schema.json";
     /**
      * PK field
      */
@@ -22,6 +22,16 @@ public class Eancestries
     public int perception;
     public String shortDescription;
     public int willpower;
+
+    @Override
+    public int hashCode() {
+        return (int) ancestryID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((Eancestries) obj).ancestryID == ancestryID;
+    }
 
     public class Localized {
         public String de;

@@ -18,7 +18,7 @@ public class LskinrSlotsToMaterials
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261211T110725Z/skinrSlotsToMaterials.jsonl";
+        return "https://sde.evetech.net/tranquility/20261216T110833Z/skinrSlotsToMaterials.jsonl";
     }
 
     public SDECatalog datasource() {

@@ -18,7 +18,7 @@ public class Lschools
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261211T110725Z/schools.jsonl";
+        return "https://sde.evetech.net/tranquility/20261216T110833Z/schools.jsonl";
     }
 
     public SDECatalog datasource() {

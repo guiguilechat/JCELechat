@@ -7,7 +7,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.icons.Eicons;
 public class EmetaGroups
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/metaGroups.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/metaGroups.schema.json";
     /**
      * PK field
      */
@@ -17,6 +17,16 @@ public class EmetaGroups
     public int iconID;
     public String iconSuffix;
     public EmetaGroups.Localized name;
+
+    @Override
+    public int hashCode() {
+        return (int) metaGroupID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EmetaGroups) obj).metaGroupID == metaGroupID;
+    }
 
     public class Localized {
         public String de;

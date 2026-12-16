@@ -18,7 +18,7 @@ public class LtypeMaterials
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261211T110725Z/typeMaterials.jsonl";
+        return "https://sde.evetech.net/tranquility/20261216T110833Z/typeMaterials.jsonl";
     }
 
     public SDECatalog datasource() {

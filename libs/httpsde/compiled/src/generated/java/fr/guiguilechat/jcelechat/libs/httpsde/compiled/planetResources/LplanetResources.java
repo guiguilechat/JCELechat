@@ -18,7 +18,7 @@ public class LplanetResources
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261211T110725Z/planetResources.jsonl";
+        return "https://sde.evetech.net/tranquility/20261216T110833Z/planetResources.jsonl";
     }
 
     public SDECatalog datasource() {

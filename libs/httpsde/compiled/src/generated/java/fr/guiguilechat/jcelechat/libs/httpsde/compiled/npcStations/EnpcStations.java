@@ -8,7 +8,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 public class EnpcStations
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/npcStations.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/npcStations.schema.json";
     /**
      * PK field
      */
@@ -25,6 +25,16 @@ public class EnpcStations
     public int solarSystemID;
     public int typeID;
     public boolean useOperationName;
+
+    @Override
+    public int hashCode() {
+        return (int) stationID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EnpcStations) obj).stationID == stationID;
+    }
 
     public class Position {
         public BigDecimal x;

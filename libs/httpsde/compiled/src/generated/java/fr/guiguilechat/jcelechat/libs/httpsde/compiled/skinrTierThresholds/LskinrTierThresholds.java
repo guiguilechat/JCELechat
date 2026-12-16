@@ -18,7 +18,7 @@ public class LskinrTierThresholds
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261211T110725Z/skinrTierThresholds.jsonl";
+        return "https://sde.evetech.net/tranquility/20261216T110833Z/skinrTierThresholds.jsonl";
     }
 
     public SDECatalog datasource() {

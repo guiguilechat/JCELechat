@@ -9,7 +9,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 public class EagentsInSpace
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/agentsInSpace.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/agentsInSpace.schema.json";
     /**
      * PK field
      */
@@ -18,6 +18,16 @@ public class EagentsInSpace
     public int solarSystemID;
     public int spawnPointID;
     public int typeID;
+
+    @Override
+    public int hashCode() {
+        return (int) agentID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EagentsInSpace) obj).agentID == agentID;
+    }
 
     private volatile EnpcCharacters agent;
 

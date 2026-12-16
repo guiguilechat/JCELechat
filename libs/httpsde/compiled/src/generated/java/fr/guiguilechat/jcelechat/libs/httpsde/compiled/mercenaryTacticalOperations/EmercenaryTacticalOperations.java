@@ -6,7 +6,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.dungeons.Edungeons;
 public class EmercenaryTacticalOperations
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/mercenaryTacticalOperations.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/mercenaryTacticalOperations.schema.json";
     /**
      * PK field
      */
@@ -16,6 +16,16 @@ public class EmercenaryTacticalOperations
     public int developmentImpact;
     public int infomorphBonus;
     public EmercenaryTacticalOperations.Localized name;
+
+    @Override
+    public int hashCode() {
+        return (int) dungeonID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EmercenaryTacticalOperations) obj).dungeonID == dungeonID;
+    }
 
     public class Localized {
         public String de;

@@ -18,7 +18,7 @@ public class LnotificationTypes
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261211T110725Z/notificationTypes.jsonl";
+        return "https://sde.evetech.net/tranquility/20261216T110833Z/notificationTypes.jsonl";
     }
 
     public SDECatalog datasource() {

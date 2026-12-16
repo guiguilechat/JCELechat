@@ -18,7 +18,7 @@ public class LcorporationRoleGroups
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261211T110725Z/corporationRoleGroups.jsonl";
+        return "https://sde.evetech.net/tranquility/20261216T110833Z/corporationRoleGroups.jsonl";
     }
 
     public SDECatalog datasource() {

@@ -6,13 +6,23 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.mapSolarSystems.EmapSolar
 public class EschoolMap
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/schoolMap.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/schoolMap.schema.json";
     /**
      * PK field
      */
     public int schoolMapID;
     public int schoolID;
     public int solarSystemID;
+
+    @Override
+    public int hashCode() {
+        return (int) schoolMapID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EschoolMap) obj).schoolMapID == schoolMapID;
+    }
 
     private volatile EmapSolarSystems solarSystem;
 

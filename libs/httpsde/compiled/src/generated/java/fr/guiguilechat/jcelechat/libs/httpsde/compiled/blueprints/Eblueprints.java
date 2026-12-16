@@ -7,13 +7,23 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 public class Eblueprints
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/blueprints.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/blueprints.schema.json";
     /**
      * PK field
      */
     public int blueprintTypeID;
     public Eblueprints.BlueprintsActivities activities;
     public int maxProductionLimit;
+
+    @Override
+    public int hashCode() {
+        return (int) blueprintTypeID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((Eblueprints) obj).blueprintTypeID == blueprintTypeID;
+    }
 
     public class Activity {
         public Eblueprints.Material[] materials;

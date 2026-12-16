@@ -6,12 +6,22 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 public class EcompressibleTypes
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/compressibleTypes.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/compressibleTypes.schema.json";
     /**
      * PK field
      */
     public int typeID;
     public int compressedTypeID;
+
+    @Override
+    public int hashCode() {
+        return (int) typeID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EcompressibleTypes) obj).typeID == typeID;
+    }
 
     private volatile Etypes type;
 

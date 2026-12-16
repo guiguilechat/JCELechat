@@ -6,7 +6,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 public class EskinrComponents
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/skinrComponents.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/skinrComponents.schema.json";
     /**
      * PK field
      */
@@ -22,6 +22,16 @@ public class EskinrComponents
     public int rarity;
     public String resourceFile;
     public EskinrComponents.SkinrComponentsSequenceBinder sequenceBinder;
+
+    @Override
+    public int hashCode() {
+        return (int) componentID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EskinrComponents) obj).componentID == componentID;
+    }
 
     public class Localized {
         public String de;

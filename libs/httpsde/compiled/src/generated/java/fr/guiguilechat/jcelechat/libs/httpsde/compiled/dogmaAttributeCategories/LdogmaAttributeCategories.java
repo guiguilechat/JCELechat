@@ -18,7 +18,7 @@ public class LdogmaAttributeCategories
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261211T110725Z/dogmaAttributeCategories.jsonl";
+        return "https://sde.evetech.net/tranquility/20261216T110833Z/dogmaAttributeCategories.jsonl";
     }
 
     public SDECatalog datasource() {

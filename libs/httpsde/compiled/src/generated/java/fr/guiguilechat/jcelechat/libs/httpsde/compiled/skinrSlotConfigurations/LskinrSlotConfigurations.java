@@ -18,7 +18,7 @@ public class LskinrSlotConfigurations
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261211T110725Z/skinrSlotConfigurations.jsonl";
+        return "https://sde.evetech.net/tranquility/20261216T110833Z/skinrSlotConfigurations.jsonl";
     }
 
     public SDECatalog datasource() {

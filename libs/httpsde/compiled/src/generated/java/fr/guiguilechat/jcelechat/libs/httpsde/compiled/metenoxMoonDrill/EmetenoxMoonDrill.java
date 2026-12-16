@@ -7,7 +7,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 public class EmetenoxMoonDrill
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/metenoxMoonDrill.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/metenoxMoonDrill.schema.json";
     /**
      * PK field
      */
@@ -15,6 +15,16 @@ public class EmetenoxMoonDrill
     public int miningCycleTime;
     public BigDecimal miningEfficiency;
     public int reagentsConsumedPerCycle;
+
+    @Override
+    public int hashCode() {
+        return (int) typeID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EmetenoxMoonDrill) obj).typeID == typeID;
+    }
 
     private volatile Etypes type;
 

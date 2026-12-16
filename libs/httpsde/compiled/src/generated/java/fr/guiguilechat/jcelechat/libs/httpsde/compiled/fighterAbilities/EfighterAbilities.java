@@ -6,7 +6,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.icons.Eicons;
 public class EfighterAbilities
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/fighterAbilities.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/fighterAbilities.schema.json";
     /**
      * PK field
      */
@@ -18,6 +18,16 @@ public class EfighterAbilities
     public String targetMode;
     public EfighterAbilities.Localized tooltipText;
     public int turretGraphicID;
+
+    @Override
+    public int hashCode() {
+        return (int) fighterAbilityID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EfighterAbilities) obj).fighterAbilityID == fighterAbilityID;
+    }
 
     public class Localized {
         public String de;

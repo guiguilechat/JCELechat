@@ -18,7 +18,7 @@ public class Lraces
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261211T110725Z/races.jsonl";
+        return "https://sde.evetech.net/tranquility/20261216T110833Z/races.jsonl";
     }
 
     public SDECatalog datasource() {

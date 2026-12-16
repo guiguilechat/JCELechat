@@ -5,7 +5,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 public class EnpcCorporationDivisions
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/npcCorporationDivisions.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/npcCorporationDivisions.schema.json";
     /**
      * PK field
      */
@@ -15,6 +15,16 @@ public class EnpcCorporationDivisions
     public String internalName;
     public EnpcCorporationDivisions.Localized leaderTypeName;
     public EnpcCorporationDivisions.Localized name;
+
+    @Override
+    public int hashCode() {
+        return (int) divisionID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EnpcCorporationDivisions) obj).divisionID == divisionID;
+    }
 
     public class Localized {
         public String de;

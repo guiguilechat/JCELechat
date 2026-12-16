@@ -6,12 +6,22 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.factions.Efactions;
 public class EskinrSlotsToMaterials
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/skinrSlotsToMaterials.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/skinrSlotsToMaterials.schema.json";
     /**
      * PK field
      */
     public int factionID;
     public EskinrSlotsToMaterials.SkinrSlotsToMaterialsSlots[] slots;
+
+    @Override
+    public int hashCode() {
+        return (int) factionID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EskinrSlotsToMaterials) obj).factionID == factionID;
+    }
 
     public class SkinrSlotsToMaterialsSlots {
         public int materialID;

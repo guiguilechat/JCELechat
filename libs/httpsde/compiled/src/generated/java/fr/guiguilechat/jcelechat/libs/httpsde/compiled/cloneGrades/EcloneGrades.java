@@ -6,13 +6,23 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 public class EcloneGrades
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/cloneGrades.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/cloneGrades.schema.json";
     /**
      * PK field
      */
     public int cloneGradeID;
     public String name;
     public EcloneGrades.CloneGradesSkills[] skills;
+
+    @Override
+    public int hashCode() {
+        return (int) cloneGradeID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EcloneGrades) obj).cloneGradeID == cloneGradeID;
+    }
 
     public class CloneGradesSkills {
         public int typeID;

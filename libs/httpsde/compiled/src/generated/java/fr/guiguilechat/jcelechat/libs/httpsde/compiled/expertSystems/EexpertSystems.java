@@ -8,7 +8,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 public class EexpertSystems
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/expertSystems.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/expertSystems.schema.json";
     /**
      * PK field
      */
@@ -19,6 +19,16 @@ public class EexpertSystems
     public String internalName;
     public boolean retired;
     public EexpertSystems.ExpertSystemsSkillsGranted[] skillsGranted;
+
+    @Override
+    public int hashCode() {
+        return (int) typeID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EexpertSystems) obj).typeID == typeID;
+    }
 
     public class ExpertSystemsSkillsGranted {
         public int typeID;

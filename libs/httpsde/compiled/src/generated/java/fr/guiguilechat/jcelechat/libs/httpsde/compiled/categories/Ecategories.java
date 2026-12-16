@@ -6,7 +6,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.icons.Eicons;
 public class Ecategories
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/categories.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/categories.schema.json";
     /**
      * PK field
      */
@@ -14,6 +14,16 @@ public class Ecategories
     public int iconID;
     public Ecategories.Localized name;
     public boolean published;
+
+    @Override
+    public int hashCode() {
+        return (int) categoryID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((Ecategories) obj).categoryID == categoryID;
+    }
 
     public class Localized {
         public String de;

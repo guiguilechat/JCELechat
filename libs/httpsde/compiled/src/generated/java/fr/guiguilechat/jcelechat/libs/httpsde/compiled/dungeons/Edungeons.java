@@ -6,7 +6,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.factions.Efactions;
 public class Edungeons
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/dungeons.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/dungeons.schema.json";
     /**
      * PK field
      */
@@ -17,6 +17,16 @@ public class Edungeons
     public int factionID;
     public Edungeons.Localized gameplayDescription;
     public Edungeons.Localized name;
+
+    @Override
+    public int hashCode() {
+        return (int) dungeonID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((Edungeons) obj).dungeonID == dungeonID;
+    }
 
     public class Localized {
         public String de;

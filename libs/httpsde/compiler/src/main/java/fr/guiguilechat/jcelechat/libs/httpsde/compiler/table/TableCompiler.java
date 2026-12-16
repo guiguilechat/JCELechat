@@ -298,8 +298,36 @@ public class TableCompiler {
 		return ret;
 	}
 
+	@Override
+	public int hashCode() {
+		// TODO Auto-generated method stub
+		throw new UnsupportedOperationException();
+	}
+
+	@Override
+	public boolean equals(Object obj) {
+		// TODO Auto-generated method stub
+		throw new UnsupportedOperationException();
+	}
+
 	protected void applyPk(JFieldVar pkField) {
 		pkField.javadoc().add("PK field");
+		boolean primitive = pkField.type().isPrimitive();
+
+		JMethod hcMeth = tableClass().method(JMod.PUBLIC, _ref(int.class), "hashCode");
+		hcMeth.annotate(Override.class);
+		hcMeth.body()._return(primitive ? JExpr.cast(_ref(int.class), pkField) : pkField.invoke("hashCode"));
+
+		JMethod eqMeth = tableClass().method(JMod.PUBLIC, _ref(boolean.class), "equals");
+		eqMeth.annotate(Override.class);
+		JVar obj = eqMeth.param(ref(Object.class), "obj");
+		eqMeth.body()._return(
+				obj.neNull()
+						.cand(obj.invoke("getClass").invoke("equals").arg(JExpr.invoke("getClass")))
+						.cand(primitive
+								? JExpr.cast(tableClass(), obj).ref(pkField).eq(pkField)
+								: JExpr.cast(tableClass(), obj).ref(pkField).invoke("equals").arg(pkField)));
+
 	}
 
 	public void addLoader() {

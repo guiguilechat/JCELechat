@@ -5,13 +5,23 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 public class EstationServices
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/stationServices.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/stationServices.schema.json";
     /**
      * PK field
      */
     public int serviceID;
     public EstationServices.Localized description;
     public EstationServices.Localized serviceName;
+
+    @Override
+    public int hashCode() {
+        return (int) serviceID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EstationServices) obj).serviceID == serviceID;
+    }
 
     public class Localized {
         public String de;

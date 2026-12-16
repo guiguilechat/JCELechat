@@ -7,7 +7,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.factions.Efactions;
 public class EmapRegions
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/mapRegions.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/mapRegions.schema.json";
     /**
      * PK field
      */
@@ -19,6 +19,16 @@ public class EmapRegions
     public int nebulaID;
     public EmapRegions.MapRegionsPosition position;
     public int wormholeClassID;
+
+    @Override
+    public int hashCode() {
+        return (int) regionID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EmapRegions) obj).regionID == regionID;
+    }
 
     public class Localized {
         public String de;

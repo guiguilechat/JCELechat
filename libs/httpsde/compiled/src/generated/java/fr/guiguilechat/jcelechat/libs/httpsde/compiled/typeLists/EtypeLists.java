@@ -10,7 +10,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 public class EtypeLists
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/typeLists.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/typeLists.schema.json";
     /**
      * PK field
      */
@@ -24,6 +24,16 @@ public class EtypeLists
     public int[] includedGroupIDs;
     public int[] includedTypeIDs;
     public String name;
+
+    @Override
+    public int hashCode() {
+        return (int) typeListID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EtypeLists) obj).typeListID == typeListID;
+    }
 
     public class Localized {
         public String de;

@@ -11,7 +11,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 public class EmapPlanets
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/mapPlanets.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/mapPlanets.schema.json";
     /**
      * PK field
      */
@@ -28,6 +28,16 @@ public class EmapPlanets
     public int solarSystemID;
     public EmapPlanets.MapPlanetsStatistics statistics;
     public int typeID;
+
+    @Override
+    public int hashCode() {
+        return (int) planetID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EmapPlanets) obj).planetID == planetID;
+    }
 
     public class Localized {
         public String de;

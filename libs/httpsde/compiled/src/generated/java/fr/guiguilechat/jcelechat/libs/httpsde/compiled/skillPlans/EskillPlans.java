@@ -7,7 +7,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 public class EskillPlans
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/skillPlans.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/skillPlans.schema.json";
     /**
      * PK field
      */
@@ -20,6 +20,16 @@ public class EskillPlans
     public EskillPlans.Localized name;
     public int npcCorporationDivision;
     public EskillPlans.SkillPlansSkillRequirements[] skillRequirements;
+
+    @Override
+    public int hashCode() {
+        return (int) skillPlanID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EskillPlans) obj).skillPlanID == skillPlanID;
+    }
 
     public class Localized {
         public String de;

@@ -18,7 +18,7 @@ public class LnpcStations
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261211T110725Z/npcStations.jsonl";
+        return "https://sde.evetech.net/tranquility/20261216T110833Z/npcStations.jsonl";
     }
 
     public SDECatalog datasource() {

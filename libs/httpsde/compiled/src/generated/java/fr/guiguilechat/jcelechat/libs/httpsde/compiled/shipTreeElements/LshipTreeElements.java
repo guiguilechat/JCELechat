@@ -18,7 +18,7 @@ public class LshipTreeElements
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261211T110725Z/shipTreeElements.jsonl";
+        return "https://sde.evetech.net/tranquility/20261216T110833Z/shipTreeElements.jsonl";
     }
 
     public SDECatalog datasource() {

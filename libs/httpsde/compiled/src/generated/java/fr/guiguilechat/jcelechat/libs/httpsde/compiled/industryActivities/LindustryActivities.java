@@ -18,7 +18,7 @@ public class LindustryActivities
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261211T110725Z/industryActivities.jsonl";
+        return "https://sde.evetech.net/tranquility/20261216T110833Z/industryActivities.jsonl";
     }
 
     public SDECatalog datasource() {

@@ -5,12 +5,22 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 public class E_changes
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/_changes.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/_changes.schema.json";
     /**
      * PK field
      */
     public String comparedWith;
     public E_changes.Table[] tables;
+
+    @Override
+    public int hashCode() {
+        return comparedWith.hashCode();
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((E_changes) obj).comparedWith.equals(comparedWith);
+    }
 
     public class Keys {
         public long[] ints;

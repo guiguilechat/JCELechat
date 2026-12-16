@@ -7,7 +7,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.races.Eraces;
 public class Eschools
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/schools.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/schools.schema.json";
     /**
      * PK field
      */
@@ -23,6 +23,16 @@ public class Eschools
     public int raceID;
     public int[] startingStations;
     public Eschools.Localized title;
+
+    @Override
+    public int hashCode() {
+        return (int) schoolID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((Eschools) obj).schoolID == schoolID;
+    }
 
     public class Localized {
         public String de;

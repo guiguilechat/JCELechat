@@ -18,7 +18,7 @@ public class LcharacterAttributes
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261211T110725Z/characterAttributes.jsonl";
+        return "https://sde.evetech.net/tranquility/20261216T110833Z/characterAttributes.jsonl";
     }
 
     public SDECatalog datasource() {

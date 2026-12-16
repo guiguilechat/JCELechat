@@ -18,7 +18,7 @@ public class LmapMoons
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261211T110725Z/mapMoons.jsonl";
+        return "https://sde.evetech.net/tranquility/20261216T110833Z/mapMoons.jsonl";
     }
 
     public SDECatalog datasource() {

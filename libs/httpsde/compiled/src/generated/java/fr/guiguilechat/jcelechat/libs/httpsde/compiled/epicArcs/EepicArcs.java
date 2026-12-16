@@ -8,7 +8,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.npcCharacters.EnpcCharact
 public class EepicArcs
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/epicArcs.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/epicArcs.schema.json";
     /**
      * PK field
      */
@@ -18,6 +18,16 @@ public class EepicArcs
     public int iconID;
     public EepicArcs.EpicArcsMissions[] missions;
     public EepicArcs.Localized name;
+
+    @Override
+    public int hashCode() {
+        return (int) epicArcID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EepicArcs) obj).epicArcID == epicArcID;
+    }
 
     public class EpicArcsMissions {
         public int missionID;

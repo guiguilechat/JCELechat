@@ -7,7 +7,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 public class EfighterAbilitiesByType
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/fighterAbilitiesByType.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/fighterAbilitiesByType.schema.json";
     /**
      * PK field
      */
@@ -15,6 +15,16 @@ public class EfighterAbilitiesByType
     public EfighterAbilitiesByType.FighterAbilitiesByTypeAbilitySlot0 abilitySlot0;
     public EfighterAbilitiesByType.FighterAbilitiesByTypeAbilitySlot1 abilitySlot1;
     public EfighterAbilitiesByType.FighterAbilitiesByTypeAbilitySlot2 abilitySlot2;
+
+    @Override
+    public int hashCode() {
+        return (int) typeID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EfighterAbilitiesByType) obj).typeID == typeID;
+    }
 
     public class FighterAbilitiesByTypeAbilitySlot0 {
         public int abilityID;

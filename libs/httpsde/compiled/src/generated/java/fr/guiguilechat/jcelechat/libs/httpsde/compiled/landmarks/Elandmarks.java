@@ -7,7 +7,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.icons.Eicons;
 public class Elandmarks
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/landmarks.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/landmarks.schema.json";
     /**
      * PK field
      */
@@ -17,6 +17,16 @@ public class Elandmarks
     public int locationID;
     public Elandmarks.Localized name;
     public Elandmarks.LandmarksPosition position;
+
+    @Override
+    public int hashCode() {
+        return (int) landmarkID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((Elandmarks) obj).landmarkID == landmarkID;
+    }
 
     public class LandmarksPosition {
         public BigDecimal x;

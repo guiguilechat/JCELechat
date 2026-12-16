@@ -8,7 +8,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 public class EmapStargates
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/mapStargates.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/mapStargates.schema.json";
     /**
      * PK field
      */
@@ -17,6 +17,16 @@ public class EmapStargates
     public EmapStargates.MapStargatesPosition position;
     public int solarSystemID;
     public int typeID;
+
+    @Override
+    public int hashCode() {
+        return (int) stargateID;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EmapStargates) obj).stargateID == stargateID;
+    }
 
     public class MapStargatesDestination {
         public int solarSystemID;

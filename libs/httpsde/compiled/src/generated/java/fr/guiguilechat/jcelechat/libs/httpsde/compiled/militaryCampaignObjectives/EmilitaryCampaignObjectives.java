@@ -7,7 +7,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.factions.Efactions;
 public class EmilitaryCampaignObjectives
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261211T110725Z/militaryCampaignObjectives.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/militaryCampaignObjectives.schema.json";
     /**
      * PK field
      */
@@ -24,6 +24,16 @@ public class EmilitaryCampaignObjectives
     public EmilitaryCampaignObjectives.Localized subtitle;
     public long targetProgress;
     public EmilitaryCampaignObjectives.Localized title;
+
+    @Override
+    public int hashCode() {
+        return objectiveID.hashCode();
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj!= null&&obj.getClass().equals(getClass())&&((EmilitaryCampaignObjectives) obj).objectiveID.equals(objectiveID);
+    }
 
     public class Annotations {
         public int requiredEnlistmentWithFactionID;
