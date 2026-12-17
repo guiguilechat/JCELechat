@@ -13,7 +13,7 @@ public class IndustryJobCostMultiplier
 
     @Override
     public int getId() {
-        return  1954;
+        return 1954;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class IndustryJobCostMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

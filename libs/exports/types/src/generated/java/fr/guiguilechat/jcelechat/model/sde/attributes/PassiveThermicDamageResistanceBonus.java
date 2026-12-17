@@ -13,7 +13,7 @@ public class PassiveThermicDamageResistanceBonus
 
     @Override
     public int getId() {
-        return  997;
+        return 997;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class PassiveThermicDamageResistanceBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -10,7 +10,7 @@ public class RigNosferatuNeutralizerDrainAmount
 
     @Override
     public int getId() {
-        return  6384;
+        return 6384;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class RigNosferatuNeutralizerDrainAmount
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

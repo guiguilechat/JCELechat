@@ -13,7 +13,7 @@ public class MedSlots
 
     @Override
     public int getId() {
-        return  13;
+        return 13;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MedSlots
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

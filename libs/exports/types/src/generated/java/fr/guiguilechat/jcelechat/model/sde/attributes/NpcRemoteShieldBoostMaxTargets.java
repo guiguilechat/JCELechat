@@ -13,7 +13,7 @@ public class NpcRemoteShieldBoostMaxTargets
 
     @Override
     public int getId() {
-        return  1502;
+        return 1502;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class NpcRemoteShieldBoostMaxTargets
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

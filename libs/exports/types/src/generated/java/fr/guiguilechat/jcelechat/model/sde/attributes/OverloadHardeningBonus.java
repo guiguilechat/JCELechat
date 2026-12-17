@@ -13,7 +13,7 @@ public class OverloadHardeningBonus
 
     @Override
     public int getId() {
-        return  1208;
+        return 1208;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class OverloadHardeningBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

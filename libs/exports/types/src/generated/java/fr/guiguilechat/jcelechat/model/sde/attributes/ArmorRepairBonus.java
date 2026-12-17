@@ -13,7 +13,7 @@ public class ArmorRepairBonus
 
     @Override
     public int getId() {
-        return  2457;
+        return 2457;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ArmorRepairBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

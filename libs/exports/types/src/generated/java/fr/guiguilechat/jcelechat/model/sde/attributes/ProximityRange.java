@@ -13,7 +13,7 @@ public class ProximityRange
 
     @Override
     public int getId() {
-        return  154;
+        return 154;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ProximityRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

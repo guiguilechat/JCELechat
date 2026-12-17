@@ -87,31 +87,31 @@ public class Raspite
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  2727 :
+            case 2727:
             {
                 return asteroidmaxradius;
             }
-            case  1981 :
+            case 1981:
             {
                 return asteroidradiusunitsize;
             }
-            case  6108 :
+            case 6108:
             {
                 return ignoreminingcrits;
             }
-            case  3236 :
+            case 3236:
             {
                 return ignoreminingwaste;
             }
-            case  2711 :
+            case 2711:
             {
                 return orebasictype;
             }
-            case  790 :
+            case 790:
             {
                 return reprocessingskilltype;
             }
-            case  2115 :
+            case 2115:
             {
                 return stasiswebifierresistance;
             }
@@ -145,7 +145,7 @@ public class Raspite
 
         @Override
         public int getGroupId() {
-            return  5083;
+            return 5083;
         }
 
         @Override

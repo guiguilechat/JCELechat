@@ -13,7 +13,7 @@ public class BehaviorMiningAmount
 
     @Override
     public int getId() {
-        return  2489;
+        return 2489;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorMiningAmount
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

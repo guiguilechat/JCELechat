@@ -41,7 +41,7 @@ public class Faction
 
         @Override
         public int getGroupId() {
-            return  19;
+            return 19;
         }
 
         @Override

@@ -13,7 +13,7 @@ public class Implantness
 
     @Override
     public int getId() {
-        return  331;
+        return 331;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class Implantness
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -256,119 +256,119 @@ public class CapitalSensorArray
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6477 :
+            case 6477:
             {
                 return isafighterexplosionradiusreductionbonusactive;
             }
-            case  6478 :
+            case 6478:
             {
                 return isafighterexplosionvelocitybonusactive;
             }
-            case  1163 :
+            case 1163:
             {
                 return cancloak;
             }
-            case  1298 :
+            case 1298:
             {
                 return canfitshipgroup01;
             }
-            case  1299 :
+            case 1299:
             {
                 return canfitshipgroup02;
             }
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  1245 :
+            case 1245:
             {
                 return disallowactivateonwarp;
             }
-            case  2354 :
+            case 2354:
             {
                 return disallowdocking;
             }
-            case  906 :
+            case 906:
             {
                 return disallowearlydeactivation;
             }
-            case  2343 :
+            case 2343:
             {
                 return disallowtethering;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  1190 :
+            case 1190:
             {
                 return ewcapacitorneedbonus;
             }
-            case  763 :
+            case 763:
             {
                 return maxgroupactive;
             }
-            case  1544 :
+            case 1544:
             {
                 return maxgroupfitted;
             }
-            case  237 :
+            case 237:
             {
                 return maxtargetrangemultiplier;
             }
-            case  797 :
+            case 797:
             {
                 return maximumrangecap;
             }
-            case  5700 :
+            case 5700:
             {
                 return networkedsensorarraydisallowcapitalmicrojump;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  1027 :
+            case 1027:
             {
                 return scangravimetricstrengthpercent;
             }
-            case  1028 :
+            case 1028:
             {
                 return scanladarstrengthpercent;
             }
-            case  1029 :
+            case 1029:
             {
                 return scanmagnetometricstrengthpercent;
             }
-            case  1030 :
+            case 1030:
             {
                 return scanradarstrengthpercent;
             }
-            case  566 :
+            case 566:
             {
                 return scanresolutionbonus;
             }
-            case  5988 :
+            case 5988:
             {
                 return siegelocallogisticscapacitorneedbonus;
             }
-            case  2346 :
+            case 2346:
             {
                 return siegelocallogisticsdurationbonus;
             }
-            case  105 :
+            case 105:
             {
                 return warpscramblestrength;
             }
@@ -402,7 +402,7 @@ public class CapitalSensorArray
 
         @Override
         public int getGroupId() {
-            return  1706;
+            return 1706;
         }
 
         @Override

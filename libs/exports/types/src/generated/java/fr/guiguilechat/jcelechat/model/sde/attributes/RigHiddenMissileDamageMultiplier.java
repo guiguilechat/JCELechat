@@ -13,7 +13,7 @@ public class RigHiddenMissileDamageMultiplier
 
     @Override
     public int getId() {
-        return  6530;
+        return 6530;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RigHiddenMissileDamageMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

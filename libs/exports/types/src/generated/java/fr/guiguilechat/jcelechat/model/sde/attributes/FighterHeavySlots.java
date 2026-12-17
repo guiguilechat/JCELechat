@@ -13,7 +13,7 @@ public class FighterHeavySlots
 
     @Override
     public int getId() {
-        return  2219;
+        return 2219;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterHeavySlots
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

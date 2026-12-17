@@ -35,7 +35,7 @@ public class MissileGuidanceEnhancerBlueprint
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
@@ -69,7 +69,7 @@ public class MissileGuidanceEnhancerBlueprint
 
         @Override
         public int getGroupId() {
-            return  1397;
+            return 1397;
         }
 
         @Override

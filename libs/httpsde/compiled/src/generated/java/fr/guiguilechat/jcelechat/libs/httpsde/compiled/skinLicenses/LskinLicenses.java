@@ -18,7 +18,7 @@ public class LskinLicenses
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261216T110833Z/skinLicenses.jsonl";
+        return "https://sde.evetech.net/tranquility/20261217T111834Z/skinLicenses.jsonl";
     }
 
     public SDECatalog datasource() {

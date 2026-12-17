@@ -10,7 +10,7 @@ public class UpwellFreighterCapitalFlexHardenerFittingCapBonus
 
     @Override
     public int getId() {
-        return  5655;
+        return 5655;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class UpwellFreighterCapitalFlexHardenerFittingCapBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

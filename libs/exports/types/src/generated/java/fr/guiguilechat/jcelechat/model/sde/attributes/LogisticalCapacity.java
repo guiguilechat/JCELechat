@@ -13,7 +13,7 @@ public class LogisticalCapacity
 
     @Override
     public int getId() {
-        return  1631;
+        return 1631;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class LogisticalCapacity
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

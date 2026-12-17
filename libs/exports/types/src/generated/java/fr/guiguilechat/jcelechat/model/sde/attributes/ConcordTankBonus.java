@@ -13,7 +13,7 @@ public class ConcordTankBonus
 
     @Override
     public int getId() {
-        return  2622;
+        return 2622;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ConcordTankBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

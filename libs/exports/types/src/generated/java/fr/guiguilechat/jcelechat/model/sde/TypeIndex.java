@@ -27,10 +27,10 @@ public class TypeIndex {
         Map<Integer, ? extends EveType> map = groupcache.get(group);
         if (map == null) {
             try {
-                String className = ("fr.guiguilechat.jcelechat.model.sde.types."+ group.replaceAll("/", "."));
+                String className = "fr.guiguilechat.jcelechat.model.sde.types."+ group.replaceAll("/", ".");
                 Class<?> loadclass = TypeIndex.class.getClassLoader().loadClass(className);
                 if (loadclass!= null) {
-                    IMetaGroup<? extends EveType> img = ((IMetaGroup<? extends EveType> ) loadclass.getField("METAGROUP").get(null));
+                    IMetaGroup<? extends EveType> img = (IMetaGroup<? extends EveType> ) loadclass.getField("METAGROUP").get(null);
                     map = img.load();
                 }
             } catch (final Exception exception) {

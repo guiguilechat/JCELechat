@@ -13,7 +13,7 @@ public class ArmorHPMultiplier
 
     @Override
     public int getId() {
-        return  148;
+        return 148;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ArmorHPMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

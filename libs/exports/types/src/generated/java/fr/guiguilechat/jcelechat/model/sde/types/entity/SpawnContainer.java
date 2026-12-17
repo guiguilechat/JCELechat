@@ -332,155 +332,155 @@ public class SpawnContainer
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  901 :
+            case 901:
             {
                 return accessdifficulty;
             }
-            case  5206 :
+            case 5206:
             {
                 return allowonlyfwattackers;
             }
-            case  2019 :
+            case 2019:
             {
                 return allowrefills;
             }
-            case  265 :
+            case 265:
             {
                 return armorhp;
             }
-            case  524 :
+            case 524:
             {
                 return armoruniformity;
             }
-            case  482 :
+            case 482:
             {
                 return capacitorcapacity;
             }
-            case  188 :
+            case 188:
             {
                 return cargoscanresistance;
             }
-            case  854 :
+            case 854:
             {
                 return disallowassistance;
             }
-            case  247 :
+            case 247:
             {
                 return entityattackrange;
             }
-            case  665 :
+            case 665:
             {
                 return entitychasemaxdistance;
             }
-            case  465 :
+            case 465:
             {
                 return entityequipmentgroupmax;
             }
-            case  457 :
+            case 457:
             {
                 return entityequipmentmax;
             }
-            case  456 :
+            case 456:
             {
                 return entityequipmentmin;
             }
-            case  562 :
+            case 562:
             {
                 return entityfactionloss;
             }
-            case  416 :
+            case 416:
             {
                 return entityflyrange;
             }
-            case  481 :
+            case 481:
             {
                 return entitykillbounty;
             }
-            case  251 :
+            case 251:
             {
                 return entitylootcountmax;
             }
-            case  250 :
+            case 250:
             {
                 return entitylootcountmin;
             }
-            case  252 :
+            case 252:
             {
                 return entitysecuritystatuskillbonus;
             }
-            case  158 :
+            case 158:
             {
                 return falloff;
             }
-            case  1927 :
+            case 1927:
             {
                 return hackable;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  1331 :
+            case 1331:
             {
                 return isarcheology;
             }
-            case  1330 :
+            case 1330:
             {
                 return ishacking;
             }
-            case  470 :
+            case 470:
             {
                 return lootrespawntime;
             }
-            case  54 :
+            case 54:
             {
                 return maxrange;
             }
-            case  55 :
+            case 55:
             {
                 return rechargerate;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  263 :
+            case 263:
             {
                 return shieldcapacity;
             }
-            case  479 :
+            case 479:
             {
                 return shieldrechargerate;
             }
-            case  552 :
+            case 552:
             {
                 return signatureradius;
             }
-            case  903 :
+            case 903:
             {
                 return spawnwithoutguardstoo;
             }
-            case  1582 :
+            case 1582:
             {
                 return specialtutoriallootrespawntime;
             }
-            case  1917 :
+            case 1917:
             {
                 return spewcontainerlifeextension;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
-            case  1919 :
+            case 1919:
             {
                 return tierdifficulty;
             }
-            case  160 :
+            case 160:
             {
                 return trackingspeed;
             }
@@ -514,7 +514,7 @@ public class SpawnContainer
 
         @Override
         public int getGroupId() {
-            return  306;
+            return 306;
         }
 
         @Override

@@ -13,7 +13,7 @@ public class MoonAsteroidDecayTimeMultiplier
 
     @Override
     public int getId() {
-        return  2706;
+        return 2706;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MoonAsteroidDecayTimeMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

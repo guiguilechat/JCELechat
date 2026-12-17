@@ -220,10 +220,10 @@ public class CloakingDevice
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -301,139 +301,139 @@ public class CloakingDevice
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  169 :
+            case 169:
             {
                 return agilitymultiplier;
             }
-            case  1298 :
+            case 1298:
             {
                 return canfitshipgroup01;
             }
-            case  1299 :
+            case 1299:
             {
                 return canfitshipgroup02;
             }
-            case  1300 :
+            case 1300:
             {
                 return canfitshipgroup03;
             }
-            case  1301 :
+            case 1301:
             {
                 return canfitshipgroup04;
             }
-            case  1872 :
+            case 1872:
             {
                 return canfitshipgroup05;
             }
-            case  1879 :
+            case 1879:
             {
                 return canfitshipgroup06;
             }
-            case  1302 :
+            case 1302:
             {
                 return canfitshiptype1;
             }
-            case  2488 :
+            case 2488:
             {
                 return canfitshiptype10;
             }
-            case  5948 :
+            case 5948:
             {
                 return canfitshiptype12;
             }
-            case  1303 :
+            case 1303:
             {
                 return canfitshiptype2;
             }
-            case  1304 :
+            case 1304:
             {
                 return canfitshiptype3;
             }
-            case  1305 :
+            case 1305:
             {
                 return canfitshiptype4;
             }
-            case  1944 :
+            case 1944:
             {
                 return canfitshiptype5;
             }
-            case  2103 :
+            case 2103:
             {
                 return canfitshiptype6;
             }
-            case  2463 :
+            case 2463:
             {
                 return canfitshiptype7;
             }
-            case  2486 :
+            case 2486:
             {
                 return canfitshiptype8;
             }
-            case  2487 :
+            case 2487:
             {
                 return canfitshiptype9;
             }
-            case  147 :
+            case 147:
             {
                 return capacitorcapacitymultiplier;
             }
-            case  560 :
+            case 560:
             {
                 return cloakingtargetingdelay;
             }
-            case  1870 :
+            case 1870:
             {
                 return covertcloakcpuadd;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  306 :
+            case 306:
             {
                 return maxvelocitymodifier;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  669 :
+            case 669:
             {
                 return modulereactivationdelay;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  6313 :
+            case 6313:
             {
                 return rigsetcaldarinavymodule;
             }
-            case  6374 :
+            case 6374:
             {
                 return rigsetdreadguristasmodule;
             }
-            case  565 :
+            case 565:
             {
                 return scanresolutionmultiplier;
             }
-            case  146 :
+            case 146:
             {
                 return shieldcapacitymultiplier;
             }
-            case  20 :
+            case 20:
             {
                 return speedfactor;
             }
-            case  3118 :
+            case 3118:
             {
                 return stabilizecloakduration;
             }
@@ -467,7 +467,7 @@ public class CloakingDevice
 
         @Override
         public int getGroupId() {
-            return  330;
+            return 330;
         }
 
         @Override

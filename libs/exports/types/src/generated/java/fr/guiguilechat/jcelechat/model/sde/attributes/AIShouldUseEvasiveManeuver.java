@@ -13,7 +13,7 @@ public class AIShouldUseEvasiveManeuver
 
     @Override
     public int getId() {
-        return  1414;
+        return 1414;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AIShouldUseEvasiveManeuver
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

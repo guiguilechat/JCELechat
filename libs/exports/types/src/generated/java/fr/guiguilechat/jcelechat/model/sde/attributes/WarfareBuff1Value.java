@@ -13,7 +13,7 @@ public class WarfareBuff1Value
 
     @Override
     public int getId() {
-        return  2469;
+        return 2469;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class WarfareBuff1Value
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

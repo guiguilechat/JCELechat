@@ -13,7 +13,7 @@ public class StanceSwitchTime
 
     @Override
     public int getId() {
-        return  1985;
+        return 1985;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class StanceSwitchTime
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

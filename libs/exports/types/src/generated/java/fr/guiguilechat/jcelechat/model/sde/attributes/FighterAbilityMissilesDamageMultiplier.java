@@ -13,7 +13,7 @@ public class FighterAbilityMissilesDamageMultiplier
 
     @Override
     public int getId() {
-        return  2130;
+        return 2130;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterAbilityMissilesDamageMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

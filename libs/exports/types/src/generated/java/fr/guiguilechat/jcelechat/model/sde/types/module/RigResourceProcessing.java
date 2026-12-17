@@ -78,27 +78,27 @@ public class RigResourceProcessing
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  902 :
+            case 902:
             {
                 return accessdifficultybonus;
             }
-            case  1138 :
+            case 1138:
             {
                 return drawback;
             }
-            case  780 :
+            case 780:
             {
                 return iceharvestcyclebonus;
             }
-            case  434 :
+            case 434:
             {
                 return miningamountbonus;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  1153 :
+            case 1153:
             {
                 return upgradecost;
             }
@@ -132,7 +132,7 @@ public class RigResourceProcessing
 
         @Override
         public int getGroupId() {
-            return  1232;
+            return 1232;
         }
 
         @Override

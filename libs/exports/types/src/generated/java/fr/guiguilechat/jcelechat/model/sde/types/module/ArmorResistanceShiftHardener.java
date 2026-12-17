@@ -166,71 +166,71 @@ public class ArmorResistanceShiftHardener
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  267 :
+            case 267:
             {
                 return armoremdamageresonance;
             }
-            case  268 :
+            case 268:
             {
                 return armorexplosivedamageresonance;
             }
-            case  269 :
+            case 269:
             {
                 return armorkineticdamageresonance;
             }
-            case  270 :
+            case 270:
             {
                 return armorthermaldamageresonance;
             }
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  1180 :
+            case 1180:
             {
                 return heatabsorbtionratemodifier;
             }
-            case  1211 :
+            case 1211:
             {
                 return heatdamage;
             }
-            case  763 :
+            case 763:
             {
                 return maxgroupactive;
             }
-            case  1544 :
+            case 1544:
             {
                 return maxgroupfitted;
             }
-            case  1206 :
+            case 1206:
             {
                 return overloadselfdurationbonus;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  1212 :
+            case 1212:
             {
                 return requiredthermodynamicsskill;
             }
-            case  1849 :
+            case 1849:
             {
                 return resistanceshiftamount;
             }
@@ -264,7 +264,7 @@ public class ArmorResistanceShiftHardener
 
         @Override
         public int getGroupId() {
-            return  1150;
+            return 1150;
         }
 
         @Override

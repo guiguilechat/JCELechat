@@ -13,7 +13,7 @@ public class NpcDroneBandwidth
 
     @Override
     public int getId() {
-        return  2785;
+        return 2785;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class NpcDroneBandwidth
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class AnchoringSecurityLevelMax
 
     @Override
     public int getId() {
-        return  1032;
+        return 1032;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AnchoringSecurityLevelMax
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

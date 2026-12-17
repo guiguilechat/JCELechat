@@ -10,7 +10,7 @@ public class ShipBonusOreDestroyer1
 
     @Override
     public int getId() {
-        return  5820;
+        return 5820;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ShipBonusOreDestroyer1
 
     @Override
     public Number getDefaultValue() {
-        return  5.0;
+        return 5.0;
     }
 
     @Override

@@ -41,7 +41,7 @@ public class Warbarge
 
         @Override
         public int getGroupId() {
-            return  368666;
+            return 368666;
         }
 
         @Override

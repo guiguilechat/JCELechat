@@ -13,7 +13,7 @@ public class ArmorKineticDamageResonance
 
     @Override
     public int getId() {
-        return  269;
+        return 269;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ArmorKineticDamageResonance
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

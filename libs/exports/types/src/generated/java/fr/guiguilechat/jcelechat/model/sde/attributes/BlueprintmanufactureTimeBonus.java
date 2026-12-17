@@ -13,7 +13,7 @@ public class BlueprintmanufactureTimeBonus
 
     @Override
     public int getId() {
-        return  453;
+        return 453;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BlueprintmanufactureTimeBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

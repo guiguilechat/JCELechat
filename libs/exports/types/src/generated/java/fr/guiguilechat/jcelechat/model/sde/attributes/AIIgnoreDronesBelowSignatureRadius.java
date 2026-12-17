@@ -13,7 +13,7 @@ public class AIIgnoreDronesBelowSignatureRadius
 
     @Override
     public int getId() {
-        return  1855;
+        return 1855;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AIIgnoreDronesBelowSignatureRadius
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class ConnectionBonusMutator
 
     @Override
     public int getId() {
-        return  412;
+        return 412;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ConnectionBonusMutator
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

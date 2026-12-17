@@ -13,7 +13,7 @@ public class NpcRemoteShieldBoostAmount
 
     @Override
     public int getId() {
-        return  1460;
+        return 1460;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class NpcRemoteShieldBoostAmount
 
     @Override
     public Number getDefaultValue() {
-        return  50.0;
+        return 50.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class OverloadRofBonus
 
     @Override
     public int getId() {
-        return  1205;
+        return 1205;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class OverloadRofBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

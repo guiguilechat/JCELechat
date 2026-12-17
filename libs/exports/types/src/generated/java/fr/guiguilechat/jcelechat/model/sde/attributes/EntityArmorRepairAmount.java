@@ -13,7 +13,7 @@ public class EntityArmorRepairAmount
 
     @Override
     public int getId() {
-        return  631;
+        return 631;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityArmorRepairAmount
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

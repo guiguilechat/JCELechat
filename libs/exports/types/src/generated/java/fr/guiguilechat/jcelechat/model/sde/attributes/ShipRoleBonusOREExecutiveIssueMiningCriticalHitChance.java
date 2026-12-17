@@ -13,7 +13,7 @@ public class ShipRoleBonusOREExecutiveIssueMiningCriticalHitChance
 
     @Override
     public int getId() {
-        return  6048;
+        return 6048;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShipRoleBonusOREExecutiveIssueMiningCriticalHitChance
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

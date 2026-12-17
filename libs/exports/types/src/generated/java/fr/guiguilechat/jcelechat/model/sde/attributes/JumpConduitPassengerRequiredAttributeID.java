@@ -13,7 +13,7 @@ public class JumpConduitPassengerRequiredAttributeID
 
     @Override
     public int getId() {
-        return  3321;
+        return 3321;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class JumpConduitPassengerRequiredAttributeID
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

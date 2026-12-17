@@ -13,7 +13,7 @@ public class IsIndustrialJumpConduitPassenger
 
     @Override
     public int getId() {
-        return  3324;
+        return 3324;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class IsIndustrialJumpConduitPassenger
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

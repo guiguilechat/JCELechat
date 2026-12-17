@@ -41,7 +41,7 @@ public class MassEntanglerBlueprints
 
         @Override
         public int getGroupId() {
-            return  2010;
+            return 2010;
         }
 
         @Override

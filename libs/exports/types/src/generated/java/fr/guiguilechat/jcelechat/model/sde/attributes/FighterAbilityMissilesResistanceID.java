@@ -13,7 +13,7 @@ public class FighterAbilityMissilesResistanceID
 
     @Override
     public int getId() {
-        return  2170;
+        return 2170;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterAbilityMissilesResistanceID
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

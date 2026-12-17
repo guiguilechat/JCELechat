@@ -13,7 +13,7 @@ public class EntosisCPUPenalty
 
     @Override
     public int getId() {
-        return  2042;
+        return 2042;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntosisCPUPenalty
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

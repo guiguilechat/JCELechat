@@ -35,6 +35,9 @@ import fr.guiguilechat.jcelechat.model.sde.attributes.RigAfterburnerCapacitorCos
 import fr.guiguilechat.jcelechat.model.sde.attributes.RigAfterburnerOverloadingBonus;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RigAfterburnerSpeedBonus;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RigCapRechargeTimePenalty;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigCryostormHeatDamageBonus;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigCryostormOverloadBonus;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigCryostormOverloadBonusPerModule;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RigDroneControlRangePenalty;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RigEnergyTurretDamageBonus;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RigHiddenMissileDamageMultiplier;
@@ -48,6 +51,8 @@ import fr.guiguilechat.jcelechat.model.sde.attributes.RigNosferatuNeutralizerOpt
 import fr.guiguilechat.jcelechat.model.sde.attributes.RigProjectileTurretDamageBonus;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetAmarrNavyBonus;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetCaldariNavyBonus;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetCryostormBonus;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetCryostormMaxModules;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetDarkBloodBonus;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetDominationAngelBonus;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetDreadGuristasBonus;
@@ -207,6 +212,21 @@ public class RigSynchronizer
     @HighIsGood(false)
     @Stackable(true)
     @DefaultIntValue(0)
+    public int rigcryostormheatdamagebonus;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultRealValue(0.0)
+    public double rigcryostormoverloadbonus;
+    /**
+     * Overload bonus per counted Cryostorm module. Multiplied by rigSetCryostormBonus, then added to rigCryostormOverloadBonus.
+     */
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultRealValue(0.0)
+    public double rigcryostormoverloadbonuspermodule;
+    @HighIsGood(false)
+    @Stackable(true)
+    @DefaultIntValue(0)
     public int rigdronecontrolrangepenalty;
     @HighIsGood(true)
     @Stackable(false)
@@ -262,6 +282,17 @@ public class RigSynchronizer
     @Stackable(true)
     @DefaultIntValue(0)
     public int rigsetcaldarinavybonus;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsetcryostormbonus;
+    /**
+     * Cap for rigSetCryostormBonus: the number of Cryostorm modules a Cryostorm Synchronizer counts.
+     */
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(4)
+    public int rigsetcryostormmaxmodules;
     @HighIsGood(true)
     @Stackable(true)
     @DefaultIntValue(0)
@@ -362,217 +393,237 @@ public class RigSynchronizer
     @Stackable(true)
     @DefaultRealValue(0.0)
     public double velocitybonus;
-    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {UpgradeCost.INSTANCE, RigHiddenTurretDamageMultiplier.INSTANCE, RigHiddenMissileDamageMultiplier.INSTANCE, RigHybridTurretDamageBonus.INSTANCE, RigEnergyTurretDamageBonus.INSTANCE, RigProjectileTurretDamageBonus.INSTANCE, RigMissileLauncherDamageBonus.INSTANCE, MaxGroupFitted.INSTANCE, Hp.INSTANCE, RigSize.INSTANCE, SpeedFactor.INSTANCE, RepairBonus.INSTANCE, RangeSkillBonus.INSTANCE, TechLevel.INSTANCE, RigSetAmarrNavyBonus.INSTANCE, RigSetCaldariNavyBonus.INSTANCE, RigSetGallenteNavyBonus.INSTANCE, RigSetMinmatarFleetBonus.INSTANCE, MaxTargetRangeBonus.INSTANCE, CapacitorCapacityBonus.INSTANCE, DurationSkillBonus.INSTANCE, VelocityBonus.INSTANCE, ScanSkillEwStrengthBonus.INSTANCE, CapNeedBonus.INSTANCE, HullHpBonus.INSTANCE, ArmorHpBonus.INSTANCE, ShieldCapacityBonus.INSTANCE, EmDamageResistanceBonus.INSTANCE, ExplosiveDamageResistanceBonus.INSTANCE, KineticDamageResistanceBonus.INSTANCE, ThermalDamageResistanceBonus.INSTANCE, FalloffBonus.INSTANCE, DroneDamageBonus.INSTANCE, RigSetDarkBloodBonus.INSTANCE, RigSetTrueSanshaBonus.INSTANCE, RigSetDreadGuristasBonus.INSTANCE, RigSetShadowSerpentisBonus.INSTANCE, RigSetDominationAngelBonus.INSTANCE, WarpSBonus.INSTANCE, RigNosferatuNeutralizerDrainAmount.INSTANCE, RigNosferatuNeutralizerDrainAmountOverheatingBonus.INSTANCE, Drawback.INSTANCE, RigNosferatuNeutralizerOptimalRange.INSTANCE, RigNosferatuNeutralizerFalloffRange.INSTANCE, RigCapRechargeTimePenalty.INSTANCE, RigAfterburnerSpeedBonus.INSTANCE, RigAfterburnerOverloadingBonus.INSTANCE, RigAfterburnerCapacitorCostPenalty.INSTANCE, RigStasisWebResistance.INSTANCE, MetaLevelOld.INSTANCE, RigTargetingRangePenalty.INSTANCE, RigDroneControlRangePenalty.INSTANCE, RigSignatureRadiusBonus.INSTANCE, TrackingSpeedBonus.INSTANCE, RigShieldArmorHullHitpointsPenalty.INSTANCE })));
+    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {UpgradeCost.INSTANCE, RigHiddenTurretDamageMultiplier.INSTANCE, RigHiddenMissileDamageMultiplier.INSTANCE, RigHybridTurretDamageBonus.INSTANCE, RigEnergyTurretDamageBonus.INSTANCE, RigProjectileTurretDamageBonus.INSTANCE, RigMissileLauncherDamageBonus.INSTANCE, MaxGroupFitted.INSTANCE, Hp.INSTANCE, RigSize.INSTANCE, RigSetCryostormBonus.INSTANCE, RigSetCryostormMaxModules.INSTANCE, RigCryostormOverloadBonusPerModule.INSTANCE, RigCryostormOverloadBonus.INSTANCE, RigCryostormHeatDamageBonus.INSTANCE, SpeedFactor.INSTANCE, RepairBonus.INSTANCE, RangeSkillBonus.INSTANCE, TechLevel.INSTANCE, RigSetAmarrNavyBonus.INSTANCE, RigSetCaldariNavyBonus.INSTANCE, RigSetGallenteNavyBonus.INSTANCE, RigSetMinmatarFleetBonus.INSTANCE, MaxTargetRangeBonus.INSTANCE, CapacitorCapacityBonus.INSTANCE, DurationSkillBonus.INSTANCE, VelocityBonus.INSTANCE, ScanSkillEwStrengthBonus.INSTANCE, CapNeedBonus.INSTANCE, HullHpBonus.INSTANCE, ArmorHpBonus.INSTANCE, ShieldCapacityBonus.INSTANCE, EmDamageResistanceBonus.INSTANCE, ExplosiveDamageResistanceBonus.INSTANCE, KineticDamageResistanceBonus.INSTANCE, ThermalDamageResistanceBonus.INSTANCE, FalloffBonus.INSTANCE, DroneDamageBonus.INSTANCE, RigSetDarkBloodBonus.INSTANCE, RigSetTrueSanshaBonus.INSTANCE, RigSetDreadGuristasBonus.INSTANCE, RigSetShadowSerpentisBonus.INSTANCE, RigSetDominationAngelBonus.INSTANCE, WarpSBonus.INSTANCE, RigNosferatuNeutralizerDrainAmount.INSTANCE, RigNosferatuNeutralizerDrainAmountOverheatingBonus.INSTANCE, Drawback.INSTANCE, RigNosferatuNeutralizerOptimalRange.INSTANCE, RigNosferatuNeutralizerFalloffRange.INSTANCE, RigCapRechargeTimePenalty.INSTANCE, RigAfterburnerSpeedBonus.INSTANCE, RigAfterburnerOverloadingBonus.INSTANCE, RigAfterburnerCapacitorCostPenalty.INSTANCE, RigStasisWebResistance.INSTANCE, MetaLevelOld.INSTANCE, RigTargetingRangePenalty.INSTANCE, RigDroneControlRangePenalty.INSTANCE, RigSignatureRadiusBonus.INSTANCE, TrackingSpeedBonus.INSTANCE, RigShieldArmorHullHitpointsPenalty.INSTANCE })));
     public static final RigSynchronizer.MetaGroup METAGROUP = new RigSynchronizer.MetaGroup();
 
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  624 :
+            case 624:
             {
                 return warpsbonus;
             }
-            case  335 :
+            case 335:
             {
                 return armorhpbonus;
             }
-            case  317 :
+            case 317:
             {
                 return capneedbonus;
             }
-            case  1079 :
+            case 1079:
             {
                 return capacitorcapacitybonus;
             }
-            case  1138 :
+            case 1138:
             {
                 return drawback;
             }
-            case  1255 :
+            case 1255:
             {
                 return dronedamagebonus;
             }
-            case  312 :
+            case 312:
             {
                 return durationskillbonus;
             }
-            case  984 :
+            case 984:
             {
                 return emdamageresistancebonus;
             }
-            case  985 :
+            case 985:
             {
                 return explosivedamageresistancebonus;
             }
-            case  349 :
+            case 349:
             {
                 return falloffbonus;
             }
-            case  327 :
+            case 327:
             {
                 return hullhpbonus;
             }
-            case  986 :
+            case 986:
             {
                 return kineticdamageresistancebonus;
             }
-            case  1544 :
+            case 1544:
             {
                 return maxgroupfitted;
             }
-            case  309 :
+            case 309:
             {
                 return maxtargetrangebonus;
             }
-            case  294 :
+            case 294:
             {
                 return rangeskillbonus;
             }
-            case  806 :
+            case 806:
             {
                 return repairbonus;
             }
-            case  6392 :
+            case 6392:
             {
                 return rigafterburnercapacitorcostpenalty;
             }
-            case  6390 :
+            case 6390:
             {
                 return rigafterburneroverloadingbonus;
             }
-            case  6389 :
+            case 6389:
             {
                 return rigafterburnerspeedbonus;
             }
-            case  6388 :
+            case 6388:
             {
                 return rigcaprechargetimepenalty;
             }
-            case  6397 :
+            case 6545:
+            {
+                return rigcryostormheatdamagebonus;
+            }
+            case 6543:
+            {
+                return rigcryostormoverloadbonus;
+            }
+            case 6542:
+            {
+                return rigcryostormoverloadbonuspermodule;
+            }
+            case 6397:
             {
                 return rigdronecontrolrangepenalty;
             }
-            case  6405 :
+            case 6405:
             {
                 return rigenergyturretdamagebonus;
             }
-            case  6530 :
+            case 6530:
             {
                 return righiddenmissiledamagemultiplier;
             }
-            case  6529 :
+            case 6529:
             {
                 return righiddenturretdamagemultiplier;
             }
-            case  6404 :
+            case 6404:
             {
                 return righybridturretdamagebonus;
             }
-            case  6407 :
+            case 6407:
             {
                 return rigmissilelauncherdamagebonus;
             }
-            case  6384 :
+            case 6384:
             {
                 return rignosferatuneutralizerdrainamount;
             }
-            case  6385 :
+            case 6385:
             {
                 return rignosferatuneutralizerdrainamountoverheatingbonus;
             }
-            case  6387 :
+            case 6387:
             {
                 return rignosferatuneutralizerfalloffrange;
             }
-            case  6386 :
+            case 6386:
             {
                 return rignosferatuneutralizeroptimalrange;
             }
-            case  6406 :
+            case 6406:
             {
                 return rigprojectileturretdamagebonus;
             }
-            case  6316 :
+            case 6316:
             {
                 return rigsetamarrnavybonus;
             }
-            case  6317 :
+            case 6317:
             {
                 return rigsetcaldarinavybonus;
             }
-            case  6377 :
+            case 6540:
+            {
+                return rigsetcryostormbonus;
+            }
+            case 6541:
+            {
+                return rigsetcryostormmaxmodules;
+            }
+            case 6377:
             {
                 return rigsetdarkbloodbonus;
             }
-            case  6381 :
+            case 6381:
             {
                 return rigsetdominationangelbonus;
             }
-            case  6379 :
+            case 6379:
             {
                 return rigsetdreadguristasbonus;
             }
-            case  6318 :
+            case 6318:
             {
                 return rigsetgallentenavybonus;
             }
-            case  6319 :
+            case 6319:
             {
                 return rigsetminmatarfleetbonus;
             }
-            case  6380 :
+            case 6380:
             {
                 return rigsetshadowserpentisbonus;
             }
-            case  6378 :
+            case 6378:
             {
                 return rigsettruesanshabonus;
             }
-            case  6399 :
+            case 6399:
             {
                 return rigshieldarmorhullhitpointspenalty;
             }
-            case  6398 :
+            case 6398:
             {
                 return rigsignatureradiusbonus;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  6393 :
+            case 6393:
             {
                 return rigstasiswebresistance;
             }
-            case  6394 :
+            case 6394:
             {
                 return rigtargetingrangepenalty;
             }
-            case  828 :
+            case 828:
             {
                 return scanskillewstrengthbonus;
             }
-            case  337 :
+            case 337:
             {
                 return shieldcapacitybonus;
             }
-            case  20 :
+            case 20:
             {
                 return speedfactor;
             }
-            case  987 :
+            case 987:
             {
                 return thermaldamageresistancebonus;
             }
-            case  767 :
+            case 767:
             {
                 return trackingspeedbonus;
             }
-            case  1153 :
+            case 1153:
             {
                 return upgradecost;
             }
-            case  315 :
+            case 315:
             {
                 return velocitybonus;
             }
@@ -606,7 +657,7 @@ public class RigSynchronizer
 
         @Override
         public int getGroupId() {
-            return  5140;
+            return 5140;
         }
 
         @Override

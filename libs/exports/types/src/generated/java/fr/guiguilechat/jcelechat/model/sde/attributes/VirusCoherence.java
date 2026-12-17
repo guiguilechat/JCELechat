@@ -13,7 +13,7 @@ public class VirusCoherence
 
     @Override
     public int getId() {
-        return  1909;
+        return 1909;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class VirusCoherence
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

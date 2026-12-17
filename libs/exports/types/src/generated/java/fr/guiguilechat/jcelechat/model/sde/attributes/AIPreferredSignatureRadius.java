@@ -13,7 +13,7 @@ public class AIPreferredSignatureRadius
 
     @Override
     public int getId() {
-        return  1655;
+        return 1655;
     }
 
     @Override

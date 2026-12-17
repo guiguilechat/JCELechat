@@ -83,31 +83,31 @@ public class FlexShieldHardenerScript
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  128 :
+            case 128:
             {
                 return chargesize;
             }
-            case  2402 :
+            case 2402:
             {
                 return emdamageresistancebonusbonus;
             }
-            case  2403 :
+            case 2403:
             {
                 return explosivedamageresistancebonusbonus;
             }
-            case  2404 :
+            case 2404:
             {
                 return kineticdamageresistancebonusbonus;
             }
-            case  137 :
+            case 137:
             {
                 return launchergroup;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
-            case  2405 :
+            case 2405:
             {
                 return thermaldamageresistancebonusbonus;
             }
@@ -141,7 +141,7 @@ public class FlexShieldHardenerScript
 
         @Override
         public int getGroupId() {
-            return  1702;
+            return 1702;
         }
 
         @Override

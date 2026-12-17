@@ -13,7 +13,7 @@ public class BastionMissileROFBonus
 
     @Override
     public int getId() {
-        return  3108;
+        return 3108;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BastionMissileROFBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

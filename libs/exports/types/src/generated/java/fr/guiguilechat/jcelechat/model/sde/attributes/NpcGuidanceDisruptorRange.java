@@ -13,7 +13,7 @@ public class NpcGuidanceDisruptorRange
 
     @Override
     public int getId() {
-        return  2512;
+        return 2512;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class NpcGuidanceDisruptorRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

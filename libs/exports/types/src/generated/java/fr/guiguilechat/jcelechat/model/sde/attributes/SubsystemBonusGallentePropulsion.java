@@ -13,7 +13,7 @@ public class SubsystemBonusGallentePropulsion
 
     @Override
     public int getId() {
-        return  1440;
+        return 1440;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SubsystemBonusGallentePropulsion
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

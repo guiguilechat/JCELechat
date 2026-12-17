@@ -13,7 +13,7 @@ public class DurationBonus
 
     @Override
     public int getId() {
-        return  66;
+        return 66;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DurationBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

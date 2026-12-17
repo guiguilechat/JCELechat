@@ -89,9 +89,9 @@ public class StructureResourceProcessingServiceModule
     /**
      * Determines the maximum security class that a module can be onlined within. Used for structure modules.
      * 
-     *  0=Nullsec
-     *  1=Lowsec
-     *  2=Highsec
+     * 0=Nullsec
+     * 1=Lowsec
+     * 2=Highsec
      */
     @HighIsGood(true)
     @Stackable(true)
@@ -180,79 +180,79 @@ public class StructureResourceProcessingServiceModule
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1298 :
+            case 1298:
             {
                 return canfitshipgroup01;
             }
-            case  1299 :
+            case 1299:
             {
                 return canfitshipgroup02;
             }
-            case  1300 :
+            case 1300:
             {
                 return canfitshipgroup03;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  1970 :
+            case 1970:
             {
                 return disallowinhighsec;
             }
-            case  3262 :
+            case 3262:
             {
                 return gasdecompressionbaseefficiency;
             }
-            case  2431 :
+            case 2431:
             {
                 return maxtypefitted;
             }
-            case  2581 :
+            case 2581:
             {
                 return onlinemaxsecurityclass;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  2448 :
+            case 2448:
             {
                 return refiningyieldice;
             }
-            case  2445 :
+            case 2445:
             {
                 return refiningyieldmoonores;
             }
-            case  717 :
+            case 717:
             {
                 return refiningyieldmultiplier;
             }
-            case  2444 :
+            case 2444:
             {
                 return refiningyieldnormalores;
             }
-            case  2109 :
+            case 2109:
             {
                 return servicemodulefuelamount;
             }
-            case  2108 :
+            case 2108:
             {
                 return servicemodulefuelconsumptiongroup;
             }
-            case  2110 :
+            case 2110:
             {
                 return servicemodulefuelonlineamount;
             }
-            case  2804 :
+            case 2804:
             {
                 return servicemodulefullpowerstatearmorplatingmultiplier;
             }
-            case  2744 :
+            case 2744:
             {
                 return servicemodulefullpowerstatehitpointmultiplier;
             }
-            case  2334 :
+            case 2334:
             {
                 return structureitemvisualflag;
             }
@@ -286,7 +286,7 @@ public class StructureResourceProcessingServiceModule
 
         @Override
         public int getGroupId() {
-            return  1322;
+            return 1322;
         }
 
         @Override

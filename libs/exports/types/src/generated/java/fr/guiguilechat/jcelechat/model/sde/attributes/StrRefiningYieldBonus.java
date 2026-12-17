@@ -13,7 +13,7 @@ public class StrRefiningYieldBonus
 
     @Override
     public int getId() {
-        return  2722;
+        return 2722;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class StrRefiningYieldBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

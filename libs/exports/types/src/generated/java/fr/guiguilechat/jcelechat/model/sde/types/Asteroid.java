@@ -62,12 +62,12 @@ public abstract class Asteroid
     extends EveType
 {
     /**
-     *  0: Mission/NPE Ore
-     *  1: Standard Ore/Ice
-     *  2: +5% Ore
-     *  3: +10% Ore
-     *  4: High Quality Ice or Extracted Ore
-     *  5: Jackpot Moon Ore
+     * 0: Mission/NPE Ore
+     * 1: Standard Ore/Ice
+     * 2: +5% Ore
+     * 3: +10% Ore
+     * 4: High Quality Ice or Extracted Ore
+     * 5: Jackpot Moon Ore
      */
     @HighIsGood(true)
     @Stackable(true)
@@ -100,19 +100,19 @@ public abstract class Asteroid
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  2699 :
+            case 2699:
             {
                 return asteroidmetalevel;
             }
-            case  1980 :
+            case 1980:
             {
                 return asteroidradiusgrowthfactor;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
@@ -139,7 +139,7 @@ public abstract class Asteroid
 
         @Override
         public int getCategoryId() {
-            return  25;
+            return 25;
         }
 
         @Override

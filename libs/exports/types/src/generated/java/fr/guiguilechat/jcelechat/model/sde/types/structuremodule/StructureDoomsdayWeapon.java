@@ -189,9 +189,9 @@ public class StructureDoomsdayWeapon
     /**
      * Determines the maximum security class that a module can be onlined within. Used for structure modules.
      * 
-     *  0=Nullsec
-     *  1=Lowsec
-     *  2=Highsec
+     * 0=Nullsec
+     * 1=Lowsec
+     * 2=Highsec
      */
     @HighIsGood(true)
     @Stackable(true)
@@ -231,103 +231,103 @@ public class StructureDoomsdayWeapon
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1302 :
+            case 1302:
             {
                 return canfitshiptype1;
             }
-            case  1303 :
+            case 1303:
             {
                 return canfitshiptype2;
             }
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  1839 :
+            case 1839:
             {
                 return damagedelayduration;
             }
-            case  801 :
+            case 801:
             {
                 return deadspaceunsafe;
             }
-            case  906 :
+            case 906:
             {
                 return disallowearlydeactivation;
             }
-            case  1970 :
+            case 1970:
             {
                 return disallowinhighsec;
             }
-            case  1014 :
+            case 1014:
             {
                 return disallowrepeatingactivation;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  1579 :
+            case 1579:
             {
                 return effectdeactivationdelay;
             }
-            case  114 :
+            case 114:
             {
                 return emdamage;
             }
-            case  116 :
+            case 116:
             {
                 return explosivedamage;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  117 :
+            case 117:
             {
                 return kineticdamage;
             }
-            case  2106 :
+            case 2106:
             {
                 return lightningweapondamagelosstarget;
             }
-            case  2104 :
+            case 2104:
             {
                 return lightningweapontargetamount;
             }
-            case  2105 :
+            case 2105:
             {
                 return lightningweapontargetrange;
             }
-            case  763 :
+            case 763:
             {
                 return maxgroupactive;
             }
-            case  1544 :
+            case 1544:
             {
                 return maxgroupfitted;
             }
-            case  2581 :
+            case 2581:
             {
                 return onlinemaxsecurityclass;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  2334 :
+            case 2334:
             {
                 return structureitemvisualflag;
             }
-            case  189 :
+            case 189:
             {
                 return targetfiltertypelistid;
             }
-            case  118 :
+            case 118:
             {
                 return thermaldamage;
             }
@@ -361,7 +361,7 @@ public class StructureDoomsdayWeapon
 
         @Override
         public int getGroupId() {
-            return  1333;
+            return 1333;
         }
 
         @Override

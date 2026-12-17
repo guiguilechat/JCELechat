@@ -13,7 +13,7 @@ public class RookieShipVelocityBonus
 
     @Override
     public int getId() {
-        return  1835;
+        return 1835;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RookieShipVelocityBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

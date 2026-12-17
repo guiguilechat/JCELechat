@@ -103,10 +103,10 @@ public class AssemblyArray
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -162,59 +162,59 @@ public class AssemblyArray
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1032 :
+            case 1032:
             {
                 return anchoringsecuritylevelmax;
             }
-            case  1946 :
+            case 1946:
             {
                 return anchoringsecuritylevelmin;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  2244 :
+            case 2244:
             {
                 return fighterabilityanticapitalmissileresistance;
             }
-            case  998 :
+            case 998:
             {
                 return isramcompatible;
             }
-            case  715 :
+            case 715:
             {
                 return maxoperationaldistance;
             }
-            case  716 :
+            case 716:
             {
                 return maxoperationalusers;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  1595 :
+            case 1595:
             {
                 return requiresihubupgrade;
             }
-            case  484 :
+            case 484:
             {
                 return shielduniformity;
             }
-            case  136 :
+            case 136:
             {
                 return uniformity;
             }
@@ -248,7 +248,7 @@ public class AssemblyArray
 
         @Override
         public int getGroupId() {
-            return  397;
+            return 397;
         }
 
         @Override

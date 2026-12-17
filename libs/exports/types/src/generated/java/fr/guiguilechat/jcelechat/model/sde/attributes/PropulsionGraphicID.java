@@ -13,7 +13,7 @@ public class PropulsionGraphicID
 
     @Override
     public int getId() {
-        return  217;
+        return 217;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class PropulsionGraphicID
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

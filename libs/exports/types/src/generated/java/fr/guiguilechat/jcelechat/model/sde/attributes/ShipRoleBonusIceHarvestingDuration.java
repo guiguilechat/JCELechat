@@ -10,7 +10,7 @@ public class ShipRoleBonusIceHarvestingDuration
 
     @Override
     public int getId() {
-        return  3178;
+        return 3178;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ShipRoleBonusIceHarvestingDuration
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

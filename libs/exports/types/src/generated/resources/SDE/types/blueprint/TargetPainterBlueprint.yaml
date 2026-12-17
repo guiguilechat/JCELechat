@@ -26,3 +26,20 @@ types:
     published: true
     techlevel: 1
     volume: 0.01
+  31945:
+    id: 31945
+    industryblueprintrank: 6.0
+    name: Republic Fleet Target Painter Blueprint
+    portionSize: 1
+    price: 298240.0
+    published: true
+    techlevel: 1
+    volume: 0.01
+  98755:
+    id: 98755
+    industryblueprintrank: 6.0
+    name: Cryonic Target Painter Blueprint
+    portionSize: 1
+    published: true
+    techlevel: 1
+    volume: 0.01

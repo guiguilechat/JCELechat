@@ -13,7 +13,7 @@ public class JumpDriveRangeBonus
 
     @Override
     public int getId() {
-        return  870;
+        return 870;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class JumpDriveRangeBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

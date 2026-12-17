@@ -13,7 +13,7 @@ public class JumpPortalDuration
 
     @Override
     public int getId() {
-        return  1002;
+        return 1002;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class JumpPortalDuration
 
     @Override
     public Number getDefaultValue() {
-        return  300000.0;
+        return 300000.0;
     }
 
     @Override

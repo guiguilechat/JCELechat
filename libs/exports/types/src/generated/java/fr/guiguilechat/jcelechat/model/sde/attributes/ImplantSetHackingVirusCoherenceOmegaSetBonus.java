@@ -10,7 +10,7 @@ public class ImplantSetHackingVirusCoherenceOmegaSetBonus
 
     @Override
     public int getId() {
-        return  5798;
+        return 5798;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ImplantSetHackingVirusCoherenceOmegaSetBonus
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

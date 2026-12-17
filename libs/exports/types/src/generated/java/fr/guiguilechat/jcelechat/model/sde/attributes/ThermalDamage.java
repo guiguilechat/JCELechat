@@ -13,7 +13,7 @@ public class ThermalDamage
 
     @Override
     public int getId() {
-        return  118;
+        return 118;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ThermalDamage
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

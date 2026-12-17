@@ -53,15 +53,15 @@ public class CyberProduction
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  331 :
+            case 331:
             {
                 return implantness;
             }
-            case  440 :
+            case 440:
             {
                 return manufacturingtimebonus;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
@@ -95,7 +95,7 @@ public class CyberProduction
 
         @Override
         public int getGroupId() {
-            return  743;
+            return 743;
         }
 
         @Override

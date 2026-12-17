@@ -13,7 +13,7 @@ public class IndustrialCoreRemoteLogisticsRangeBonus
 
     @Override
     public int getId() {
-        return  2604;
+        return 2604;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class IndustrialCoreRemoteLogisticsRangeBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

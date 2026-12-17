@@ -79,27 +79,27 @@ public class Ice
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1981 :
+            case 1981:
             {
                 return asteroidradiusunitsize;
             }
-            case  6108 :
+            case 6108:
             {
                 return ignoreminingcrits;
             }
-            case  3236 :
+            case 3236:
             {
                 return ignoreminingwaste;
             }
-            case  2711 :
+            case 2711:
             {
                 return orebasictype;
             }
-            case  790 :
+            case 790:
             {
                 return reprocessingskilltype;
             }
-            case  2115 :
+            case 2115:
             {
                 return stasiswebifierresistance;
             }
@@ -133,7 +133,7 @@ public class Ice
 
         @Override
         public int getGroupId() {
-            return  465;
+            return 465;
         }
 
         @Override

@@ -10,7 +10,7 @@ public class RigTargetingRangePenalty
 
     @Override
     public int getId() {
-        return  6394;
+        return 6394;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class RigTargetingRangePenalty
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

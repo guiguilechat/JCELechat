@@ -13,7 +13,7 @@ public class AttributeEngRigMatBonus
 
     @Override
     public int getId() {
-        return  2594;
+        return 2594;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AttributeEngRigMatBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

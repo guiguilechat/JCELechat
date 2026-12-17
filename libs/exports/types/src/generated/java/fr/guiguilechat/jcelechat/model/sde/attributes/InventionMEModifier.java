@@ -13,7 +13,7 @@ public class InventionMEModifier
 
     @Override
     public int getId() {
-        return  1113;
+        return 1113;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class InventionMEModifier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

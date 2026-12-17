@@ -13,7 +13,7 @@ public class MassPenaltyReduction
 
     @Override
     public int getId() {
-        return  1856;
+        return 1856;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MassPenaltyReduction
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

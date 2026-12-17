@@ -13,7 +13,7 @@ public class HarvesterQuality
 
     @Override
     public int getId() {
-        return  710;
+        return 710;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class HarvesterQuality
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

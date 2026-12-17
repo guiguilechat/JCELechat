@@ -13,7 +13,7 @@ public class Falloff
 
     @Override
     public int getId() {
-        return  158;
+        return 158;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class Falloff
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

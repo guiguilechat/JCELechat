@@ -13,7 +13,7 @@ public class ImportTaxMultiplier
 
     @Override
     public int getId() {
-        return  1640;
+        return 1640;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ImportTaxMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

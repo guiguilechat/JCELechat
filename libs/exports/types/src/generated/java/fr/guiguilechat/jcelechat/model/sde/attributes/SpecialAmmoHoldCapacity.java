@@ -13,7 +13,7 @@ public class SpecialAmmoHoldCapacity
 
     @Override
     public int getId() {
-        return  1573;
+        return 1573;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SpecialAmmoHoldCapacity
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

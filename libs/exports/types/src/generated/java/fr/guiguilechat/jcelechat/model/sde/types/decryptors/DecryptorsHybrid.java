@@ -47,7 +47,7 @@ public class DecryptorsHybrid
 
         @Override
         public int getGroupId() {
-            return  979;
+            return 979;
         }
 
         @Override

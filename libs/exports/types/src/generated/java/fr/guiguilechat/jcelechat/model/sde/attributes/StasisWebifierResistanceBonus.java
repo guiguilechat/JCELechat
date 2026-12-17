@@ -10,7 +10,7 @@ public class StasisWebifierResistanceBonus
 
     @Override
     public int getId() {
-        return  3422;
+        return 3422;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class StasisWebifierResistanceBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -58,19 +58,19 @@ public class DecryptorsSleepers
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1113 :
+            case 1113:
             {
                 return inventionmemodifier;
             }
-            case  1124 :
+            case 1124:
             {
                 return inventionmaxrunmodifier;
             }
-            case  1112 :
+            case 1112:
             {
                 return inventionpropabilitymultiplier;
             }
-            case  1114 :
+            case 1114:
             {
                 return inventiontemodifier;
             }
@@ -104,7 +104,7 @@ public class DecryptorsSleepers
 
         @Override
         public int getGroupId() {
-            return  732;
+            return 732;
         }
 
         @Override

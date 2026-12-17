@@ -10,7 +10,7 @@ public class ShipRoleBonusStripMinerActivationCost
 
     @Override
     public int getId() {
-        return  3228;
+        return 3228;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ShipRoleBonusStripMinerActivationCost
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -120,10 +120,10 @@ public class ScannerProbe
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -201,87 +201,87 @@ public class ScannerProbe
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6325 :
+            case 6325:
             {
                 return academyitem;
             }
-            case  70 :
+            case 70:
             {
                 return agility;
             }
-            case  1372 :
+            case 1372:
             {
                 return basemaxscandeviation;
             }
-            case  1370 :
+            case 1370:
             {
                 return basescanrange;
             }
-            case  1371 :
+            case 1371:
             {
                 return basesensorstrength;
             }
-            case  6326 :
+            case 6326:
             {
                 return equivalentstandarditem;
             }
-            case  281 :
+            case 281:
             {
                 return explosiondelay;
             }
-            case  107 :
+            case 107:
             {
                 return explosionrange;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  137 :
+            case 137:
             {
                 return launchergroup;
             }
-            case  37 :
+            case 37:
             {
                 return maxvelocity;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  1413 :
+            case 1413:
             {
                 return probecanscanships;
             }
-            case  1373 :
+            case 1373:
             {
                 return rangefactor;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
-            case  600 :
+            case 600:
             {
                 return warpspeedmultiplier;
             }
@@ -315,7 +315,7 @@ public class ScannerProbe
 
         @Override
         public int getGroupId() {
-            return  479;
+            return 479;
         }
 
         @Override

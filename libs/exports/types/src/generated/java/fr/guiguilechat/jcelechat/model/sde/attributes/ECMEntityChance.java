@@ -13,7 +13,7 @@ public class ECMEntityChance
 
     @Override
     public int getId() {
-        return  930;
+        return 930;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ECMEntityChance
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

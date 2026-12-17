@@ -477,231 +477,231 @@ public abstract class Structure
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  2253 :
+            case 2253:
             {
                 return ecmresistance;
             }
-            case  2035 :
+            case 2035:
             {
                 return armordamagelimit;
             }
-            case  267 :
+            case 267:
             {
                 return armoremdamageresonance;
             }
-            case  268 :
+            case 268:
             {
                 return armorexplosivedamageresonance;
             }
-            case  265 :
+            case 265:
             {
                 return armorhp;
             }
-            case  269 :
+            case 269:
             {
                 return armorkineticdamageresonance;
             }
-            case  270 :
+            case 270:
             {
                 return armorthermaldamageresonance;
             }
-            case  524 :
+            case 524:
             {
                 return armoruniformity;
             }
-            case  482 :
+            case 482:
             {
                 return capacitorcapacity;
             }
-            case  2790 :
+            case 2790:
             {
                 return cargodeliveryrange;
             }
-            case  48 :
+            case 48:
             {
                 return cpuoutput;
             }
-            case  113 :
+            case 113:
             {
                 return emdamageresonance;
             }
-            case  2045 :
+            case 2045:
             {
                 return energywarfareresistance;
             }
-            case  111 :
+            case 111:
             {
                 return explosivedamageresonance;
             }
-            case  2244 :
+            case 2244:
             {
                 return fighterabilityanticapitalmissileresistance;
             }
-            case  1927 :
+            case 1927:
             {
                 return hackable;
             }
-            case  14 :
+            case 14:
             {
                 return hislots;
             }
-            case  2751 :
+            case 2751:
             {
                 return hiddenarmorhpmultiplier;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  109 :
+            case 109:
             {
                 return kineticdamageresonance;
             }
-            case  101 :
+            case 101:
             {
                 return launcherslotsleft;
             }
-            case  12 :
+            case 12:
             {
                 return lowslots;
             }
-            case  192 :
+            case 192:
             {
                 return maxlockedtargets;
             }
-            case  76 :
+            case 76:
             {
                 return maxtargetrange;
             }
-            case  797 :
+            case 797:
             {
                 return maximumrangecap;
             }
-            case  13 :
+            case 13:
             {
                 return medslots;
             }
-            case  3355 :
+            case 3355:
             {
                 return pausearmorrepairdpsthreshold;
             }
-            case  3356 :
+            case 3356:
             {
                 return pausehullrepairdpsthreshold;
             }
-            case  3354 :
+            case 3354:
             {
                 return pauseshieldrepairdpsthreshold;
             }
-            case  11 :
+            case 11:
             {
                 return poweroutput;
             }
-            case  55 :
+            case 55:
             {
                 return rechargerate;
             }
-            case  2135 :
+            case 2135:
             {
                 return remoteassistanceimpedance;
             }
-            case  1137 :
+            case 1137:
             {
                 return rigslots;
             }
-            case  211 :
+            case 211:
             {
                 return scangravimetricstrength;
             }
-            case  209 :
+            case 209:
             {
                 return scanladarstrength;
             }
-            case  210 :
+            case 210:
             {
                 return scanmagnetometricstrength;
             }
-            case  208 :
+            case 208:
             {
                 return scanradarstrength;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  2112 :
+            case 2112:
             {
                 return sensordampenerresistance;
             }
-            case  2056 :
+            case 2056:
             {
                 return serviceslots;
             }
-            case  263 :
+            case 263:
             {
                 return shieldcapacity;
             }
-            case  2034 :
+            case 2034:
             {
                 return shielddamagelimit;
             }
-            case  271 :
+            case 271:
             {
                 return shieldemdamageresonance;
             }
-            case  272 :
+            case 272:
             {
                 return shieldexplosivedamageresonance;
             }
-            case  273 :
+            case 273:
             {
                 return shieldkineticdamageresonance;
             }
-            case  479 :
+            case 479:
             {
                 return shieldrechargerate;
             }
-            case  274 :
+            case 274:
             {
                 return shieldthermaldamageresonance;
             }
-            case  484 :
+            case 484:
             {
                 return shielduniformity;
             }
-            case  552 :
+            case 552:
             {
                 return signatureradius;
             }
-            case  2115 :
+            case 2115:
             {
                 return stasiswebifierresistance;
             }
-            case  2036 :
+            case 2036:
             {
                 return structuredamagelimit;
             }
-            case  2743 :
+            case 2743:
             {
                 return structurefullpowerstatehitpointmultiplier;
             }
-            case  2805 :
+            case 2805:
             {
                 return structurepowerstatearmorplatingmultiplier;
             }
-            case  110 :
+            case 110:
             {
                 return thermaldamageresonance;
             }
-            case  1919 :
+            case 1919:
             {
                 return tierdifficulty;
             }
-            case  136 :
+            case 136:
             {
                 return uniformity;
             }
-            case  2113 :
+            case 2113:
             {
                 return weapondisruptionresistance;
             }
@@ -728,7 +728,7 @@ public abstract class Structure
 
         @Override
         public int getCategoryId() {
-            return  65;
+            return 65;
         }
 
         @Override

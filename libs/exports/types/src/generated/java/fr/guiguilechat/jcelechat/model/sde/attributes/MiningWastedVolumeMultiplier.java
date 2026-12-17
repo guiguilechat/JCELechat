@@ -13,7 +13,7 @@ public class MiningWastedVolumeMultiplier
 
     @Override
     public int getId() {
-        return  3153;
+        return 3153;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MiningWastedVolumeMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

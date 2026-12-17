@@ -13,7 +13,7 @@ public class IsBlackOpsJumpConduitPassenger
 
     @Override
     public int getId() {
-        return  3322;
+        return 3322;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class IsBlackOpsJumpConduitPassenger
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

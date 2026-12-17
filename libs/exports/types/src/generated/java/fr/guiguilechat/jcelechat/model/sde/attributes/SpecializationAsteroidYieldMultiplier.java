@@ -13,7 +13,7 @@ public class SpecializationAsteroidYieldMultiplier
 
     @Override
     public int getId() {
-        return  782;
+        return 782;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SpecializationAsteroidYieldMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

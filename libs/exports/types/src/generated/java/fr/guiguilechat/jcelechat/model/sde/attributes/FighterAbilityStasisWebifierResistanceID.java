@@ -13,7 +13,7 @@ public class FighterAbilityStasisWebifierResistanceID
 
     @Override
     public int getId() {
-        return  2188;
+        return 2188;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterAbilityStasisWebifierResistanceID
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

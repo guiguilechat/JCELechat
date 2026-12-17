@@ -13,7 +13,7 @@ public class SignatureRadius
 
     @Override
     public int getId() {
-        return  552;
+        return 552;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SignatureRadius
 
     @Override
     public Number getDefaultValue() {
-        return  100.0;
+        return 100.0;
     }
 
     @Override

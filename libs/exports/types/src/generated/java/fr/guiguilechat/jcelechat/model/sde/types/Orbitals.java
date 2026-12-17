@@ -128,55 +128,55 @@ public abstract class Orbitals
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  265 :
+            case 265:
             {
                 return armorhp;
             }
-            case  524 :
+            case 524:
             {
                 return armoruniformity;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  211 :
+            case 211:
             {
                 return scangravimetricstrength;
             }
-            case  209 :
+            case 209:
             {
                 return scanladarstrength;
             }
-            case  210 :
+            case 210:
             {
                 return scanmagnetometricstrength;
             }
-            case  208 :
+            case 208:
             {
                 return scanradarstrength;
             }
-            case  263 :
+            case 263:
             {
                 return shieldcapacity;
             }
-            case  479 :
+            case 479:
             {
                 return shieldrechargerate;
             }
-            case  484 :
+            case 484:
             {
                 return shielduniformity;
             }
-            case  552 :
+            case 552:
             {
                 return signatureradius;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
-            case  136 :
+            case 136:
             {
                 return uniformity;
             }
@@ -203,7 +203,7 @@ public abstract class Orbitals
 
         @Override
         public int getCategoryId() {
-            return  46;
+            return 46;
         }
 
         @Override

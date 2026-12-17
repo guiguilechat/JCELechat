@@ -13,7 +13,7 @@ public class DoomsdayAppliedDBuffDuration
 
     @Override
     public int getId() {
-        return  5412;
+        return 5412;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DoomsdayAppliedDBuffDuration
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

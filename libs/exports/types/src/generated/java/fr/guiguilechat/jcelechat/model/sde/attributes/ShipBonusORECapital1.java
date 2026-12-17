@@ -13,7 +13,7 @@ public class ShipBonusORECapital1
 
     @Override
     public int getId() {
-        return  1239;
+        return 1239;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShipBonusORECapital1
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

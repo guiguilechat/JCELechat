@@ -13,7 +13,7 @@ public class MaxDirectionalScanRange
 
     @Override
     public int getId() {
-        return  5796;
+        return 5796;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MaxDirectionalScanRange
 
     @Override
     public Number getDefaultValue() {
-        return  2.147483648E12;
+        return 2.147483648E12;
     }
 
     @Override

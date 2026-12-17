@@ -13,7 +13,7 @@ public class BountyMultiplier
 
     @Override
     public int getId() {
-        return  626;
+        return 626;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BountyMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

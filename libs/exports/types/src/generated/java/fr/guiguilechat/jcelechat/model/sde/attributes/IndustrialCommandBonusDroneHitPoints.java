@@ -10,7 +10,7 @@ public class IndustrialCommandBonusDroneHitPoints
 
     @Override
     public int getId() {
-        return  3235;
+        return 3235;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class IndustrialCommandBonusDroneHitPoints
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

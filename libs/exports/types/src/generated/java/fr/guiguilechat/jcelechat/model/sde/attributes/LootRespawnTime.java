@@ -13,7 +13,7 @@ public class LootRespawnTime
 
     @Override
     public int getId() {
-        return  470;
+        return 470;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class LootRespawnTime
 
     @Override
     public Number getDefaultValue() {
-        return  600000.0;
+        return 600000.0;
     }
 
     @Override

@@ -31,7 +31,7 @@ public abstract class System
 
         @Override
         public int getCategoryId() {
-            return  0;
+            return 0;
         }
 
         @Override

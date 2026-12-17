@@ -13,7 +13,7 @@ public class BcLargeTurretCPU
 
     @Override
     public int getId() {
-        return  1787;
+        return 1787;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BcLargeTurretCPU
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

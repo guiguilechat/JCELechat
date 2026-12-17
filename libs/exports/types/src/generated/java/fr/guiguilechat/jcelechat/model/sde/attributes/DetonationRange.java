@@ -13,7 +13,7 @@ public class DetonationRange
 
     @Override
     public int getId() {
-        return  108;
+        return 108;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DetonationRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

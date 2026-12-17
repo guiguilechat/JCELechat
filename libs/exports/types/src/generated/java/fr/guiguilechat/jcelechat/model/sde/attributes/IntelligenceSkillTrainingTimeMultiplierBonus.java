@@ -13,7 +13,7 @@ public class IntelligenceSkillTrainingTimeMultiplierBonus
 
     @Override
     public int getId() {
-        return  229;
+        return 229;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class IntelligenceSkillTrainingTimeMultiplierBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

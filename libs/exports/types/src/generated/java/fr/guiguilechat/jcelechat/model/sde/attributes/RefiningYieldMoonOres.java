@@ -13,7 +13,7 @@ public class RefiningYieldMoonOres
 
     @Override
     public int getId() {
-        return  2445;
+        return 2445;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RefiningYieldMoonOres
 
     @Override
     public Number getDefaultValue() {
-        return  0.5;
+        return 0.5;
     }
 
     @Override

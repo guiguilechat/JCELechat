@@ -13,7 +13,7 @@ public class CpuLoadPerKm
 
     @Override
     public int getId() {
-        return  1634;
+        return 1634;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CpuLoadPerKm
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

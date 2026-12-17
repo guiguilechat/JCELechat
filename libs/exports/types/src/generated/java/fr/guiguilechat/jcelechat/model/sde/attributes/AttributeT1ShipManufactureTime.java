@@ -13,7 +13,7 @@ public class AttributeT1ShipManufactureTime
 
     @Override
     public int getId() {
-        return  2773;
+        return 2773;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AttributeT1ShipManufactureTime
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

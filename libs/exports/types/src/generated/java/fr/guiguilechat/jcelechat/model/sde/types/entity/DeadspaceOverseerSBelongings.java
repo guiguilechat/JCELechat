@@ -55,9 +55,9 @@ public class DeadspaceOverseerSBelongings
     @DefaultIntValue(0)
     public int disallowoffensivemodifiers;
     /**
-     *  0: white (default)
-     *  1: red (hostile NPC)
-     *  2: blue (Neutral NPC)
+     * 0: white (default)
+     * 1: red (hostile NPC)
+     * 2: blue (Neutral NPC)
      */
     @HighIsGood(true)
     @Stackable(true)
@@ -126,51 +126,51 @@ public class DeadspaceOverseerSBelongings
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  482 :
+            case 482:
             {
                 return capacitorcapacity;
             }
-            case  854 :
+            case 854:
             {
                 return disallowassistance;
             }
-            case  872 :
+            case 872:
             {
                 return disallowoffensivemodifiers;
             }
-            case  798 :
+            case 798:
             {
                 return entitybracketcolour;
             }
-            case  465 :
+            case 465:
             {
                 return entityequipmentgroupmax;
             }
-            case  457 :
+            case 457:
             {
                 return entityequipmentmax;
             }
-            case  456 :
+            case 456:
             {
                 return entityequipmentmin;
             }
-            case  252 :
+            case 252:
             {
                 return entitysecuritystatuskillbonus;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  470 :
+            case 470:
             {
                 return lootrespawntime;
             }
-            case  903 :
+            case 903:
             {
                 return spawnwithoutguardstoo;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
@@ -204,7 +204,7 @@ public class DeadspaceOverseerSBelongings
 
         @Override
         public int getGroupId() {
-            return  496;
+            return 496;
         }
 
         @Override

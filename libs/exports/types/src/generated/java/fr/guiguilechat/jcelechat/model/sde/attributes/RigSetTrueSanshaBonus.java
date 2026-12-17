@@ -10,7 +10,7 @@ public class RigSetTrueSanshaBonus
 
     @Override
     public int getId() {
-        return  6378;
+        return 6378;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class RigSetTrueSanshaBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

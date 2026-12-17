@@ -13,7 +13,7 @@ public class EntityGroupArmorResistanceActivationChance
 
     @Override
     public int getId() {
-        return  1682;
+        return 1682;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityGroupArmorResistanceActivationChance
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

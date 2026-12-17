@@ -123,51 +123,51 @@ public class StructureFestivalLauncher
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1298 :
+            case 1298:
             {
                 return canfitshipgroup01;
             }
-            case  1299 :
+            case 1299:
             {
                 return canfitshipgroup02;
             }
-            case  1300 :
+            case 1300:
             {
                 return canfitshipgroup03;
             }
-            case  604 :
+            case 604:
             {
                 return chargegroup1;
             }
-            case  56 :
+            case 56:
             {
                 return chargerate;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  1795 :
+            case 1795:
             {
                 return reloadtime;
             }
-            case  47 :
+            case 47:
             {
                 return slots;
             }
-            case  51 :
+            case 51:
             {
                 return speed;
             }
-            case  2334 :
+            case 2334:
             {
                 return structureitemvisualflag;
             }
@@ -201,7 +201,7 @@ public class StructureFestivalLauncher
 
         @Override
         public int getGroupId() {
-            return  1974;
+            return 1974;
         }
 
         @Override

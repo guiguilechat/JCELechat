@@ -13,7 +13,7 @@ public class ECMRangeFalloff
 
     @Override
     public int getId() {
-        return  953;
+        return 953;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ECMRangeFalloff
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -10,7 +10,7 @@ public class IndustrialCommandBonusGeneralMiningHoldCapacity
 
     @Override
     public int getId() {
-        return  3212;
+        return 3212;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class IndustrialCommandBonusGeneralMiningHoldCapacity
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class Intelligence
 
     @Override
     public int getId() {
-        return  165;
+        return 165;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class Intelligence
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

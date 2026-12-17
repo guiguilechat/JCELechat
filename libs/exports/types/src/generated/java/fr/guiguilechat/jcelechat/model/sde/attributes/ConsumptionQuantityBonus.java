@@ -13,7 +13,7 @@ public class ConsumptionQuantityBonus
 
     @Override
     public int getId() {
-        return  885;
+        return 885;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ConsumptionQuantityBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

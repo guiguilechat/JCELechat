@@ -13,7 +13,7 @@ public class EntityCapacitorDrainMaxRange
 
     @Override
     public int getId() {
-        return  937;
+        return 937;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityCapacitorDrainMaxRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

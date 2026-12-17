@@ -13,7 +13,7 @@ public class SurveyScannerRangeBonus
 
     @Override
     public int getId() {
-        return  1234;
+        return 1234;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SurveyScannerRangeBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

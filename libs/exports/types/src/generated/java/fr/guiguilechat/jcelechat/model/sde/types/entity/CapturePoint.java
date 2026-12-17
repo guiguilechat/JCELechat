@@ -139,59 +139,59 @@ public class CapturePoint
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  482 :
+            case 482:
             {
                 return capacitorcapacity;
             }
-            case  5602 :
+            case 5602:
             {
                 return captureproximityinteractivesonly;
             }
-            case  1337 :
+            case 1337:
             {
                 return captureproximityrange;
             }
-            case  854 :
+            case 854:
             {
                 return disallowassistance;
             }
-            case  113 :
+            case 113:
             {
                 return emdamageresonance;
             }
-            case  562 :
+            case 562:
             {
                 return entityfactionloss;
             }
-            case  481 :
+            case 481:
             {
                 return entitykillbounty;
             }
-            case  111 :
+            case 111:
             {
                 return explosivedamageresonance;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  109 :
+            case 109:
             {
                 return kineticdamageresonance;
             }
-            case  55 :
+            case 55:
             {
                 return rechargerate;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
-            case  110 :
+            case 110:
             {
                 return thermaldamageresonance;
             }
-            case  1158 :
+            case 1158:
             {
                 return untargetable;
             }
@@ -225,7 +225,7 @@ public class CapturePoint
 
         @Override
         public int getGroupId() {
-            return  922;
+            return 922;
         }
 
         @Override

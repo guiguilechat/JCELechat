@@ -13,7 +13,7 @@ public class StrReactionTimeMultiplier
 
     @Override
     public int getId() {
-        return  2721;
+        return 2721;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class StrReactionTimeMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

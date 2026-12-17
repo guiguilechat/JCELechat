@@ -13,7 +13,7 @@ public class ShipBonusSupercarrierA3
 
     @Override
     public int getId() {
-        return  2377;
+        return 2377;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShipBonusSupercarrierA3
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

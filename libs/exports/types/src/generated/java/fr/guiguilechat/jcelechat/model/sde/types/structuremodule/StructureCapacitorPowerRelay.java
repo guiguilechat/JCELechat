@@ -54,10 +54,10 @@ public class StructureCapacitorPowerRelay
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -101,35 +101,35 @@ public class StructureCapacitorPowerRelay
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  144 :
+            case 144:
             {
                 return capacitorrechargeratemultiplier;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  633 :
+            case 633:
             {
                 return metalevelold;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  2334 :
+            case 2334:
             {
                 return structureitemvisualflag;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
@@ -163,7 +163,7 @@ public class StructureCapacitorPowerRelay
 
         @Override
         public int getGroupId() {
-            return  1967;
+            return 1967;
         }
 
         @Override

@@ -10,7 +10,7 @@ public class ShipRoleBonusGasHarvestingYield
 
     @Override
     public int getId() {
-        return  3239;
+        return 3239;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ShipRoleBonusGasHarvestingYield
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

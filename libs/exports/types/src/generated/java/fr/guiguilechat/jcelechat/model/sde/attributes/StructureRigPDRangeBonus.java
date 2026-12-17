@@ -13,7 +13,7 @@ public class StructureRigPDRangeBonus
 
     @Override
     public int getId() {
-        return  2436;
+        return 2436;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class StructureRigPDRangeBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

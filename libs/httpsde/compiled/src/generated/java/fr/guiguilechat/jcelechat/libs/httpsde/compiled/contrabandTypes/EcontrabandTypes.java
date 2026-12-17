@@ -8,7 +8,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.types.Etypes;
 public class EcontrabandTypes
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/contrabandTypes.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261217T111834Z/contrabandTypes.schema.json";
     /**
      * PK field
      */

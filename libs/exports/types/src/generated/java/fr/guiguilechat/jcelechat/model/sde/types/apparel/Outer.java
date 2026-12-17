@@ -64,9 +64,9 @@ public class Outer
     /**
      * Used to describe what sex a given item is meant for.
      * 
-     *  1 = Male,
-     *  2 = Unisex,
-     *  3 = Female
+     * 1 = Male,
+     * 2 = Unisex,
+     * 3 = Female
      */
     @HighIsGood(true)
     @Stackable(true)
@@ -78,27 +78,27 @@ public class Outer
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1797 :
+            case 1797:
             {
                 return clothingalsocoverscategory;
             }
-            case  2058 :
+            case 2058:
             {
                 return clothingalsocoverscategory2;
             }
-            case  1956 :
+            case 1956:
             {
                 return clothingremovescategory;
             }
-            case  2063 :
+            case 2063:
             {
                 return clothingremovescategory2;
             }
-            case  1957 :
+            case 1957:
             {
                 return clothingruleexception;
             }
-            case  1773 :
+            case 1773:
             {
                 return gender;
             }
@@ -132,7 +132,7 @@ public class Outer
 
         @Override
         public int getGroupId() {
-            return  1088;
+            return 1088;
         }
 
         @Override

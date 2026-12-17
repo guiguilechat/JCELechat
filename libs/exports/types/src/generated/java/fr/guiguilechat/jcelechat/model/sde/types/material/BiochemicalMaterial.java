@@ -34,7 +34,7 @@ public class BiochemicalMaterial
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  726 :
+            case 726:
             {
                 return moonminingamount;
             }
@@ -68,7 +68,7 @@ public class BiochemicalMaterial
 
         @Override
         public int getGroupId() {
-            return  712;
+            return 712;
         }
 
         @Override

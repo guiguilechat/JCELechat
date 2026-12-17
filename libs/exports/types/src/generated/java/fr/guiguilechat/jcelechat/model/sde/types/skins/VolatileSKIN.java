@@ -41,7 +41,7 @@ public class VolatileSKIN
 
         @Override
         public int getGroupId() {
-            return  1951;
+            return 1951;
         }
 
         @Override

@@ -196,87 +196,87 @@ public class DestructibleAgentsInSpace
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  841 :
+            case 841:
             {
                 return agentcommrange;
             }
-            case  840 :
+            case 840:
             {
                 return agentid;
             }
-            case  265 :
+            case 265:
             {
                 return armorhp;
             }
-            case  854 :
+            case 854:
             {
                 return disallowassistance;
             }
-            case  247 :
+            case 247:
             {
                 return entityattackrange;
             }
-            case  665 :
+            case 665:
             {
                 return entitychasemaxdistance;
             }
-            case  457 :
+            case 457:
             {
                 return entityequipmentmax;
             }
-            case  456 :
+            case 456:
             {
                 return entityequipmentmin;
             }
-            case  416 :
+            case 416:
             {
                 return entityflyrange;
             }
-            case  251 :
+            case 251:
             {
                 return entitylootcountmax;
             }
-            case  250 :
+            case 250:
             {
                 return entitylootcountmin;
             }
-            case  252 :
+            case 252:
             {
                 return entitysecuritystatuskillbonus;
             }
-            case  158 :
+            case 158:
             {
                 return falloff;
             }
-            case  246 :
+            case 246:
             {
                 return gfxboosterid;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  54 :
+            case 54:
             {
                 return maxrange;
             }
-            case  263 :
+            case 263:
             {
                 return shieldcapacity;
             }
-            case  479 :
+            case 479:
             {
                 return shieldrechargerate;
             }
-            case  552 :
+            case 552:
             {
                 return signatureradius;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
-            case  160 :
+            case 160:
             {
                 return trackingspeed;
             }
@@ -310,7 +310,7 @@ public class DestructibleAgentsInSpace
 
         @Override
         public int getGroupId() {
-            return  715;
+            return 715;
         }
 
         @Override

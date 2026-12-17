@@ -7,7 +7,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.icons.Eicons;
 public class Eancestries
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/ancestries.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261217T111834Z/ancestries.schema.json";
     /**
      * PK field
      */

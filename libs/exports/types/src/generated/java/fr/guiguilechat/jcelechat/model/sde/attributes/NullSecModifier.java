@@ -13,7 +13,7 @@ public class NullSecModifier
 
     @Override
     public int getId() {
-        return  2357;
+        return 2357;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class NullSecModifier
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

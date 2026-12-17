@@ -13,7 +13,7 @@ public class OptimalSigRadius
 
     @Override
     public int getId() {
-        return  620;
+        return 620;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class OptimalSigRadius
 
     @Override
     public Number getDefaultValue() {
-        return  1000.0;
+        return 1000.0;
     }
 
     @Override

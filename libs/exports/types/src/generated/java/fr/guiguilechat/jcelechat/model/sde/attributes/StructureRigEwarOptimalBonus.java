@@ -13,7 +13,7 @@ public class StructureRigEwarOptimalBonus
 
     @Override
     public int getId() {
-        return  2440;
+        return 2440;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class StructureRigEwarOptimalBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

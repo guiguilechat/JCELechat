@@ -140,9 +140,9 @@ public class Convoy
     @DefaultIntValue(15000)
     public int entityattackrange;
     /**
-     *  0: white (default)
-     *  1: red (hostile NPC)
-     *  2: blue (Neutral NPC)
+     * 0: white (default)
+     * 1: red (hostile NPC)
+     * 2: blue (Neutral NPC)
      */
     @HighIsGood(true)
     @Stackable(true)
@@ -413,195 +413,195 @@ public class Convoy
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  267 :
+            case 267:
             {
                 return armoremdamageresonance;
             }
-            case  268 :
+            case 268:
             {
                 return armorexplosivedamageresonance;
             }
-            case  265 :
+            case 265:
             {
                 return armorhp;
             }
-            case  269 :
+            case 269:
             {
                 return armorkineticdamageresonance;
             }
-            case  270 :
+            case 270:
             {
                 return armorthermaldamageresonance;
             }
-            case  482 :
+            case 482:
             {
                 return capacitorcapacity;
             }
-            case  64 :
+            case 64:
             {
                 return damagemultiplier;
             }
-            case  854 :
+            case 854:
             {
                 return disallowassistance;
             }
-            case  114 :
+            case 114:
             {
                 return emdamage;
             }
-            case  247 :
+            case 247:
             {
                 return entityattackrange;
             }
-            case  798 :
+            case 798:
             {
                 return entitybracketcolour;
             }
-            case  665 :
+            case 665:
             {
                 return entitychasemaxdistance;
             }
-            case  465 :
+            case 465:
             {
                 return entityequipmentgroupmax;
             }
-            case  457 :
+            case 457:
             {
                 return entityequipmentmax;
             }
-            case  456 :
+            case 456:
             {
                 return entityequipmentmin;
             }
-            case  416 :
+            case 416:
             {
                 return entityflyrange;
             }
-            case  249 :
+            case 249:
             {
                 return entitylootvaluemax;
             }
-            case  248 :
+            case 248:
             {
                 return entitylootvaluemin;
             }
-            case  1766 :
+            case 1766:
             {
                 return entityoverviewshipgroupid;
             }
-            case  116 :
+            case 116:
             {
                 return explosivedamage;
             }
-            case  158 :
+            case 158:
             {
                 return falloff;
             }
-            case  246 :
+            case 246:
             {
                 return gfxboosterid;
             }
-            case  245 :
+            case 245:
             {
                 return gfxturretid;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  117 :
+            case 117:
             {
                 return kineticdamage;
             }
-            case  193 :
+            case 193:
             {
                 return maxattacktargets;
             }
-            case  192 :
+            case 192:
             {
                 return maxlockedtargets;
             }
-            case  54 :
+            case 54:
             {
                 return maxrange;
             }
-            case  37 :
+            case 37:
             {
                 return maxvelocity;
             }
-            case  217 :
+            case 217:
             {
                 return propulsiongraphicid;
             }
-            case  55 :
+            case 55:
             {
                 return rechargerate;
             }
-            case  211 :
+            case 211:
             {
                 return scangravimetricstrength;
             }
-            case  209 :
+            case 209:
             {
                 return scanladarstrength;
             }
-            case  210 :
+            case 210:
             {
                 return scanmagnetometricstrength;
             }
-            case  208 :
+            case 208:
             {
                 return scanradarstrength;
             }
-            case  79 :
+            case 79:
             {
                 return scanspeed;
             }
-            case  263 :
+            case 263:
             {
                 return shieldcapacity;
             }
-            case  271 :
+            case 271:
             {
                 return shieldemdamageresonance;
             }
-            case  272 :
+            case 272:
             {
                 return shieldexplosivedamageresonance;
             }
-            case  273 :
+            case 273:
             {
                 return shieldkineticdamageresonance;
             }
-            case  479 :
+            case 479:
             {
                 return shieldrechargerate;
             }
-            case  274 :
+            case 274:
             {
                 return shieldthermaldamageresonance;
             }
-            case  484 :
+            case 484:
             {
                 return shielduniformity;
             }
-            case  51 :
+            case 51:
             {
                 return speed;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
-            case  118 :
+            case 118:
             {
                 return thermaldamage;
             }
-            case  160 :
+            case 160:
             {
                 return trackingspeed;
             }
-            case  862 :
+            case 862:
             {
                 return usageweighting;
             }
@@ -635,7 +635,7 @@ public class Convoy
 
         @Override
         public int getGroupId() {
-            return  297;
+            return 297;
         }
 
         @Override

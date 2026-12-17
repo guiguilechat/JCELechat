@@ -10,7 +10,7 @@ public class RigStasisWebResistance
 
     @Override
     public int getId() {
-        return  6393;
+        return 6393;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class RigStasisWebResistance
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

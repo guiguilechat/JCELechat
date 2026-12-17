@@ -10,7 +10,7 @@ public class ActiveSystemJump
 
     @Override
     public int getId() {
-        return  3025;
+        return 3025;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ActiveSystemJump
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

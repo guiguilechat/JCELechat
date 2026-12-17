@@ -13,7 +13,7 @@ public class BehaviorTargetPainterFalloff
 
     @Override
     public int getId() {
-        return  2525;
+        return 2525;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorTargetPainterFalloff
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

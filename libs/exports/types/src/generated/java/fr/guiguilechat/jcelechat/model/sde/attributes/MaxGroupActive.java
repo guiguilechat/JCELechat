@@ -13,7 +13,7 @@ public class MaxGroupActive
 
     @Override
     public int getId() {
-        return  763;
+        return 763;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MaxGroupActive
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

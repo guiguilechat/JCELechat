@@ -13,7 +13,7 @@ public class SiphonWasteAmount
 
     @Override
     public int getId() {
-        return  1930;
+        return 1930;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SiphonWasteAmount
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

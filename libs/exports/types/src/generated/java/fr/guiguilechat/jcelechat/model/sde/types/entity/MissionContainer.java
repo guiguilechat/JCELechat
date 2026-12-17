@@ -372,175 +372,175 @@ public class MissionContainer
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  901 :
+            case 901:
             {
                 return accessdifficulty;
             }
-            case  70 :
+            case 70:
             {
                 return agility;
             }
-            case  267 :
+            case 267:
             {
                 return armoremdamageresonance;
             }
-            case  268 :
+            case 268:
             {
                 return armorexplosivedamageresonance;
             }
-            case  265 :
+            case 265:
             {
                 return armorhp;
             }
-            case  269 :
+            case 269:
             {
                 return armorkineticdamageresonance;
             }
-            case  270 :
+            case 270:
             {
                 return armorthermaldamageresonance;
             }
-            case  524 :
+            case 524:
             {
                 return armoruniformity;
             }
-            case  482 :
+            case 482:
             {
                 return capacitorcapacity;
             }
-            case  854 :
+            case 854:
             {
                 return disallowassistance;
             }
-            case  113 :
+            case 113:
             {
                 return emdamageresonance;
             }
-            case  247 :
+            case 247:
             {
                 return entityattackrange;
             }
-            case  665 :
+            case 665:
             {
                 return entitychasemaxdistance;
             }
-            case  457 :
+            case 457:
             {
                 return entityequipmentmax;
             }
-            case  456 :
+            case 456:
             {
                 return entityequipmentmin;
             }
-            case  562 :
+            case 562:
             {
                 return entityfactionloss;
             }
-            case  416 :
+            case 416:
             {
                 return entityflyrange;
             }
-            case  481 :
+            case 481:
             {
                 return entitykillbounty;
             }
-            case  251 :
+            case 251:
             {
                 return entitylootcountmax;
             }
-            case  250 :
+            case 250:
             {
                 return entitylootcountmin;
             }
-            case  252 :
+            case 252:
             {
                 return entitysecuritystatuskillbonus;
             }
-            case  111 :
+            case 111:
             {
                 return explosivedamageresonance;
             }
-            case  158 :
+            case 158:
             {
                 return falloff;
             }
-            case  246 :
+            case 246:
             {
                 return gfxboosterid;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  1330 :
+            case 1330:
             {
                 return ishacking;
             }
-            case  109 :
+            case 109:
             {
                 return kineticdamageresonance;
             }
-            case  470 :
+            case 470:
             {
                 return lootrespawntime;
             }
-            case  54 :
+            case 54:
             {
                 return maxrange;
             }
-            case  37 :
+            case 37:
             {
                 return maxvelocity;
             }
-            case  55 :
+            case 55:
             {
                 return rechargerate;
             }
-            case  263 :
+            case 263:
             {
                 return shieldcapacity;
             }
-            case  271 :
+            case 271:
             {
                 return shieldemdamageresonance;
             }
-            case  272 :
+            case 272:
             {
                 return shieldexplosivedamageresonance;
             }
-            case  273 :
+            case 273:
             {
                 return shieldkineticdamageresonance;
             }
-            case  479 :
+            case 479:
             {
                 return shieldrechargerate;
             }
-            case  274 :
+            case 274:
             {
                 return shieldthermaldamageresonance;
             }
-            case  552 :
+            case 552:
             {
                 return signatureradius;
             }
-            case  903 :
+            case 903:
             {
                 return spawnwithoutguardstoo;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
-            case  110 :
+            case 110:
             {
                 return thermaldamageresonance;
             }
-            case  1919 :
+            case 1919:
             {
                 return tierdifficulty;
             }
-            case  160 :
+            case 160:
             {
                 return trackingspeed;
             }
@@ -574,7 +574,7 @@ public class MissionContainer
 
         @Override
         public int getGroupId() {
-            return  952;
+            return 952;
         }
 
         @Override

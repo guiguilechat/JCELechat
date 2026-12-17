@@ -10,7 +10,7 @@ public class MiningBargeBonusShieldCapacity
 
     @Override
     public int getId() {
-        return  3188;
+        return 3188;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class MiningBargeBonusShieldCapacity
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

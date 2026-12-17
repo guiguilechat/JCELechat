@@ -13,7 +13,7 @@ public class IndustrialConstructionCost
 
     @Override
     public int getId() {
-        return  392;
+        return 392;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class IndustrialConstructionCost
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

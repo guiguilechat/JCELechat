@@ -13,7 +13,7 @@ public class FighterAbilityAttackMissileRangeFalloff
 
     @Override
     public int getId() {
-        return  2237;
+        return 2237;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterAbilityAttackMissileRangeFalloff
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

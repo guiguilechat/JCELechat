@@ -13,7 +13,7 @@ public class EntityAttackDelayMin
 
     @Override
     public int getId() {
-        return  475;
+        return 475;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityAttackDelayMin
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

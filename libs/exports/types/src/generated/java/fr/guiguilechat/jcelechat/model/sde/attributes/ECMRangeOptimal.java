@@ -13,7 +13,7 @@ public class ECMRangeOptimal
 
     @Override
     public int getId() {
-        return  936;
+        return 936;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ECMRangeOptimal
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

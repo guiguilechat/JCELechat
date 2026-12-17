@@ -13,7 +13,7 @@ public class PrototypingBonus
 
     @Override
     public int getId() {
-        return  473;
+        return 473;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class PrototypingBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

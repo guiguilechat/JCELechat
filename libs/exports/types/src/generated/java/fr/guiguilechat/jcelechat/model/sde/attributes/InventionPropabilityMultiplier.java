@@ -13,7 +13,7 @@ public class InventionPropabilityMultiplier
 
     @Override
     public int getId() {
-        return  1112;
+        return 1112;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class InventionPropabilityMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

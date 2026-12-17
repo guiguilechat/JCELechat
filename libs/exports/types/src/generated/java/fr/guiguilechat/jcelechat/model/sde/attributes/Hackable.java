@@ -13,7 +13,7 @@ public class Hackable
 
     @Override
     public int getId() {
-        return  1927;
+        return 1927;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class Hackable
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

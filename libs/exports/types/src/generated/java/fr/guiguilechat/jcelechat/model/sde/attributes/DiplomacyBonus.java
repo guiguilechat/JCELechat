@@ -13,7 +13,7 @@ public class DiplomacyBonus
 
     @Override
     public int getId() {
-        return  356;
+        return 356;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DiplomacyBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

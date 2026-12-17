@@ -13,7 +13,7 @@ public class BehaviorMicroWarpDriveSpeedFactor
 
     @Override
     public int getId() {
-        return  2618;
+        return 2618;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorMicroWarpDriveSpeedFactor
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

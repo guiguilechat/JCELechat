@@ -13,7 +13,7 @@ public class SkillLevel
 
     @Override
     public int getId() {
-        return  280;
+        return 280;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SkillLevel
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

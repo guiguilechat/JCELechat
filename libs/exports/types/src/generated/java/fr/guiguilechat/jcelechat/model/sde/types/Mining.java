@@ -31,7 +31,7 @@ public abstract class Mining
 
         @Override
         public int getCategoryId() {
-            return  2107;
+            return 2107;
         }
 
         @Override

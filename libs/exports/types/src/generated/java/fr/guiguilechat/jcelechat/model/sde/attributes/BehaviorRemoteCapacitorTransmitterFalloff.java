@@ -10,7 +10,7 @@ public class BehaviorRemoteCapacitorTransmitterFalloff
 
     @Override
     public int getId() {
-        return  5659;
+        return 5659;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class BehaviorRemoteCapacitorTransmitterFalloff
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

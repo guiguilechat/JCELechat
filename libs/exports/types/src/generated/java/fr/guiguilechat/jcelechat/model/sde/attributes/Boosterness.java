@@ -13,7 +13,7 @@ public class Boosterness
 
     @Override
     public int getId() {
-        return  1087;
+        return 1087;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class Boosterness
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

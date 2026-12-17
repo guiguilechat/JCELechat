@@ -41,7 +41,7 @@ public class HybridPolymers
 
         @Override
         public int getGroupId() {
-            return  974;
+            return 974;
         }
 
         @Override

@@ -10,7 +10,7 @@ public class CapitalIndustrialShipBonusDroneOreMiningYield
 
     @Override
     public int getId() {
-        return  3223;
+        return 3223;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class CapitalIndustrialShipBonusDroneOreMiningYield
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

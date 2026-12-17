@@ -45,7 +45,7 @@ public class PlanetOrganicRawResource
 
         @Override
         public int getGroupId() {
-            return  1035;
+            return 1035;
         }
 
         @Override

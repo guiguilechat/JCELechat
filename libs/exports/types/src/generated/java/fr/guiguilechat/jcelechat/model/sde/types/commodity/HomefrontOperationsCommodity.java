@@ -41,7 +41,7 @@ public class HomefrontOperationsCommodity
 
         @Override
         public int getGroupId() {
-            return  4575;
+            return 4575;
         }
 
         @Override

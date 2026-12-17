@@ -41,7 +41,7 @@ public class EntropicRadiationSinkBlueprint
 
         @Override
         public int getGroupId() {
-            return  1992;
+            return 1992;
         }
 
         @Override

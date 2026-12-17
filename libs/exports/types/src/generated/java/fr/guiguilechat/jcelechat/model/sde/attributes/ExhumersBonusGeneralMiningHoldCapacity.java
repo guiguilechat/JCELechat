@@ -10,7 +10,7 @@ public class ExhumersBonusGeneralMiningHoldCapacity
 
     @Override
     public int getId() {
-        return  3198;
+        return 3198;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ExhumersBonusGeneralMiningHoldCapacity
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

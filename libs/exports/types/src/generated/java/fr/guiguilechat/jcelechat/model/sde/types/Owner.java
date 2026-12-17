@@ -35,7 +35,7 @@ public abstract class Owner
 
         @Override
         public int getCategoryId() {
-            return  1;
+            return 1;
         }
 
         @Override

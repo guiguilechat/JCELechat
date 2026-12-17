@@ -13,7 +13,7 @@ public class CloakingTargetingDelay
 
     @Override
     public int getId() {
-        return  560;
+        return 560;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CloakingTargetingDelay
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

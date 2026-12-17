@@ -13,7 +13,7 @@ public class BehaviorSiegeDisallowTetheringModifier
 
     @Override
     public int getId() {
-        return  2645;
+        return 2645;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorSiegeDisallowTetheringModifier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

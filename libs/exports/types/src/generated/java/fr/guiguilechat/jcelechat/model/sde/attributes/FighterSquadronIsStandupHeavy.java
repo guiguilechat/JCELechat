@@ -13,7 +13,7 @@ public class FighterSquadronIsStandupHeavy
 
     @Override
     public int getId() {
-        return  2742;
+        return 2742;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterSquadronIsStandupHeavy
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

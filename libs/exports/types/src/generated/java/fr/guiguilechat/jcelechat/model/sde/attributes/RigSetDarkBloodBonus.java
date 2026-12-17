@@ -10,7 +10,7 @@ public class RigSetDarkBloodBonus
 
     @Override
     public int getId() {
-        return  6377;
+        return 6377;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class RigSetDarkBloodBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -462,10 +462,10 @@ public class Frigate
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -935,443 +935,443 @@ public class Frigate
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  5955 :
+            case 5955:
             {
                 return oreminingfrigateexecutiveshieldboostershipbonus;
             }
-            case  6325 :
+            case 6325:
             {
                 return academyitem;
             }
-            case  2464 :
+            case 2464:
             {
                 return affectedbyindustrialinvulnmodule;
             }
-            case  1891 :
+            case 1891:
             {
                 return allowedincapindustrialmaintenancebay;
             }
-            case  6203 :
+            case 6203:
             {
                 return angelcartelprojectilereloadingspeed;
             }
-            case  6364 :
+            case 6364:
             {
                 return basejumpbridgecapacitorcost;
             }
-            case  216 :
+            case 216:
             {
                 return capacitorneedmultiplier;
             }
-            case  1296 :
+            case 1296:
             {
                 return consumptionquantitybonuspercentage;
             }
-            case  1034 :
+            case 1034:
             {
                 return covertopsandreconopscloakmoduledelay;
             }
-            case  3164 :
+            case 3164:
             {
                 return dropchanceoverwrite;
             }
-            case  1280 :
+            case 1280:
             {
                 return elitebonusinterceptorrole;
             }
-            case  6326 :
+            case 6326:
             {
                 return equivalentstandarditem;
             }
-            case  349 :
+            case 349:
             {
                 return falloffbonus;
             }
-            case  2055 :
+            case 2055:
             {
                 return fightercapacity;
             }
-            case  2219 :
+            case 2219:
             {
                 return fighterheavyslots;
             }
-            case  2217 :
+            case 2217:
             {
                 return fighterlightslots;
             }
-            case  2218 :
+            case 2218:
             {
                 return fightersupportslots;
             }
-            case  2216 :
+            case 2216:
             {
                 return fightertubes;
             }
-            case  3020 :
+            case 3020:
             {
                 return frigateescapebaycapacity;
             }
-            case  1555 :
+            case 1555:
             {
                 return fwlpkill;
             }
-            case  1556 :
+            case 1556:
             {
                 return generalminingholdcapacity;
             }
-            case  1259 :
+            case 1259:
             {
                 return heatattenuationhi;
             }
-            case  1262 :
+            case 1262:
             {
                 return heatattenuationlow;
             }
-            case  1261 :
+            case 1261:
             {
                 return heatattenuationmed;
             }
-            case  14 :
+            case 14:
             {
                 return hislots;
             }
-            case  974 :
+            case 974:
             {
                 return hullemdamageresonance;
             }
-            case  975 :
+            case 975:
             {
                 return hullexplosivedamageresonance;
             }
-            case  976 :
+            case 976:
             {
                 return hullkineticdamageresonance;
             }
-            case  977 :
+            case 977:
             {
                 return hullthermaldamageresonance;
             }
-            case  5978 :
+            case 5978:
             {
                 return integratedminingscanner;
             }
-            case  3322 :
+            case 3322:
             {
                 return isblackopsjumpconduitpassenger;
             }
-            case  3320 :
+            case 3320:
             {
                 return isblackopsjumpportalpassenger;
             }
-            case  3324 :
+            case 3324:
             {
                 return isindustrialjumpconduitpassenger;
             }
-            case  3325 :
+            case 3325:
             {
                 return isindustrialjumpportalpassenger;
             }
-            case  12 :
+            case 12:
             {
                 return lowslots;
             }
-            case  124 :
+            case 124:
             {
                 return maincolor;
             }
-            case  661 :
+            case 661:
             {
                 return maxdirectionalvelocity;
             }
-            case  129 :
+            case 129:
             {
                 return maxpassengers;
             }
-            case  351 :
+            case 351:
             {
                 return maxrangebonus;
             }
-            case  13 :
+            case 13:
             {
                 return medslots;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  662 :
+            case 662:
             {
                 return mintargetveldmgmultiplier;
             }
-            case  1838 :
+            case 1838:
             {
                 return miniprofessionrangebonus;
             }
-            case  207 :
+            case 207:
             {
                 return miningamountmultiplier;
             }
-            case  3237 :
+            case 3237:
             {
                 return miningfrigatebonusgascloudharvestingduration;
             }
-            case  1842 :
+            case 1842:
             {
                 return miningfrigatesbonusoreminingyield;
             }
-            case  5979 :
+            case 5979:
             {
                 return miningscannerupgrade;
             }
-            case  1945 :
+            case 1945:
             {
                 return nosoverride;
             }
-            case  5954 :
+            case 5954:
             {
                 return oreexecutiverolebonussalvagedroneadditionalaccessdifficulty;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  1137 :
+            case 1137:
             {
                 return rigslots;
             }
-            case  2091 :
+            case 2091:
             {
                 return rolebonus;
             }
-            case  6535 :
+            case 6535:
             {
                 return rolemaxactivedronesassign;
             }
-            case  1825 :
+            case 1825:
             {
                 return rookiearmorresistancebonus;
             }
-            case  1822 :
+            case 1822:
             {
                 return rookiesetcapbonus;
             }
-            case  1823 :
+            case 1823:
             {
                 return rookiesetdamagebonus;
             }
-            case  1824 :
+            case 1824:
             {
                 return rookieweapondisruptionbonus;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  79 :
+            case 79:
             {
                 return scanspeed;
             }
-            case  485 :
+            case 485:
             {
                 return shipbonus2af;
             }
-            case  1623 :
+            case 1623:
             {
                 return shipbonus3af;
             }
-            case  1624 :
+            case 1624:
             {
                 return shipbonus3cf;
             }
-            case  1626 :
+            case 1626:
             {
                 return shipbonus3mf;
             }
-            case  464 :
+            case 464:
             {
                 return shipbonusaf;
             }
-            case  463 :
+            case 463:
             {
                 return shipbonuscf;
             }
-            case  588 :
+            case 588:
             {
                 return shipbonuscf2;
             }
-            case  462 :
+            case 462:
             {
                 return shipbonusgf;
             }
-            case  586 :
+            case 586:
             {
                 return shipbonusgf2;
             }
-            case  460 :
+            case 460:
             {
                 return shipbonusmf;
             }
-            case  587 :
+            case 587:
             {
                 return shipbonusmf2;
             }
-            case  2762 :
+            case 2762:
             {
                 return shipbonuspf1;
             }
-            case  2763 :
+            case 2763:
             {
                 return shipbonuspf2;
             }
-            case  2298 :
+            case 2298:
             {
                 return shipbonusrole1;
             }
-            case  2299 :
+            case 2299:
             {
                 return shipbonusrole2;
             }
-            case  2303 :
+            case 2303:
             {
                 return shipbonusrole6;
             }
-            case  793 :
+            case 793:
             {
                 return shipbonusrole7;
             }
-            case  1688 :
+            case 1688:
             {
                 return shipbonusrole8;
             }
-            case  3041 :
+            case 3041:
             {
                 return shipbonusuf1;
             }
-            case  3042 :
+            case 3042:
             {
                 return shipbonusuf2;
             }
-            case  3180 :
+            case 3180:
             {
                 return shiprolebonusdronehitpoints;
             }
-            case  3239 :
+            case 3239:
             {
                 return shiprolebonusgasharvestingyield;
             }
-            case  6048 :
+            case 6048:
             {
                 return shiprolebonusoreexecutiveissueminingcriticalhitchance;
             }
-            case  5048 :
+            case 5048:
             {
                 return shiprolebonusscanprobelaunchercpu;
             }
-            case  2789 :
+            case 2789:
             {
                 return shiprolebonuswarpspeed;
             }
-            case  511 :
+            case 511:
             {
                 return shipscanresistance;
             }
-            case  1573 :
+            case 1573:
             {
                 return specialammoholdcapacity;
             }
-            case  3227 :
+            case 3227:
             {
                 return specialasteroidholdcapacity;
             }
-            case  1646 :
+            case 1646:
             {
                 return specialcommandcenterholdcapacity;
             }
-            case  5944 :
+            case 5944:
             {
                 return specialexpeditionholdcapacity;
             }
-            case  1549 :
+            case 1549:
             {
                 return specialfuelbaycapacity;
             }
-            case  1557 :
+            case 1557:
             {
                 return specialgasholdcapacity;
             }
-            case  3136 :
+            case 3136:
             {
                 return specialiceholdcapacity;
             }
-            case  1564 :
+            case 1564:
             {
                 return specialindustrialshipholdcapacity;
             }
-            case  1563 :
+            case 1563:
             {
                 return speciallargeshipholdcapacity;
             }
-            case  1562 :
+            case 1562:
             {
                 return specialmediumshipholdcapacity;
             }
-            case  1558 :
+            case 1558:
             {
                 return specialmineralholdcapacity;
             }
-            case  5325 :
+            case 5325:
             {
                 return specialmobiledepotholdcapacity;
             }
-            case  1653 :
+            case 1653:
             {
                 return specialplanetarycommoditiesholdcapacity;
             }
-            case  1559 :
+            case 1559:
             {
                 return specialsalvageholdcapacity;
             }
-            case  1560 :
+            case 1560:
             {
                 return specialshipholdcapacity;
             }
-            case  1561 :
+            case 1561:
             {
                 return specialsmallshipholdcapacity;
             }
-            case  1768 :
+            case 1768:
             {
                 return typecolorscheme;
             }
-            case  1132 :
+            case 1132:
             {
                 return upgradecapacity;
             }
-            case  1154 :
+            case 1154:
             {
                 return upgradeslotsleft;
             }
-            case  1918 :
+            case 1918:
             {
                 return virusstrengthbonus;
             }
-            case  104 :
+            case 104:
             {
                 return warpscramblestatus;
             }
@@ -1405,7 +1405,7 @@ public class Frigate
 
         @Override
         public int getGroupId() {
-            return  25;
+            return 25;
         }
 
         @Override

@@ -13,7 +13,7 @@ public class FighterAbilityECMStrengthRadar
 
     @Override
     public int getId() {
-        return  2249;
+        return 2249;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterAbilityECMStrengthRadar
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

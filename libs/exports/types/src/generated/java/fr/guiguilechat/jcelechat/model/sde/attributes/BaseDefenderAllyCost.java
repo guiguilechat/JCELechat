@@ -13,7 +13,7 @@ public class BaseDefenderAllyCost
 
     @Override
     public int getId() {
-        return  1820;
+        return 1820;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BaseDefenderAllyCost
 
     @Override
     public Number getDefaultValue() {
-        return  1.0E7;
+        return 1.0E7;
     }
 
     @Override

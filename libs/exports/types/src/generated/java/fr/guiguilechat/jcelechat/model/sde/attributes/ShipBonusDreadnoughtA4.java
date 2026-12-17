@@ -13,7 +13,7 @@ public class ShipBonusDreadnoughtA4
 
     @Override
     public int getId() {
-        return  5214;
+        return 5214;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShipBonusDreadnoughtA4
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

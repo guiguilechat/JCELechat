@@ -13,7 +13,7 @@ public class ScanAllStrength
 
     @Override
     public int getId() {
-        return  1136;
+        return 1136;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ScanAllStrength
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class ImplantSetSisters
 
     @Override
     public int getId() {
-        return  1284;
+        return 1284;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ImplantSetSisters
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

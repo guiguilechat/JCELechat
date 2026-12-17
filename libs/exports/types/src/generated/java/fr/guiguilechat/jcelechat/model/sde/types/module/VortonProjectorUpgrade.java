@@ -78,27 +78,27 @@ public class VortonProjectorUpgrade
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  64 :
+            case 64:
             {
                 return damagemultiplier;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  204 :
+            case 204:
             {
                 return speedmultiplier;
             }
@@ -132,7 +132,7 @@ public class VortonProjectorUpgrade
 
         @Override
         public int getGroupId() {
-            return  4067;
+            return 4067;
         }
 
         @Override

@@ -13,7 +13,7 @@ public class EntitySuperWeaponFallOff
 
     @Override
     public int getId() {
-        return  2047;
+        return 2047;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntitySuperWeaponFallOff
 
     @Override
     public Number getDefaultValue() {
-        return  250000.0;
+        return 250000.0;
     }
 
     @Override

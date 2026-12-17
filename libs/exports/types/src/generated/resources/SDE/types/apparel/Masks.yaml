@@ -63,3 +63,17 @@ types:
     portionSize: 1
     published: true
     volume: 0.1
+  98769:
+    id: 98769
+    mass: 0.5
+    name: Men's Yoiul Kattar Breather
+    portionSize: 1
+    published: true
+    volume: 0.1
+  98770:
+    id: 98770
+    mass: 0.5
+    name: Women's Yoiul Kattar Breather
+    portionSize: 1
+    published: true
+    volume: 0.1

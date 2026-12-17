@@ -141,55 +141,55 @@ public class PropulsionSubsystem
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  2690 :
+            case 2690:
             {
                 return agilitybonusadd;
             }
-            case  76 :
+            case 76:
             {
                 return maxtargetrange;
             }
-            case  2298 :
+            case 2298:
             {
                 return shipbonusrole1;
             }
-            case  2299 :
+            case 2299:
             {
                 return shipbonusrole2;
             }
-            case  552 :
+            case 552:
             {
                 return signatureradius;
             }
-            case  1435 :
+            case 1435:
             {
                 return subsystembonusamarrpropulsion;
             }
-            case  1512 :
+            case 1512:
             {
                 return subsystembonusamarrpropulsion2;
             }
-            case  1445 :
+            case 1445:
             {
                 return subsystembonuscaldaripropulsion;
             }
-            case  1513 :
+            case 1513:
             {
                 return subsystembonuscaldaripropulsion2;
             }
-            case  1440 :
+            case 1440:
             {
                 return subsystembonusgallentepropulsion;
             }
-            case  1520 :
+            case 1520:
             {
                 return subsystembonusgallentepropulsion2;
             }
-            case  1450 :
+            case 1450:
             {
                 return subsystembonusminmatarpropulsion;
             }
-            case  1523 :
+            case 1523:
             {
                 return subsystembonusminmatarpropulsion2;
             }
@@ -223,7 +223,7 @@ public class PropulsionSubsystem
 
         @Override
         public int getGroupId() {
-            return  957;
+            return 957;
         }
 
         @Override

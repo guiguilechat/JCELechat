@@ -13,7 +13,7 @@ public class DisallowRepeatingActivation
 
     @Override
     public int getId() {
-        return  1014;
+        return 1014;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DisallowRepeatingActivation
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

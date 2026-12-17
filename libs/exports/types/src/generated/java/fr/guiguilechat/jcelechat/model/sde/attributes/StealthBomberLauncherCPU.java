@@ -13,7 +13,7 @@ public class StealthBomberLauncherCPU
 
     @Override
     public int getId() {
-        return  2732;
+        return 2732;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class StealthBomberLauncherCPU
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

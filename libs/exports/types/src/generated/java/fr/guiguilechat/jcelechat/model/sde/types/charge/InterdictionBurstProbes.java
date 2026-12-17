@@ -156,67 +156,67 @@ public class InterdictionBurstProbes
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  5599 :
+            case 5599:
             {
                 return allowinfullycorruptedlowsec;
             }
-            case  1074 :
+            case 1074:
             {
                 return disallowinempirespace;
             }
-            case  5561 :
+            case 5561:
             {
                 return disallowinhazardsystem;
             }
-            case  2280 :
+            case 2280:
             {
                 return doomsdayaoeduration;
             }
-            case  2279 :
+            case 2279:
             {
                 return doomsdayaoerange;
             }
-            case  2262 :
+            case 2262:
             {
                 return doomsdaywarningduration;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  137 :
+            case 137:
             {
                 return launchergroup;
             }
-            case  2138 :
+            case 2138:
             {
                 return remoteresistanceid;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  552 :
+            case 552:
             {
                 return signatureradius;
             }
-            case  20 :
+            case 20:
             {
                 return speedfactor;
             }
-            case  204 :
+            case 204:
             {
                 return speedmultiplier;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
@@ -250,7 +250,7 @@ public class InterdictionBurstProbes
 
         @Override
         public int getGroupId() {
-            return  4088;
+            return 4088;
         }
 
         @Override

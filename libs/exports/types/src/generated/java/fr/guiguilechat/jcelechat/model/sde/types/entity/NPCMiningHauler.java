@@ -133,9 +133,9 @@ public class NPCMiningHauler
     @DefaultRealValue(1.0)
     public double emdamageresonance;
     /**
-     *  0: white (default)
-     *  1: red (hostile NPC)
-     *  2: blue (Neutral NPC)
+     * 0: white (default)
+     * 1: red (hostile NPC)
+     * 2: blue (Neutral NPC)
      */
     @HighIsGood(true)
     @Stackable(true)
@@ -357,167 +357,167 @@ public class NPCMiningHauler
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  70 :
+            case 70:
             {
                 return agility;
             }
-            case  267 :
+            case 267:
             {
                 return armoremdamageresonance;
             }
-            case  268 :
+            case 268:
             {
                 return armorexplosivedamageresonance;
             }
-            case  265 :
+            case 265:
             {
                 return armorhp;
             }
-            case  269 :
+            case 269:
             {
                 return armorkineticdamageresonance;
             }
-            case  270 :
+            case 270:
             {
                 return armorthermaldamageresonance;
             }
-            case  524 :
+            case 524:
             {
                 return armoruniformity;
             }
-            case  482 :
+            case 482:
             {
                 return capacitorcapacity;
             }
-            case  854 :
+            case 854:
             {
                 return disallowassistance;
             }
-            case  113 :
+            case 113:
             {
                 return emdamageresonance;
             }
-            case  798 :
+            case 798:
             {
                 return entitybracketcolour;
             }
-            case  562 :
+            case 562:
             {
                 return entityfactionloss;
             }
-            case  481 :
+            case 481:
             {
                 return entitykillbounty;
             }
-            case  1766 :
+            case 1766:
             {
                 return entityoverviewshipgroupid;
             }
-            case  111 :
+            case 111:
             {
                 return explosivedamageresonance;
             }
-            case  246 :
+            case 246:
             {
                 return gfxboosterid;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  109 :
+            case 109:
             {
                 return kineticdamageresonance;
             }
-            case  192 :
+            case 192:
             {
                 return maxlockedtargets;
             }
-            case  76 :
+            case 76:
             {
                 return maxtargetrange;
             }
-            case  37 :
+            case 37:
             {
                 return maxvelocity;
             }
-            case  217 :
+            case 217:
             {
                 return propulsiongraphicid;
             }
-            case  55 :
+            case 55:
             {
                 return rechargerate;
             }
-            case  211 :
+            case 211:
             {
                 return scangravimetricstrength;
             }
-            case  209 :
+            case 209:
             {
                 return scanladarstrength;
             }
-            case  210 :
+            case 210:
             {
                 return scanmagnetometricstrength;
             }
-            case  208 :
+            case 208:
             {
                 return scanradarstrength;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  79 :
+            case 79:
             {
                 return scanspeed;
             }
-            case  263 :
+            case 263:
             {
                 return shieldcapacity;
             }
-            case  271 :
+            case 271:
             {
                 return shieldemdamageresonance;
             }
-            case  272 :
+            case 272:
             {
                 return shieldexplosivedamageresonance;
             }
-            case  273 :
+            case 273:
             {
                 return shieldkineticdamageresonance;
             }
-            case  479 :
+            case 479:
             {
                 return shieldrechargerate;
             }
-            case  274 :
+            case 274:
             {
                 return shieldthermaldamageresonance;
             }
-            case  484 :
+            case 484:
             {
                 return shielduniformity;
             }
-            case  552 :
+            case 552:
             {
                 return signatureradius;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
-            case  110 :
+            case 110:
             {
                 return thermaldamageresonance;
             }
-            case  104 :
+            case 104:
             {
                 return warpscramblestatus;
             }
-            case  600 :
+            case 600:
             {
                 return warpspeedmultiplier;
             }
@@ -551,7 +551,7 @@ public class NPCMiningHauler
 
         @Override
         public int getGroupId() {
-            return  1767;
+            return 1767;
         }
 
         @Override

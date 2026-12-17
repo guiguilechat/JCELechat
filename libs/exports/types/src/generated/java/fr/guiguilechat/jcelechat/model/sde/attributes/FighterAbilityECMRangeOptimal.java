@@ -13,7 +13,7 @@ public class FighterAbilityECMRangeOptimal
 
     @Override
     public int getId() {
-        return  2221;
+        return 2221;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterAbilityECMRangeOptimal
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

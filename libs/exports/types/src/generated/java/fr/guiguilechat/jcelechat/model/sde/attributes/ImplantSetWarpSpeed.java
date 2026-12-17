@@ -13,7 +13,7 @@ public class ImplantSetWarpSpeed
 
     @Override
     public int getId() {
-        return  1932;
+        return 1932;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ImplantSetWarpSpeed
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

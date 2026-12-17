@@ -13,7 +13,7 @@ public class ModuleRepairRateBonus
 
     @Override
     public int getId() {
-        return  1295;
+        return 1295;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ModuleRepairRateBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

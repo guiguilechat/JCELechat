@@ -13,7 +13,7 @@ public class CriminalConnectionsBonus
 
     @Override
     public int getId() {
-        return  361;
+        return 361;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CriminalConnectionsBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

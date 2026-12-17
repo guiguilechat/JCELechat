@@ -114,39 +114,39 @@ public class Laboratory
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  2244 :
+            case 2244:
             {
                 return fighterabilityanticapitalmissileresistance;
             }
-            case  998 :
+            case 998:
             {
                 return isramcompatible;
             }
-            case  715 :
+            case 715:
             {
                 return maxoperationaldistance;
             }
-            case  716 :
+            case 716:
             {
                 return maxoperationalusers;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  484 :
+            case 484:
             {
                 return shielduniformity;
             }
@@ -180,7 +180,7 @@ public class Laboratory
 
         @Override
         public int getGroupId() {
-            return  413;
+            return 413;
         }
 
         @Override

@@ -13,7 +13,7 @@ public class ImplantSetChristmas
 
     @Override
     public int getId() {
-        return  1799;
+        return 1799;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ImplantSetChristmas
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

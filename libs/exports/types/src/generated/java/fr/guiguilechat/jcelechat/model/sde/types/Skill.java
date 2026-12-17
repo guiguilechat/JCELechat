@@ -87,23 +87,23 @@ public abstract class Skill
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  180 :
+            case 180:
             {
                 return primaryattribute;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  181 :
+            case 181:
             {
                 return secondaryattribute;
             }
-            case  275 :
+            case 275:
             {
                 return skilltimeconstant;
             }
@@ -130,7 +130,7 @@ public abstract class Skill
 
         @Override
         public int getCategoryId() {
-            return  16;
+            return 16;
         }
 
         @Override

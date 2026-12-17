@@ -13,7 +13,7 @@ public class FlagCruiserFittingBonusPainterProbes
 
     @Override
     public int getId() {
-        return  2757;
+        return 2757;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FlagCruiserFittingBonusPainterProbes
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

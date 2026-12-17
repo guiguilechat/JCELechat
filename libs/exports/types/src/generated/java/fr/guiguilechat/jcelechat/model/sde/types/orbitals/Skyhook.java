@@ -271,123 +271,123 @@ public class Skyhook
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  2253 :
+            case 2253:
             {
                 return ecmresistance;
             }
-            case  2035 :
+            case 2035:
             {
                 return armordamagelimit;
             }
-            case  267 :
+            case 267:
             {
                 return armoremdamageresonance;
             }
-            case  268 :
+            case 268:
             {
                 return armorexplosivedamageresonance;
             }
-            case  269 :
+            case 269:
             {
                 return armorkineticdamageresonance;
             }
-            case  270 :
+            case 270:
             {
                 return armorthermaldamageresonance;
             }
-            case  113 :
+            case 113:
             {
                 return emdamageresonance;
             }
-            case  2045 :
+            case 2045:
             {
                 return energywarfareresistance;
             }
-            case  562 :
+            case 562:
             {
                 return entityfactionloss;
             }
-            case  111 :
+            case 111:
             {
                 return explosivedamageresonance;
             }
-            case  2244 :
+            case 2244:
             {
                 return fighterabilityanticapitalmissileresistance;
             }
-            case  109 :
+            case 109:
             {
                 return kineticdamageresonance;
             }
-            case  3355 :
+            case 3355:
             {
                 return pausearmorrepairdpsthreshold;
             }
-            case  3356 :
+            case 3356:
             {
                 return pausehullrepairdpsthreshold;
             }
-            case  3354 :
+            case 3354:
             {
                 return pauseshieldrepairdpsthreshold;
             }
-            case  1612 :
+            case 1612:
             {
                 return reinforcementduration;
             }
-            case  1613 :
+            case 1613:
             {
                 return reinforcementvariance;
             }
-            case  2135 :
+            case 2135:
             {
                 return remoteassistanceimpedance;
             }
-            case  6463 :
+            case 6463:
             {
                 return remotecapacitorimpedance;
             }
-            case  2116 :
+            case 2116:
             {
                 return remoterepairimpedance;
             }
-            case  2112 :
+            case 2112:
             {
                 return sensordampenerresistance;
             }
-            case  2034 :
+            case 2034:
             {
                 return shielddamagelimit;
             }
-            case  271 :
+            case 271:
             {
                 return shieldemdamageresonance;
             }
-            case  272 :
+            case 272:
             {
                 return shieldexplosivedamageresonance;
             }
-            case  273 :
+            case 273:
             {
                 return shieldkineticdamageresonance;
             }
-            case  274 :
+            case 274:
             {
                 return shieldthermaldamageresonance;
             }
-            case  2115 :
+            case 2115:
             {
                 return stasiswebifierresistance;
             }
-            case  2036 :
+            case 2036:
             {
                 return structuredamagelimit;
             }
-            case  110 :
+            case 110:
             {
                 return thermaldamageresonance;
             }
-            case  2113 :
+            case 2113:
             {
                 return weapondisruptionresistance;
             }
@@ -421,7 +421,7 @@ public class Skyhook
 
         @Override
         public int getGroupId() {
-            return  4736;
+            return 4736;
         }
 
         @Override

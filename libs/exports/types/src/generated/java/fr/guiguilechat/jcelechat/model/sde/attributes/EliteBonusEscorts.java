@@ -13,7 +13,7 @@ public class EliteBonusEscorts
 
     @Override
     public int getId() {
-        return  597;
+        return 597;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EliteBonusEscorts
 
     @Override
     public Number getDefaultValue() {
-        return  10.0;
+        return 10.0;
     }
 
     @Override

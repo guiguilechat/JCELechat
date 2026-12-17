@@ -13,7 +13,7 @@ public class OverloadRangeBonus
 
     @Override
     public int getId() {
-        return  1222;
+        return 1222;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class OverloadRangeBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

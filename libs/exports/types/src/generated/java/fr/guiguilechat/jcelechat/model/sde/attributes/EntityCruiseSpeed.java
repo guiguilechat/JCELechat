@@ -13,7 +13,7 @@ public class EntityCruiseSpeed
 
     @Override
     public int getId() {
-        return  508;
+        return 508;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityCruiseSpeed
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

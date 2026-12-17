@@ -149,63 +149,63 @@ public class StructureWeaponUpgrade
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  848 :
+            case 848:
             {
                 return aoecloudsizebonus;
             }
-            case  847 :
+            case 847:
             {
                 return aoevelocitybonus;
             }
-            case  1298 :
+            case 1298:
             {
                 return canfitshipgroup01;
             }
-            case  1299 :
+            case 1299:
             {
                 return canfitshipgroup02;
             }
-            case  1300 :
+            case 1300:
             {
                 return canfitshipgroup03;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  596 :
+            case 596:
             {
                 return explosiondelaybonus;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  633 :
+            case 633:
             {
                 return metalevelold;
             }
-            case  213 :
+            case 213:
             {
                 return missiledamagemultiplierbonus;
             }
-            case  547 :
+            case 547:
             {
                 return missilevelocitybonus;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  204 :
+            case 204:
             {
                 return speedmultiplier;
             }
-            case  2334 :
+            case 2334:
             {
                 return structureitemvisualflag;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
@@ -239,7 +239,7 @@ public class StructureWeaponUpgrade
 
         @Override
         public int getGroupId() {
-            return  1429;
+            return 1429;
         }
 
         @Override

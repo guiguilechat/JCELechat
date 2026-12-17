@@ -41,7 +41,7 @@ public class PermanentSKIN
 
         @Override
         public int getGroupId() {
-            return  1950;
+            return 1950;
         }
 
         @Override

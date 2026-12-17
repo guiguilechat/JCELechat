@@ -35,7 +35,7 @@ public class EntosisLinkBlueprint
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
@@ -69,7 +69,7 @@ public class EntosisLinkBlueprint
 
         @Override
         public int getGroupId() {
-            return  1318;
+            return 1318;
         }
 
         @Override

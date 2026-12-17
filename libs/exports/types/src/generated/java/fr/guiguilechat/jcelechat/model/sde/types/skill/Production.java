@@ -143,59 +143,59 @@ public class Production
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1961 :
+            case 1961:
             {
                 return advancedindustryskillindustryjobtimebonus;
             }
-            case  370 :
+            case 370:
             {
                 return amarrtechmutator;
             }
-            case  371 :
+            case 371:
             {
                 return caldaritechmutator;
             }
-            case  1047 :
+            case 1047:
             {
                 return cannotbetrainedontrial;
             }
-            case  312 :
+            case 312:
             {
                 return durationskillbonus;
             }
-            case  372 :
+            case 372:
             {
                 return gallentetechmutator;
             }
-            case  1982 :
+            case 1982:
             {
                 return manufacturetimeperlevel;
             }
-            case  450 :
+            case 450:
             {
                 return manufacturingslotbonus;
             }
-            case  440 :
+            case 440:
             {
                 return manufacturingtimebonus;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  184 :
+            case 184:
             {
                 return requiredskill3;
             }
-            case  279 :
+            case 279:
             {
                 return requiredskill3level;
             }
-            case  280 :
+            case 280:
             {
                 return skilllevel;
             }
@@ -229,7 +229,7 @@ public class Production
 
         @Override
         public int getGroupId() {
-            return  268;
+            return 268;
         }
 
         @Override

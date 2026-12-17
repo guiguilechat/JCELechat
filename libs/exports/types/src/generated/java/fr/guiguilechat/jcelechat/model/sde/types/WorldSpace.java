@@ -31,7 +31,7 @@ public abstract class WorldSpace
 
         @Override
         public int getCategoryId() {
-            return  26;
+            return 26;
         }
 
         @Override

@@ -41,7 +41,7 @@ public class TournamentCardsNewEdenOpenYC114
 
         @Override
         public int getGroupId() {
-            return  1195;
+            return 1195;
         }
 
         @Override

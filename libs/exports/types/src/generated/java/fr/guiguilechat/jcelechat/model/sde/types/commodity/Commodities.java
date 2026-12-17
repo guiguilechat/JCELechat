@@ -67,23 +67,23 @@ public class Commodities
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  522 :
+            case 522:
             {
                 return damagecloudchance;
             }
-            case  546 :
+            case 546:
             {
                 return damagecloudtype;
             }
-            case  457 :
+            case 457:
             {
                 return entityequipmentmax;
             }
-            case  456 :
+            case 456:
             {
                 return entityequipmentmin;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
@@ -117,7 +117,7 @@ public class Commodities
 
         @Override
         public int getGroupId() {
-            return  526;
+            return 526;
         }
 
         @Override

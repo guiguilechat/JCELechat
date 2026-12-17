@@ -13,7 +13,7 @@ public class MaxFlightTimeBonus
 
     @Override
     public int getId() {
-        return  557;
+        return 557;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MaxFlightTimeBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

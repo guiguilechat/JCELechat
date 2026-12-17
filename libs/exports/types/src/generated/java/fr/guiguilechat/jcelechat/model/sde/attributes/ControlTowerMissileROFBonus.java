@@ -13,7 +13,7 @@ public class ControlTowerMissileROFBonus
 
     @Override
     public int getId() {
-        return  755;
+        return 755;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ControlTowerMissileROFBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -76,10 +76,10 @@ public class DroneNavigationComputer
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -136,55 +136,55 @@ public class DroneNavigationComputer
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  1014 :
+            case 1014:
             {
                 return disallowrepeatingactivation;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  2431 :
+            case 2431:
             {
                 return maxtypefitted;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  6483 :
+            case 6483:
             {
                 return moduleaberrantdronenavigationcomputerbonuseffect;
             }
-            case  669 :
+            case 669:
             {
                 return modulereactivationdelay;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  6314 :
+            case 6314:
             {
                 return rigsetgallentenavymodule;
             }
-            case  20 :
+            case 20:
             {
                 return speedfactor;
             }
@@ -218,7 +218,7 @@ public class DroneNavigationComputer
 
         @Override
         public int getGroupId() {
-            return  644;
+            return 644;
         }
 
         @Override

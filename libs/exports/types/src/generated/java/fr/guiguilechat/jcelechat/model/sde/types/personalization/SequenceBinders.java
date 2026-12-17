@@ -41,7 +41,7 @@ public class SequenceBinders
 
         @Override
         public int getGroupId() {
-            return  4725;
+            return 4725;
         }
 
         @Override

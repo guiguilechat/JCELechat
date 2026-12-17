@@ -13,7 +13,7 @@ public class AccuracyMultiplier
 
     @Override
     public int getId() {
-        return  205;
+        return 205;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AccuracyMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

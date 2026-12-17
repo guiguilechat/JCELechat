@@ -13,7 +13,7 @@ public class BastionModeArmorRepairCapDurationBonus
 
     @Override
     public int getId() {
-        return  5964;
+        return 5964;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BastionModeArmorRepairCapDurationBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

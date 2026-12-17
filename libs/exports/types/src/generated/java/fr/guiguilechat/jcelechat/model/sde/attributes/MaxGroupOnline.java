@@ -13,7 +13,7 @@ public class MaxGroupOnline
 
     @Override
     public int getId() {
-        return  978;
+        return 978;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MaxGroupOnline
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

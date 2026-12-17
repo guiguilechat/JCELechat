@@ -13,7 +13,7 @@ public class EnablePerformConduitJump
 
     @Override
     public int getId() {
-        return  3126;
+        return 3126;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EnablePerformConduitJump
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

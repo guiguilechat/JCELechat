@@ -13,7 +13,7 @@ public class MediumRemoteRepFittingMultiplier
 
     @Override
     public int getId() {
-        return  2691;
+        return 2691;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MediumRemoteRepFittingMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

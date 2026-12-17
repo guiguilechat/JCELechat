@@ -41,7 +41,7 @@ public class AnimatedLights
 
         @Override
         public int getGroupId() {
-            return  1108;
+            return 1108;
         }
 
         @Override

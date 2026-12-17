@@ -2660,3 +2660,57 @@ types:
     requiredthermodynamicsskill: 1
     techlevel: 1
     volume: 10.0
+  98713:
+    armordamageamount: 349.6
+    capacitorneed: 160.0
+    cpu: 28.0
+    cryostormsetmodule: 1
+    duration: 12000.0
+    heatabsorbtionratemodifier: 0.02
+    heatdamage: 5.3
+    hp: 40.0
+    id: 98713
+    marketGroup: 1050
+    mass: 500.0
+    maxtypefitted: 1
+    metalevelold: 8.0
+    name: Cryonic Medium Armor Repairer
+    overloadarmordamageamount: 25
+    overloadselfdurationbonus: -15.0
+    portionSize: 1
+    power: 138
+    published: true
+    requiredskill1: 3393
+    requiredskill1level: 4
+    requiredskill2: 3392
+    requiredskill2level: 4
+    requiredthermodynamicsskill: 1
+    techlevel: 1
+    volume: 10.0
+  98718:
+    armordamageamount: 874.0
+    capacitorneed: 400.0
+    cpu: 55.0
+    cryostormsetmodule: 1
+    duration: 15000.0
+    heatabsorbtionratemodifier: 0.02
+    heatdamage: 5.4
+    hp: 40.0
+    id: 98718
+    marketGroup: 1051
+    mass: 500.0
+    maxtypefitted: 1
+    metalevelold: 8.0
+    name: Cryonic Large Armor Repairer
+    overloadarmordamageamount: 25
+    overloadselfdurationbonus: -15.0
+    portionSize: 1
+    power: 2070
+    published: true
+    requiredskill1: 3393
+    requiredskill1level: 4
+    requiredskill2: 3392
+    requiredskill2level: 5
+    requiredthermodynamicsskill: 1
+    techlevel: 1
+    volume: 50.0

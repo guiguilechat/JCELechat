@@ -13,7 +13,7 @@ public class BehaviorShieldBoosterAmount
 
     @Override
     public int getId() {
-        return  2723;
+        return 2723;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorShieldBoosterAmount
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

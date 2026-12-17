@@ -74,10 +74,10 @@ public class MagneticFieldStabilizer
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -141,59 +141,59 @@ public class MagneticFieldStabilizer
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6325 :
+            case 6325:
             {
                 return academyitem;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  64 :
+            case 64:
             {
                 return damagemultiplier;
             }
-            case  1255 :
+            case 1255:
             {
                 return dronedamagebonus;
             }
-            case  6326 :
+            case 6326:
             {
                 return equivalentstandarditem;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  6314 :
+            case 6314:
             {
                 return rigsetgallentenavymodule;
             }
-            case  6375 :
+            case 6375:
             {
                 return rigsetshadowserpentismodule;
             }
-            case  204 :
+            case 204:
             {
                 return speedmultiplier;
             }
@@ -227,7 +227,7 @@ public class MagneticFieldStabilizer
 
         @Override
         public int getGroupId() {
-            return  302;
+            return 302;
         }
 
         @Override

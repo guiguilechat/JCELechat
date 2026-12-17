@@ -34,7 +34,7 @@ public class SalvagedMaterials
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  9 :
+            case 9:
             {
                 return hp;
             }
@@ -68,7 +68,7 @@ public class SalvagedMaterials
 
         @Override
         public int getGroupId() {
-            return  754;
+            return 754;
         }
 
         @Override

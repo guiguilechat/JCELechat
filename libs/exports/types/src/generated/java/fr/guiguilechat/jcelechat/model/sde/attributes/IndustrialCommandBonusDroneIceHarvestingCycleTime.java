@@ -10,7 +10,7 @@ public class IndustrialCommandBonusDroneIceHarvestingCycleTime
 
     @Override
     public int getId() {
-        return  3222;
+        return 3222;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class IndustrialCommandBonusDroneIceHarvestingCycleTime
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

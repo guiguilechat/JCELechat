@@ -126,51 +126,51 @@ public class Compressors
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  3265 :
+            case 3265:
             {
                 return activationrequiresactiveindustrialcore;
             }
-            case  1302 :
+            case 1302:
             {
                 return canfitshiptype1;
             }
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  3255 :
+            case 3255:
             {
                 return compressibleitemstypelist;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  1544 :
+            case 1544:
             {
                 return maxgroupfitted;
             }
-            case  54 :
+            case 54:
             {
                 return maxrange;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  47 :
+            case 47:
             {
                 return slots;
             }
@@ -204,7 +204,7 @@ public class Compressors
 
         @Override
         public int getGroupId() {
-            return  4174;
+            return 4174;
         }
 
         @Override

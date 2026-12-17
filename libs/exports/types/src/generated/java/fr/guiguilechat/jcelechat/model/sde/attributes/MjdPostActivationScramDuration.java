@@ -13,7 +13,7 @@ public class MjdPostActivationScramDuration
 
     @Override
     public int getId() {
-        return  5687;
+        return 5687;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MjdPostActivationScramDuration
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

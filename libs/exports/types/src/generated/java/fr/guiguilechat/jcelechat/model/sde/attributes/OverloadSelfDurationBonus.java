@@ -13,7 +13,7 @@ public class OverloadSelfDurationBonus
 
     @Override
     public int getId() {
-        return  1206;
+        return 1206;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class OverloadSelfDurationBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

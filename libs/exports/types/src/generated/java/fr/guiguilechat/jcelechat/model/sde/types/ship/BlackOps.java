@@ -184,7 +184,7 @@ public class BlackOps
     @DefaultIntValue(0)
     public int battleshipplatehpbonus;
     /**
-     *  1 = ship can use jump drive
+     * 1 = ship can use jump drive
      */
     @HighIsGood(true)
     @Stackable(true)
@@ -652,295 +652,295 @@ public class BlackOps
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  5734 :
+            case 5734:
             {
                 return atburstjammerstrengthbonus;
             }
-            case  5728 :
+            case 5728:
             {
                 return atinversesecstatus;
             }
-            case  6364 :
+            case 6364:
             {
                 return basejumpbridgecapacitorcost;
             }
-            case  3268 :
+            case 3268:
             {
                 return battleshipbulkheadhpmodifierbonus;
             }
-            case  3267 :
+            case 3267:
             {
                 return battleshipextenderhpbonus;
             }
-            case  3266 :
+            case 3266:
             {
                 return battleshipplatehpbonus;
             }
-            case  861 :
+            case 861:
             {
                 return canjump;
             }
-            case  2620 :
+            case 2620:
             {
                 return concordrolebonussecgain;
             }
-            case  2622 :
+            case 2622:
             {
                 return concordtankbonus;
             }
-            case  3131 :
+            case 3131:
             {
                 return conduitjumpdriveconsumptionamount;
             }
-            case  3133 :
+            case 3133:
             {
                 return conduitjumppassengercount;
             }
-            case  1034 :
+            case 1034:
             {
                 return covertopsandreconopscloakmoduledelay;
             }
-            case  1035 :
+            case 1035:
             {
                 return covertopsstealthbombertargettingdelay;
             }
-            case  310 :
+            case 310:
             {
                 return cpuneedbonus;
             }
-            case  66 :
+            case 66:
             {
                 return durationbonus;
             }
-            case  1257 :
+            case 1257:
             {
                 return elitebonusblackops1;
             }
-            case  1258 :
+            case 1258:
             {
                 return elitebonusblackops2;
             }
-            case  2627 :
+            case 2627:
             {
                 return elitebonusblackops3;
             }
-            case  2628 :
+            case 2628:
             {
                 return elitebonusblackops4;
             }
-            case  3020 :
+            case 3020:
             {
                 return frigateescapebaycapacity;
             }
-            case  1555 :
+            case 1555:
             {
                 return fwlpkill;
             }
-            case  1259 :
+            case 1259:
             {
                 return heatattenuationhi;
             }
-            case  1262 :
+            case 1262:
             {
                 return heatattenuationlow;
             }
-            case  1261 :
+            case 1261:
             {
                 return heatattenuationmed;
             }
-            case  14 :
+            case 14:
             {
                 return hislots;
             }
-            case  2621 :
+            case 2621:
             {
                 return inversecappedsecstatus;
             }
-            case  3322 :
+            case 3322:
             {
                 return isblackopsjumpconduitpassenger;
             }
-            case  3320 :
+            case 3320:
             {
                 return isblackopsjumpportalpassenger;
             }
-            case  898 :
+            case 898:
             {
                 return jumpdrivecapacitorneed;
             }
-            case  868 :
+            case 868:
             {
                 return jumpdriveconsumptionamount;
             }
-            case  866 :
+            case 866:
             {
                 return jumpdriveconsumptiontype;
             }
-            case  869 :
+            case 869:
             {
                 return jumpdriveduration;
             }
-            case  867 :
+            case 867:
             {
                 return jumpdriverange;
             }
-            case  3317 :
+            case 3317:
             {
                 return jumpdrivetargetbeacontypelistid;
             }
-            case  1971 :
+            case 1971:
             {
                 return jumpfatiguemultiplier;
             }
-            case  1001 :
+            case 1001:
             {
                 return jumpportalconsumptionmassfactor;
             }
-            case  1972 :
+            case 1972:
             {
                 return jumpthroughfatiguemultiplier;
             }
-            case  12 :
+            case 12:
             {
                 return lowslots;
             }
-            case  124 :
+            case 124:
             {
                 return maincolor;
             }
-            case  661 :
+            case 661:
             {
                 return maxdirectionalvelocity;
             }
-            case  129 :
+            case 129:
             {
                 return maxpassengers;
             }
-            case  13 :
+            case 13:
             {
                 return medslots;
             }
-            case  662 :
+            case 662:
             {
                 return mintargetveldmgmultiplier;
             }
-            case  2610 :
+            case 2610:
             {
                 return pilotsecuritystatus;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  184 :
+            case 184:
             {
                 return requiredskill3;
             }
-            case  279 :
+            case 279:
             {
                 return requiredskill3level;
             }
-            case  1285 :
+            case 1285:
             {
                 return requiredskill4;
             }
-            case  1286 :
+            case 1286:
             {
                 return requiredskill4level;
             }
-            case  1289 :
+            case 1289:
             {
                 return requiredskill5;
             }
-            case  1287 :
+            case 1287:
             {
                 return requiredskill5level;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  1137 :
+            case 1137:
             {
                 return rigslots;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  79 :
+            case 79:
             {
                 return scanspeed;
             }
-            case  501 :
+            case 501:
             {
                 return shipbonus2cb;
             }
-            case  492 :
+            case 492:
             {
                 return shipbonusab;
             }
-            case  585 :
+            case 585:
             {
                 return shipbonusab2;
             }
-            case  5733 :
+            case 5733:
             {
                 return shipbonusatprobduration;
             }
-            case  491 :
+            case 491:
             {
                 return shipbonuscb;
             }
-            case  598 :
+            case 598:
             {
                 return shipbonuscb3;
             }
-            case  500 :
+            case 500:
             {
                 return shipbonusgb;
             }
-            case  561 :
+            case 561:
             {
                 return shipbonusgb2;
             }
-            case  490 :
+            case 490:
             {
                 return shipbonusmb;
             }
-            case  518 :
+            case 518:
             {
                 return shipbonusmb2;
             }
-            case  2298 :
+            case 2298:
             {
                 return shipbonusrole1;
             }
-            case  1549 :
+            case 1549:
             {
                 return specialfuelbaycapacity;
             }
-            case  1768 :
+            case 1768:
             {
                 return typecolorscheme;
             }
-            case  1132 :
+            case 1132:
             {
                 return upgradecapacity;
             }
-            case  1154 :
+            case 1154:
             {
                 return upgradeslotsleft;
             }
@@ -974,7 +974,7 @@ public class BlackOps
 
         @Override
         public int getGroupId() {
-            return  898;
+            return 898;
         }
 
         @Override

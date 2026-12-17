@@ -10,7 +10,7 @@ public class OreMiningFrigateExecutiveShieldBoosterShipBonus
 
     @Override
     public int getId() {
-        return  5955;
+        return 5955;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class OreMiningFrigateExecutiveShieldBoosterShipBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

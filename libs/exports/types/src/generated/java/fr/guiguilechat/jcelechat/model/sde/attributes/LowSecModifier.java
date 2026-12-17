@@ -13,7 +13,7 @@ public class LowSecModifier
 
     @Override
     public int getId() {
-        return  2356;
+        return 2356;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class LowSecModifier
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

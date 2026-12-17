@@ -60,10 +60,10 @@ public class ShieldFluxCoil
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -123,47 +123,47 @@ public class ShieldFluxCoil
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  147 :
+            case 147:
             {
                 return capacitorcapacitymultiplier;
             }
-            case  144 :
+            case 144:
             {
                 return capacitorrechargeratemultiplier;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  145 :
+            case 145:
             {
                 return poweroutputmultiplier;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  6374 :
+            case 6374:
             {
                 return rigsetdreadguristasmodule;
             }
-            case  146 :
+            case 146:
             {
                 return shieldcapacitymultiplier;
             }
-            case  134 :
+            case 134:
             {
                 return shieldrechargeratemultiplier;
             }
@@ -197,7 +197,7 @@ public class ShieldFluxCoil
 
         @Override
         public int getGroupId() {
-            return  770;
+            return 770;
         }
 
         @Override

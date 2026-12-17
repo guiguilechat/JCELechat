@@ -13,7 +13,7 @@ public class BaseJumpBridgeCapacitorCost
 
     @Override
     public int getId() {
-        return  6364;
+        return 6364;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BaseJumpBridgeCapacitorCost
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

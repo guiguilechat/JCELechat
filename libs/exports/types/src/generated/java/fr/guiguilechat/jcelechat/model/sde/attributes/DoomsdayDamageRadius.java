@@ -13,7 +13,7 @@ public class DoomsdayDamageRadius
 
     @Override
     public int getId() {
-        return  2263;
+        return 2263;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DoomsdayDamageRadius
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

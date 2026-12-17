@@ -151,63 +151,63 @@ public class Science
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  453 :
+            case 453:
             {
                 return blueprintmanufacturetimebonus;
             }
-            case  1047 :
+            case 1047:
             {
                 return cannotbetrainedontrial;
             }
-            case  452 :
+            case 452:
             {
                 return copyspeedbonus;
             }
-            case  474 :
+            case 474:
             {
                 return inventionbonus;
             }
-            case  2450 :
+            case 2450:
             {
                 return isskilliobsolete;
             }
-            case  471 :
+            case 471:
             {
                 return laboratoryslotsbonus;
             }
-            case  1982 :
+            case 1982:
             {
                 return manufacturetimeperlevel;
             }
-            case  193 :
+            case 193:
             {
                 return maxattacktargets;
             }
-            case  468 :
+            case 468:
             {
                 return mineralneedresearchbonus;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  184 :
+            case 184:
             {
                 return requiredskill3;
             }
-            case  279 :
+            case 279:
             {
                 return requiredskill3level;
             }
-            case  407 :
+            case 407:
             {
                 return researchgangsizebonus;
             }
-            case  280 :
+            case 280:
             {
                 return skilllevel;
             }
@@ -241,7 +241,7 @@ public class Science
 
         @Override
         public int getGroupId() {
-            return  270;
+            return 270;
         }
 
         @Override

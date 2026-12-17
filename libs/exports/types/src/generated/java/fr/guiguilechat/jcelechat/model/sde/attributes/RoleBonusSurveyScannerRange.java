@@ -13,7 +13,7 @@ public class RoleBonusSurveyScannerRange
 
     @Override
     public int getId() {
-        return  1359;
+        return 1359;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RoleBonusSurveyScannerRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

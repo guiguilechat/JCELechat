@@ -10,7 +10,7 @@ public class ShipBonusATprobDuration
 
     @Override
     public int getId() {
-        return  5733;
+        return 5733;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ShipBonusATprobDuration
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

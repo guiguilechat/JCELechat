@@ -13,7 +13,7 @@ public class SubsystemBonusMinmatarPropulsion2
 
     @Override
     public int getId() {
-        return  1523;
+        return 1523;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SubsystemBonusMinmatarPropulsion2
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

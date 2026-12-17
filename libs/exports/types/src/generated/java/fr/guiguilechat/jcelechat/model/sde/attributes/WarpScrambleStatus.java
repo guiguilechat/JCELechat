@@ -13,7 +13,7 @@ public class WarpScrambleStatus
 
     @Override
     public int getId() {
-        return  104;
+        return 104;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class WarpScrambleStatus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class BehaviorRemoteShieldBoostDischarge
 
     @Override
     public int getId() {
-        return  2498;
+        return 2498;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorRemoteShieldBoostDischarge
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

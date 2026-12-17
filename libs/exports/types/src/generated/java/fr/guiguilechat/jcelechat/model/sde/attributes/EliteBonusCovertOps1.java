@@ -13,7 +13,7 @@ public class EliteBonusCovertOps1
 
     @Override
     public int getId() {
-        return  569;
+        return 569;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EliteBonusCovertOps1
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

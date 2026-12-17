@@ -13,7 +13,7 @@ public class CovertCloakCPUPenalty
 
     @Override
     public int getId() {
-        return  1871;
+        return 1871;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CovertCloakCPUPenalty
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

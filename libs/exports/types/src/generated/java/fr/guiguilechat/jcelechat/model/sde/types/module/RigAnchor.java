@@ -94,35 +94,35 @@ public class RigAnchor
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  151 :
+            case 151:
             {
                 return agilitybonus;
             }
-            case  1138 :
+            case 1138:
             {
                 return drawback;
             }
-            case  1131 :
+            case 1131:
             {
                 return massbonuspercentage;
             }
-            case  1544 :
+            case 1544:
             {
                 return maxgroupfitted;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  1153 :
+            case 1153:
             {
                 return upgradecost;
             }
-            case  315 :
+            case 315:
             {
                 return velocitybonus;
             }
-            case  1539 :
+            case 1539:
             {
                 return warpbubbleimmunemodifier;
             }
@@ -156,7 +156,7 @@ public class RigAnchor
 
         @Override
         public int getGroupId() {
-            return  1308;
+            return 1308;
         }
 
         @Override

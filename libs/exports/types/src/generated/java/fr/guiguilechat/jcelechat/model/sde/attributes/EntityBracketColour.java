@@ -4,9 +4,9 @@ import fr.guiguilechat.jcelechat.model.sde.IntAttribute;
 
 
 /**
- *  0: white (default)
- *  1: red (hostile NPC)
- *  2: blue (Neutral NPC)
+ * 0: white (default)
+ * 1: red (hostile NPC)
+ * 2: blue (Neutral NPC)
  */
 public class EntityBracketColour
     extends IntAttribute
@@ -15,7 +15,7 @@ public class EntityBracketColour
 
     @Override
     public int getId() {
-        return  798;
+        return 798;
     }
 
     @Override
@@ -25,7 +25,7 @@ public class EntityBracketColour
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

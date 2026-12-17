@@ -13,7 +13,7 @@ public class ImplantSetRepublicFleet
 
     @Override
     public int getId() {
-        return  1554;
+        return 1554;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ImplantSetRepublicFleet
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

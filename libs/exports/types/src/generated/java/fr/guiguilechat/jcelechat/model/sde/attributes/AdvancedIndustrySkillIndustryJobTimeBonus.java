@@ -13,7 +13,7 @@ public class AdvancedIndustrySkillIndustryJobTimeBonus
 
     @Override
     public int getId() {
-        return  1961;
+        return 1961;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AdvancedIndustrySkillIndustryJobTimeBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class HiSlotModifier
 
     @Override
     public int getId() {
-        return  1374;
+        return 1374;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class HiSlotModifier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class RookieSPTTracking
 
     @Override
     public int getId() {
-        return  1867;
+        return 1867;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RookieSPTTracking
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -134,55 +134,55 @@ public class ScanningUpgradeTime
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  763 :
+            case 763:
             {
                 return maxgroupactive;
             }
-            case  1544 :
+            case 1544:
             {
                 return maxgroupfitted;
             }
-            case  1905 :
+            case 1905:
             {
                 return maxscandeviationmodifiermodule;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  184 :
+            case 184:
             {
                 return requiredskill3;
             }
-            case  279 :
+            case 279:
             {
                 return requiredskill3level;
             }
-            case  1906 :
+            case 1906:
             {
                 return scandurationbonus;
             }
-            case  1907 :
+            case 1907:
             {
                 return scanstrengthbonusmodule;
             }
@@ -216,7 +216,7 @@ public class ScanningUpgradeTime
 
         @Override
         public int getGroupId() {
-            return  1238;
+            return 1238;
         }
 
         @Override

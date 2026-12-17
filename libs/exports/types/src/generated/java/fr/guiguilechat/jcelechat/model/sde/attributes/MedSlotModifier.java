@@ -13,7 +13,7 @@ public class MedSlotModifier
 
     @Override
     public int getId() {
-        return  1375;
+        return 1375;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MedSlotModifier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

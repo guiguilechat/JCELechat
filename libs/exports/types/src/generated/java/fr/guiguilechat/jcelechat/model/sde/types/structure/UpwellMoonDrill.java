@@ -145,35 +145,35 @@ public class UpwellMoonDrill
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  5771 :
+            case 5771:
             {
                 return canhavearmorphases;
             }
-            case  5770 :
+            case 5770:
             {
                 return canhaveautorepair;
             }
-            case  1970 :
+            case 1970:
             {
                 return disallowinhighsec;
             }
-            case  5693 :
+            case 5693:
             {
                 return outputmoonmaterialbaycapacity;
             }
-            case  2792 :
+            case 2792:
             {
                 return prefitserviceslot0;
             }
-            case  5701 :
+            case 5701:
             {
                 return prefitstructurecore;
             }
-            case  79 :
+            case 79:
             {
                 return scanspeed;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
@@ -207,7 +207,7 @@ public class UpwellMoonDrill
 
         @Override
         public int getGroupId() {
-            return  4744;
+            return 4744;
         }
 
         @Override

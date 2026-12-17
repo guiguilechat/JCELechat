@@ -13,7 +13,7 @@ public class BastionModeShieldBoosterCapDurationBonus
 
     @Override
     public int getId() {
-        return  6187;
+        return 6187;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BastionModeShieldBoosterCapDurationBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

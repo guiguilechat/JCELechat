@@ -10,7 +10,7 @@ public class IsCarrierJumpConduitPassenger
 
     @Override
     public int getId() {
-        return  5682;
+        return 5682;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class IsCarrierJumpConduitPassenger
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

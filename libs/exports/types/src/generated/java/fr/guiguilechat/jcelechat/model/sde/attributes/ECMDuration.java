@@ -13,7 +13,7 @@ public class ECMDuration
 
     @Override
     public int getId() {
-        return  929;
+        return 929;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ECMDuration
 
     @Override
     public Number getDefaultValue() {
-        return  30000.0;
+        return 30000.0;
     }
 
     @Override

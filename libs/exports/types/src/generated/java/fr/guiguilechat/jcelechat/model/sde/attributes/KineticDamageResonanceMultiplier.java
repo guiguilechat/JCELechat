@@ -13,7 +13,7 @@ public class KineticDamageResonanceMultiplier
 
     @Override
     public int getId() {
-        return  131;
+        return 131;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class KineticDamageResonanceMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

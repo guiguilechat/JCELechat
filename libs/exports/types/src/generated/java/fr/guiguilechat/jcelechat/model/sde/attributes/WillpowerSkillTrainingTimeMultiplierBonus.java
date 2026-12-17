@@ -13,7 +13,7 @@ public class WillpowerSkillTrainingTimeMultiplierBonus
 
     @Override
     public int getId() {
-        return  232;
+        return 232;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class WillpowerSkillTrainingTimeMultiplierBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class CriminalConnectionsMutator
 
     @Override
     public int getId() {
-        return  413;
+        return 413;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CriminalConnectionsMutator
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

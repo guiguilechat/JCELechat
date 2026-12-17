@@ -41,7 +41,7 @@ public class MolecularForgedMaterials
 
         @Override
         public int getGroupId() {
-            return  4096;
+            return 4096;
         }
 
         @Override

@@ -13,7 +13,7 @@ public class BehaviorRemoteShieldBoostRange
 
     @Override
     public int getId() {
-        return  2496;
+        return 2496;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorRemoteShieldBoostRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

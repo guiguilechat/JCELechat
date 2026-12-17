@@ -50,3 +50,10 @@ types:
     published: true
     techlevel: 2
     volume: 0.01
+  99058:
+    id: 99058
+    name: Kattar’s Modified Tracking Disruptor Blueprint
+    portionSize: 1
+    published: true
+    techlevel: 1
+    volume: 0.01

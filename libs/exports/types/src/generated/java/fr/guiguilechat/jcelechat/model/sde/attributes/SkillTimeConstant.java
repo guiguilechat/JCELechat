@@ -13,7 +13,7 @@ public class SkillTimeConstant
 
     @Override
     public int getId() {
-        return  275;
+        return 275;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SkillTimeConstant
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

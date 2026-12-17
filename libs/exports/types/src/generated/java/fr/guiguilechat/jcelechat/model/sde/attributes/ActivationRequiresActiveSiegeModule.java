@@ -13,7 +13,7 @@ public class ActivationRequiresActiveSiegeModule
 
     @Override
     public int getId() {
-        return  5426;
+        return 5426;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ActivationRequiresActiveSiegeModule
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

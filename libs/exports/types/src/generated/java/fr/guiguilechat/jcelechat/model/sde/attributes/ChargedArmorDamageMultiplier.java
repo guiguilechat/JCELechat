@@ -13,7 +13,7 @@ public class ChargedArmorDamageMultiplier
 
     @Override
     public int getId() {
-        return  1886;
+        return 1886;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ChargedArmorDamageMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

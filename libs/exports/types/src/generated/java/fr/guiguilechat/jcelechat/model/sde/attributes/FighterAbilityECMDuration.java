@@ -13,7 +13,7 @@ public class FighterAbilityECMDuration
 
     @Override
     public int getId() {
-        return  2220;
+        return 2220;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterAbilityECMDuration
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

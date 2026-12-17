@@ -13,7 +13,7 @@ public class ConsumptionQuantity
 
     @Override
     public int getId() {
-        return  714;
+        return 714;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ConsumptionQuantity
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

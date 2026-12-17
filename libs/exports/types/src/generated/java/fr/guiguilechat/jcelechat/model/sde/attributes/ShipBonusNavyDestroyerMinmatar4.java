@@ -13,7 +13,7 @@ public class ShipBonusNavyDestroyerMinmatar4
 
     @Override
     public int getId() {
-        return  5238;
+        return 5238;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShipBonusNavyDestroyerMinmatar4
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

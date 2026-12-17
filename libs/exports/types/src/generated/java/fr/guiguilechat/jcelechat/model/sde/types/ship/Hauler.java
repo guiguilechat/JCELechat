@@ -500,219 +500,219 @@ public class Hauler
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  5705 :
+            case 5705:
             {
                 return upwellhaulersmediummissilefittingbonus;
             }
-            case  2464 :
+            case 2464:
             {
                 return affectedbyindustrialinvulnmodule;
             }
-            case  1891 :
+            case 1891:
             {
                 return allowedincapindustrialmaintenancebay;
             }
-            case  6364 :
+            case 6364:
             {
                 return basejumpbridgecapacitorcost;
             }
-            case  1555 :
+            case 1555:
             {
                 return fwlpkill;
             }
-            case  3157 :
+            case 3157:
             {
                 return gallenteindustrialbonusiceholdcapacity;
             }
-            case  3241 :
+            case 3241:
             {
                 return gallenteindustrialbonusminingholdcapacity;
             }
-            case  1556 :
+            case 1556:
             {
                 return generalminingholdcapacity;
             }
-            case  1259 :
+            case 1259:
             {
                 return heatattenuationhi;
             }
-            case  1262 :
+            case 1262:
             {
                 return heatattenuationlow;
             }
-            case  1261 :
+            case 1261:
             {
                 return heatattenuationmed;
             }
-            case  14 :
+            case 14:
             {
                 return hislots;
             }
-            case  2580 :
+            case 2580:
             {
                 return industrialbonusdronedamage;
             }
-            case  5682 :
+            case 5682:
             {
                 return iscarrierjumpconduitpassenger;
             }
-            case  1971 :
+            case 1971:
             {
                 return jumpfatiguemultiplier;
             }
-            case  12 :
+            case 12:
             {
                 return lowslots;
             }
-            case  124 :
+            case 124:
             {
                 return maincolor;
             }
-            case  129 :
+            case 129:
             {
                 return maxpassengers;
             }
-            case  13 :
+            case 13:
             {
                 return medslots;
             }
-            case  3210 :
+            case 3210:
             {
                 return minmatarindustrialbonusgasholdcapacity;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  184 :
+            case 184:
             {
                 return requiredskill3;
             }
-            case  279 :
+            case 279:
             {
                 return requiredskill3level;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  1137 :
+            case 1137:
             {
                 return rigslots;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  79 :
+            case 79:
             {
                 return scanspeed;
             }
-            case  494 :
+            case 494:
             {
                 return shipbonusai;
             }
-            case  809 :
+            case 809:
             {
                 return shipbonusai2;
             }
-            case  495 :
+            case 495:
             {
                 return shipbonusci;
             }
-            case  811 :
+            case 811:
             {
                 return shipbonusci2;
             }
-            case  496 :
+            case 496:
             {
                 return shipbonusgi;
             }
-            case  813 :
+            case 813:
             {
                 return shipbonusgi2;
             }
-            case  493 :
+            case 493:
             {
                 return shipbonusmi;
             }
-            case  814 :
+            case 814:
             {
                 return shipbonusmi2;
             }
-            case  1669 :
+            case 1669:
             {
                 return shipbonusoreindustrial1;
             }
-            case  1670 :
+            case 1670:
             {
                 return shipbonusoreindustrial2;
             }
-            case  5647 :
+            case 5647:
             {
                 return shipbonusuh1;
             }
-            case  5648 :
+            case 5648:
             {
                 return shipbonusuh2;
             }
-            case  2789 :
+            case 2789:
             {
                 return shiprolebonuswarpspeed;
             }
-            case  1573 :
+            case 1573:
             {
                 return specialammoholdcapacity;
             }
-            case  5646 :
+            case 5646:
             {
                 return specialcolonyresourcesholdcapacity;
             }
-            case  1646 :
+            case 1646:
             {
                 return specialcommandcenterholdcapacity;
             }
-            case  1557 :
+            case 1557:
             {
                 return specialgasholdcapacity;
             }
-            case  3136 :
+            case 3136:
             {
                 return specialiceholdcapacity;
             }
-            case  1558 :
+            case 1558:
             {
                 return specialmineralholdcapacity;
             }
-            case  1653 :
+            case 1653:
             {
                 return specialplanetarycommoditiesholdcapacity;
             }
-            case  1804 :
+            case 1804:
             {
                 return specialquafeholdcapacity;
             }
-            case  1768 :
+            case 1768:
             {
                 return typecolorscheme;
             }
-            case  1132 :
+            case 1132:
             {
                 return upgradecapacity;
             }
-            case  1154 :
+            case 1154:
             {
                 return upgradeslotsleft;
             }
@@ -746,7 +746,7 @@ public class Hauler
 
         @Override
         public int getGroupId() {
-            return  28;
+            return 28;
         }
 
         @Override

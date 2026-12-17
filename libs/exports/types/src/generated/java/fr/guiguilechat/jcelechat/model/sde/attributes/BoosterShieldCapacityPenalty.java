@@ -13,7 +13,7 @@ public class BoosterShieldCapacityPenalty
 
     @Override
     public int getId() {
-        return  1143;
+        return 1143;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BoosterShieldCapacityPenalty
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

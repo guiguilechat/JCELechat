@@ -5,8 +5,8 @@ import fr.guiguilechat.jcelechat.model.sde.RealAttribute;
 
 /**
  * How damaged does a teammates shield need to be before it'll be repaired.
- *  0.1 means: Must be below 90% shields to get repairs
- *  0.9 means: Must be below 10% shields to get repairs
+ * 0.1 means: Must be below 90% shields to get repairs
+ * 0.9 means: Must be below 10% shields to get repairs
  */
 public class NpcRemoteShieldBoostThreshold
     extends RealAttribute
@@ -15,7 +15,7 @@ public class NpcRemoteShieldBoostThreshold
 
     @Override
     public int getId() {
-        return  1462;
+        return 1462;
     }
 
     @Override
@@ -25,7 +25,7 @@ public class NpcRemoteShieldBoostThreshold
 
     @Override
     public Number getDefaultValue() {
-        return  0.75;
+        return 0.75;
     }
 
     @Override

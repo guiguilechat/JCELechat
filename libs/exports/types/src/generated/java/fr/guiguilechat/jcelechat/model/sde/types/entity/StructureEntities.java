@@ -41,7 +41,7 @@ public class StructureEntities
 
         @Override
         public int getGroupId() {
-            return  1872;
+            return 1872;
         }
 
         @Override

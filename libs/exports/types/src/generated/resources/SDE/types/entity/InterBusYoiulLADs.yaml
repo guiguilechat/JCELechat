@@ -87,7 +87,7 @@ types:
     maxlockedtargets: 5
     maxtargetrange: 35000.0
     maxvelocity: 500.0
-    name: Express Tool-Swiper
+    name: Tool-Swiper
     portionSize: 1
     published: false
     radius: 450.0
@@ -262,7 +262,7 @@ types:
     maxlockedtargets: 5
     maxtargetrange: 35000.0
     maxvelocity: 500.0
-    name: Express Power-Drainer
+    name: Power-Drainer
     portionSize: 1
     published: false
     radius: 450.0

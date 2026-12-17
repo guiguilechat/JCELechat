@@ -13,7 +13,7 @@ public class EnergyNeutralizerAmount
 
     @Override
     public int getId() {
-        return  97;
+        return 97;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EnergyNeutralizerAmount
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

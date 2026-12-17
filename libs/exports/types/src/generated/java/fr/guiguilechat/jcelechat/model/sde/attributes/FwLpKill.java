@@ -13,7 +13,7 @@ public class FwLpKill
 
     @Override
     public int getId() {
-        return  1555;
+        return 1555;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FwLpKill
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

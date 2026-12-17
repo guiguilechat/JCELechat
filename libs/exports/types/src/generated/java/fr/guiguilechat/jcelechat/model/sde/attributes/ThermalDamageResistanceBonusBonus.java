@@ -13,7 +13,7 @@ public class ThermalDamageResistanceBonusBonus
 
     @Override
     public int getId() {
-        return  2405;
+        return 2405;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ThermalDamageResistanceBonusBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

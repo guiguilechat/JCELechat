@@ -13,7 +13,7 @@ public class TargetPainterRangeModifierFlagCruisers
 
     @Override
     public int getId() {
-        return  2756;
+        return 2756;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class TargetPainterRangeModifierFlagCruisers
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

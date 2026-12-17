@@ -383,7 +383,7 @@ public abstract class Entity
 
         @Override
         public int getCategoryId() {
-            return  11;
+            return 11;
         }
 
         @Override

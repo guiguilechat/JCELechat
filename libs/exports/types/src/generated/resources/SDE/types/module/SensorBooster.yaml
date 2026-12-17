@@ -491,3 +491,35 @@ types:
     scanresolutionbonus: 39.0
     techlevel: 1
     volume: 5.0
+  98721:
+    capacitorneed: 12.0
+    chargegroup1: 910
+    chargesize: 1
+    cpu: 16.0
+    cryostormsetmodule: 1
+    duration: 10000.0
+    heatabsorbtionratemodifier: 0.02
+    heatdamage: 3.4
+    hp: 40.0
+    id: 98721
+    marketGroup: 671
+    maxtargetrangebonus: 28.5
+    maxtypefitted: 1
+    metalevelold: 8.0
+    name: Cryonic Sensor Booster
+    overloadsensormodulestrengthbonus: 30
+    portionSize: 1
+    power: 1
+    price: 76244.0
+    published: true
+    reloadtime: 0.01
+    requiredskill1: 3428
+    requiredskill1level: 4
+    requiredthermodynamicsskill: 1
+    scangravimetricstrengthpercent: 48
+    scanladarstrengthpercent: 48
+    scanmagnetometricstrengthpercent: 48
+    scanradarstrengthpercent: 48
+    scanresolutionbonus: 28.5
+    techlevel: 1
+    volume: 5.0

@@ -10,7 +10,7 @@ public class BattleshipBulkheadHPModifierBonus
 
     @Override
     public int getId() {
-        return  3268;
+        return 3268;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class BattleshipBulkheadHPModifierBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

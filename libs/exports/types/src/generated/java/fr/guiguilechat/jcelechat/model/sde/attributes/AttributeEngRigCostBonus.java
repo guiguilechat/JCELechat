@@ -13,7 +13,7 @@ public class AttributeEngRigCostBonus
 
     @Override
     public int getId() {
-        return  2595;
+        return 2595;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AttributeEngRigCostBonus
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

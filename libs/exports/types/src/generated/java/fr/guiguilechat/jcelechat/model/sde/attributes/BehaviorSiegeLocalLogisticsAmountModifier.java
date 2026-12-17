@@ -13,7 +13,7 @@ public class BehaviorSiegeLocalLogisticsAmountModifier
 
     @Override
     public int getId() {
-        return  2647;
+        return 2647;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorSiegeLocalLogisticsAmountModifier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

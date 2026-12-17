@@ -41,7 +41,7 @@ public class ColonyReagents
 
         @Override
         public int getGroupId() {
-            return  4729;
+            return 4729;
         }
 
         @Override

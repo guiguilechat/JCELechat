@@ -13,7 +13,7 @@ public class BaseWarpSpeed
 
     @Override
     public int getId() {
-        return  1281;
+        return 1281;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BaseWarpSpeed
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

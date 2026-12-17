@@ -114,47 +114,47 @@ public class InfrastructureHubIndustrialUpgrades
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1584 :
+            case 1584:
             {
                 return devindexindustrial;
             }
-            case  1755 :
+            case 1755:
             {
                 return distributionid01;
             }
-            case  1756 :
+            case 1756:
             {
                 return distributionid02;
             }
-            case  1757 :
+            case 1757:
             {
                 return distributionid03;
             }
-            case  1695 :
+            case 1695:
             {
                 return distributionidangel01;
             }
-            case  1705 :
+            case 1705:
             {
                 return distributionidblood01;
             }
-            case  1715 :
+            case 1715:
             {
                 return distributionidgurista01;
             }
-            case  1725 :
+            case 1725:
             {
                 return distributionidroguedrone01;
             }
-            case  1735 :
+            case 1735:
             {
                 return distributionidsansha01;
             }
-            case  1745 :
+            case 1745:
             {
                 return distributionidserpentis01;
             }
-            case  1599 :
+            case 1599:
             {
                 return sovupgraderequiredupgradeid;
             }
@@ -188,7 +188,7 @@ public class InfrastructureHubIndustrialUpgrades
 
         @Override
         public int getGroupId() {
-            return  1020;
+            return 1020;
         }
 
         @Override

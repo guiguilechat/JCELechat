@@ -13,7 +13,7 @@ public class Cpu
 
     @Override
     public int getId() {
-        return  50;
+        return 50;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class Cpu
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

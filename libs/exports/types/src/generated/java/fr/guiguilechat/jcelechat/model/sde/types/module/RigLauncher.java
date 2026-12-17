@@ -110,43 +110,43 @@ public class RigLauncher
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  848 :
+            case 848:
             {
                 return aoecloudsizebonus;
             }
-            case  847 :
+            case 847:
             {
                 return aoevelocitybonus;
             }
-            case  292 :
+            case 292:
             {
                 return damagemultiplierbonus;
             }
-            case  1138 :
+            case 1138:
             {
                 return drawback;
             }
-            case  557 :
+            case 557:
             {
                 return maxflighttimebonus;
             }
-            case  213 :
+            case 213:
             {
                 return missiledamagemultiplierbonus;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  20 :
+            case 20:
             {
                 return speedfactor;
             }
-            case  204 :
+            case 204:
             {
                 return speedmultiplier;
             }
-            case  1153 :
+            case 1153:
             {
                 return upgradecost;
             }
@@ -180,7 +180,7 @@ public class RigLauncher
 
         @Override
         public int getGroupId() {
-            return  779;
+            return 779;
         }
 
         @Override

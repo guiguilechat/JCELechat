@@ -13,7 +13,7 @@ public class SocialMutator
 
     @Override
     public int getId() {
-        return  438;
+        return 438;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SocialMutator
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

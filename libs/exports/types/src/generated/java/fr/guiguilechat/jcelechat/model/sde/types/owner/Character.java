@@ -524,251 +524,251 @@ public class Character
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  442 :
+            case 442:
             {
                 return barterdiscount;
             }
-            case  393 :
+            case 393:
             {
                 return battleshipconstructioncost;
             }
-            case  625 :
+            case 625:
             {
                 return bountybonus;
             }
-            case  626 :
+            case 626:
             {
                 return bountymultiplier;
             }
-            case  164 :
+            case 164:
             {
                 return charisma;
             }
-            case  360 :
+            case 360:
             {
                 return connectionsbonus;
             }
-            case  723 :
+            case 723:
             {
                 return contrabanddetectionchance;
             }
-            case  444 :
+            case 444:
             {
                 return contrabandfencingchance;
             }
-            case  387 :
+            case 387:
             {
                 return copyspeedpercent;
             }
-            case  361 :
+            case 361:
             {
                 return criminalconnectionsbonus;
             }
-            case  401 :
+            case 401:
             {
                 return cruisemissilevelocitypercent;
             }
-            case  389 :
+            case 389:
             {
                 return cruiserconstructioncost;
             }
-            case  170 :
+            case 170:
             {
                 return customcharismabonus;
             }
-            case  174 :
+            case 174:
             {
                 return customintelligencebonus;
             }
-            case  173 :
+            case 173:
             {
                 return custommemorybonus;
             }
-            case  172 :
+            case 172:
             {
                 return customperceptionbonus;
             }
-            case  171 :
+            case 171:
             {
                 return customwillpowerbonus;
             }
-            case  522 :
+            case 522:
             {
                 return damagecloudchance;
             }
-            case  356 :
+            case 356:
             {
                 return diplomacybonus;
             }
-            case  458 :
+            case 458:
             {
                 return dronecontroldistance;
             }
-            case  399 :
+            case 399:
             {
                 return duplicatingchance;
             }
-            case  359 :
+            case 359:
             {
                 return fasttalkpercentage;
             }
-            case  388 :
+            case 388:
             {
                 return frigateconstructioncost;
             }
-            case  426 :
+            case 426:
             {
                 return heavydronedamagepercent;
             }
-            case  402 :
+            case 402:
             {
                 return heavymissilespeedpercent;
             }
-            case  392 :
+            case 392:
             {
                 return industrialconstructioncost;
             }
-            case  165 :
+            case 165:
             {
                 return intelligence;
             }
-            case  1959 :
+            case 1959:
             {
                 return inventionreverseengineeringresearchspeed;
             }
-            case  369 :
+            case 369:
             {
                 return manufacturecostmultiplier;
             }
-            case  196 :
+            case 196:
             {
                 return manufactureslotlimit;
             }
-            case  219 :
+            case 219:
             {
                 return manufacturetimemultiplier;
             }
-            case  385 :
+            case 385:
             {
                 return manufacturingtimeresearchspeed;
             }
-            case  435 :
+            case 435:
             {
                 return maxgangmodules;
             }
-            case  467 :
+            case 467:
             {
                 return maxlaborotoryslots;
             }
-            case  192 :
+            case 192:
             {
                 return maxlockedtargets;
             }
-            case  417 :
+            case 417:
             {
                 return maxnonracecorporationmembers;
             }
-            case  166 :
+            case 166:
             {
                 return memory;
             }
-            case  398 :
+            case 398:
             {
                 return mineralneedresearchspeed;
             }
-            case  428 :
+            case 428:
             {
                 return miningdroneamountpercent;
             }
-            case  212 :
+            case 212:
             {
                 return missiledamagemultiplier;
             }
-            case  406 :
+            case 406:
             {
                 return missilefofvelocitypercent;
             }
-            case  400 :
+            case 400:
             {
                 return missilestandardvelocitypecent;
             }
-            case  1267 :
+            case 1267:
             {
                 return modulerepairrate;
             }
-            case  355 :
+            case 355:
             {
                 return negotiationpercentage;
             }
-            case  167 :
+            case 167:
             {
                 return perception;
             }
-            case  2664 :
+            case 2664:
             {
                 return reactionslotlimit;
             }
-            case  368 :
+            case 368:
             {
                 return refiningtimepercentage;
             }
-            case  378 :
+            case 378:
             {
                 return refiningyieldpercentage;
             }
-            case  187 :
+            case 187:
             {
                 return repaircostmultiplier;
             }
-            case  396 :
+            case 396:
             {
                 return repaircostpercent;
             }
-            case  397 :
+            case 397:
             {
                 return reverseengineeringchance;
             }
-            case  551 :
+            case 551:
             {
                 return rocketvelocitypercent;
             }
-            case  1277 :
+            case 1277:
             {
                 return shipbrokenmodulerepaircostmultiplier;
             }
-            case  445 :
+            case 445:
             {
                 return smugglingchance;
             }
-            case  362 :
+            case 362:
             {
                 return socialbonus;
             }
-            case  395 :
+            case 395:
             {
                 return stationconstructiontime;
             }
-            case  394 :
+            case 394:
             {
                 return titanconstructiontime;
             }
-            case  404 :
+            case 404:
             {
                 return torpedovelocitypercent;
             }
-            case  443 :
+            case 443:
             {
                 return tradepremium;
             }
-            case  1022 :
+            case 1022:
             {
                 return warpaccuracyfactor;
             }
-            case  1021 :
+            case 1021:
             {
                 return warpaccuracymaxrange;
             }
-            case  168 :
+            case 168:
             {
                 return willpower;
             }
@@ -802,7 +802,7 @@ public class Character
 
         @Override
         public int getGroupId() {
-            return  1;
+            return 1;
         }
 
         @Override

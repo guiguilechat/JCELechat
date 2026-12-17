@@ -18,7 +18,7 @@ public class Lancestries
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261216T110833Z/ancestries.jsonl";
+        return "https://sde.evetech.net/tranquility/20261217T111834Z/ancestries.jsonl";
     }
 
     public SDECatalog datasource() {

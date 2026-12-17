@@ -32,7 +32,7 @@ public abstract class Lights
 
         @Override
         public int getCategoryId() {
-            return  54;
+            return 54;
         }
 
         @Override

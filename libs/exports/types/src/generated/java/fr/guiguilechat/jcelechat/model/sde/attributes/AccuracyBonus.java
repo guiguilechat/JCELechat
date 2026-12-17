@@ -13,7 +13,7 @@ public class AccuracyBonus
 
     @Override
     public int getId() {
-        return  63;
+        return 63;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AccuracyBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

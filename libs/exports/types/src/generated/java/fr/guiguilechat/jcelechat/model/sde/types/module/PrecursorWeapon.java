@@ -181,10 +181,10 @@ public class PrecursorWeapon
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -310,139 +310,139 @@ public class PrecursorWeapon
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1302 :
+            case 1302:
             {
                 return canfitshiptype1;
             }
-            case  1303 :
+            case 1303:
             {
                 return canfitshiptype2;
             }
-            case  1304 :
+            case 1304:
             {
                 return canfitshiptype3;
             }
-            case  1305 :
+            case 1305:
             {
                 return canfitshiptype4;
             }
-            case  1944 :
+            case 1944:
             {
                 return canfitshiptype5;
             }
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  604 :
+            case 604:
             {
                 return chargegroup1;
             }
-            case  605 :
+            case 605:
             {
                 return chargegroup2;
             }
-            case  56 :
+            case 56:
             {
                 return chargerate;
             }
-            case  128 :
+            case 128:
             {
                 return chargesize;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  64 :
+            case 64:
             {
                 return damagemultiplier;
             }
-            case  2734 :
+            case 2734:
             {
                 return damagemultiplierbonusmax;
             }
-            case  2733 :
+            case 2733:
             {
                 return damagemultiplierbonuspercycle;
             }
-            case  1180 :
+            case 1180:
             {
                 return heatabsorbtionratemodifier;
             }
-            case  1211 :
+            case 1211:
             {
                 return heatdamage;
             }
-            case  54 :
+            case 54:
             {
                 return maxrange;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  620 :
+            case 620:
             {
                 return optimalsigradius;
             }
-            case  1210 :
+            case 1210:
             {
                 return overloaddamagemodifier;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  1795 :
+            case 1795:
             {
                 return reloadtime;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  184 :
+            case 184:
             {
                 return requiredskill3;
             }
-            case  279 :
+            case 279:
             {
                 return requiredskill3level;
             }
-            case  1212 :
+            case 1212:
             {
                 return requiredthermodynamicsskill;
             }
-            case  47 :
+            case 47:
             {
                 return slots;
             }
-            case  51 :
+            case 51:
             {
                 return speed;
             }
-            case  61 :
+            case 61:
             {
                 return targetmodule;
             }
-            case  160 :
+            case 160:
             {
                 return trackingspeed;
             }
-            case  1768 :
+            case 1768:
             {
                 return typecolorscheme;
             }
@@ -476,7 +476,7 @@ public class PrecursorWeapon
 
         @Override
         public int getGroupId() {
-            return  1986;
+            return 1986;
         }
 
         @Override

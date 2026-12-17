@@ -13,7 +13,7 @@ public class CpuNeedBonus
 
     @Override
     public int getId() {
-        return  310;
+        return 310;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CpuNeedBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

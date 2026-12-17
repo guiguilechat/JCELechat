@@ -14,7 +14,7 @@ public class ControlTowerSize
 
     @Override
     public int getId() {
-        return  1031;
+        return 1031;
     }
 
     @Override
@@ -24,7 +24,7 @@ public class ControlTowerSize
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

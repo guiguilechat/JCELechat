@@ -13,7 +13,7 @@ public class RemoteCapacitorImpedance
 
     @Override
     public int getId() {
-        return  6463;
+        return 6463;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RemoteCapacitorImpedance
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

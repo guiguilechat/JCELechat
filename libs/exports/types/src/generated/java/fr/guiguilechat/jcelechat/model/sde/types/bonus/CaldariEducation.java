@@ -66,23 +66,23 @@ public class CaldariEducation
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  216 :
+            case 216:
             {
                 return capacitorneedmultiplier;
             }
-            case  228 :
+            case 228:
             {
                 return charismaskilltrainingtimemultiplierbonus;
             }
-            case  202 :
+            case 202:
             {
                 return cpumultiplier;
             }
-            case  230 :
+            case 230:
             {
                 return memoryskilltrainingtimemultiplierbonus;
             }
-            case  231 :
+            case 231:
             {
                 return perceptionskilltrainingtimemultiplierbonus;
             }
@@ -116,7 +116,7 @@ public class CaldariEducation
 
         @Override
         public int getGroupId() {
-            return  196;
+            return 196;
         }
 
         @Override

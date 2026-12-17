@@ -41,7 +41,7 @@ public class Mineral
 
         @Override
         public int getGroupId() {
-            return  18;
+            return 18;
         }
 
         @Override

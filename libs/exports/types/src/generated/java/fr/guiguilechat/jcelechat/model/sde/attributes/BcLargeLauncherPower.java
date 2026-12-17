@@ -13,7 +13,7 @@ public class BcLargeLauncherPower
 
     @Override
     public int getId() {
-        return  6280;
+        return 6280;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BcLargeLauncherPower
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

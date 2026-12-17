@@ -147,7 +147,7 @@ public class JumpFreighter
     @DefaultIntValue(0)
     public int basejumpbridgecapacitorcost;
     /**
-     *  1 = ship can use jump drive
+     * 1 = ship can use jump drive
      */
     @HighIsGood(true)
     @Stackable(true)
@@ -478,199 +478,199 @@ public class JumpFreighter
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  853 :
+            case 853:
             {
                 return advancedagility;
             }
-            case  6364 :
+            case 6364:
             {
                 return basejumpbridgecapacitorcost;
             }
-            case  861 :
+            case 861:
             {
                 return canjump;
             }
-            case  849 :
+            case 849:
             {
                 return canusecargoinspace;
             }
-            case  310 :
+            case 310:
             {
                 return cpuneedbonus;
             }
-            case  1311 :
+            case 1311:
             {
                 return elitebonusjumpfreighter1;
             }
-            case  1312 :
+            case 1312:
             {
                 return elitebonusjumpfreighter2;
             }
-            case  2244 :
+            case 2244:
             {
                 return fighterabilityanticapitalmissileresistance;
             }
-            case  886 :
+            case 886:
             {
                 return freighterbonusa1;
             }
-            case  887 :
+            case 887:
             {
                 return freighterbonusa2;
             }
-            case  888 :
+            case 888:
             {
                 return freighterbonusc1;
             }
-            case  889 :
+            case 889:
             {
                 return freighterbonusc2;
             }
-            case  891 :
+            case 891:
             {
                 return freighterbonusg1;
             }
-            case  890 :
+            case 890:
             {
                 return freighterbonusg2;
             }
-            case  892 :
+            case 892:
             {
                 return freighterbonusm1;
             }
-            case  893 :
+            case 893:
             {
                 return freighterbonusm2;
             }
-            case  1555 :
+            case 1555:
             {
                 return fwlpkill;
             }
-            case  1259 :
+            case 1259:
             {
                 return heatattenuationhi;
             }
-            case  1262 :
+            case 1262:
             {
                 return heatattenuationlow;
             }
-            case  1261 :
+            case 1261:
             {
                 return heatattenuationmed;
             }
-            case  14 :
+            case 14:
             {
                 return hislots;
             }
-            case  1785 :
+            case 1785:
             {
                 return iscapitalsize;
             }
-            case  5682 :
+            case 5682:
             {
                 return iscarrierjumpconduitpassenger;
             }
-            case  3319 :
+            case 3319:
             {
                 return istitanjumpportalpassenger;
             }
-            case  898 :
+            case 898:
             {
                 return jumpdrivecapacitorneed;
             }
-            case  868 :
+            case 868:
             {
                 return jumpdriveconsumptionamount;
             }
-            case  866 :
+            case 866:
             {
                 return jumpdriveconsumptiontype;
             }
-            case  869 :
+            case 869:
             {
                 return jumpdriveduration;
             }
-            case  867 :
+            case 867:
             {
                 return jumpdriverange;
             }
-            case  3317 :
+            case 3317:
             {
                 return jumpdrivetargetbeacontypelistid;
             }
-            case  1971 :
+            case 1971:
             {
                 return jumpfatiguemultiplier;
             }
-            case  12 :
+            case 12:
             {
                 return lowslots;
             }
-            case  124 :
+            case 124:
             {
                 return maincolor;
             }
-            case  129 :
+            case 129:
             {
                 return maxpassengers;
             }
-            case  13 :
+            case 13:
             {
                 return medslots;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  184 :
+            case 184:
             {
                 return requiredskill3;
             }
-            case  279 :
+            case 279:
             {
                 return requiredskill3level;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  1137 :
+            case 1137:
             {
                 return rigslots;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  79 :
+            case 79:
             {
                 return scanspeed;
             }
-            case  1549 :
+            case 1549:
             {
                 return specialfuelbaycapacity;
             }
-            case  1768 :
+            case 1768:
             {
                 return typecolorscheme;
             }
-            case  1132 :
+            case 1132:
             {
                 return upgradecapacity;
             }
-            case  1154 :
+            case 1154:
             {
                 return upgradeslotsleft;
             }
@@ -704,7 +704,7 @@ public class JumpFreighter
 
         @Override
         public int getGroupId() {
-            return  902;
+            return 902;
         }
 
         @Override

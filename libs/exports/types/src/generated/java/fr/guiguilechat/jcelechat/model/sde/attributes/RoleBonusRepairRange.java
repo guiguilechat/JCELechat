@@ -13,7 +13,7 @@ public class RoleBonusRepairRange
 
     @Override
     public int getId() {
-        return  2462;
+        return 2462;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RoleBonusRepairRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

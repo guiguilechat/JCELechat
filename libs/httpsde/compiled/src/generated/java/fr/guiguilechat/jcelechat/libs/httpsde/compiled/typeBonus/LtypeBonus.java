@@ -18,7 +18,7 @@ public class LtypeBonus
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261216T110833Z/typeBonus.jsonl";
+        return "https://sde.evetech.net/tranquility/20261217T111834Z/typeBonus.jsonl";
     }
 
     public SDECatalog datasource() {

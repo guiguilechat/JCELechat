@@ -293,9 +293,9 @@ public class LargeCollidableStructure
     @DefaultIntValue(15000)
     public int entityattackrange;
     /**
-     *  0: white (default)
-     *  1: red (hostile NPC)
-     *  2: blue (Neutral NPC)
+     * 0: white (default)
+     * 1: red (hostile NPC)
+     * 2: blue (Neutral NPC)
      */
     @HighIsGood(true)
     @Stackable(true)
@@ -742,359 +742,359 @@ public class LargeCollidableStructure
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  930 :
+            case 930:
             {
                 return ecmentitychance;
             }
-            case  840 :
+            case 840:
             {
                 return agentid;
             }
-            case  267 :
+            case 267:
             {
                 return armoremdamageresonance;
             }
-            case  268 :
+            case 268:
             {
                 return armorexplosivedamageresonance;
             }
-            case  265 :
+            case 265:
             {
                 return armorhp;
             }
-            case  269 :
+            case 269:
             {
                 return armorkineticdamageresonance;
             }
-            case  270 :
+            case 270:
             {
                 return armorthermaldamageresonance;
             }
-            case  524 :
+            case 524:
             {
                 return armoruniformity;
             }
-            case  2489 :
+            case 2489:
             {
                 return behaviorminingamount;
             }
-            case  2674 :
+            case 2674:
             {
                 return behaviorminingdischarge;
             }
-            case  2490 :
+            case 2490:
             {
                 return behaviorminingduration;
             }
-            case  2673 :
+            case 2673:
             {
                 return behaviorminingmaxrange;
             }
-            case  482 :
+            case 482:
             {
                 return capacitorcapacity;
             }
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  64 :
+            case 64:
             {
                 return damagemultiplier;
             }
-            case  2734 :
+            case 2734:
             {
                 return damagemultiplierbonusmax;
             }
-            case  2733 :
+            case 2733:
             {
                 return damagemultiplierbonuspercycle;
             }
-            case  854 :
+            case 854:
             {
                 return disallowassistance;
             }
-            case  872 :
+            case 872:
             {
                 return disallowoffensivemodifiers;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  114 :
+            case 114:
             {
                 return emdamage;
             }
-            case  113 :
+            case 113:
             {
                 return emdamageresonance;
             }
-            case  99 :
+            case 99:
             {
                 return empfieldrange;
             }
-            case  476 :
+            case 476:
             {
                 return entityattackdelaymax;
             }
-            case  475 :
+            case 475:
             {
                 return entityattackdelaymin;
             }
-            case  247 :
+            case 247:
             {
                 return entityattackrange;
             }
-            case  798 :
+            case 798:
             {
                 return entitybracketcolour;
             }
-            case  665 :
+            case 665:
             {
                 return entitychasemaxdistance;
             }
-            case  497 :
+            case 497:
             {
                 return entitydefenderchance;
             }
-            case  465 :
+            case 465:
             {
                 return entityequipmentgroupmax;
             }
-            case  457 :
+            case 457:
             {
                 return entityequipmentmax;
             }
-            case  456 :
+            case 456:
             {
                 return entityequipmentmin;
             }
-            case  562 :
+            case 562:
             {
                 return entityfactionloss;
             }
-            case  416 :
+            case 416:
             {
                 return entityflyrange;
             }
-            case  481 :
+            case 481:
             {
                 return entitykillbounty;
             }
-            case  251 :
+            case 251:
             {
                 return entitylootcountmax;
             }
-            case  250 :
+            case 250:
             {
                 return entitylootcountmin;
             }
-            case  466 :
+            case 466:
             {
                 return entityreactionfactor;
             }
-            case  252 :
+            case 252:
             {
                 return entitysecuritystatuskillbonus;
             }
-            case  504 :
+            case 504:
             {
                 return entitywarpscramblechance;
             }
-            case  116 :
+            case 116:
             {
                 return explosivedamage;
             }
-            case  111 :
+            case 111:
             {
                 return explosivedamageresonance;
             }
-            case  158 :
+            case 158:
             {
                 return falloff;
             }
-            case  2244 :
+            case 2244:
             {
                 return fighterabilityanticapitalmissileresistance;
             }
-            case  245 :
+            case 245:
             {
                 return gfxturretid;
             }
-            case  1927 :
+            case 1927:
             {
                 return hackable;
             }
-            case  2827 :
+            case 2827:
             {
                 return haslonganimationwhenaddedtospacescene;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  117 :
+            case 117:
             {
                 return kineticdamage;
             }
-            case  109 :
+            case 109:
             {
                 return kineticdamageresonance;
             }
-            case  470 :
+            case 470:
             {
                 return lootrespawntime;
             }
-            case  193 :
+            case 193:
             {
                 return maxattacktargets;
             }
-            case  192 :
+            case 192:
             {
                 return maxlockedtargets;
             }
-            case  54 :
+            case 54:
             {
                 return maxrange;
             }
-            case  76 :
+            case 76:
             {
                 return maxtargetrange;
             }
-            case  646 :
+            case 646:
             {
                 return missileentityflighttimemultiplier;
             }
-            case  645 :
+            case 645:
             {
                 return missileentityvelocitymultiplier;
             }
-            case  620 :
+            case 620:
             {
                 return optimalsigradius;
             }
-            case  154 :
+            case 154:
             {
                 return proximityrange;
             }
-            case  55 :
+            case 55:
             {
                 return rechargerate;
             }
-            case  6463 :
+            case 6463:
             {
                 return remotecapacitorimpedance;
             }
-            case  2116 :
+            case 2116:
             {
                 return remoterepairimpedance;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  211 :
+            case 211:
             {
                 return scangravimetricstrength;
             }
-            case  209 :
+            case 209:
             {
                 return scanladarstrength;
             }
-            case  210 :
+            case 210:
             {
                 return scanmagnetometricstrength;
             }
-            case  208 :
+            case 208:
             {
                 return scanradarstrength;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  263 :
+            case 263:
             {
                 return shieldcapacity;
             }
-            case  271 :
+            case 271:
             {
                 return shieldemdamageresonance;
             }
-            case  272 :
+            case 272:
             {
                 return shieldexplosivedamageresonance;
             }
-            case  273 :
+            case 273:
             {
                 return shieldkineticdamageresonance;
             }
-            case  479 :
+            case 479:
             {
                 return shieldrechargerate;
             }
-            case  274 :
+            case 274:
             {
                 return shieldthermaldamageresonance;
             }
-            case  484 :
+            case 484:
             {
                 return shielduniformity;
             }
-            case  552 :
+            case 552:
             {
                 return signatureradius;
             }
-            case  903 :
+            case 903:
             {
                 return spawnwithoutguardstoo;
             }
-            case  51 :
+            case 51:
             {
                 return speed;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
-            case  118 :
+            case 118:
             {
                 return thermaldamage;
             }
-            case  110 :
+            case 110:
             {
                 return thermaldamageresonance;
             }
-            case  1919 :
+            case 1919:
             {
                 return tierdifficulty;
             }
-            case  160 :
+            case 160:
             {
                 return trackingspeed;
             }
-            case  136 :
+            case 136:
             {
                 return uniformity;
             }
-            case  1158 :
+            case 1158:
             {
                 return untargetable;
             }
-            case  505 :
+            case 505:
             {
                 return warpscrambleduration;
             }
-            case  103 :
+            case 103:
             {
                 return warpscramblerange;
             }
-            case  105 :
+            case 105:
             {
                 return warpscramblestrength;
             }
@@ -1128,7 +1128,7 @@ public class LargeCollidableStructure
 
         @Override
         public int getGroupId() {
-            return  319;
+            return 319;
         }
 
         @Override

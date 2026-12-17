@@ -10,7 +10,7 @@ public class LocationListID
 
     @Override
     public int getId() {
-        return  3096;
+        return 3096;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class LocationListID
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

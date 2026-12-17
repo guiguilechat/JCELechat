@@ -13,7 +13,7 @@ public class ScanResolutionBonusBonus
 
     @Override
     public int getId() {
-        return  1314;
+        return 1314;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ScanResolutionBonusBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

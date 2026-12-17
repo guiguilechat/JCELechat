@@ -13,7 +13,7 @@ public class FighterSquadronMaxSize
 
     @Override
     public int getId() {
-        return  2215;
+        return 2215;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterSquadronMaxSize
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

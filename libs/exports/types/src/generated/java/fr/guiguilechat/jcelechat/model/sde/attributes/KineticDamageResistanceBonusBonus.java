@@ -13,7 +13,7 @@ public class KineticDamageResistanceBonusBonus
 
     @Override
     public int getId() {
-        return  2404;
+        return 2404;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class KineticDamageResistanceBonusBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

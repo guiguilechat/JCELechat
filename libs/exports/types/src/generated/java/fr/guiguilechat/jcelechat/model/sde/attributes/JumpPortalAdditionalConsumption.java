@@ -13,7 +13,7 @@ public class JumpPortalAdditionalConsumption
 
     @Override
     public int getId() {
-        return  2793;
+        return 2793;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class JumpPortalAdditionalConsumption
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

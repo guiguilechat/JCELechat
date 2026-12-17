@@ -151,10 +151,10 @@ public class Shuttle
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -217,63 +217,63 @@ public class Shuttle
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6364 :
+            case 6364:
             {
                 return basejumpbridgecapacitorcost;
             }
-            case  14 :
+            case 14:
             {
                 return hislots;
             }
-            case  1971 :
+            case 1971:
             {
                 return jumpfatiguemultiplier;
             }
-            case  12 :
+            case 12:
             {
                 return lowslots;
             }
-            case  124 :
+            case 124:
             {
                 return maincolor;
             }
-            case  129 :
+            case 129:
             {
                 return maxpassengers;
             }
-            case  13 :
+            case 13:
             {
                 return medslots;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  79 :
+            case 79:
             {
                 return scanspeed;
             }
-            case  2789 :
+            case 2789:
             {
                 return shiprolebonuswarpspeed;
             }
-            case  1768 :
+            case 1768:
             {
                 return typecolorscheme;
             }
-            case  1132 :
+            case 1132:
             {
                 return upgradecapacity;
             }
-            case  1538 :
+            case 1538:
             {
                 return warpbubbleimmune;
             }
@@ -307,7 +307,7 @@ public class Shuttle
 
         @Override
         public int getGroupId() {
-            return  31;
+            return 31;
         }
 
         @Override

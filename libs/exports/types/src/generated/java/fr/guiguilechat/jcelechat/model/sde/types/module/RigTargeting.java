@@ -94,35 +94,35 @@ public class RigTargeting
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  619 :
+            case 619:
             {
                 return cloakingtargetingdelaybonus;
             }
-            case  1138 :
+            case 1138:
             {
                 return drawback;
             }
-            case  309 :
+            case 309:
             {
                 return maxtargetrangebonus;
             }
-            case  294 :
+            case 294:
             {
                 return rangeskillbonus;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  566 :
+            case 566:
             {
                 return scanresolutionbonus;
             }
-            case  828 :
+            case 828:
             {
                 return scanskillewstrengthbonus;
             }
-            case  1153 :
+            case 1153:
             {
                 return upgradecost;
             }
@@ -156,7 +156,7 @@ public class RigTargeting
 
         @Override
         public int getGroupId() {
-            return  1234;
+            return 1234;
         }
 
         @Override

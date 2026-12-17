@@ -13,7 +13,7 @@ public class CloakVelocityBonus
 
     @Override
     public int getId() {
-        return  555;
+        return 555;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CloakVelocityBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class WarpScrambleStrength
 
     @Override
     public int getId() {
-        return  105;
+        return 105;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class WarpScrambleStrength
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

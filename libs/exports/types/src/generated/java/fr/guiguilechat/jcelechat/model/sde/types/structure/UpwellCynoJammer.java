@@ -124,23 +124,23 @@ public class UpwellCynoJammer
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  2792 :
+            case 2792:
             {
                 return prefitserviceslot0;
             }
-            case  6463 :
+            case 6463:
             {
                 return remotecapacitorimpedance;
             }
-            case  2116 :
+            case 2116:
             {
                 return remoterepairimpedance;
             }
-            case  79 :
+            case 79:
             {
                 return scanspeed;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
@@ -174,7 +174,7 @@ public class UpwellCynoJammer
 
         @Override
         public int getGroupId() {
-            return  2016;
+            return 2016;
         }
 
         @Override

@@ -10,7 +10,7 @@ public class ATfrigDroneBonus
 
     @Override
     public int getId() {
-        return  5746;
+        return 5746;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ATfrigDroneBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

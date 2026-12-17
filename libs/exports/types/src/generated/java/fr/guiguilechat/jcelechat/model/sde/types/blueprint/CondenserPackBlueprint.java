@@ -41,7 +41,7 @@ public class CondenserPackBlueprint
 
         @Override
         public int getGroupId() {
-            return  4065;
+            return 4065;
         }
 
         @Override

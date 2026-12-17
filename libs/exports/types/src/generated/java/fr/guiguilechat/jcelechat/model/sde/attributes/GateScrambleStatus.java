@@ -13,7 +13,7 @@ public class GateScrambleStatus
 
     @Override
     public int getId() {
-        return  1973;
+        return 1973;
     }
 
     @Override

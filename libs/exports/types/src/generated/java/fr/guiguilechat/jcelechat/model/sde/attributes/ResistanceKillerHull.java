@@ -13,7 +13,7 @@ public class ResistanceKillerHull
 
     @Override
     public int getId() {
-        return  1979;
+        return 1979;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ResistanceKillerHull
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

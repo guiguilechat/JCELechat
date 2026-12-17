@@ -64,10 +64,10 @@ public class Gyrostabilizer
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -117,47 +117,47 @@ public class Gyrostabilizer
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6325 :
+            case 6325:
             {
                 return academyitem;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  64 :
+            case 64:
             {
                 return damagemultiplier;
             }
-            case  6326 :
+            case 6326:
             {
                 return equivalentstandarditem;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  6376 :
+            case 6376:
             {
                 return rigsetdominationangelmodule;
             }
-            case  6315 :
+            case 6315:
             {
                 return rigsetminmatarfleetmodule;
             }
-            case  204 :
+            case 204:
             {
                 return speedmultiplier;
             }
@@ -191,7 +191,7 @@ public class Gyrostabilizer
 
         @Override
         public int getGroupId() {
-            return  59;
+            return 59;
         }
 
         @Override

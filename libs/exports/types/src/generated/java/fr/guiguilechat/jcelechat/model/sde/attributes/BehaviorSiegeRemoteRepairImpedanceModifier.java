@@ -13,7 +13,7 @@ public class BehaviorSiegeRemoteRepairImpedanceModifier
 
     @Override
     public int getId() {
-        return  2638;
+        return 2638;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorSiegeRemoteRepairImpedanceModifier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

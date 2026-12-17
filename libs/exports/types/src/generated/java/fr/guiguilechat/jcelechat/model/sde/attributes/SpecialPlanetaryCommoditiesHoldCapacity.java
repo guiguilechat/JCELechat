@@ -13,7 +13,7 @@ public class SpecialPlanetaryCommoditiesHoldCapacity
 
     @Override
     public int getId() {
-        return  1653;
+        return 1653;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SpecialPlanetaryCommoditiesHoldCapacity
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

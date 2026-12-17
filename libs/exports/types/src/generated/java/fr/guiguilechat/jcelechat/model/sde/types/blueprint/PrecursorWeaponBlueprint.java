@@ -41,7 +41,7 @@ public class PrecursorWeaponBlueprint
 
         @Override
         public int getGroupId() {
-            return  1990;
+            return 1990;
         }
 
         @Override

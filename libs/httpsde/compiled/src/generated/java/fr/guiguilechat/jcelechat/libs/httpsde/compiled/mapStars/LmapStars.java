@@ -18,7 +18,7 @@ public class LmapStars
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261216T110833Z/mapStars.jsonl";
+        return "https://sde.evetech.net/tranquility/20261217T111834Z/mapStars.jsonl";
     }
 
     public SDECatalog datasource() {

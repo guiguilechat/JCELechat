@@ -13,7 +13,7 @@ public class HullThermalDamageResonance
 
     @Override
     public int getId() {
-        return  977;
+        return 977;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class HullThermalDamageResonance
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

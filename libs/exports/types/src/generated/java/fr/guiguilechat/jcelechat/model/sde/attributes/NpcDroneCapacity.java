@@ -13,7 +13,7 @@ public class NpcDroneCapacity
 
     @Override
     public int getId() {
-        return  2784;
+        return 2784;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class NpcDroneCapacity
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

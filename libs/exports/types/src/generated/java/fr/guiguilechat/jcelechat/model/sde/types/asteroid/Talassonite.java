@@ -46,11 +46,11 @@ public class Talassonite
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1981 :
+            case 1981:
             {
                 return asteroidradiusunitsize;
             }
-            case  790 :
+            case 790:
             {
                 return reprocessingskilltype;
             }
@@ -84,7 +84,7 @@ public class Talassonite
 
         @Override
         public int getGroupId() {
-            return  4029;
+            return 4029;
         }
 
         @Override

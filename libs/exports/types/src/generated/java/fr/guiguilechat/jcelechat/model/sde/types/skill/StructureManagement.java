@@ -96,35 +96,35 @@ public class StructureManagement
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1047 :
+            case 1047:
             {
                 return cannotbetrainedontrial;
             }
-            case  317 :
+            case 317:
             {
                 return capneedbonus;
             }
-            case  292 :
+            case 292:
             {
                 return damagemultiplierbonus;
             }
-            case  66 :
+            case 66:
             {
                 return durationbonus;
             }
-            case  1174 :
+            case 1174:
             {
                 return posstructurecontrolamount;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  280 :
+            case 280:
             {
                 return skilllevel;
             }
@@ -158,7 +158,7 @@ public class StructureManagement
 
         @Override
         public int getGroupId() {
-            return  1545;
+            return 1545;
         }
 
         @Override

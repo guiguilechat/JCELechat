@@ -13,7 +13,7 @@ public class FlagCruiserFittingBonusPropMods
 
     @Override
     public int getId() {
-        return  2753;
+        return 2753;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FlagCruiserFittingBonusPropMods
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

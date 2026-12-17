@@ -13,7 +13,7 @@ public class ExportTax
 
     @Override
     public int getId() {
-        return  1639;
+        return 1639;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ExportTax
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

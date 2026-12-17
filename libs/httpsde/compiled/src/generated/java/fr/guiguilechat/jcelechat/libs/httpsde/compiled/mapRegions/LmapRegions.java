@@ -18,7 +18,7 @@ public class LmapRegions
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261216T110833Z/mapRegions.jsonl";
+        return "https://sde.evetech.net/tranquility/20261217T111834Z/mapRegions.jsonl";
     }
 
     public SDECatalog datasource() {

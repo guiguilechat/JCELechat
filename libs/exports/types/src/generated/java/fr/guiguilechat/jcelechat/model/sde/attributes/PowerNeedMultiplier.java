@@ -13,7 +13,7 @@ public class PowerNeedMultiplier
 
     @Override
     public int getId() {
-        return  608;
+        return 608;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class PowerNeedMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

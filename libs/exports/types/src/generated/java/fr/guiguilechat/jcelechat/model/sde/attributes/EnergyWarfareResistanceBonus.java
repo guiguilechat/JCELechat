@@ -13,7 +13,7 @@ public class EnergyWarfareResistanceBonus
 
     @Override
     public int getId() {
-        return  2267;
+        return 2267;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EnergyWarfareResistanceBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -50,15 +50,15 @@ public class Processors
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  49 :
+            case 49:
             {
                 return cpuload;
             }
-            case  1632 :
+            case 1632:
             {
                 return planetrestriction;
             }
-            case  15 :
+            case 15:
             {
                 return powerload;
             }
@@ -92,7 +92,7 @@ public class Processors
 
         @Override
         public int getGroupId() {
-            return  1028;
+            return 1028;
         }
 
         @Override

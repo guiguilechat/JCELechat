@@ -149,51 +149,51 @@ public class SalvageDrone
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  902 :
+            case 902:
             {
                 return accessdifficultybonus;
             }
-            case  64 :
+            case 64:
             {
                 return damagemultiplier;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  113 :
+            case 113:
             {
                 return emdamageresonance;
             }
-            case  111 :
+            case 111:
             {
                 return explosivedamageresonance;
             }
-            case  109 :
+            case 109:
             {
                 return kineticdamageresonance;
             }
-            case  54 :
+            case 54:
             {
                 return maxrange;
             }
-            case  157 :
+            case 157:
             {
                 return orbitrange;
             }
-            case  1285 :
+            case 1285:
             {
                 return requiredskill4;
             }
-            case  1286 :
+            case 1286:
             {
                 return requiredskill4level;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
-            case  110 :
+            case 110:
             {
                 return thermaldamageresonance;
             }
@@ -227,7 +227,7 @@ public class SalvageDrone
 
         @Override
         public int getGroupId() {
-            return  1159;
+            return 1159;
         }
 
         @Override

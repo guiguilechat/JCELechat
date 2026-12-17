@@ -52,15 +52,15 @@ public class ToolBlueprint
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  1955 :
+            case 1955:
             {
                 return industryblueprintrank;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
@@ -94,7 +94,7 @@ public class ToolBlueprint
 
         @Override
         public int getGroupId() {
-            return  356;
+            return 356;
         }
 
         @Override

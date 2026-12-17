@@ -13,7 +13,7 @@ public class MaxGangModules
 
     @Override
     public int getId() {
-        return  435;
+        return 435;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MaxGangModules
 
     @Override
     public Number getDefaultValue() {
-        return  3.0;
+        return 3.0;
     }
 
     @Override

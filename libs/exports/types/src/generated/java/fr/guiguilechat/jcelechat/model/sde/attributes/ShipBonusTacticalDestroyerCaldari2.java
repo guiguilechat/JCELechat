@@ -13,7 +13,7 @@ public class ShipBonusTacticalDestroyerCaldari2
 
     @Override
     public int getId() {
-        return  2016;
+        return 2016;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShipBonusTacticalDestroyerCaldari2
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

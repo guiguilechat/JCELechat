@@ -75,10 +75,10 @@ public class DroneTrackingEnhancer
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -128,51 +128,51 @@ public class DroneTrackingEnhancer
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  848 :
+            case 848:
             {
                 return aoecloudsizebonus;
             }
-            case  847 :
+            case 847:
             {
                 return aoevelocitybonus;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  349 :
+            case 349:
             {
                 return falloffbonus;
             }
-            case  351 :
+            case 351:
             {
                 return maxrangebonus;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  6312 :
+            case 6312:
             {
                 return rigsetamarrnavymodule;
             }
-            case  6374 :
+            case 6374:
             {
                 return rigsetdreadguristasmodule;
             }
-            case  767 :
+            case 767:
             {
                 return trackingspeedbonus;
             }
@@ -206,7 +206,7 @@ public class DroneTrackingEnhancer
 
         @Override
         public int getGroupId() {
-            return  1292;
+            return 1292;
         }
 
         @Override

@@ -10,7 +10,7 @@ public class ConduitPassengerBonusModAddSkill
 
     @Override
     public int getId() {
-        return  6350;
+        return 6350;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ConduitPassengerBonusModAddSkill
 
     @Override
     public Number getDefaultValue() {
-        return  5.0;
+        return 5.0;
     }
 
     @Override

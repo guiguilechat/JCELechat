@@ -13,7 +13,7 @@ public class HiddenLauncherDamageBonus
 
     @Override
     public int getId() {
-        return  845;
+        return 845;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class HiddenLauncherDamageBonus
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

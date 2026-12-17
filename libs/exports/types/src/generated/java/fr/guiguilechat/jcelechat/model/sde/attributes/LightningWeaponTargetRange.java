@@ -13,7 +13,7 @@ public class LightningWeaponTargetRange
 
     @Override
     public int getId() {
-        return  2105;
+        return 2105;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class LightningWeaponTargetRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

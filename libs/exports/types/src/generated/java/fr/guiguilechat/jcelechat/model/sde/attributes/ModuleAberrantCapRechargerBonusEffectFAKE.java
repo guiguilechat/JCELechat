@@ -10,7 +10,7 @@ public class ModuleAberrantCapRechargerBonusEffectFAKE
 
     @Override
     public int getId() {
-        return  6484;
+        return 6484;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ModuleAberrantCapRechargerBonusEffectFAKE
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

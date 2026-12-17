@@ -10,7 +10,7 @@ public class IntegratedMiningScanner
 
     @Override
     public int getId() {
-        return  5978;
+        return 5978;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class IntegratedMiningScanner
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

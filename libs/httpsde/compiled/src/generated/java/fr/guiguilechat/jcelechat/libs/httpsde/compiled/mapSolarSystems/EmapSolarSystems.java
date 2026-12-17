@@ -9,7 +9,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.mapRegions.EmapRegions;
 public class EmapSolarSystems
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/mapSolarSystems.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261217T111834Z/mapSolarSystems.schema.json";
     /**
      * PK field
      */

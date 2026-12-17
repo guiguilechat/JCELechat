@@ -13,7 +13,7 @@ public class Hp
 
     @Override
     public int getId() {
-        return  9;
+        return 9;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class Hp
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -113,12 +113,12 @@ public abstract class Fighter
     @DefaultIntValue(0)
     public int fightersquadronorbitrange;
     /**
-     *  0=None
-     *  1=Anti-Fighter
-     *  2=General
-     *  3=Ewar
-     *  4=TorpedoBomber
-     *  5=AOEBomber
+     * 0=None
+     * 1=Anti-Fighter
+     * 2=General
+     * 3=Ewar
+     * 4=TorpedoBomber
+     * 5=AOEBomber
      */
     @HighIsGood(true)
     @Stackable(true)
@@ -300,135 +300,135 @@ public abstract class Fighter
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  70 :
+            case 70:
             {
                 return agility;
             }
-            case  2189 :
+            case 2189:
             {
                 return fighterabilityantifightermissileresistance;
             }
-            case  2157 :
+            case 2157:
             {
                 return fighterabilitymicrowarpdriveduration;
             }
-            case  2153 :
+            case 2153:
             {
                 return fighterabilitymicrowarpdrivesignatureradiusbonus;
             }
-            case  2152 :
+            case 2152:
             {
                 return fighterabilitymicrowarpdrivespeedbonus;
             }
-            case  2426 :
+            case 2426:
             {
                 return fighterrefuelingtime;
             }
-            case  2215 :
+            case 2215:
             {
                 return fightersquadronmaxsize;
             }
-            case  2223 :
+            case 2223:
             {
                 return fightersquadronorbitrange;
             }
-            case  2270 :
+            case 2270:
             {
                 return fightersquadronrole;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  192 :
+            case 192:
             {
                 return maxlockedtargets;
             }
-            case  76 :
+            case 76:
             {
                 return maxtargetrange;
             }
-            case  37 :
+            case 37:
             {
                 return maxvelocity;
             }
-            case  633 :
+            case 633:
             {
                 return metalevelold;
             }
-            case  2135 :
+            case 2135:
             {
                 return remoteassistanceimpedance;
             }
-            case  6463 :
+            case 6463:
             {
                 return remotecapacitorimpedance;
             }
-            case  2116 :
+            case 2116:
             {
                 return remoterepairimpedance;
             }
-            case  211 :
+            case 211:
             {
                 return scangravimetricstrength;
             }
-            case  209 :
+            case 209:
             {
                 return scanladarstrength;
             }
-            case  210 :
+            case 210:
             {
                 return scanmagnetometricstrength;
             }
-            case  208 :
+            case 208:
             {
                 return scanradarstrength;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  263 :
+            case 263:
             {
                 return shieldcapacity;
             }
-            case  271 :
+            case 271:
             {
                 return shieldemdamageresonance;
             }
-            case  272 :
+            case 272:
             {
                 return shieldexplosivedamageresonance;
             }
-            case  273 :
+            case 273:
             {
                 return shieldkineticdamageresonance;
             }
-            case  479 :
+            case 479:
             {
                 return shieldrechargerate;
             }
-            case  274 :
+            case 274:
             {
                 return shieldthermaldamageresonance;
             }
-            case  484 :
+            case 484:
             {
                 return shielduniformity;
             }
-            case  552 :
+            case 552:
             {
                 return signatureradius;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
-            case  600 :
+            case 600:
             {
                 return warpspeedmultiplier;
             }
@@ -455,7 +455,7 @@ public abstract class Fighter
 
         @Override
         public int getCategoryId() {
-            return  87;
+            return 87;
         }
 
         @Override

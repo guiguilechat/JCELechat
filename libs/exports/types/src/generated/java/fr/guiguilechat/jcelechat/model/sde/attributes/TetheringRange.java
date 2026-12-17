@@ -13,7 +13,7 @@ public class TetheringRange
 
     @Override
     public int getId() {
-        return  2268;
+        return 2268;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class TetheringRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

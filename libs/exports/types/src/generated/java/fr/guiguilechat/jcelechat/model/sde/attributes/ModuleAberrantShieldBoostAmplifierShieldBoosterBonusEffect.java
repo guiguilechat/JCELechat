@@ -10,7 +10,7 @@ public class ModuleAberrantShieldBoostAmplifierShieldBoosterBonusEffect
 
     @Override
     public int getId() {
-        return  6482;
+        return 6482;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ModuleAberrantShieldBoostAmplifierShieldBoosterBonusEffect
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

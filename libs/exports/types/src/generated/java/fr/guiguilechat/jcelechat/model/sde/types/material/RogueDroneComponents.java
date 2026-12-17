@@ -41,7 +41,7 @@ public class RogueDroneComponents
 
         @Override
         public int getGroupId() {
-            return  886;
+            return 886;
         }
 
         @Override

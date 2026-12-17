@@ -34,7 +34,7 @@ public class HybridComponentBlueprints
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1955 :
+            case 1955:
             {
                 return industryblueprintrank;
             }
@@ -68,7 +68,7 @@ public class HybridComponentBlueprints
 
         @Override
         public int getGroupId() {
-            return  965;
+            return 965;
         }
 
         @Override

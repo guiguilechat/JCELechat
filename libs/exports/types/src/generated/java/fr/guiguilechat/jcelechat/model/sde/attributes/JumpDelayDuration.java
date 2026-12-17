@@ -13,7 +13,7 @@ public class JumpDelayDuration
 
     @Override
     public int getId() {
-        return  1221;
+        return 1221;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class JumpDelayDuration
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

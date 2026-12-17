@@ -10,7 +10,7 @@ public class BattleshipPlateHPBonus
 
     @Override
     public int getId() {
-        return  3266;
+        return 3266;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class BattleshipPlateHPBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

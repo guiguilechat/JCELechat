@@ -42,11 +42,11 @@ public class EncounterSurveillanceSystem
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1158 :
+            case 1158:
             {
                 return untargetable;
             }
-            case  105 :
+            case 105:
             {
                 return warpscramblestrength;
             }
@@ -80,7 +80,7 @@ public class EncounterSurveillanceSystem
 
         @Override
         public int getGroupId() {
-            return  4079;
+            return 4079;
         }
 
         @Override

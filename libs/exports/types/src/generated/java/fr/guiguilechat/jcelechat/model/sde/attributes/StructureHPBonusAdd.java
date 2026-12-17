@@ -13,7 +13,7 @@ public class StructureHPBonusAdd
 
     @Override
     public int getId() {
-        return  2688;
+        return 2688;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class StructureHPBonusAdd
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

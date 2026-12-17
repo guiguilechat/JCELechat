@@ -45,7 +45,7 @@ public class PlanetLiquidGasRawResource
 
         @Override
         public int getGroupId() {
-            return  1033;
+            return 1033;
         }
 
         @Override

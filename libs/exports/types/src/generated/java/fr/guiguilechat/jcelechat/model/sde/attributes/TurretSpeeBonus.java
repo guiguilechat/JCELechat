@@ -13,7 +13,7 @@ public class TurretSpeeBonus
 
     @Override
     public int getId() {
-        return  441;
+        return 441;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class TurretSpeeBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

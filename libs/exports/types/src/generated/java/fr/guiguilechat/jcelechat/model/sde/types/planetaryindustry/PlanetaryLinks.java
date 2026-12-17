@@ -83,31 +83,31 @@ public class PlanetaryLinks
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  49 :
+            case 49:
             {
                 return cpuload;
             }
-            case  1635 :
+            case 1635:
             {
                 return cpuloadlevelmodifier;
             }
-            case  1634 :
+            case 1634:
             {
                 return cpuloadperkm;
             }
-            case  1631 :
+            case 1631:
             {
                 return logisticalcapacity;
             }
-            case  15 :
+            case 15:
             {
                 return powerload;
             }
-            case  1636 :
+            case 1636:
             {
                 return powerloadlevelmodifier;
             }
-            case  1633 :
+            case 1633:
             {
                 return powerloadperkm;
             }
@@ -141,7 +141,7 @@ public class PlanetaryLinks
 
         @Override
         public int getGroupId() {
-            return  1036;
+            return 1036;
         }
 
         @Override

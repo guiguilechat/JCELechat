@@ -13,7 +13,7 @@ public class FighterAbilityAfterburnerDuration
 
     @Override
     public int getId() {
-        return  2158;
+        return 2158;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterAbilityAfterburnerDuration
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

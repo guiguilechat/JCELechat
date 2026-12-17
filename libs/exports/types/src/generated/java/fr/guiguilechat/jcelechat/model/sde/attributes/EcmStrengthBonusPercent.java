@@ -13,7 +13,7 @@ public class EcmStrengthBonusPercent
 
     @Override
     public int getId() {
-        return  1130;
+        return 1130;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EcmStrengthBonusPercent
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

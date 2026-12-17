@@ -13,7 +13,7 @@ public class GfxTurretID
 
     @Override
     public int getId() {
-        return  245;
+        return 245;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class GfxTurretID
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

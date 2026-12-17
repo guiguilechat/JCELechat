@@ -13,7 +13,7 @@ public class OverloadShieldBonus
 
     @Override
     public int getId() {
-        return  1231;
+        return 1231;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class OverloadShieldBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

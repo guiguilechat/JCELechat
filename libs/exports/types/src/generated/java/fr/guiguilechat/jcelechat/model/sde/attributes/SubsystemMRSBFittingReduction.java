@@ -13,7 +13,7 @@ public class SubsystemMRSBFittingReduction
 
     @Override
     public int getId() {
-        return  2670;
+        return 2670;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SubsystemMRSBFittingReduction
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

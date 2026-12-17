@@ -13,7 +13,7 @@ public class FighterAbilityECMStrengthMagnetometric
 
     @Override
     public int getId() {
-        return  2248;
+        return 2248;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterAbilityECMStrengthMagnetometric
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

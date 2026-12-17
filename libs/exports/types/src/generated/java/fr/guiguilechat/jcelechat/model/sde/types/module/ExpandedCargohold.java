@@ -56,10 +56,10 @@ public class ExpandedCargohold
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -94,31 +94,31 @@ public class ExpandedCargohold
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  149 :
+            case 149:
             {
                 return cargocapacitymultiplier;
             }
-            case  188 :
+            case 188:
             {
                 return cargoscanresistance;
             }
-            case  306 :
+            case 306:
             {
                 return maxvelocitymodifier;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  150 :
+            case 150:
             {
                 return structurehpmultiplier;
             }
@@ -152,7 +152,7 @@ public class ExpandedCargohold
 
         @Override
         public int getGroupId() {
-            return  765;
+            return 765;
         }
 
         @Override

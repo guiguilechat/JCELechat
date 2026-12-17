@@ -13,7 +13,7 @@ public class CapacityBonus
 
     @Override
     public int getId() {
-        return  72;
+        return 72;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CapacityBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

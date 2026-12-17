@@ -13,7 +13,7 @@ public class EmDamageResistanceBonus
 
     @Override
     public int getId() {
-        return  984;
+        return 984;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EmDamageResistanceBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

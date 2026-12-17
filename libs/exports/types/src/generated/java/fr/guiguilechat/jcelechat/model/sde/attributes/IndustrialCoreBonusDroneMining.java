@@ -13,7 +13,7 @@ public class IndustrialCoreBonusDroneMining
 
     @Override
     public int getId() {
-        return  2585;
+        return 2585;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class IndustrialCoreBonusDroneMining
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

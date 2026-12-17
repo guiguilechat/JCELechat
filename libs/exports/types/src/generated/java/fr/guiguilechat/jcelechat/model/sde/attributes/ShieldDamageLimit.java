@@ -13,7 +13,7 @@ public class ShieldDamageLimit
 
     @Override
     public int getId() {
-        return  2034;
+        return 2034;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShieldDamageLimit
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

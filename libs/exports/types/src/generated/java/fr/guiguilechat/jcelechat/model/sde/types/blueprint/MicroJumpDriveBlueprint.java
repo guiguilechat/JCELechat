@@ -34,7 +34,7 @@ public class MicroJumpDriveBlueprint
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1955 :
+            case 1955:
             {
                 return industryblueprintrank;
             }
@@ -68,7 +68,7 @@ public class MicroJumpDriveBlueprint
 
         @Override
         public int getGroupId() {
-            return  1191;
+            return 1191;
         }
 
         @Override

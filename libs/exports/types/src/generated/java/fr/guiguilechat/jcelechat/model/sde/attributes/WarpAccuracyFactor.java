@@ -13,7 +13,7 @@ public class WarpAccuracyFactor
 
     @Override
     public int getId() {
-        return  1022;
+        return 1022;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class WarpAccuracyFactor
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

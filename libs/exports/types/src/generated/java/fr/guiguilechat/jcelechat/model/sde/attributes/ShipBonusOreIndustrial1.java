@@ -13,7 +13,7 @@ public class ShipBonusOreIndustrial1
 
     @Override
     public int getId() {
-        return  1669;
+        return 1669;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShipBonusOreIndustrial1
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

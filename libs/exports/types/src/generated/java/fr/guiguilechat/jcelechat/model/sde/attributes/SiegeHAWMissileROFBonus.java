@@ -13,7 +13,7 @@ public class SiegeHAWMissileROFBonus
 
     @Override
     public int getId() {
-        return  2821;
+        return 2821;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SiegeHAWMissileROFBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

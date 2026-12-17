@@ -13,7 +13,7 @@ public class ReclonerFuelQuantity
 
     @Override
     public int getId() {
-        return  3104;
+        return 3104;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ReclonerFuelQuantity
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

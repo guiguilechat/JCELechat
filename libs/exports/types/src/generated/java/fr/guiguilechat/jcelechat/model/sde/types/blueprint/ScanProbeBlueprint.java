@@ -42,11 +42,11 @@ public class ScanProbeBlueprint
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  1955 :
+            case 1955:
             {
                 return industryblueprintrank;
             }
@@ -80,7 +80,7 @@ public class ScanProbeBlueprint
 
         @Override
         public int getGroupId() {
-            return  486;
+            return 486;
         }
 
         @Override

@@ -10,7 +10,7 @@ public class CapitalIndustrialCommandBonusDroneDamage
 
     @Override
     public int getId() {
-        return  3326;
+        return 3326;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class CapitalIndustrialCommandBonusDroneDamage
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

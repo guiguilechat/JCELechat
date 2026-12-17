@@ -41,7 +41,7 @@ public class FabricatorData
 
         @Override
         public int getGroupId() {
-            return  5067;
+            return 5067;
         }
 
         @Override

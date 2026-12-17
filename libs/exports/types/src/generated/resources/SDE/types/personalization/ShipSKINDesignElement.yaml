@@ -2508,21 +2508,21 @@ types:
   85147:
     id: 85147
     marketGroup: 3633
-    name: Brutal Splatter Pattern - Limited
+    name: Brutal Splatter - Limited
     portionSize: 1
     published: true
     volume: 0.1
   85148:
     id: 85148
     marketGroup: 3633
-    name: Annointed Dead Pattern - Limited
+    name: Anointed Dead - Limited
     portionSize: 1
     published: true
     volume: 0.1
   85149:
     id: 85149
     marketGroup: 3633
-    name: Annointed Dead Pattern - Unlimited
+    name: Anointed Dead - Unlimited
     portionSize: 1
     published: true
     volume: 0.1
@@ -7682,6 +7682,34 @@ types:
     id: 98341
     marketGroup: 3654
     name: Oceanic Coral Satin - Limited
+    portionSize: 1
+    published: true
+    volume: 0.1
+  99261:
+    id: 99261
+    marketGroup: 3633
+    name: True Chaos - Limited
+    portionSize: 1
+    published: true
+    volume: 0.1
+  99262:
+    id: 99262
+    marketGroup: 3633
+    name: True Chaos - Unlimited
+    portionSize: 1
+    published: true
+    volume: 0.1
+  99263:
+    id: 99263
+    marketGroup: 3633
+    name: Cryo-Convergence - Limited
+    portionSize: 1
+    published: true
+    volume: 0.1
+  99264:
+    id: 99264
+    marketGroup: 3633
+    name: Cryo-Convergence - Unlimited
     portionSize: 1
     published: true
     volume: 0.1

@@ -13,7 +13,7 @@ public class FighterAbilityECMStrengthGravimetric
 
     @Override
     public int getId() {
-        return  2246;
+        return 2246;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterAbilityECMStrengthGravimetric
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

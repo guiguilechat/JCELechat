@@ -13,7 +13,7 @@ public class ActivationRequiresActiveIndustrialCore
 
     @Override
     public int getId() {
-        return  3265;
+        return 3265;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ActivationRequiresActiveIndustrialCore
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

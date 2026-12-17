@@ -10,7 +10,7 @@ public class ShipBonusUF1
 
     @Override
     public int getId() {
-        return  3041;
+        return 3041;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ShipBonusUF1
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

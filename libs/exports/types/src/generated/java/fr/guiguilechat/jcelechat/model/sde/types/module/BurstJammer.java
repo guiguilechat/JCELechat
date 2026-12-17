@@ -151,10 +151,10 @@ public class BurstJammer
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -238,103 +238,103 @@ public class BurstJammer
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1298 :
+            case 1298:
             {
                 return canfitshipgroup01;
             }
-            case  1299 :
+            case 1299:
             {
                 return canfitshipgroup02;
             }
-            case  1300 :
+            case 1300:
             {
                 return canfitshipgroup03;
             }
-            case  1301 :
+            case 1301:
             {
                 return canfitshipgroup04;
             }
-            case  1872 :
+            case 1872:
             {
                 return canfitshipgroup05;
             }
-            case  1879 :
+            case 1879:
             {
                 return canfitshipgroup06;
             }
-            case  1880 :
+            case 1880:
             {
                 return canfitshipgroup07;
             }
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  142 :
+            case 142:
             {
                 return ecmburstrange;
             }
-            case  1180 :
+            case 1180:
             {
                 return heatabsorbtionratemodifier;
             }
-            case  1211 :
+            case 1211:
             {
                 return heatdamage;
             }
-            case  763 :
+            case 763:
             {
                 return maxgroupactive;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  1225 :
+            case 1225:
             {
                 return overloadecmstrengthbonus;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  1212 :
+            case 1212:
             {
                 return requiredthermodynamicsskill;
             }
-            case  238 :
+            case 238:
             {
                 return scangravimetricstrengthbonus;
             }
-            case  239 :
+            case 239:
             {
                 return scanladarstrengthbonus;
             }
-            case  240 :
+            case 240:
             {
                 return scanmagnetometricstrengthbonus;
             }
-            case  241 :
+            case 241:
             {
                 return scanradarstrengthbonus;
             }
-            case  1539 :
+            case 1539:
             {
                 return warpbubbleimmunemodifier;
             }
@@ -368,7 +368,7 @@ public class BurstJammer
 
         @Override
         public int getGroupId() {
-            return  80;
+            return 80;
         }
 
         @Override

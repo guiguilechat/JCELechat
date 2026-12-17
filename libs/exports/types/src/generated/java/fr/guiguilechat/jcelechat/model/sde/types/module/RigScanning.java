@@ -155,67 +155,67 @@ public class RigScanning
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6325 :
+            case 6325:
             {
                 return academyitem;
             }
-            case  1160 :
+            case 1160:
             {
                 return accessdifficultybonusmodifier;
             }
-            case  317 :
+            case 317:
             {
                 return capneedbonus;
             }
-            case  619 :
+            case 619:
             {
                 return cloakingtargetingdelaybonus;
             }
-            case  1138 :
+            case 1138:
             {
                 return drawback;
             }
-            case  66 :
+            case 66:
             {
                 return durationbonus;
             }
-            case  6326 :
+            case 6326:
             {
                 return equivalentstandarditem;
             }
-            case  309 :
+            case 309:
             {
                 return maxtargetrangebonus;
             }
-            case  294 :
+            case 294:
             {
                 return rangeskillbonus;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  566 :
+            case 566:
             {
                 return scanresolutionbonus;
             }
-            case  828 :
+            case 828:
             {
                 return scanskillewstrengthbonus;
             }
-            case  846 :
+            case 846:
             {
                 return scanstrengthbonus;
             }
-            case  308 :
+            case 308:
             {
                 return scanspeedbonus;
             }
-            case  1153 :
+            case 1153:
             {
                 return upgradecost;
             }
-            case  1915 :
+            case 1915:
             {
                 return viruscoherencebonus;
             }
@@ -249,7 +249,7 @@ public class RigScanning
 
         @Override
         public int getGroupId() {
-            return  1233;
+            return 1233;
         }
 
         @Override

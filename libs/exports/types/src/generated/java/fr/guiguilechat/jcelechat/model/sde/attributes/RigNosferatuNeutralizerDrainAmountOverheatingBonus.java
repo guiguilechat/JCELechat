@@ -10,7 +10,7 @@ public class RigNosferatuNeutralizerDrainAmountOverheatingBonus
 
     @Override
     public int getId() {
-        return  6385;
+        return 6385;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class RigNosferatuNeutralizerDrainAmountOverheatingBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

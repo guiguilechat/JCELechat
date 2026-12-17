@@ -180,7 +180,7 @@ public class ForceAuxiliary
     @DefaultIntValue(1)
     public int advancedcapitalagility;
     /**
-     *  1 = ship can use jump drive
+     * 1 = ship can use jump drive
      */
     @HighIsGood(true)
     @Stackable(true)
@@ -397,10 +397,10 @@ public class ForceAuxiliary
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -750,331 +750,331 @@ public class ForceAuxiliary
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  853 :
+            case 853:
             {
                 return advancedagility;
             }
-            case  874 :
+            case 874:
             {
                 return advancedcapitalagility;
             }
-            case  861 :
+            case 861:
             {
                 return canjump;
             }
-            case  1970 :
+            case 1970:
             {
                 return disallowinhighsec;
             }
-            case  2754 :
+            case 2754:
             {
                 return entosisassistanceimpedancemultiplier;
             }
-            case  2021 :
+            case 2021:
             {
                 return entosisdurationmultiplier;
             }
-            case  2244 :
+            case 2244:
             {
                 return fighterabilityanticapitalmissileresistance;
             }
-            case  2433 :
+            case 2433:
             {
                 return fighterabilitykamikazeresistance;
             }
-            case  912 :
+            case 912:
             {
                 return fleethangarcapacity;
             }
-            case  1555 :
+            case 1555:
             {
                 return fwlpkill;
             }
-            case  1973 :
+            case 1973:
             {
                 return gatescramblestatus;
             }
-            case  911 :
+            case 911:
             {
                 return hasfleethangars;
             }
-            case  907 :
+            case 907:
             {
                 return hasshipmaintenancebay;
             }
-            case  1259 :
+            case 1259:
             {
                 return heatattenuationhi;
             }
-            case  1262 :
+            case 1262:
             {
                 return heatattenuationlow;
             }
-            case  1261 :
+            case 1261:
             {
                 return heatattenuationmed;
             }
-            case  14 :
+            case 14:
             {
                 return hislots;
             }
-            case  1785 :
+            case 1785:
             {
                 return iscapitalsize;
             }
-            case  5682 :
+            case 5682:
             {
                 return iscarrierjumpconduitpassenger;
             }
-            case  3319 :
+            case 3319:
             {
                 return istitanjumpportalpassenger;
             }
-            case  898 :
+            case 898:
             {
                 return jumpdrivecapacitorneed;
             }
-            case  868 :
+            case 868:
             {
                 return jumpdriveconsumptionamount;
             }
-            case  866 :
+            case 866:
             {
                 return jumpdriveconsumptiontype;
             }
-            case  869 :
+            case 869:
             {
                 return jumpdriveduration;
             }
-            case  867 :
+            case 867:
             {
                 return jumpdriverange;
             }
-            case  3317 :
+            case 3317:
             {
                 return jumpdrivetargetbeacontypelistid;
             }
-            case  12 :
+            case 12:
             {
                 return lowslots;
             }
-            case  124 :
+            case 124:
             {
                 return maincolor;
             }
-            case  435 :
+            case 435:
             {
                 return maxgangmodules;
             }
-            case  715 :
+            case 715:
             {
                 return maxoperationaldistance;
             }
-            case  716 :
+            case 716:
             {
                 return maxoperationalusers;
             }
-            case  129 :
+            case 129:
             {
                 return maxpassengers;
             }
-            case  13 :
+            case 13:
             {
                 return medslots;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  1945 :
+            case 1945:
             {
                 return nosoverride;
             }
-            case  2135 :
+            case 2135:
             {
                 return remoteassistanceimpedance;
             }
-            case  6463 :
+            case 6463:
             {
                 return remotecapacitorimpedance;
             }
-            case  2116 :
+            case 2116:
             {
                 return remoterepairimpedance;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  184 :
+            case 184:
             {
                 return requiredskill3;
             }
-            case  279 :
+            case 279:
             {
                 return requiredskill3level;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  1137 :
+            case 1137:
             {
                 return rigslots;
             }
-            case  2574 :
+            case 2574:
             {
                 return rolebonuscommandburstaoerange;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  79 :
+            case 79:
             {
                 return scanspeed;
             }
-            case  2308 :
+            case 2308:
             {
                 return shipbonusforceauxiliarya1;
             }
-            case  2309 :
+            case 2309:
             {
                 return shipbonusforceauxiliarya2;
             }
-            case  2310 :
+            case 2310:
             {
                 return shipbonusforceauxiliarya3;
             }
-            case  2320 :
+            case 2320:
             {
                 return shipbonusforceauxiliarya4;
             }
-            case  6114 :
+            case 6114:
             {
                 return shipbonusforceauxiliarya5;
             }
-            case  2311 :
+            case 2311:
             {
                 return shipbonusforceauxiliaryc1;
             }
-            case  2312 :
+            case 2312:
             {
                 return shipbonusforceauxiliaryc2;
             }
-            case  2313 :
+            case 2313:
             {
                 return shipbonusforceauxiliaryc3;
             }
-            case  2321 :
+            case 2321:
             {
                 return shipbonusforceauxiliaryc4;
             }
-            case  6113 :
+            case 6113:
             {
                 return shipbonusforceauxiliaryc5;
             }
-            case  2314 :
+            case 2314:
             {
                 return shipbonusforceauxiliaryg1;
             }
-            case  2315 :
+            case 2315:
             {
                 return shipbonusforceauxiliaryg2;
             }
-            case  2316 :
+            case 2316:
             {
                 return shipbonusforceauxiliaryg3;
             }
-            case  2322 :
+            case 2322:
             {
                 return shipbonusforceauxiliaryg4;
             }
-            case  6112 :
+            case 6112:
             {
                 return shipbonusforceauxiliaryg5;
             }
-            case  2317 :
+            case 2317:
             {
                 return shipbonusforceauxiliarym1;
             }
-            case  2318 :
+            case 2318:
             {
                 return shipbonusforceauxiliarym2;
             }
-            case  2319 :
+            case 2319:
             {
                 return shipbonusforceauxiliarym3;
             }
-            case  2323 :
+            case 2323:
             {
                 return shipbonusforceauxiliarym4;
             }
-            case  6116 :
+            case 6116:
             {
                 return shipbonusforceauxiliarym5;
             }
-            case  2298 :
+            case 2298:
             {
                 return shipbonusrole1;
             }
-            case  2299 :
+            case 2299:
             {
                 return shipbonusrole2;
             }
-            case  2300 :
+            case 2300:
             {
                 return shipbonusrole3;
             }
-            case  2301 :
+            case 2301:
             {
                 return shipbonusrole4;
             }
-            case  2302 :
+            case 2302:
             {
                 return shipbonusrole5;
             }
-            case  793 :
+            case 793:
             {
                 return shipbonusrole7;
             }
-            case  908 :
+            case 908:
             {
                 return shipmaintenancebaycapacity;
             }
-            case  2467 :
+            case 2467:
             {
                 return specialcorpseholdcapacity;
             }
-            case  1549 :
+            case 1549:
             {
                 return specialfuelbaycapacity;
             }
-            case  2114 :
+            case 2114:
             {
                 return targetpainterresistance;
             }
-            case  1768 :
+            case 1768:
             {
                 return typecolorscheme;
             }
-            case  1132 :
+            case 1132:
             {
                 return upgradecapacity;
             }
-            case  1154 :
+            case 1154:
             {
                 return upgradeslotsleft;
             }
@@ -1108,7 +1108,7 @@ public class ForceAuxiliary
 
         @Override
         public int getGroupId() {
-            return  1538;
+            return 1538;
         }
 
         @Override

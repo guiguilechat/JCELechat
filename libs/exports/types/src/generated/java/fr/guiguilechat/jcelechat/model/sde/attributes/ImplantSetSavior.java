@@ -10,7 +10,7 @@ public class ImplantSetSavior
 
     @Override
     public int getId() {
-        return  3023;
+        return 3023;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ImplantSetSavior
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

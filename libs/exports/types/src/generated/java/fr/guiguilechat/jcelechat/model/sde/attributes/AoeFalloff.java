@@ -13,7 +13,7 @@ public class AoeFalloff
 
     @Override
     public int getId() {
-        return  655;
+        return 655;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AoeFalloff
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

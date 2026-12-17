@@ -41,7 +41,7 @@ public class SalvageDecryptors
 
         @Override
         public int getGroupId() {
-            return  367776;
+            return 367776;
         }
 
         @Override

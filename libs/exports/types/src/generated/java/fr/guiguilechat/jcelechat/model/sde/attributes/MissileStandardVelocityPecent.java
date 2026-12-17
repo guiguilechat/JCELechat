@@ -13,7 +13,7 @@ public class MissileStandardVelocityPecent
 
     @Override
     public int getId() {
-        return  400;
+        return 400;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MissileStandardVelocityPecent
 
     @Override
     public Number getDefaultValue() {
-        return  100.0;
+        return 100.0;
     }
 
     @Override

@@ -430,175 +430,175 @@ public class Marauder
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6364 :
+            case 6364:
             {
                 return basejumpbridgecapacitorcost;
             }
-            case  1265 :
+            case 1265:
             {
                 return elitebonusviolators1;
             }
-            case  1266 :
+            case 1266:
             {
                 return elitebonusviolators2;
             }
-            case  1268 :
+            case 1268:
             {
                 return elitebonusviolatorsrole1;
             }
-            case  1269 :
+            case 1269:
             {
                 return elitebonusviolatorsrole2;
             }
-            case  1279 :
+            case 1279:
             {
                 return elitebonusviolatorsrole3;
             }
-            case  3020 :
+            case 3020:
             {
                 return frigateescapebaycapacity;
             }
-            case  1555 :
+            case 1555:
             {
                 return fwlpkill;
             }
-            case  1259 :
+            case 1259:
             {
                 return heatattenuationhi;
             }
-            case  1262 :
+            case 1262:
             {
                 return heatattenuationlow;
             }
-            case  1261 :
+            case 1261:
             {
                 return heatattenuationmed;
             }
-            case  14 :
+            case 14:
             {
                 return hislots;
             }
-            case  12 :
+            case 12:
             {
                 return lowslots;
             }
-            case  124 :
+            case 124:
             {
                 return maincolor;
             }
-            case  661 :
+            case 661:
             {
                 return maxdirectionalvelocity;
             }
-            case  129 :
+            case 129:
             {
                 return maxpassengers;
             }
-            case  13 :
+            case 13:
             {
                 return medslots;
             }
-            case  662 :
+            case 662:
             {
                 return mintargetveldmgmultiplier;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  1137 :
+            case 1137:
             {
                 return rigslots;
             }
-            case  1923 :
+            case 1923:
             {
                 return rolebonusmarauder;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  79 :
+            case 79:
             {
                 return scanspeed;
             }
-            case  501 :
+            case 501:
             {
                 return shipbonus2cb;
             }
-            case  492 :
+            case 492:
             {
                 return shipbonusab;
             }
-            case  585 :
+            case 585:
             {
                 return shipbonusab2;
             }
-            case  491 :
+            case 491:
             {
                 return shipbonuscb;
             }
-            case  598 :
+            case 598:
             {
                 return shipbonuscb3;
             }
-            case  500 :
+            case 500:
             {
                 return shipbonusgb;
             }
-            case  561 :
+            case 561:
             {
                 return shipbonusgb2;
             }
-            case  490 :
+            case 490:
             {
                 return shipbonusmb;
             }
-            case  518 :
+            case 518:
             {
                 return shipbonusmb2;
             }
-            case  2766 :
+            case 2766:
             {
                 return shipbonuspbs1;
             }
-            case  2767 :
+            case 2767:
             {
                 return shipbonuspbs2;
             }
-            case  2298 :
+            case 2298:
             {
                 return shipbonusrole1;
             }
-            case  2299 :
+            case 2299:
             {
                 return shipbonusrole2;
             }
-            case  1768 :
+            case 1768:
             {
                 return typecolorscheme;
             }
-            case  1132 :
+            case 1132:
             {
                 return upgradecapacity;
             }
-            case  1154 :
+            case 1154:
             {
                 return upgradeslotsleft;
             }
@@ -632,7 +632,7 @@ public class Marauder
 
         @Override
         public int getGroupId() {
-            return  900;
+            return 900;
         }
 
         @Override

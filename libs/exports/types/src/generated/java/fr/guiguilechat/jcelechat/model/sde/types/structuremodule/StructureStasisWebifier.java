@@ -189,83 +189,83 @@ public class StructureStasisWebifier
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1298 :
+            case 1298:
             {
                 return canfitshipgroup01;
             }
-            case  1299 :
+            case 1299:
             {
                 return canfitshipgroup02;
             }
-            case  1300 :
+            case 1300:
             {
                 return canfitshipgroup03;
             }
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  1014 :
+            case 1014:
             {
                 return disallowrepeatingactivation;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  2044 :
+            case 2044:
             {
                 return falloffeffectiveness;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  763 :
+            case 763:
             {
                 return maxgroupactive;
             }
-            case  1544 :
+            case 1544:
             {
                 return maxgroupfitted;
             }
-            case  978 :
+            case 978:
             {
                 return maxgrouponline;
             }
-            case  54 :
+            case 54:
             {
                 return maxrange;
             }
-            case  633 :
+            case 633:
             {
                 return metalevelold;
             }
-            case  669 :
+            case 669:
             {
                 return modulereactivationdelay;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  2138 :
+            case 2138:
             {
                 return remoteresistanceid;
             }
-            case  20 :
+            case 20:
             {
                 return speedfactor;
             }
-            case  2334 :
+            case 2334:
             {
                 return structureitemvisualflag;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
@@ -299,7 +299,7 @@ public class StructureStasisWebifier
 
         @Override
         public int getGroupId() {
-            return  1441;
+            return 1441;
         }
 
         @Override

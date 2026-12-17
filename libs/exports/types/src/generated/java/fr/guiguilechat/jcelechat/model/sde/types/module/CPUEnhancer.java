@@ -52,10 +52,10 @@ public class CPUEnhancer
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -106,43 +106,43 @@ public class CPUEnhancer
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  202 :
+            case 202:
             {
                 return cpumultiplier;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  6313 :
+            case 6313:
             {
                 return rigsetcaldarinavymodule;
             }
-            case  6374 :
+            case 6374:
             {
                 return rigsetdreadguristasmodule;
             }
-            case  6314 :
+            case 6314:
             {
                 return rigsetgallentenavymodule;
             }
-            case  6375 :
+            case 6375:
             {
                 return rigsetshadowserpentismodule;
             }
@@ -176,7 +176,7 @@ public class CPUEnhancer
 
         @Override
         public int getGroupId() {
-            return  285;
+            return 285;
         }
 
         @Override

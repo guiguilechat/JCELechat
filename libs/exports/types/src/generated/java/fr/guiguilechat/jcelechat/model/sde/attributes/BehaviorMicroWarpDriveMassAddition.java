@@ -13,7 +13,7 @@ public class BehaviorMicroWarpDriveMassAddition
 
     @Override
     public int getId() {
-        return  2616;
+        return 2616;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorMicroWarpDriveMassAddition
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

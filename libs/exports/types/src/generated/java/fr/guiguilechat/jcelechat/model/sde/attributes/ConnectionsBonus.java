@@ -13,7 +13,7 @@ public class ConnectionsBonus
 
     @Override
     public int getId() {
-        return  360;
+        return 360;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ConnectionsBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

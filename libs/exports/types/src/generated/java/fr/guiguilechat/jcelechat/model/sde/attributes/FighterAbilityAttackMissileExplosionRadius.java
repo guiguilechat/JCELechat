@@ -13,7 +13,7 @@ public class FighterAbilityAttackMissileExplosionRadius
 
     @Override
     public int getId() {
-        return  2234;
+        return 2234;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterAbilityAttackMissileExplosionRadius
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

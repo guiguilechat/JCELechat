@@ -8,8 +8,8 @@ import fr.guiguilechat.jcelechat.model.sde.IntAttribute;
  * 
  * The primary case for this was Station Containers.
  * 
- *  0 = Cannot be jettisoned.
- *  1 = Can be jettisoned.
+ * 0 = Cannot be jettisoned.
+ * 1 = Can be jettisoned.
  */
 public class CanBeJettisoned
     extends IntAttribute
@@ -18,7 +18,7 @@ public class CanBeJettisoned
 
     @Override
     public int getId() {
-        return  1852;
+        return 1852;
     }
 
     @Override
@@ -28,7 +28,7 @@ public class CanBeJettisoned
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

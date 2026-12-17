@@ -63,10 +63,10 @@ public class NanofiberInternalStructure
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -109,43 +109,43 @@ public class NanofiberInternalStructure
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6325 :
+            case 6325:
             {
                 return academyitem;
             }
-            case  169 :
+            case 169:
             {
                 return agilitymultiplier;
             }
-            case  6326 :
+            case 6326:
             {
                 return equivalentstandarditem;
             }
-            case  1076 :
+            case 1076:
             {
                 return implantbonusvelocity;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  6376 :
+            case 6376:
             {
                 return rigsetdominationangelmodule;
             }
-            case  6315 :
+            case 6315:
             {
                 return rigsetminmatarfleetmodule;
             }
-            case  150 :
+            case 150:
             {
                 return structurehpmultiplier;
             }
@@ -179,7 +179,7 @@ public class NanofiberInternalStructure
 
         @Override
         public int getGroupId() {
-            return  763;
+            return 763;
         }
 
         @Override

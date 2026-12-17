@@ -13,7 +13,7 @@ public class ProbeCanScanShips
 
     @Override
     public int getId() {
-        return  1413;
+        return 1413;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ProbeCanScanShips
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

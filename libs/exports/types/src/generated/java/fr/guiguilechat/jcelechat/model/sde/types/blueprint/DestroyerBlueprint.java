@@ -52,15 +52,15 @@ public class DestroyerBlueprint
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1955 :
+            case 1955:
             {
                 return industryblueprintrank;
             }
-            case  1954 :
+            case 1954:
             {
                 return industryjobcostmultiplier;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
@@ -94,7 +94,7 @@ public class DestroyerBlueprint
 
         @Override
         public int getGroupId() {
-            return  487;
+            return 487;
         }
 
         @Override

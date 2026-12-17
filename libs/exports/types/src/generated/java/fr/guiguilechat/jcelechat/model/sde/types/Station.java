@@ -32,7 +32,7 @@ public abstract class Station
 
         @Override
         public int getCategoryId() {
-            return  3;
+            return 3;
         }
 
         @Override

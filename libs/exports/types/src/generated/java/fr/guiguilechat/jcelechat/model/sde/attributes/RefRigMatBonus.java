@@ -13,7 +13,7 @@ public class RefRigMatBonus
 
     @Override
     public int getId() {
-        return  2714;
+        return 2714;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RefRigMatBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

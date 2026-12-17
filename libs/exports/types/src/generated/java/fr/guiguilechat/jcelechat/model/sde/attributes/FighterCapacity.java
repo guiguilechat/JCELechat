@@ -13,7 +13,7 @@ public class FighterCapacity
 
     @Override
     public int getId() {
-        return  2055;
+        return 2055;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterCapacity
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

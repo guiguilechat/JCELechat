@@ -165,71 +165,71 @@ public class Gunnery
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  848 :
+            case 848:
             {
                 return aoecloudsizebonus;
             }
-            case  847 :
+            case 847:
             {
                 return aoevelocitybonus;
             }
-            case  1047 :
+            case 1047:
             {
                 return cannotbetrainedontrial;
             }
-            case  317 :
+            case 317:
             {
                 return capneedbonus;
             }
-            case  885 :
+            case 885:
             {
                 return consumptionquantitybonus;
             }
-            case  292 :
+            case 292:
             {
                 return damagemultiplierbonus;
             }
-            case  5419 :
+            case 5419:
             {
                 return disruptionlanceskillboostcapacitorcost;
             }
-            case  349 :
+            case 349:
             {
                 return falloffbonus;
             }
-            case  294 :
+            case 294:
             {
                 return rangeskillbonus;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  184 :
+            case 184:
             {
                 return requiredskill3;
             }
-            case  279 :
+            case 279:
             {
                 return requiredskill3level;
             }
-            case  293 :
+            case 293:
             {
                 return rofbonus;
             }
-            case  280 :
+            case 280:
             {
                 return skilllevel;
             }
-            case  767 :
+            case 767:
             {
                 return trackingspeedbonus;
             }
-            case  441 :
+            case 441:
             {
                 return turretspeebonus;
             }
@@ -263,7 +263,7 @@ public class Gunnery
 
         @Override
         public int getGroupId() {
-            return  255;
+            return 255;
         }
 
         @Override

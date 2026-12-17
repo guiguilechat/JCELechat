@@ -13,7 +13,7 @@ public class FighterAbilityStasisWebifierSpeedPenalty
 
     @Override
     public int getId() {
-        return  2184;
+        return 2184;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterAbilityStasisWebifierSpeedPenalty
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

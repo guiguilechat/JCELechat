@@ -13,7 +13,7 @@ public class SpeedFactorFloor
 
     @Override
     public int getId() {
-        return  2266;
+        return 2266;
     }
 
     @Override

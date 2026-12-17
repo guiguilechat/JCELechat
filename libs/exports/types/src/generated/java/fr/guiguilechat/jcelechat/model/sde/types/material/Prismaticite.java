@@ -32,12 +32,12 @@ public class Prismaticite
     extends Material
 {
     /**
-     *  0: Mission/NPE Ore
-     *  1: Standard Ore/Ice
-     *  2: +5% Ore
-     *  3: +10% Ore
-     *  4: High Quality Ice or Extracted Ore
-     *  5: Jackpot Moon Ore
+     * 0: Mission/NPE Ore
+     * 1: Standard Ore/Ice
+     * 2: +5% Ore
+     * 3: +10% Ore
+     * 4: High Quality Ice or Extracted Ore
+     * 5: Jackpot Moon Ore
      */
     @HighIsGood(true)
     @Stackable(true)
@@ -112,43 +112,43 @@ public class Prismaticite
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  2699 :
+            case 2699:
             {
                 return asteroidmetalevel;
             }
-            case  1980 :
+            case 1980:
             {
                 return asteroidradiusgrowthfactor;
             }
-            case  1981 :
+            case 1981:
             {
                 return asteroidradiusunitsize;
             }
-            case  6108 :
+            case 6108:
             {
                 return ignoreminingcrits;
             }
-            case  3236 :
+            case 3236:
             {
                 return ignoreminingwaste;
             }
-            case  2711 :
+            case 2711:
             {
                 return orebasictype;
             }
-            case  790 :
+            case 790:
             {
                 return reprocessingskilltype;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  2115 :
+            case 2115:
             {
                 return stasiswebifierresistance;
             }
@@ -182,7 +182,7 @@ public class Prismaticite
 
         @Override
         public int getGroupId() {
-            return  4915;
+            return 4915;
         }
 
         @Override

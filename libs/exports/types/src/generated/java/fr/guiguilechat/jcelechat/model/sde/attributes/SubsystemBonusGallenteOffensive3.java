@@ -13,7 +13,7 @@ public class SubsystemBonusGallenteOffensive3
 
     @Override
     public int getId() {
-        return  1532;
+        return 1532;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SubsystemBonusGallenteOffensive3
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

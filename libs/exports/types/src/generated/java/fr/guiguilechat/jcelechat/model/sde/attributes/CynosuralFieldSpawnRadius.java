@@ -13,7 +13,7 @@ public class CynosuralFieldSpawnRadius
 
     @Override
     public int getId() {
-        return  2455;
+        return 2455;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CynosuralFieldSpawnRadius
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -44,11 +44,11 @@ public class AdvancedFrequencyCrystalBlueprint
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1955 :
+            case 1955:
             {
                 return industryblueprintrank;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
@@ -82,7 +82,7 @@ public class AdvancedFrequencyCrystalBlueprint
 
         @Override
         public int getGroupId() {
-            return  726;
+            return 726;
         }
 
         @Override

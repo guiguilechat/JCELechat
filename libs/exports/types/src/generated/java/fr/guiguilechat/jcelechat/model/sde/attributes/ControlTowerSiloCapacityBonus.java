@@ -13,7 +13,7 @@ public class ControlTowerSiloCapacityBonus
 
     @Override
     public int getId() {
-        return  757;
+        return 757;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ControlTowerSiloCapacityBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

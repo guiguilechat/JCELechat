@@ -13,7 +13,7 @@ public class SpecAccessDifficultyBonus
 
     @Override
     public int getId() {
-        return  3110;
+        return 3110;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SpecAccessDifficultyBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

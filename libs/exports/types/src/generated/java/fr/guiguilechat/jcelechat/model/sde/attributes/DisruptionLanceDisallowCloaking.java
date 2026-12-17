@@ -10,7 +10,7 @@ public class DisruptionLanceDisallowCloaking
 
     @Override
     public int getId() {
-        return  5425;
+        return 5425;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class DisruptionLanceDisallowCloaking
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class BattleshipConstructionCost
 
     @Override
     public int getId() {
-        return  393;
+        return 393;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BattleshipConstructionCost
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

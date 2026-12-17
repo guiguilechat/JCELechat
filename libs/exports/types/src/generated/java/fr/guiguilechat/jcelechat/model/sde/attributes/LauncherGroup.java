@@ -13,7 +13,7 @@ public class LauncherGroup
 
     @Override
     public int getId() {
-        return  137;
+        return 137;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class LauncherGroup
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

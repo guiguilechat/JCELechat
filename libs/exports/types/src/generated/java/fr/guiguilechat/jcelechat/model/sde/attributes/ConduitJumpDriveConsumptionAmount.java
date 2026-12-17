@@ -13,7 +13,7 @@ public class ConduitJumpDriveConsumptionAmount
 
     @Override
     public int getId() {
-        return  3131;
+        return 3131;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ConduitJumpDriveConsumptionAmount
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

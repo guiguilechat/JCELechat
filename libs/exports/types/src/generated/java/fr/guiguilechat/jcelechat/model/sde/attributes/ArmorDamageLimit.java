@@ -13,7 +13,7 @@ public class ArmorDamageLimit
 
     @Override
     public int getId() {
-        return  2035;
+        return 2035;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ArmorDamageLimit
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

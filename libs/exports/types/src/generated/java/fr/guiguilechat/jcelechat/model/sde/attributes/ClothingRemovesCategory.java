@@ -13,7 +13,7 @@ public class ClothingRemovesCategory
 
     @Override
     public int getId() {
-        return  1956;
+        return 1956;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ClothingRemovesCategory
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -35,7 +35,7 @@ public abstract class SpecialEditionAssets
 
         @Override
         public int getCategoryId() {
-            return  63;
+            return 63;
         }
 
         @Override

@@ -13,7 +13,7 @@ public class FighterLightSlots
 
     @Override
     public int getId() {
-        return  2217;
+        return 2217;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterLightSlots
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

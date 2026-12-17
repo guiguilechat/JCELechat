@@ -13,7 +13,7 @@ public class DroneArmorDamageAmountBonus
 
     @Override
     public int getId() {
-        return  1219;
+        return 1219;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DroneArmorDamageAmountBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class ControlTowerMissileVelocityBonus
 
     @Override
     public int getId() {
-        return  792;
+        return 792;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ControlTowerMissileVelocityBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

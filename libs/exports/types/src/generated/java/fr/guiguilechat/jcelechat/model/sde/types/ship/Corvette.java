@@ -213,10 +213,10 @@ public class Corvette
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -510,211 +510,211 @@ public class Corvette
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6364 :
+            case 6364:
             {
                 return basejumpbridgecapacitorcost;
             }
-            case  1259 :
+            case 1259:
             {
                 return heatattenuationhi;
             }
-            case  1262 :
+            case 1262:
             {
                 return heatattenuationlow;
             }
-            case  1261 :
+            case 1261:
             {
                 return heatattenuationmed;
             }
-            case  14 :
+            case 14:
             {
                 return hislots;
             }
-            case  5978 :
+            case 5978:
             {
                 return integratedminingscanner;
             }
-            case  12 :
+            case 12:
             {
                 return lowslots;
             }
-            case  124 :
+            case 124:
             {
                 return maincolor;
             }
-            case  661 :
+            case 661:
             {
                 return maxdirectionalvelocity;
             }
-            case  129 :
+            case 129:
             {
                 return maxpassengers;
             }
-            case  13 :
+            case 13:
             {
                 return medslots;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  662 :
+            case 662:
             {
                 return mintargetveldmgmultiplier;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  1137 :
+            case 1137:
             {
                 return rigslots;
             }
-            case  1833 :
+            case 1833:
             {
                 return rookiearmorrepbonus;
             }
-            case  1825 :
+            case 1825:
             {
                 return rookiearmorresistancebonus;
             }
-            case  1832 :
+            case 1832:
             {
                 return rookiedampstrengthbonus;
             }
-            case  1831 :
+            case 1831:
             {
                 return rookiedronebonus;
             }
-            case  1864 :
+            case 1864:
             {
                 return rookiedronemwdspeed;
             }
-            case  1828 :
+            case 1828:
             {
                 return rookieecmstrengthbonus;
             }
-            case  1862 :
+            case 1862:
             {
                 return rookielightmissilevelocity;
             }
-            case  1827 :
+            case 1827:
             {
                 return rookiemissilekindamagebonus;
             }
-            case  1860 :
+            case 1860:
             {
                 return rookieneutdrain;
             }
-            case  1859 :
+            case 1859:
             {
                 return rookienosdrain;
             }
-            case  1863 :
+            case 1863:
             {
                 return rookierocketvelocity;
             }
-            case  1822 :
+            case 1822:
             {
                 return rookiesetcapbonus;
             }
-            case  1823 :
+            case 1823:
             {
                 return rookiesetdamagebonus;
             }
-            case  1858 :
+            case 1858:
             {
                 return rookiesetoptimal;
             }
-            case  1857 :
+            case 1857:
             {
                 return rookiesettracking;
             }
-            case  1830 :
+            case 1830:
             {
                 return rookieshtdamagebonus;
             }
-            case  1866 :
+            case 1866:
             {
                 return rookieshtfalloff;
             }
-            case  1826 :
+            case 1826:
             {
                 return rookieshtoptimalbonus;
             }
-            case  1865 :
+            case 1865:
             {
                 return rookieshttracking;
             }
-            case  1836 :
+            case 1836:
             {
                 return rookiesptdamagebonus;
             }
-            case  1868 :
+            case 1868:
             {
                 return rookiesptfalloff;
             }
-            case  1869 :
+            case 1869:
             {
                 return rookiesptoptimal;
             }
-            case  1867 :
+            case 1867:
             {
                 return rookiespttracking;
             }
-            case  1837 :
+            case 1837:
             {
                 return rookieshieldboostbonus;
             }
-            case  1829 :
+            case 1829:
             {
                 return rookieshieldresistbonus;
             }
-            case  1835 :
+            case 1835:
             {
                 return rookieshipvelocitybonus;
             }
-            case  1834 :
+            case 1834:
             {
                 return rookietargetpainterstrengthbonus;
             }
-            case  1824 :
+            case 1824:
             {
                 return rookieweapondisruptionbonus;
             }
-            case  1861 :
+            case 1861:
             {
                 return rookiewebamount;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  79 :
+            case 79:
             {
                 return scanspeed;
             }
-            case  511 :
+            case 511:
             {
                 return shipscanresistance;
             }
-            case  1768 :
+            case 1768:
             {
                 return typecolorscheme;
             }
-            case  1132 :
+            case 1132:
             {
                 return upgradecapacity;
             }
-            case  1154 :
+            case 1154:
             {
                 return upgradeslotsleft;
             }
@@ -748,7 +748,7 @@ public class Corvette
 
         @Override
         public int getGroupId() {
-            return  237;
+            return 237;
         }
 
         @Override

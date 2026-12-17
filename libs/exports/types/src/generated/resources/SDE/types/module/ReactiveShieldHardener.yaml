@@ -1,0 +1,33 @@
+types:
+  98817:
+    capacitorneed: 56.0
+    cpu: 30.0
+    duration: 10000.0
+    heatabsorbtionratemodifier: 0.01
+    heatdamage: 4.0
+    hp: 40.0
+    id: 98817
+    marketGroup: 3891
+    mass: 1.0
+    maxgroupactive: 1
+    maxgroupfitted: 1
+    metagroupid: 4
+    metalevelold: 8.0
+    name: True Sansha Reactive Shield Hardener
+    overloadselfdurationbonus: -15.0
+    portionSize: 1
+    power: 1
+    published: true
+    requiredskill1: 3420
+    requiredskill1level: 3
+    requiredskill2: 32797
+    requiredskill2level: 1
+    requiredthermodynamicsskill: 1
+    resistanceshiftamount: 6
+    rigsettruesanshamodule: 1
+    shieldemdamageresonance: 0.85
+    shieldexplosivedamageresonance: 0.85
+    shieldkineticdamageresonance: 0.85
+    shieldthermaldamageresonance: 0.85
+    techlevel: 1
+    volume: 25.0

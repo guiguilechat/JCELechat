@@ -13,7 +13,7 @@ public class RoleBonusOverheatDST
 
     @Override
     public int getId() {
-        return  1949;
+        return 1949;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RoleBonusOverheatDST
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

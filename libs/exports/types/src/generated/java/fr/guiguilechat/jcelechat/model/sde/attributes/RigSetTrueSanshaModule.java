@@ -10,7 +10,7 @@ public class RigSetTrueSanshaModule
 
     @Override
     public int getId() {
-        return  6373;
+        return 6373;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class RigSetTrueSanshaModule
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

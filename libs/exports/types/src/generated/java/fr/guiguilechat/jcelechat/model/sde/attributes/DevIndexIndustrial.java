@@ -13,7 +13,7 @@ public class DevIndexIndustrial
 
     @Override
     public int getId() {
-        return  1584;
+        return 1584;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DevIndexIndustrial
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

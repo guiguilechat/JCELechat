@@ -13,7 +13,7 @@ public class CommandStrengthBonus
 
     @Override
     public int getId() {
-        return  2572;
+        return 2572;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CommandStrengthBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

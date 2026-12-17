@@ -13,7 +13,7 @@ public class RequiresIHubUpgrade
 
     @Override
     public int getId() {
-        return  1595;
+        return 1595;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RequiresIHubUpgrade
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

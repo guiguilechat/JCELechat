@@ -1073,3 +1073,55 @@ types:
     requiredthermodynamicsskill: 1
     techlevel: 1
     volume: 10.0
+  98716:
+    chargegroup1: 87
+    chargerate: 1
+    cpu: 25.0
+    cryostormsetmodule: 1
+    duration: 12632.0
+    heatabsorbtionratemodifier: 0.02
+    heatdamage: 4.0
+    hp: 40.0
+    id: 98716
+    marketGroup: 700
+    maxgrouponline: 10
+    maxtypefitted: 1
+    metalevelold: 8.0
+    name: Cryonic Medium Capacitor Booster
+    overloadselfdurationbonus: -30.0
+    portionSize: 1
+    power: 165
+    price: 98844.0
+    published: true
+    reloadtime: 10000.0
+    requiredskill1: 3417
+    requiredskill1level: 4
+    requiredthermodynamicsskill: 1
+    techlevel: 1
+    volume: 10.0
+  98720:
+    chargegroup1: 87
+    chargerate: 1
+    cpu: 40.0
+    cryostormsetmodule: 1
+    duration: 12632.0
+    heatabsorbtionratemodifier: 0.02
+    heatdamage: 3.2
+    hp: 40.0
+    id: 98720
+    marketGroup: 701
+    maxgrouponline: 10
+    maxtypefitted: 1
+    metalevelold: 8.0
+    name: Cryonic Heavy Capacitor Booster
+    overloadselfdurationbonus: -30.0
+    portionSize: 1
+    power: 1925
+    price: 230876.0
+    published: true
+    reloadtime: 10000.0
+    requiredskill1: 3417
+    requiredskill1level: 4
+    requiredthermodynamicsskill: 1
+    techlevel: 1
+    volume: 20.0

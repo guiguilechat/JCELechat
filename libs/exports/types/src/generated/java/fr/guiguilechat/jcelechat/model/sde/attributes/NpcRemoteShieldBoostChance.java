@@ -13,7 +13,7 @@ public class NpcRemoteShieldBoostChance
 
     @Override
     public int getId() {
-        return  1459;
+        return 1459;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class NpcRemoteShieldBoostChance
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

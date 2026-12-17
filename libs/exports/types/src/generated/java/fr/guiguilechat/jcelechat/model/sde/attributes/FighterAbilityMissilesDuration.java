@@ -13,7 +13,7 @@ public class FighterAbilityMissilesDuration
 
     @Override
     public int getId() {
-        return  2182;
+        return 2182;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterAbilityMissilesDuration
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

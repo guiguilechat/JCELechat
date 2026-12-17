@@ -13,7 +13,7 @@ public class FighterAbilityMicroWarpDriveSpeedBonus
 
     @Override
     public int getId() {
-        return  2152;
+        return 2152;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterAbilityMicroWarpDriveSpeedBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

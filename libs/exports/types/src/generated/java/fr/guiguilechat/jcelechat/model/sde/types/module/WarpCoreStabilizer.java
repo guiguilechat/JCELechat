@@ -96,10 +96,10 @@ public class WarpCoreStabilizer
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -155,63 +155,63 @@ public class WarpCoreStabilizer
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  3123 :
+            case 3123:
             {
                 return canactivateingatecloak;
             }
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  1014 :
+            case 1014:
             {
                 return disallowrepeatingactivation;
             }
-            case  3124 :
+            case 3124:
             {
                 return dronebandwidthpercentage;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  1544 :
+            case 1544:
             {
                 return maxgroupfitted;
             }
-            case  309 :
+            case 309:
             {
                 return maxtargetrangebonus;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  669 :
+            case 669:
             {
                 return modulereactivationdelay;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  565 :
+            case 565:
             {
                 return scanresolutionmultiplier;
             }
-            case  105 :
+            case 105:
             {
                 return warpscramblestrength;
             }
@@ -245,7 +245,7 @@ public class WarpCoreStabilizer
 
         @Override
         public int getGroupId() {
-            return  315;
+            return 315;
         }
 
         @Override

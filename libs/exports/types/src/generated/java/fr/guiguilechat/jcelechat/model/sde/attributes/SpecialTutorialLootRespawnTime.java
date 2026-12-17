@@ -13,7 +13,7 @@ public class SpecialTutorialLootRespawnTime
 
     @Override
     public int getId() {
-        return  1582;
+        return 1582;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SpecialTutorialLootRespawnTime
 
     @Override
     public Number getDefaultValue() {
-        return  30000.0;
+        return 30000.0;
     }
 
     @Override

@@ -130,47 +130,47 @@ public class ShieldHardeningArray
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  133 :
+            case 133:
             {
                 return emdamageresonancemultiplier;
             }
-            case  132 :
+            case 132:
             {
                 return explosivedamageresonancemultiplier;
             }
-            case  2244 :
+            case 2244:
             {
                 return fighterabilityanticapitalmissileresistance;
             }
-            case  131 :
+            case 131:
             {
                 return kineticdamageresonancemultiplier;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  484 :
+            case 484:
             {
                 return shielduniformity;
             }
-            case  130 :
+            case 130:
             {
                 return thermaldamageresonancemultiplier;
             }
-            case  136 :
+            case 136:
             {
                 return uniformity;
             }
@@ -204,7 +204,7 @@ public class ShieldHardeningArray
 
         @Override
         public int getGroupId() {
-            return  444;
+            return 444;
         }
 
         @Override

@@ -13,7 +13,7 @@ public class BcLargeLauncherCPU
 
     @Override
     public int getId() {
-        return  6281;
+        return 6281;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BcLargeLauncherCPU
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

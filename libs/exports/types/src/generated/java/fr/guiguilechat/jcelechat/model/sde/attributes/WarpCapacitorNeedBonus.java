@@ -13,7 +13,7 @@ public class WarpCapacitorNeedBonus
 
     @Override
     public int getId() {
-        return  319;
+        return 319;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class WarpCapacitorNeedBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

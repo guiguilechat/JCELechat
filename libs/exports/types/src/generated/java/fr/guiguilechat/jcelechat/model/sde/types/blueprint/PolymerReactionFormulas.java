@@ -41,7 +41,7 @@ public class PolymerReactionFormulas
 
         @Override
         public int getGroupId() {
-            return  1889;
+            return 1889;
         }
 
         @Override

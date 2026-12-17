@@ -13,7 +13,7 @@ public class AIShouldUseEffectMultiplier
 
     @Override
     public int getId() {
-        return  1652;
+        return 1652;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AIShouldUseEffectMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

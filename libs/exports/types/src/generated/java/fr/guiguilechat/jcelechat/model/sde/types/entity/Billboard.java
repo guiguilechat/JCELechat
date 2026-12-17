@@ -139,59 +139,59 @@ public class Billboard
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  267 :
+            case 267:
             {
                 return armoremdamageresonance;
             }
-            case  268 :
+            case 268:
             {
                 return armorexplosivedamageresonance;
             }
-            case  265 :
+            case 265:
             {
                 return armorhp;
             }
-            case  269 :
+            case 269:
             {
                 return armorkineticdamageresonance;
             }
-            case  270 :
+            case 270:
             {
                 return armorthermaldamageresonance;
             }
-            case  854 :
+            case 854:
             {
                 return disallowassistance;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  263 :
+            case 263:
             {
                 return shieldcapacity;
             }
-            case  272 :
+            case 272:
             {
                 return shieldexplosivedamageresonance;
             }
-            case  273 :
+            case 273:
             {
                 return shieldkineticdamageresonance;
             }
-            case  479 :
+            case 479:
             {
                 return shieldrechargerate;
             }
-            case  274 :
+            case 274:
             {
                 return shieldthermaldamageresonance;
             }
-            case  484 :
+            case 484:
             {
                 return shielduniformity;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
@@ -225,7 +225,7 @@ public class Billboard
 
         @Override
         public int getGroupId() {
-            return  323;
+            return 323;
         }
 
         @Override

@@ -176,79 +176,79 @@ public class ResourceProcessing
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  3260 :
+            case 3260:
             {
                 return gasdecompressionefficiencybonus;
             }
-            case  1772 :
+            case 1772:
             {
                 return accessdifficultybonusabsolutepercent;
             }
-            case  1047 :
+            case 1047:
             {
                 return cannotbetrainedontrial;
             }
-            case  885 :
+            case 885:
             {
                 return consumptionquantitybonus;
             }
-            case  543 :
+            case 543:
             {
                 return damagecloudchancereduction;
             }
-            case  780 :
+            case 780:
             {
                 return iceharvestcyclebonus;
             }
-            case  2450 :
+            case 2450:
             {
                 return isskilliobsolete;
             }
-            case  434 :
+            case 434:
             {
                 return miningamountbonus;
             }
-            case  6050 :
+            case 6050:
             {
                 return miningcritbonusyieldbonus;
             }
-            case  6049 :
+            case 6049:
             {
                 return miningcritchancebonus;
             }
-            case  927 :
+            case 927:
             {
                 return miningupgradecpureductionbonus;
             }
-            case  2661 :
+            case 2661:
             {
                 return reactionslotbonus;
             }
-            case  2660 :
+            case 2660:
             {
                 return reactiontimebonus;
             }
-            case  379 :
+            case 379:
             {
                 return refiningyieldmutator;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  184 :
+            case 184:
             {
                 return requiredskill3;
             }
-            case  279 :
+            case 279:
             {
                 return requiredskill3level;
             }
-            case  280 :
+            case 280:
             {
                 return skilllevel;
             }
@@ -282,7 +282,7 @@ public class ResourceProcessing
 
         @Override
         public int getGroupId() {
-            return  1218;
+            return 1218;
         }
 
         @Override

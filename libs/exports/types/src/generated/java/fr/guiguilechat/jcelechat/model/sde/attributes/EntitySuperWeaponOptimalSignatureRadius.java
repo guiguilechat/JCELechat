@@ -13,7 +13,7 @@ public class EntitySuperWeaponOptimalSignatureRadius
 
     @Override
     public int getId() {
-        return  2049;
+        return 2049;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntitySuperWeaponOptimalSignatureRadius
 
     @Override
     public Number getDefaultValue() {
-        return  20.0;
+        return 20.0;
     }
 
     @Override

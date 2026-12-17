@@ -31,7 +31,7 @@ public abstract class Reaction
 
         @Override
         public int getCategoryId() {
-            return  24;
+            return 24;
         }
 
         @Override

@@ -10,7 +10,7 @@ public class MiningBargeBonusOreMiningYield
 
     @Override
     public int getId() {
-        return  3181;
+        return 3181;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class MiningBargeBonusOreMiningYield
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

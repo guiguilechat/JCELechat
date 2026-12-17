@@ -41,7 +41,7 @@ public class ArtifactsAndPrototypes
 
         @Override
         public int getGroupId() {
-            return  528;
+            return 528;
         }
 
         @Override

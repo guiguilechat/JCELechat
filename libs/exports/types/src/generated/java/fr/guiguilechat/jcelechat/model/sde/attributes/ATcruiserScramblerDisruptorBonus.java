@@ -10,7 +10,7 @@ public class ATcruiserScramblerDisruptorBonus
 
     @Override
     public int getId() {
-        return  5744;
+        return 5744;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ATcruiserScramblerDisruptorBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

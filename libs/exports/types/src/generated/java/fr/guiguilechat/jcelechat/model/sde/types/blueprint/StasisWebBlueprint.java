@@ -44,11 +44,11 @@ public class StasisWebBlueprint
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1955 :
+            case 1955:
             {
                 return industryblueprintrank;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
@@ -82,7 +82,7 @@ public class StasisWebBlueprint
 
         @Override
         public int getGroupId() {
-            return  145;
+            return 145;
         }
 
         @Override

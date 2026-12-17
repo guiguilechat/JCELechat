@@ -13,7 +13,7 @@ public class StructureRigDoomsdayTargetAmountBonus
 
     @Override
     public int getId() {
-        return  2277;
+        return 2277;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class StructureRigDoomsdayTargetAmountBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

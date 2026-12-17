@@ -13,7 +13,7 @@ public class DistributionIDRogueDrone02
 
     @Override
     public int getId() {
-        return  1726;
+        return 1726;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DistributionIDRogueDrone02
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

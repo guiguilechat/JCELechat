@@ -13,7 +13,7 @@ public class SpecialMineralHoldCapacity
 
     @Override
     public int getId() {
-        return  1558;
+        return 1558;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SpecialMineralHoldCapacity
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

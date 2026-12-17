@@ -37,7 +37,7 @@ public abstract class SKINs
 
         @Override
         public int getCategoryId() {
-            return  91;
+            return 91;
         }
 
         @Override

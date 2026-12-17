@@ -10,7 +10,7 @@ public class AcademyItem
 
     @Override
     public int getId() {
-        return  6325;
+        return 6325;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class AcademyItem
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

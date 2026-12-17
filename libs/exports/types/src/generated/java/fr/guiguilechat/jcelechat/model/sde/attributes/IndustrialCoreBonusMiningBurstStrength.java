@@ -13,7 +13,7 @@ public class IndustrialCoreBonusMiningBurstStrength
 
     @Override
     public int getId() {
-        return  2587;
+        return 2587;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class IndustrialCoreBonusMiningBurstStrength
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class ShipBonusPC1
 
     @Override
     public int getId() {
-        return  2764;
+        return 2764;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShipBonusPC1
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

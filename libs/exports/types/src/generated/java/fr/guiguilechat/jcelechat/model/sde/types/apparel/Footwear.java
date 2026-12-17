@@ -24,9 +24,9 @@ public class Footwear
     /**
      * Used to describe what sex a given item is meant for.
      * 
-     *  1 = Male,
-     *  2 = Unisex,
-     *  3 = Female
+     * 1 = Male,
+     * 2 = Unisex,
+     * 3 = Female
      */
     @HighIsGood(true)
     @Stackable(true)
@@ -38,7 +38,7 @@ public class Footwear
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1773 :
+            case 1773:
             {
                 return gender;
             }
@@ -72,7 +72,7 @@ public class Footwear
 
         @Override
         public int getGroupId() {
-            return  1091;
+            return 1091;
         }
 
         @Override

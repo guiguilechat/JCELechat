@@ -41,7 +41,7 @@ public class Max30DaySKIN
 
         @Override
         public int getGroupId() {
-            return  1953;
+            return 1953;
         }
 
         @Override

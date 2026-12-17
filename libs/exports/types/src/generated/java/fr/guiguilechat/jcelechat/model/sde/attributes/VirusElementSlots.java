@@ -13,7 +13,7 @@ public class VirusElementSlots
 
     @Override
     public int getId() {
-        return  1911;
+        return 1911;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class VirusElementSlots
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

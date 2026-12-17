@@ -478,215 +478,215 @@ public class HybridDrone
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  929 :
+            case 929:
             {
                 return ecmduration;
             }
-            case  930 :
+            case 930:
             {
                 return ecmentitychance;
             }
-            case  936 :
+            case 936:
             {
                 return ecmrangeoptimal;
             }
-            case  70 :
+            case 70:
             {
                 return agility;
             }
-            case  267 :
+            case 267:
             {
                 return armoremdamageresonance;
             }
-            case  268 :
+            case 268:
             {
                 return armorexplosivedamageresonance;
             }
-            case  269 :
+            case 269:
             {
                 return armorkineticdamageresonance;
             }
-            case  270 :
+            case 270:
             {
                 return armorthermaldamageresonance;
             }
-            case  64 :
+            case 64:
             {
                 return damagemultiplier;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  2822 :
+            case 2822:
             {
                 return ecmjamduration;
             }
-            case  114 :
+            case 114:
             {
                 return emdamage;
             }
-            case  97 :
+            case 97:
             {
                 return energyneutralizeramount;
             }
-            case  942 :
+            case 942:
             {
                 return energyneutralizerduration;
             }
-            case  931 :
+            case 931:
             {
                 return energyneutralizerentitychance;
             }
-            case  98 :
+            case 98:
             {
                 return energyneutralizerrangeoptimal;
             }
-            case  247 :
+            case 247:
             {
                 return entityattackrange;
             }
-            case  580 :
+            case 580:
             {
                 return entitychasemaxdelay;
             }
-            case  665 :
+            case 665:
             {
                 return entitychasemaxdistance;
             }
-            case  582 :
+            case 582:
             {
                 return entitychasemaxduration;
             }
-            case  508 :
+            case 508:
             {
                 return entitycruisespeed;
             }
-            case  416 :
+            case 416:
             {
                 return entityflyrange;
             }
-            case  116 :
+            case 116:
             {
                 return explosivedamage;
             }
-            case  158 :
+            case 158:
             {
                 return falloff;
             }
-            case  349 :
+            case 349:
             {
                 return falloffbonus;
             }
-            case  117 :
+            case 117:
             {
                 return kineticdamage;
             }
-            case  193 :
+            case 193:
             {
                 return maxattacktargets;
             }
-            case  54 :
+            case 54:
             {
                 return maxrange;
             }
-            case  351 :
+            case 351:
             {
                 return maxrangebonus;
             }
-            case  309 :
+            case 309:
             {
                 return maxtargetrangebonus;
             }
-            case  633 :
+            case 633:
             {
                 return metalevelold;
             }
-            case  620 :
+            case 620:
             {
                 return optimalsigradius;
             }
-            case  2138 :
+            case 2138:
             {
                 return remoteresistanceid;
             }
-            case  1285 :
+            case 1285:
             {
                 return requiredskill4;
             }
-            case  1286 :
+            case 1286:
             {
                 return requiredskill4level;
             }
-            case  1289 :
+            case 1289:
             {
                 return requiredskill5;
             }
-            case  1287 :
+            case 1287:
             {
                 return requiredskill5level;
             }
-            case  238 :
+            case 238:
             {
                 return scangravimetricstrengthbonus;
             }
-            case  239 :
+            case 239:
             {
                 return scanladarstrengthbonus;
             }
-            case  240 :
+            case 240:
             {
                 return scanmagnetometricstrengthbonus;
             }
-            case  241 :
+            case 241:
             {
                 return scanradarstrengthbonus;
             }
-            case  566 :
+            case 566:
             {
                 return scanresolutionbonus;
             }
-            case  79 :
+            case 79:
             {
                 return scanspeed;
             }
-            case  271 :
+            case 271:
             {
                 return shieldemdamageresonance;
             }
-            case  272 :
+            case 272:
             {
                 return shieldexplosivedamageresonance;
             }
-            case  273 :
+            case 273:
             {
                 return shieldkineticdamageresonance;
             }
-            case  274 :
+            case 274:
             {
                 return shieldthermaldamageresonance;
             }
-            case  554 :
+            case 554:
             {
                 return signatureradiusbonus;
             }
-            case  51 :
+            case 51:
             {
                 return speed;
             }
-            case  20 :
+            case 20:
             {
                 return speedfactor;
             }
-            case  118 :
+            case 118:
             {
                 return thermaldamage;
             }
-            case  160 :
+            case 160:
             {
                 return trackingspeed;
             }
-            case  767 :
+            case 767:
             {
                 return trackingspeedbonus;
             }
@@ -720,7 +720,7 @@ public class HybridDrone
 
         @Override
         public int getGroupId() {
-            return  5239;
+            return 5239;
         }
 
         @Override

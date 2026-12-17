@@ -13,7 +13,7 @@ public class EntitySensorDampenDuration
 
     @Override
     public int getId() {
-        return  943;
+        return 943;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntitySensorDampenDuration
 
     @Override
     public Number getDefaultValue() {
-        return  30000.0;
+        return 30000.0;
     }
 
     @Override

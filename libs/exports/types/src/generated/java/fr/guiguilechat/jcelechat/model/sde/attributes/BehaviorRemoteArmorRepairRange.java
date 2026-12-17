@@ -13,7 +13,7 @@ public class BehaviorRemoteArmorRepairRange
 
     @Override
     public int getId() {
-        return  2492;
+        return 2492;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorRemoteArmorRepairRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -55,15 +55,15 @@ public class Rigging
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1047 :
+            case 1047:
             {
                 return cannotbetrainedontrial;
             }
-            case  1139 :
+            case 1139:
             {
                 return rigdrawbackbonus;
             }
-            case  280 :
+            case 280:
             {
                 return skilllevel;
             }
@@ -97,7 +97,7 @@ public class Rigging
 
         @Override
         public int getGroupId() {
-            return  269;
+            return 269;
         }
 
         @Override

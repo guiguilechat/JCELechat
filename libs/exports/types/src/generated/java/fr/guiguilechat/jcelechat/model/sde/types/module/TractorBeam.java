@@ -150,63 +150,63 @@ public class TractorBeam
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  63 :
+            case 63:
             {
                 return accuracybonus;
             }
-            case  1298 :
+            case 1298:
             {
                 return canfitshipgroup01;
             }
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  1014 :
+            case 1014:
             {
                 return disallowrepeatingactivation;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  124 :
+            case 124:
             {
                 return maincolor;
             }
-            case  54 :
+            case 54:
             {
                 return maxrange;
             }
-            case  1045 :
+            case 1045:
             {
                 return maxtractorvelocity;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  47 :
+            case 47:
             {
                 return slots;
             }
-            case  61 :
+            case 61:
             {
                 return targetmodule;
             }
-            case  1768 :
+            case 1768:
             {
                 return typecolorscheme;
             }
@@ -240,7 +240,7 @@ public class TractorBeam
 
         @Override
         public int getGroupId() {
-            return  650;
+            return 650;
         }
 
         @Override

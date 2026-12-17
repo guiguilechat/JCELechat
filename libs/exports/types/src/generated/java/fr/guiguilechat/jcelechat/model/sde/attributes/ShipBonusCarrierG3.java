@@ -13,7 +13,7 @@ public class ShipBonusCarrierG3
 
     @Override
     public int getId() {
-        return  2369;
+        return 2369;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShipBonusCarrierG3
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

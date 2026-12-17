@@ -171,10 +171,10 @@ public class WarpDisruptFieldGenerator
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -283,127 +283,127 @@ public class WarpDisruptFieldGenerator
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1350 :
+            case 1350:
             {
                 return activationblockedstrenght;
             }
-            case  5599 :
+            case 5599:
             {
                 return allowinfullycorruptedlowsec;
             }
-            case  1298 :
+            case 1298:
             {
                 return canfitshipgroup01;
             }
-            case  1302 :
+            case 1302:
             {
                 return canfitshiptype1;
             }
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  604 :
+            case 604:
             {
                 return chargegroup1;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  854 :
+            case 854:
             {
                 return disallowassistance;
             }
-            case  1074 :
+            case 1074:
             {
                 return disallowinempirespace;
             }
-            case  5561 :
+            case 5561:
             {
                 return disallowinhazardsystem;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  1180 :
+            case 1180:
             {
                 return heatabsorbtionratemodifier;
             }
-            case  1211 :
+            case 1211:
             {
                 return heatdamage;
             }
-            case  1076 :
+            case 1076:
             {
                 return implantbonusvelocity;
             }
-            case  1131 :
+            case 1131:
             {
                 return massbonuspercentage;
             }
-            case  1470 :
+            case 1470:
             {
                 return maxvelocitymultiplier;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  1206 :
+            case 1206:
             {
                 return overloadselfdurationbonus;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  1795 :
+            case 1795:
             {
                 return reloadtime;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  1212 :
+            case 1212:
             {
                 return requiredthermodynamicsskill;
             }
-            case  6373 :
+            case 6373:
             {
                 return rigsettruesanshamodule;
             }
-            case  554 :
+            case 554:
             {
                 return signatureradiusbonus;
             }
-            case  1270 :
+            case 1270:
             {
                 return speedboostfactorbonus;
             }
-            case  1164 :
+            case 1164:
             {
                 return speedfactorbonus;
             }
-            case  103 :
+            case 103:
             {
                 return warpscramblerange;
             }
-            case  105 :
+            case 105:
             {
                 return warpscramblestrength;
             }
@@ -437,7 +437,7 @@ public class WarpDisruptFieldGenerator
 
         @Override
         public int getGroupId() {
-            return  899;
+            return 899;
         }
 
         @Override

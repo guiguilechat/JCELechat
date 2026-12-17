@@ -155,67 +155,67 @@ public class RigNavigation
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  624 :
+            case 624:
             {
                 return warpsbonus;
             }
-            case  6325 :
+            case 6325:
             {
                 return academyitem;
             }
-            case  151 :
+            case 151:
             {
                 return agilitybonus;
             }
-            case  317 :
+            case 317:
             {
                 return capneedbonus;
             }
-            case  216 :
+            case 216:
             {
                 return capacitorneedmultiplier;
             }
-            case  614 :
+            case 614:
             {
                 return cargocapacitybonus;
             }
-            case  1138 :
+            case 1138:
             {
                 return drawback;
             }
-            case  66 :
+            case 66:
             {
                 return durationbonus;
             }
-            case  6326 :
+            case 6326:
             {
                 return equivalentstandarditem;
             }
-            case  1076 :
+            case 1076:
             {
                 return implantbonusvelocity;
             }
-            case  1131 :
+            case 1131:
             {
                 return massbonuspercentage;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  318 :
+            case 318:
             {
                 return speedfbonus;
             }
-            case  1153 :
+            case 1153:
             {
                 return upgradecost;
             }
-            case  315 :
+            case 315:
             {
                 return velocitybonus;
             }
-            case  319 :
+            case 319:
             {
                 return warpcapacitorneedbonus;
             }
@@ -249,7 +249,7 @@ public class RigNavigation
 
         @Override
         public int getGroupId() {
-            return  782;
+            return 782;
         }
 
         @Override

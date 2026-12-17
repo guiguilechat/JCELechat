@@ -254,115 +254,115 @@ public class TitanPhenomenaGenerator
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  2535 :
+            case 2535:
             {
                 return buffduration;
             }
-            case  1302 :
+            case 1302:
             {
                 return canfitshiptype1;
             }
-            case  1303 :
+            case 1303:
             {
                 return canfitshiptype2;
             }
-            case  1304 :
+            case 1304:
             {
                 return canfitshiptype3;
             }
-            case  1305 :
+            case 1305:
             {
                 return canfitshiptype4;
             }
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  714 :
+            case 714:
             {
                 return consumptionquantity;
             }
-            case  713 :
+            case 713:
             {
                 return consumptiontype;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  1920 :
+            case 1920:
             {
                 return disallowactivateinforcefield;
             }
-            case  2354 :
+            case 2354:
             {
                 return disallowdocking;
             }
-            case  2343 :
+            case 2343:
             {
                 return disallowtethering;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  763 :
+            case 763:
             {
                 return maxgroupactive;
             }
-            case  1544 :
+            case 1544:
             {
                 return maxgroupfitted;
             }
-            case  54 :
+            case 54:
             {
                 return maxrange;
             }
-            case  669 :
+            case 669:
             {
                 return modulereactivationdelay;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  2468 :
+            case 2468:
             {
                 return warfarebuff1id;
             }
-            case  2469 :
+            case 2469:
             {
                 return warfarebuff1value;
             }
-            case  2470 :
+            case 2470:
             {
                 return warfarebuff2id;
             }
-            case  2471 :
+            case 2471:
             {
                 return warfarebuff2value;
             }
-            case  2472 :
+            case 2472:
             {
                 return warfarebuff3id;
             }
-            case  2473 :
+            case 2473:
             {
                 return warfarebuff3value;
             }
-            case  2536 :
+            case 2536:
             {
                 return warfarebuff4id;
             }
-            case  2537 :
+            case 2537:
             {
                 return warfarebuff4value;
             }
@@ -396,7 +396,7 @@ public class TitanPhenomenaGenerator
 
         @Override
         public int getGroupId() {
-            return  1815;
+            return 1815;
         }
 
         @Override

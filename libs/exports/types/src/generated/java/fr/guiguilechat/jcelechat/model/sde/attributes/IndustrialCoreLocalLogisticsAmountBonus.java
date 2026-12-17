@@ -13,7 +13,7 @@ public class IndustrialCoreLocalLogisticsAmountBonus
 
     @Override
     public int getId() {
-        return  2607;
+        return 2607;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class IndustrialCoreLocalLogisticsAmountBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

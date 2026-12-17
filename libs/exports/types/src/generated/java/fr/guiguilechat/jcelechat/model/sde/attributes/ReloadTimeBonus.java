@@ -13,7 +13,7 @@ public class ReloadTimeBonus
 
     @Override
     public int getId() {
-        return  2573;
+        return 2573;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ReloadTimeBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

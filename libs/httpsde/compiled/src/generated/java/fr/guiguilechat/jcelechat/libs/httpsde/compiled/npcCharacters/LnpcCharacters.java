@@ -18,7 +18,7 @@ public class LnpcCharacters
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261216T110833Z/npcCharacters.jsonl";
+        return "https://sde.evetech.net/tranquility/20261217T111834Z/npcCharacters.jsonl";
     }
 
     public SDECatalog datasource() {

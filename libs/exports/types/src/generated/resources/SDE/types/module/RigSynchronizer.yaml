@@ -15,6 +15,7 @@ types:
     righiddenmissiledamagemultiplier: 1
     righiddenturretdamagemultiplier: 1
     righybridturretdamagebonus: 5
+    rigsetcryostormmaxmodules: 4
     rigsize: 1
     speedfactor: 1.0
     techlevel: 1
@@ -37,6 +38,7 @@ types:
     righiddenmissiledamagemultiplier: 1
     righiddenturretdamagemultiplier: 1
     righybridturretdamagebonus: 5
+    rigsetcryostormmaxmodules: 4
     rigsize: 2
     speedfactor: 1.0
     techlevel: 1
@@ -59,6 +61,7 @@ types:
     righiddenmissiledamagemultiplier: 1
     righiddenturretdamagemultiplier: 1
     righybridturretdamagebonus: 5
+    rigsetcryostormmaxmodules: 4
     rigsize: 3
     speedfactor: 1.0
     techlevel: 1
@@ -82,6 +85,7 @@ types:
     rigenergyturretdamagebonus: 5
     righiddenmissiledamagemultiplier: 1
     righiddenturretdamagemultiplier: 1
+    rigsetcryostormmaxmodules: 4
     rigsize: 1
     speedfactor: 1.0
     techlevel: 1
@@ -104,6 +108,7 @@ types:
     rigenergyturretdamagebonus: 5
     righiddenmissiledamagemultiplier: 1
     righiddenturretdamagemultiplier: 1
+    rigsetcryostormmaxmodules: 4
     rigsize: 2
     speedfactor: 1.0
     techlevel: 1
@@ -126,6 +131,7 @@ types:
     rigenergyturretdamagebonus: 5
     righiddenmissiledamagemultiplier: 1
     righiddenturretdamagemultiplier: 1
+    rigsetcryostormmaxmodules: 4
     rigsize: 3
     speedfactor: 1.0
     techlevel: 1
@@ -146,6 +152,7 @@ types:
     righiddenmissiledamagemultiplier: 1
     righiddenturretdamagemultiplier: 1
     rigprojectileturretdamagebonus: 5
+    rigsetcryostormmaxmodules: 4
     rigsize: 1
     speedfactor: 1.0
     techlevel: 1
@@ -168,6 +175,7 @@ types:
     righiddenmissiledamagemultiplier: 1
     righiddenturretdamagemultiplier: 1
     rigprojectileturretdamagebonus: 5
+    rigsetcryostormmaxmodules: 4
     rigsize: 2
     speedfactor: 1.0
     techlevel: 1
@@ -190,6 +198,7 @@ types:
     righiddenmissiledamagemultiplier: 1
     righiddenturretdamagemultiplier: 1
     rigprojectileturretdamagebonus: 5
+    rigsetcryostormmaxmodules: 4
     rigsize: 3
     speedfactor: 1.0
     techlevel: 1
@@ -212,6 +221,7 @@ types:
     righiddenmissiledamagemultiplier: 1
     righiddenturretdamagemultiplier: 1
     rigmissilelauncherdamagebonus: 5
+    rigsetcryostormmaxmodules: 4
     rigsize: 1
     shieldcapacitybonus: 5.0
     speedfactor: 5.0
@@ -233,6 +243,7 @@ types:
     righiddenmissiledamagemultiplier: 1
     righiddenturretdamagemultiplier: 1
     rigmissilelauncherdamagebonus: 5
+    rigsetcryostormmaxmodules: 4
     rigsize: 2
     shieldcapacitybonus: 5.0
     speedfactor: 5.0
@@ -254,6 +265,7 @@ types:
     righiddenmissiledamagemultiplier: 1
     righiddenturretdamagemultiplier: 1
     rigmissilelauncherdamagebonus: 5
+    rigsetcryostormmaxmodules: 4
     rigsize: 3
     shieldcapacitybonus: 5.0
     speedfactor: 5.0
@@ -279,6 +291,7 @@ types:
     rignosferatuneutralizerdrainamountoverheatingbonus: 10
     rignosferatuneutralizerfalloffrange: 5
     rignosferatuneutralizeroptimalrange: 5
+    rigsetcryostormmaxmodules: 4
     rigsize: 1
     speedfactor: 1.0
     techlevel: 1
@@ -303,6 +316,7 @@ types:
     rignosferatuneutralizerdrainamountoverheatingbonus: 10
     rignosferatuneutralizerfalloffrange: 5
     rignosferatuneutralizeroptimalrange: 5
+    rigsetcryostormmaxmodules: 4
     rigsize: 2
     speedfactor: 1.0
     techlevel: 1
@@ -327,6 +341,7 @@ types:
     rignosferatuneutralizerdrainamountoverheatingbonus: 10
     rignosferatuneutralizerfalloffrange: 5
     rignosferatuneutralizeroptimalrange: 5
+    rigsetcryostormmaxmodules: 4
     rigsize: 3
     speedfactor: 1.0
     techlevel: 1
@@ -349,6 +364,7 @@ types:
     rigenergyturretdamagebonus: 5
     righiddenmissiledamagemultiplier: 1
     righiddenturretdamagemultiplier: 1
+    rigsetcryostormmaxmodules: 4
     rigsize: 1
     speedfactor: 1.0
     techlevel: 1
@@ -372,6 +388,7 @@ types:
     rigenergyturretdamagebonus: 5
     righiddenmissiledamagemultiplier: 1
     righiddenturretdamagemultiplier: 1
+    rigsetcryostormmaxmodules: 4
     rigsize: 2
     speedfactor: 1.0
     techlevel: 1
@@ -395,6 +412,7 @@ types:
     rigenergyturretdamagebonus: 5
     righiddenmissiledamagemultiplier: 1
     righiddenturretdamagemultiplier: 1
+    rigsetcryostormmaxmodules: 4
     rigsize: 3
     speedfactor: 1.0
     techlevel: 1
@@ -416,6 +434,7 @@ types:
     righiddenmissiledamagemultiplier: 1
     righiddenturretdamagemultiplier: 1
     righybridturretdamagebonus: 5
+    rigsetcryostormmaxmodules: 4
     rigsize: 1
     rigstasiswebresistance: -10
     rigtargetingrangepenalty: -60
@@ -439,6 +458,7 @@ types:
     righiddenmissiledamagemultiplier: 1
     righiddenturretdamagemultiplier: 1
     righybridturretdamagebonus: 5
+    rigsetcryostormmaxmodules: 4
     rigsize: 2
     rigstasiswebresistance: -10
     rigtargetingrangepenalty: -60
@@ -462,6 +482,7 @@ types:
     righiddenmissiledamagemultiplier: 1
     righiddenturretdamagemultiplier: 1
     righybridturretdamagebonus: 5
+    rigsetcryostormmaxmodules: 4
     rigsize: 3
     rigstasiswebresistance: -10
     rigtargetingrangepenalty: -60
@@ -490,6 +511,7 @@ types:
     rigdronecontrolrangepenalty: -60
     righiddenmissiledamagemultiplier: 1
     righiddenturretdamagemultiplier: 1
+    rigsetcryostormmaxmodules: 4
     rigsize: 1
     scanskillewstrengthbonus: 5.0
     speedfactor: 1.0
@@ -517,6 +539,7 @@ types:
     rigdronecontrolrangepenalty: -60
     righiddenmissiledamagemultiplier: 1
     righiddenturretdamagemultiplier: 1
+    rigsetcryostormmaxmodules: 4
     rigsize: 2
     scanskillewstrengthbonus: 5.0
     speedfactor: 1.0
@@ -544,6 +567,7 @@ types:
     rigdronecontrolrangepenalty: -60
     righiddenmissiledamagemultiplier: 1
     righiddenturretdamagemultiplier: 1
+    rigsetcryostormmaxmodules: 4
     rigsize: 3
     scanskillewstrengthbonus: 5.0
     speedfactor: 1.0
@@ -566,6 +590,7 @@ types:
     righiddenmissiledamagemultiplier: 1
     righiddenturretdamagemultiplier: 1
     rigprojectileturretdamagebonus: 5
+    rigsetcryostormmaxmodules: 4
     rigshieldarmorhullhitpointspenalty: -30
     rigsignatureradiusbonus: -10
     rigsize: 1
@@ -589,6 +614,7 @@ types:
     righiddenmissiledamagemultiplier: 1
     righiddenturretdamagemultiplier: 1
     rigprojectileturretdamagebonus: 5
+    rigsetcryostormmaxmodules: 4
     rigshieldarmorhullhitpointspenalty: -30
     rigsignatureradiusbonus: -10
     rigsize: 2
@@ -612,6 +638,7 @@ types:
     righiddenmissiledamagemultiplier: 1
     righiddenturretdamagemultiplier: 1
     rigprojectileturretdamagebonus: 5
+    rigsetcryostormmaxmodules: 4
     rigshieldarmorhullhitpointspenalty: -30
     rigsignatureradiusbonus: -10
     rigsize: 3
@@ -620,3 +647,89 @@ types:
     upgradecost: 250
     volume: 5.0
     warpsbonus: 5
+  98723:
+    drawback: 10
+    hp: 40.0
+    id: 98723
+    marketGroup: 3876
+    mass: 200.0
+    maxgroupfitted: 1
+    name: Medium Cryonic Synchronizer
+    portionSize: 1
+    published: true
+    radius: 100.0
+    rigcryostormoverloadbonus: 7.5
+    rigcryostormoverloadbonuspermodule: 3.75
+    righiddenmissiledamagemultiplier: 1
+    righiddenturretdamagemultiplier: 1
+    rigsetcryostormmaxmodules: 4
+    rigsize: 2
+    speedfactor: 1.0
+    techlevel: 1
+    upgradecost: 250
+    volume: 5.0
+  98724:
+    drawback: 10
+    hp: 40.0
+    id: 98724
+    marketGroup: 3877
+    mass: 200.0
+    maxgroupfitted: 1
+    name: Large Cryonic Synchronizer
+    portionSize: 1
+    published: true
+    radius: 100.0
+    rigcryostormoverloadbonus: 7.5
+    rigcryostormoverloadbonuspermodule: 3.75
+    righiddenmissiledamagemultiplier: 1
+    righiddenturretdamagemultiplier: 1
+    rigsetcryostormmaxmodules: 4
+    rigsize: 3
+    speedfactor: 1.0
+    techlevel: 1
+    upgradecost: 250
+    volume: 5.0
+  98725:
+    drawback: 10
+    hp: 40.0
+    id: 98725
+    marketGroup: 3876
+    mass: 200.0
+    maxgroupfitted: 1
+    name: Kattar's Modified Medium Cryonic Synchronizer
+    portionSize: 1
+    published: true
+    radius: 100.0
+    rigcryostormheatdamagebonus: -20
+    rigcryostormoverloadbonus: 12.5
+    rigcryostormoverloadbonuspermodule: 5.0
+    righiddenmissiledamagemultiplier: 1
+    righiddenturretdamagemultiplier: 1
+    rigsetcryostormmaxmodules: 4
+    rigsize: 2
+    speedfactor: 1.0
+    techlevel: 1
+    upgradecost: 250
+    volume: 5.0
+  98726:
+    drawback: 10
+    hp: 40.0
+    id: 98726
+    marketGroup: 3877
+    mass: 200.0
+    maxgroupfitted: 1
+    name: Kattar's Modified Large Cryonic Synchronizer
+    portionSize: 1
+    published: true
+    radius: 100.0
+    rigcryostormheatdamagebonus: -20
+    rigcryostormoverloadbonus: 12.5
+    rigcryostormoverloadbonuspermodule: 5.0
+    righiddenmissiledamagemultiplier: 1
+    righiddenturretdamagemultiplier: 1
+    rigsetcryostormmaxmodules: 4
+    rigsize: 3
+    speedfactor: 1.0
+    techlevel: 1
+    upgradecost: 250
+    volume: 5.0

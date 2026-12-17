@@ -41,7 +41,7 @@ public class InfomorphSystems
 
         @Override
         public int getGroupId() {
-            return  4824;
+            return 4824;
         }
 
         @Override

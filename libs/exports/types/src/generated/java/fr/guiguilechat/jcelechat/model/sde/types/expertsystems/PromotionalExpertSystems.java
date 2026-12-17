@@ -41,7 +41,7 @@ public class PromotionalExpertSystems
 
         @Override
         public int getGroupId() {
-            return  4098;
+            return 4098;
         }
 
         @Override

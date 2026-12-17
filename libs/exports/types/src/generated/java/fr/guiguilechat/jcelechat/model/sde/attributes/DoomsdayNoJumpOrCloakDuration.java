@@ -13,7 +13,7 @@ public class DoomsdayNoJumpOrCloakDuration
 
     @Override
     public int getId() {
-        return  2427;
+        return 2427;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DoomsdayNoJumpOrCloakDuration
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

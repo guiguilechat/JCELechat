@@ -13,7 +13,7 @@ public class NpcRemoteShieldBoostDuration
 
     @Override
     public int getId() {
-        return  1458;
+        return 1458;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class NpcRemoteShieldBoostDuration
 
     @Override
     public Number getDefaultValue() {
-        return  20000.0;
+        return 20000.0;
     }
 
     @Override

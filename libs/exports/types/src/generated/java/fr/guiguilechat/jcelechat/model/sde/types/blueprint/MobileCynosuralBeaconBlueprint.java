@@ -34,7 +34,7 @@ public class MobileCynosuralBeaconBlueprint
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1955 :
+            case 1955:
             {
                 return industryblueprintrank;
             }
@@ -68,7 +68,7 @@ public class MobileCynosuralBeaconBlueprint
 
         @Override
         public int getGroupId() {
-            return  4095;
+            return 4095;
         }
 
         @Override

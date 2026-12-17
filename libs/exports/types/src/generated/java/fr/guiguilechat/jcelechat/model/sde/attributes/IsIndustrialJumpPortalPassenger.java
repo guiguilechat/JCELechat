@@ -13,7 +13,7 @@ public class IsIndustrialJumpPortalPassenger
 
     @Override
     public int getId() {
-        return  3325;
+        return 3325;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class IsIndustrialJumpPortalPassenger
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

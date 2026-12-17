@@ -203,87 +203,87 @@ public class MobilePhaseAnchor
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  267 :
+            case 267:
             {
                 return armoremdamageresonance;
             }
-            case  268 :
+            case 268:
             {
                 return armorexplosivedamageresonance;
             }
-            case  269 :
+            case 269:
             {
                 return armorkineticdamageresonance;
             }
-            case  270 :
+            case 270:
             {
                 return armorthermaldamageresonance;
             }
-            case  524 :
+            case 524:
             {
                 return armoruniformity;
             }
-            case  113 :
+            case 113:
             {
                 return emdamageresonance;
             }
-            case  111 :
+            case 111:
             {
                 return explosivedamageresonance;
             }
-            case  109 :
+            case 109:
             {
                 return kineticdamageresonance;
             }
-            case  633 :
+            case 633:
             {
                 return metalevelold;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  211 :
+            case 211:
             {
                 return scangravimetricstrength;
             }
-            case  210 :
+            case 210:
             {
                 return scanmagnetometricstrength;
             }
-            case  208 :
+            case 208:
             {
                 return scanradarstrength;
             }
-            case  271 :
+            case 271:
             {
                 return shieldemdamageresonance;
             }
-            case  272 :
+            case 272:
             {
                 return shieldexplosivedamageresonance;
             }
-            case  273 :
+            case 273:
             {
                 return shieldkineticdamageresonance;
             }
-            case  274 :
+            case 274:
             {
                 return shieldthermaldamageresonance;
             }
-            case  484 :
+            case 484:
             {
                 return shielduniformity;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
-            case  110 :
+            case 110:
             {
                 return thermaldamageresonance;
             }
@@ -317,7 +317,7 @@ public class MobilePhaseAnchor
 
         @Override
         public int getGroupId() {
-            return  4913;
+            return 4913;
         }
 
         @Override

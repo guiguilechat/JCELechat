@@ -234,103 +234,103 @@ public class DefensiveSubsystem
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1159 :
+            case 1159:
             {
                 return armorhpbonusadd;
             }
-            case  482 :
+            case 482:
             {
                 return capacitorcapacity;
             }
-            case  2689 :
+            case 2689:
             {
                 return cargocapacityadd;
             }
-            case  649 :
+            case 649:
             {
                 return cloakingcpuneedbonus;
             }
-            case  1871 :
+            case 1871:
             {
                 return covertcloakcpupenalty;
             }
-            case  1034 :
+            case 1034:
             {
                 return covertopsandreconopscloakmoduledelay;
             }
-            case  3322 :
+            case 3322:
             {
                 return isblackopsjumpconduitpassenger;
             }
-            case  3320 :
+            case 3320:
             {
                 return isblackopsjumpportalpassenger;
             }
-            case  263 :
+            case 263:
             {
                 return shieldcapacity;
             }
-            case  552 :
+            case 552:
             {
                 return signatureradius;
             }
-            case  2688 :
+            case 2688:
             {
                 return structurehpbonusadd;
             }
-            case  1433 :
+            case 1433:
             {
                 return subsystembonusamarrdefensive;
             }
-            case  1507 :
+            case 1507:
             {
                 return subsystembonusamarrdefensive2;
             }
-            case  2680 :
+            case 2680:
             {
                 return subsystembonusamarrdefensive3;
             }
-            case  1443 :
+            case 1443:
             {
                 return subsystembonuscaldaridefensive;
             }
-            case  1516 :
+            case 1516:
             {
                 return subsystembonuscaldaridefensive2;
             }
-            case  2682 :
+            case 2682:
             {
                 return subsystembonuscaldaridefensive3;
             }
-            case  1438 :
+            case 1438:
             {
                 return subsystembonusgallentedefensive;
             }
-            case  1517 :
+            case 1517:
             {
                 return subsystembonusgallentedefensive2;
             }
-            case  2684 :
+            case 2684:
             {
                 return subsystembonusgallentedefensive3;
             }
-            case  3328 :
+            case 3328:
             {
                 return subsystembonusmassaddition;
             }
-            case  1448 :
+            case 1448:
             {
                 return subsystembonusminmatardefensive;
             }
-            case  1526 :
+            case 1526:
             {
                 return subsystembonusminmatardefensive2;
             }
-            case  2686 :
+            case 2686:
             {
                 return subsystembonusminmatardefensive3;
             }
-            case  1918 :
+            case 1918:
             {
                 return virusstrengthbonus;
             }
@@ -364,7 +364,7 @@ public class DefensiveSubsystem
 
         @Override
         public int getGroupId() {
-            return  954;
+            return 954;
         }
 
         @Override

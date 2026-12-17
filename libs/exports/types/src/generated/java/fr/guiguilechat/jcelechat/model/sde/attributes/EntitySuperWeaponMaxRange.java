@@ -13,7 +13,7 @@ public class EntitySuperWeaponMaxRange
 
     @Override
     public int getId() {
-        return  2046;
+        return 2046;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntitySuperWeaponMaxRange
 
     @Override
     public Number getDefaultValue() {
-        return  250000.0;
+        return 250000.0;
     }
 
     @Override

@@ -361,10 +361,10 @@ public class LightFighter
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -420,179 +420,179 @@ public class LightFighter
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  2227 :
+            case 2227:
             {
                 return fighterabilityattackmissiledamageem;
             }
-            case  2230 :
+            case 2230:
             {
                 return fighterabilityattackmissiledamageexp;
             }
-            case  2229 :
+            case 2229:
             {
                 return fighterabilityattackmissiledamagekin;
             }
-            case  2226 :
+            case 2226:
             {
                 return fighterabilityattackmissiledamagemultiplier;
             }
-            case  2228 :
+            case 2228:
             {
                 return fighterabilityattackmissiledamagetherm;
             }
-            case  2233 :
+            case 2233:
             {
                 return fighterabilityattackmissileduration;
             }
-            case  2234 :
+            case 2234:
             {
                 return fighterabilityattackmissileexplosionradius;
             }
-            case  2235 :
+            case 2235:
             {
                 return fighterabilityattackmissileexplosionvelocity;
             }
-            case  2237 :
+            case 2237:
             {
                 return fighterabilityattackmissilerangefalloff;
             }
-            case  2236 :
+            case 2236:
             {
                 return fighterabilityattackmissilerangeoptimal;
             }
-            case  2231 :
+            case 2231:
             {
                 return fighterabilityattackmissilereductionfactor;
             }
-            case  2232 :
+            case 2232:
             {
                 return fighterabilityattackmissilereductionsensitivity;
             }
-            case  2123 :
+            case 2123:
             {
                 return fighterabilityevasivemaneuversduration;
             }
-            case  2118 :
+            case 2118:
             {
                 return fighterabilityevasivemaneuversemresonance;
             }
-            case  2121 :
+            case 2121:
             {
                 return fighterabilityevasivemaneuversexpresonance;
             }
-            case  2120 :
+            case 2120:
             {
                 return fighterabilityevasivemaneuverskinresonance;
             }
-            case  2225 :
+            case 2225:
             {
                 return fighterabilityevasivemaneuverssignatureradiusbonus;
             }
-            case  2224 :
+            case 2224:
             {
                 return fighterabilityevasivemaneuversspeedbonus;
             }
-            case  2119 :
+            case 2119:
             {
                 return fighterabilityevasivemaneuversthermresonance;
             }
-            case  2131 :
+            case 2131:
             {
                 return fighterabilitymissilesdamageem;
             }
-            case  2134 :
+            case 2134:
             {
                 return fighterabilitymissilesdamageexp;
             }
-            case  2133 :
+            case 2133:
             {
                 return fighterabilitymissilesdamagekin;
             }
-            case  2130 :
+            case 2130:
             {
                 return fighterabilitymissilesdamagemultiplier;
             }
-            case  2127 :
+            case 2127:
             {
                 return fighterabilitymissilesdamagereductionfactor;
             }
-            case  2128 :
+            case 2128:
             {
                 return fighterabilitymissilesdamagereductionsensitivity;
             }
-            case  2132 :
+            case 2132:
             {
                 return fighterabilitymissilesdamagetherm;
             }
-            case  2182 :
+            case 2182:
             {
                 return fighterabilitymissilesduration;
             }
-            case  2125 :
+            case 2125:
             {
                 return fighterabilitymissilesexplosionradius;
             }
-            case  2126 :
+            case 2126:
             {
                 return fighterabilitymissilesexplosionvelocity;
             }
-            case  2149 :
+            case 2149:
             {
                 return fighterabilitymissilesrange;
             }
-            case  2170 :
+            case 2170:
             {
                 return fighterabilitymissilesresistanceid;
             }
-            case  2238 :
+            case 2238:
             {
                 return fighterabilitytackleduration;
             }
-            case  2239 :
+            case 2239:
             {
                 return fighterabilitytacklerange;
             }
-            case  2425 :
+            case 2425:
             {
                 return fighterabilitytacklewarpdisruptionpointstrength;
             }
-            case  2242 :
+            case 2242:
             {
                 return fighterabilitytacklewebspeedpenalty;
             }
-            case  2243 :
+            case 2243:
             {
                 return fighterabilitytacklewebspeedpenaltyinterim;
             }
-            case  2212 :
+            case 2212:
             {
                 return fightersquadronislight;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  184 :
+            case 184:
             {
                 return requiredskill3;
             }
-            case  279 :
+            case 279:
             {
                 return requiredskill3level;
             }
@@ -626,7 +626,7 @@ public class LightFighter
 
         @Override
         public int getGroupId() {
-            return  1652;
+            return 1652;
         }
 
         @Override

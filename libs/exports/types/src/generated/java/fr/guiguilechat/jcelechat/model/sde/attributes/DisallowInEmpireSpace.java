@@ -13,7 +13,7 @@ public class DisallowInEmpireSpace
 
     @Override
     public int getId() {
-        return  1074;
+        return 1074;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DisallowInEmpireSpace
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

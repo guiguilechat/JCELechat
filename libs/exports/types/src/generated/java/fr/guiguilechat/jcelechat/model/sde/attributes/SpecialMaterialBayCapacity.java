@@ -13,7 +13,7 @@ public class SpecialMaterialBayCapacity
 
     @Override
     public int getId() {
-        return  1770;
+        return 1770;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SpecialMaterialBayCapacity
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

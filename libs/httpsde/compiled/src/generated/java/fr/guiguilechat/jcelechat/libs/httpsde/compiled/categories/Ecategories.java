@@ -6,7 +6,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.icons.Eicons;
 public class Ecategories
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/categories.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261217T111834Z/categories.schema.json";
     /**
      * PK field
      */

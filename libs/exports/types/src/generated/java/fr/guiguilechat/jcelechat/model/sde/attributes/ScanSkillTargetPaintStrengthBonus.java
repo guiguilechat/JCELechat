@@ -13,7 +13,7 @@ public class ScanSkillTargetPaintStrengthBonus
 
     @Override
     public int getId() {
-        return  832;
+        return 832;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ScanSkillTargetPaintStrengthBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -10,7 +10,7 @@ public class ModuleAberrantDroneNavigationComputerBonusEffect
 
     @Override
     public int getId() {
-        return  6483;
+        return 6483;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ModuleAberrantDroneNavigationComputerBonusEffect
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

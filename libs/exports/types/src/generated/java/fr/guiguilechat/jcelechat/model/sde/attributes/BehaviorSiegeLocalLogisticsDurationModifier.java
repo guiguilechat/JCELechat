@@ -13,7 +13,7 @@ public class BehaviorSiegeLocalLogisticsDurationModifier
 
     @Override
     public int getId() {
-        return  2648;
+        return 2648;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorSiegeLocalLogisticsDurationModifier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

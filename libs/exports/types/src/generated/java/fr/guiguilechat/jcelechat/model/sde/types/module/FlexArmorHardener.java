@@ -128,10 +128,10 @@ public class FlexArmorHardener
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -216,95 +216,95 @@ public class FlexArmorHardener
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  604 :
+            case 604:
             {
                 return chargegroup1;
             }
-            case  128 :
+            case 128:
             {
                 return chargesize;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  984 :
+            case 984:
             {
                 return emdamageresistancebonus;
             }
-            case  985 :
+            case 985:
             {
                 return explosivedamageresistancebonus;
             }
-            case  1180 :
+            case 1180:
             {
                 return heatabsorbtionratemodifier;
             }
-            case  1211 :
+            case 1211:
             {
                 return heatdamage;
             }
-            case  986 :
+            case 986:
             {
                 return kineticdamageresistancebonus;
             }
-            case  1544 :
+            case 1544:
             {
                 return maxgroupfitted;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  1208 :
+            case 1208:
             {
                 return overloadhardeningbonus;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  1795 :
+            case 1795:
             {
                 return reloadtime;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  1212 :
+            case 1212:
             {
                 return requiredthermodynamicsskill;
             }
-            case  6372 :
+            case 6372:
             {
                 return rigsetdarkbloodmodule;
             }
-            case  6375 :
+            case 6375:
             {
                 return rigsetshadowserpentismodule;
             }
-            case  987 :
+            case 987:
             {
                 return thermaldamageresistancebonus;
             }
@@ -338,7 +338,7 @@ public class FlexArmorHardener
 
         @Override
         public int getGroupId() {
-            return  1699;
+            return 1699;
         }
 
         @Override

@@ -13,7 +13,7 @@ public class DoomsdayEnergyNeutResistanceID
 
     @Override
     public int getId() {
-        return  2609;
+        return 2609;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DoomsdayEnergyNeutResistanceID
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

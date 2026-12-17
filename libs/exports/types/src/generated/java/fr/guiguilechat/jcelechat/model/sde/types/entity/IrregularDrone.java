@@ -27,6 +27,10 @@ import fr.guiguilechat.jcelechat.model.sde.attributes.ArmorHP;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ArmorKineticDamageResonance;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ArmorThermalDamageResonance;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ArmorUniformity;
+import fr.guiguilechat.jcelechat.model.sde.attributes.BehaviorWebifierDischarge;
+import fr.guiguilechat.jcelechat.model.sde.attributes.BehaviorWebifierDuration;
+import fr.guiguilechat.jcelechat.model.sde.attributes.BehaviorWebifierFalloff;
+import fr.guiguilechat.jcelechat.model.sde.attributes.BehaviorWebifierRange;
 import fr.guiguilechat.jcelechat.model.sde.attributes.CapacitorCapacity;
 import fr.guiguilechat.jcelechat.model.sde.attributes.DamageMultiplier;
 import fr.guiguilechat.jcelechat.model.sde.attributes.DisallowAssistance;
@@ -92,6 +96,7 @@ import fr.guiguilechat.jcelechat.model.sde.attributes.ShieldThermalDamageResonan
 import fr.guiguilechat.jcelechat.model.sde.attributes.ShieldUniformity;
 import fr.guiguilechat.jcelechat.model.sde.attributes.SignatureRadius;
 import fr.guiguilechat.jcelechat.model.sde.attributes.Speed;
+import fr.guiguilechat.jcelechat.model.sde.attributes.SpeedFactor;
 import fr.guiguilechat.jcelechat.model.sde.attributes.StructureUniformity;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ThermalDamage;
 import fr.guiguilechat.jcelechat.model.sde.attributes.ThermalDamageResonance;
@@ -196,6 +201,34 @@ public class IrregularDrone
     @DefaultRealValue(0.0)
     public double armoruniformity;
     /**
+     * 
+     */
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultRealValue(0.0)
+    public double behaviorwebifierdischarge;
+    /**
+     * 
+     */
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultRealValue(0.0)
+    public double behaviorwebifierduration;
+    /**
+     * 
+     */
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int behaviorwebifierfalloff;
+    /**
+     * 
+     */
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultRealValue(0.0)
+    public double behaviorwebifierrange;
+    /**
      * Capacitor capacity
      */
     @HighIsGood(true)
@@ -259,9 +292,9 @@ public class IrregularDrone
     @DefaultIntValue(15000)
     public int entityattackrange;
     /**
-     *  0: white (default)
-     *  1: red (hostile NPC)
-     *  2: blue (Neutral NPC)
+     * 0: white (default)
+     * 1: red (hostile NPC)
+     * 2: blue (Neutral NPC)
      */
     @HighIsGood(true)
     @Stackable(true)
@@ -654,6 +687,13 @@ public class IrregularDrone
     @DefaultRealValue(0.0)
     public double speed;
     /**
+     * Factor by which topspeed increases.
+     */
+    @HighIsGood(true)
+    @Stackable(false)
+    @DefaultRealValue(1.0)
+    public double speedfactor;
+    /**
      * DO NOT MESS WITH
      */
     @HighIsGood(true)
@@ -681,337 +721,357 @@ public class IrregularDrone
     @Stackable(false)
     @DefaultRealValue(0.0)
     public double trackingspeed;
-    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {MissileEntityVelocityMultiplier.INSTANCE, MissileEntityFlightTimeMultiplier.INSTANCE, ShieldCapacity.INSTANCE, Hp.INSTANCE, ArmorHP.INSTANCE, ArmorEmDamageResonance.INSTANCE, ArmorExplosiveDamageResonance.INSTANCE, ArmorUniformity.INSTANCE, ArmorKineticDamageResonance.INSTANCE, StructureUniformity.INSTANCE, FighterAbilityAntiFighterMissileResistance.INSTANCE, ArmorThermalDamageResonance.INSTANCE, ShieldEmDamageResonance.INSTANCE, ShieldExplosiveDamageResonance.INSTANCE, ShieldKineticDamageResonance.INSTANCE, ShieldThermalDamageResonance.INSTANCE, EntityChaseMaxDistance.INSTANCE, Falloff.INSTANCE, EntityStrength.INSTANCE, EntityBracketColour.INSTANCE, TrackingSpeed.INSTANCE, EntityFlyRange.INSTANCE, MaxVelocity.INSTANCE, SignatureRadius.INSTANCE, EntityFactionLoss.INSTANCE, Speed.INSTANCE, EntitySecurityMaxGain.INSTANCE, ScanResolution.INSTANCE, MaxRange.INSTANCE, RechargeRate.INSTANCE, AIIgnoreDronesBelowSignatureRadius.INSTANCE, DamageMultiplier.INSTANCE, MaxLockedTargets.INSTANCE, MaxAttackTargets.INSTANCE, EntityChaseMaxDelay.INSTANCE, EntityChaseMaxDelayChance.INSTANCE, EntityChaseMaxDuration.INSTANCE, Agility.INSTANCE, EntityChaseMaxDurationChance.INSTANCE, EntityEquipmentMin.INSTANCE, Duration.INSTANCE, EntityEquipmentMax.INSTANCE, ScanSpeed.INSTANCE, ScanRadarStrength.INSTANCE, EntityEquipmentGroupMax.INSTANCE, ScanLadarStrength.INSTANCE, ScanMagnetometricStrength.INSTANCE, EntityReactionFactor.INSTANCE, ScanGravimetricStrength.INSTANCE, MissileDamageMultiplier.INSTANCE, DisallowAssistance.INSTANCE, PropulsionGraphicID.INSTANCE, EntityAttackDelayMin.INSTANCE, EntityAttackDelayMax.INSTANCE, ShieldRechargeRate.INSTANCE, EntityKillBounty.INSTANCE, CapacitorCapacity.INSTANCE, NpcBehaviorMaximumCombatOrbitRange.INSTANCE, ShieldUniformity.INSTANCE, EntityOverviewShipGroupId.INSTANCE, OptimalSigRadius.INSTANCE, KineticDamageResonance.INSTANCE, ThermalDamageResonance.INSTANCE, ExplosiveDamageResonance.INSTANCE, AIShouldUseTargetSwitching.INSTANCE, EntityDefenderChance.INSTANCE, EmDamageResonance.INSTANCE, EmDamage.INSTANCE, AIShouldUseSignatureRadius.INSTANCE, AIChanceToNotTargetSwitch.INSTANCE, ExplosiveDamage.INSTANCE, AIShouldUseEffectMultiplier.INSTANCE, KineticDamage.INSTANCE, GfxTurretID.INSTANCE, ThermalDamage.INSTANCE, GfxBoosterID.INSTANCE, EntityAttackRange.INSTANCE, AITankingModifierDrone.INSTANCE, EntityLootCountMin.INSTANCE, EntityLootCountMax.INSTANCE, EntitySecurityStatusKillBonus.INSTANCE, EntityCruiseSpeed.INSTANCE })));
+    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {MissileEntityVelocityMultiplier.INSTANCE, MissileEntityFlightTimeMultiplier.INSTANCE, ShieldCapacity.INSTANCE, Hp.INSTANCE, ArmorHP.INSTANCE, ArmorEmDamageResonance.INSTANCE, ArmorExplosiveDamageResonance.INSTANCE, ArmorUniformity.INSTANCE, ArmorKineticDamageResonance.INSTANCE, StructureUniformity.INSTANCE, FighterAbilityAntiFighterMissileResistance.INSTANCE, ArmorThermalDamageResonance.INSTANCE, ShieldEmDamageResonance.INSTANCE, ShieldExplosiveDamageResonance.INSTANCE, ShieldKineticDamageResonance.INSTANCE, ShieldThermalDamageResonance.INSTANCE, SpeedFactor.INSTANCE, EntityChaseMaxDistance.INSTANCE, Falloff.INSTANCE, EntityStrength.INSTANCE, EntityBracketColour.INSTANCE, TrackingSpeed.INSTANCE, EntityFlyRange.INSTANCE, MaxVelocity.INSTANCE, SignatureRadius.INSTANCE, EntityFactionLoss.INSTANCE, Speed.INSTANCE, EntitySecurityMaxGain.INSTANCE, ScanResolution.INSTANCE, MaxRange.INSTANCE, RechargeRate.INSTANCE, AIIgnoreDronesBelowSignatureRadius.INSTANCE, DamageMultiplier.INSTANCE, MaxLockedTargets.INSTANCE, MaxAttackTargets.INSTANCE, BehaviorWebifierDuration.INSTANCE, EntityChaseMaxDelay.INSTANCE, BehaviorWebifierRange.INSTANCE, EntityChaseMaxDelayChance.INSTANCE, BehaviorWebifierFalloff.INSTANCE, EntityChaseMaxDuration.INSTANCE, Agility.INSTANCE, BehaviorWebifierDischarge.INSTANCE, EntityChaseMaxDurationChance.INSTANCE, EntityEquipmentMin.INSTANCE, Duration.INSTANCE, EntityEquipmentMax.INSTANCE, ScanSpeed.INSTANCE, ScanRadarStrength.INSTANCE, EntityEquipmentGroupMax.INSTANCE, ScanLadarStrength.INSTANCE, ScanMagnetometricStrength.INSTANCE, EntityReactionFactor.INSTANCE, ScanGravimetricStrength.INSTANCE, MissileDamageMultiplier.INSTANCE, DisallowAssistance.INSTANCE, PropulsionGraphicID.INSTANCE, EntityAttackDelayMin.INSTANCE, EntityAttackDelayMax.INSTANCE, ShieldRechargeRate.INSTANCE, EntityKillBounty.INSTANCE, CapacitorCapacity.INSTANCE, NpcBehaviorMaximumCombatOrbitRange.INSTANCE, ShieldUniformity.INSTANCE, EntityOverviewShipGroupId.INSTANCE, OptimalSigRadius.INSTANCE, KineticDamageResonance.INSTANCE, ThermalDamageResonance.INSTANCE, ExplosiveDamageResonance.INSTANCE, AIShouldUseTargetSwitching.INSTANCE, EntityDefenderChance.INSTANCE, EmDamageResonance.INSTANCE, EmDamage.INSTANCE, AIShouldUseSignatureRadius.INSTANCE, AIChanceToNotTargetSwitch.INSTANCE, ExplosiveDamage.INSTANCE, AIShouldUseEffectMultiplier.INSTANCE, KineticDamage.INSTANCE, GfxTurretID.INSTANCE, ThermalDamage.INSTANCE, GfxBoosterID.INSTANCE, EntityAttackRange.INSTANCE, AITankingModifierDrone.INSTANCE, EntityLootCountMin.INSTANCE, EntityLootCountMax.INSTANCE, EntitySecurityStatusKillBonus.INSTANCE, EntityCruiseSpeed.INSTANCE })));
     public static final IrregularDrone.MetaGroup METAGROUP = new IrregularDrone.MetaGroup();
 
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1651 :
+            case 1651:
             {
                 return aichancetonottargetswitch;
             }
-            case  1855 :
+            case 1855:
             {
                 return aiignoredronesbelowsignatureradius;
             }
-            case  1652 :
+            case 1652:
             {
                 return aishoulduseeffectmultiplier;
             }
-            case  1650 :
+            case 1650:
             {
                 return aishouldusesignatureradius;
             }
-            case  1648 :
+            case 1648:
             {
                 return aishouldusetargetswitching;
             }
-            case  1656 :
+            case 1656:
             {
                 return aitankingmodifierdrone;
             }
-            case  70 :
+            case 70:
             {
                 return agility;
             }
-            case  267 :
+            case 267:
             {
                 return armoremdamageresonance;
             }
-            case  268 :
+            case 268:
             {
                 return armorexplosivedamageresonance;
             }
-            case  265 :
+            case 265:
             {
                 return armorhp;
             }
-            case  269 :
+            case 269:
             {
                 return armorkineticdamageresonance;
             }
-            case  270 :
+            case 270:
             {
                 return armorthermaldamageresonance;
             }
-            case  524 :
+            case 524:
             {
                 return armoruniformity;
             }
-            case  482 :
+            case 2502:
+            {
+                return behaviorwebifierdischarge;
+            }
+            case 2499:
+            {
+                return behaviorwebifierduration;
+            }
+            case 2501:
+            {
+                return behaviorwebifierfalloff;
+            }
+            case 2500:
+            {
+                return behaviorwebifierrange;
+            }
+            case 482:
             {
                 return capacitorcapacity;
             }
-            case  64 :
+            case 64:
             {
                 return damagemultiplier;
             }
-            case  854 :
+            case 854:
             {
                 return disallowassistance;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  114 :
+            case 114:
             {
                 return emdamage;
             }
-            case  113 :
+            case 113:
             {
                 return emdamageresonance;
             }
-            case  476 :
+            case 476:
             {
                 return entityattackdelaymax;
             }
-            case  475 :
+            case 475:
             {
                 return entityattackdelaymin;
             }
-            case  247 :
+            case 247:
             {
                 return entityattackrange;
             }
-            case  798 :
+            case 798:
             {
                 return entitybracketcolour;
             }
-            case  580 :
+            case 580:
             {
                 return entitychasemaxdelay;
             }
-            case  581 :
+            case 581:
             {
                 return entitychasemaxdelaychance;
             }
-            case  665 :
+            case 665:
             {
                 return entitychasemaxdistance;
             }
-            case  582 :
+            case 582:
             {
                 return entitychasemaxduration;
             }
-            case  583 :
+            case 583:
             {
                 return entitychasemaxdurationchance;
             }
-            case  508 :
+            case 508:
             {
                 return entitycruisespeed;
             }
-            case  497 :
+            case 497:
             {
                 return entitydefenderchance;
             }
-            case  465 :
+            case 465:
             {
                 return entityequipmentgroupmax;
             }
-            case  457 :
+            case 457:
             {
                 return entityequipmentmax;
             }
-            case  456 :
+            case 456:
             {
                 return entityequipmentmin;
             }
-            case  562 :
+            case 562:
             {
                 return entityfactionloss;
             }
-            case  416 :
+            case 416:
             {
                 return entityflyrange;
             }
-            case  481 :
+            case 481:
             {
                 return entitykillbounty;
             }
-            case  251 :
+            case 251:
             {
                 return entitylootcountmax;
             }
-            case  250 :
+            case 250:
             {
                 return entitylootcountmin;
             }
-            case  1766 :
+            case 1766:
             {
                 return entityoverviewshipgroupid;
             }
-            case  466 :
+            case 466:
             {
                 return entityreactionfactor;
             }
-            case  563 :
+            case 563:
             {
                 return entitysecuritymaxgain;
             }
-            case  252 :
+            case 252:
             {
                 return entitysecuritystatuskillbonus;
             }
-            case  542 :
+            case 542:
             {
                 return entitystrength;
             }
-            case  116 :
+            case 116:
             {
                 return explosivedamage;
             }
-            case  111 :
+            case 111:
             {
                 return explosivedamageresonance;
             }
-            case  158 :
+            case 158:
             {
                 return falloff;
             }
-            case  2189 :
+            case 2189:
             {
                 return fighterabilityantifightermissileresistance;
             }
-            case  246 :
+            case 246:
             {
                 return gfxboosterid;
             }
-            case  245 :
+            case 245:
             {
                 return gfxturretid;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  117 :
+            case 117:
             {
                 return kineticdamage;
             }
-            case  109 :
+            case 109:
             {
                 return kineticdamageresonance;
             }
-            case  193 :
+            case 193:
             {
                 return maxattacktargets;
             }
-            case  192 :
+            case 192:
             {
                 return maxlockedtargets;
             }
-            case  54 :
+            case 54:
             {
                 return maxrange;
             }
-            case  37 :
+            case 37:
             {
                 return maxvelocity;
             }
-            case  212 :
+            case 212:
             {
                 return missiledamagemultiplier;
             }
-            case  646 :
+            case 646:
             {
                 return missileentityflighttimemultiplier;
             }
-            case  645 :
+            case 645:
             {
                 return missileentityvelocitymultiplier;
             }
-            case  2786 :
+            case 2786:
             {
                 return npcbehaviormaximumcombatorbitrange;
             }
-            case  620 :
+            case 620:
             {
                 return optimalsigradius;
             }
-            case  217 :
+            case 217:
             {
                 return propulsiongraphicid;
             }
-            case  55 :
+            case 55:
             {
                 return rechargerate;
             }
-            case  211 :
+            case 211:
             {
                 return scangravimetricstrength;
             }
-            case  209 :
+            case 209:
             {
                 return scanladarstrength;
             }
-            case  210 :
+            case 210:
             {
                 return scanmagnetometricstrength;
             }
-            case  208 :
+            case 208:
             {
                 return scanradarstrength;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  79 :
+            case 79:
             {
                 return scanspeed;
             }
-            case  263 :
+            case 263:
             {
                 return shieldcapacity;
             }
-            case  271 :
+            case 271:
             {
                 return shieldemdamageresonance;
             }
-            case  272 :
+            case 272:
             {
                 return shieldexplosivedamageresonance;
             }
-            case  273 :
+            case 273:
             {
                 return shieldkineticdamageresonance;
             }
-            case  479 :
+            case 479:
             {
                 return shieldrechargerate;
             }
-            case  274 :
+            case 274:
             {
                 return shieldthermaldamageresonance;
             }
-            case  484 :
+            case 484:
             {
                 return shielduniformity;
             }
-            case  552 :
+            case 552:
             {
                 return signatureradius;
             }
-            case  51 :
+            case 51:
             {
                 return speed;
             }
-            case  525 :
+            case 20:
+            {
+                return speedfactor;
+            }
+            case 525:
             {
                 return structureuniformity;
             }
-            case  118 :
+            case 118:
             {
                 return thermaldamage;
             }
-            case  110 :
+            case 110:
             {
                 return thermaldamageresonance;
             }
-            case  160 :
+            case 160:
             {
                 return trackingspeed;
             }
@@ -1045,7 +1105,7 @@ public class IrregularDrone
 
         @Override
         public int getGroupId() {
-            return  1452;
+            return 1452;
         }
 
         @Override

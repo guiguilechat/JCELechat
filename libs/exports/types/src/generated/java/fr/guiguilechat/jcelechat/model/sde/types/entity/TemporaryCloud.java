@@ -83,31 +83,31 @@ public class TemporaryCloud
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  545 :
+            case 545:
             {
                 return cloudduration;
             }
-            case  544 :
+            case 544:
             {
                 return cloudeffectdelay;
             }
-            case  854 :
+            case 854:
             {
                 return disallowassistance;
             }
-            case  114 :
+            case 114:
             {
                 return emdamage;
             }
-            case  116 :
+            case 116:
             {
                 return explosivedamage;
             }
-            case  117 :
+            case 117:
             {
                 return kineticdamage;
             }
-            case  118 :
+            case 118:
             {
                 return thermaldamage;
             }
@@ -141,7 +141,7 @@ public class TemporaryCloud
 
         @Override
         public int getGroupId() {
-            return  335;
+            return 335;
         }
 
         @Override

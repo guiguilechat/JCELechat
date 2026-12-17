@@ -13,7 +13,7 @@ public class BehaviorEnergyNeutralizerDischarge
 
     @Override
     public int getId() {
-        return  2522;
+        return 2522;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorEnergyNeutralizerDischarge
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

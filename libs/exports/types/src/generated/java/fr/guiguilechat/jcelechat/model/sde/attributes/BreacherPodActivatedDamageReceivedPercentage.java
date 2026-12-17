@@ -10,7 +10,7 @@ public class BreacherPodActivatedDamageReceivedPercentage
 
     @Override
     public int getId() {
-        return  6257;
+        return 6257;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class BreacherPodActivatedDamageReceivedPercentage
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

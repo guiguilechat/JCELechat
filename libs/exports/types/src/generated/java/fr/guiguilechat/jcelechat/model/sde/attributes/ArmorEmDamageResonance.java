@@ -13,7 +13,7 @@ public class ArmorEmDamageResonance
 
     @Override
     public int getId() {
-        return  267;
+        return 267;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ArmorEmDamageResonance
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

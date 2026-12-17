@@ -13,7 +13,7 @@ public class MineralNeedResearchBonus
 
     @Override
     public int getId() {
-        return  468;
+        return 468;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MineralNeedResearchBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

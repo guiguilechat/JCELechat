@@ -119,43 +119,43 @@ public class OrbitalConstructionPlatform
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  556 :
+            case 556:
             {
                 return anchoringdelay;
             }
-            case  1771 :
+            case 1771:
             {
                 return constructiontype;
             }
-            case  872 :
+            case 872:
             {
                 return disallowoffensivemodifiers;
             }
-            case  715 :
+            case 715:
             {
                 return maxoperationaldistance;
             }
-            case  716 :
+            case 716:
             {
                 return maxoperationalusers;
             }
-            case  677 :
+            case 677:
             {
                 return onliningdelay;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  1770 :
+            case 1770:
             {
                 return specialmaterialbaycapacity;
             }
-            case  676 :
+            case 676:
             {
                 return unanchoringdelay;
             }
@@ -189,7 +189,7 @@ public class OrbitalConstructionPlatform
 
         @Override
         public int getGroupId() {
-            return  1106;
+            return 1106;
         }
 
         @Override

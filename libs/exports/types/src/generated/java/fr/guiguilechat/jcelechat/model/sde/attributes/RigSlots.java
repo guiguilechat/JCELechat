@@ -13,7 +13,7 @@ public class RigSlots
 
     @Override
     public int getId() {
-        return  1137;
+        return 1137;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RigSlots
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

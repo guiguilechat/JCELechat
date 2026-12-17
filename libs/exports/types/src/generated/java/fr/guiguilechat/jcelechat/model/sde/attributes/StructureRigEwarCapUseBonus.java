@@ -13,7 +13,7 @@ public class StructureRigEwarCapUseBonus
 
     @Override
     public int getId() {
-        return  2442;
+        return 2442;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class StructureRigEwarCapUseBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

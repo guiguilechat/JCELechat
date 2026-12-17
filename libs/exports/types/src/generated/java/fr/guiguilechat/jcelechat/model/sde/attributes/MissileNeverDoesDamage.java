@@ -13,7 +13,7 @@ public class MissileNeverDoesDamage
 
     @Override
     public int getId() {
-        return  1075;
+        return 1075;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MissileNeverDoesDamage
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

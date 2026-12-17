@@ -13,7 +13,7 @@ public class BehaviorMicroWarpDriveDuration
 
     @Override
     public int getId() {
-        return  2615;
+        return 2615;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorMicroWarpDriveDuration
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

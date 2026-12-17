@@ -105,3 +105,11 @@ types:
     published: true
     techlevel: 1
     volume: 0.01
+  98767:
+    id: 98767
+    industryblueprintrank: 6.0
+    name: Cryonic Sensor Booster Blueprint
+    portionSize: 1
+    published: true
+    techlevel: 1
+    volume: 0.01

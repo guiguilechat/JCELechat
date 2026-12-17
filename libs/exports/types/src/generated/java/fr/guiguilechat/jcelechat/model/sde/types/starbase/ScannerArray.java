@@ -154,59 +154,59 @@ public class ScannerArray
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  2244 :
+            case 2244:
             {
                 return fighterabilityanticapitalmissileresistance;
             }
-            case  156 :
+            case 156:
             {
                 return incapacitationratio;
             }
-            case  788 :
+            case 788:
             {
                 return maxscandeviation;
             }
-            case  787 :
+            case 787:
             {
                 return minscandeviation;
             }
-            case  1185 :
+            case 1185:
             {
                 return onliningrequiressovereigntylevel;
             }
-            case  1195 :
+            case 1195:
             {
                 return posanchoredpersolarsystemamount;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  765 :
+            case 765:
             {
                 return scanrange;
             }
-            case  484 :
+            case 484:
             {
                 return shielduniformity;
             }
-            case  136 :
+            case 136:
             {
                 return uniformity;
             }
@@ -240,7 +240,7 @@ public class ScannerArray
 
         @Override
         public int getGroupId() {
-            return  709;
+            return 709;
         }
 
         @Override

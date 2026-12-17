@@ -13,7 +13,7 @@ public class MaxDirectionalVelocity
 
     @Override
     public int getId() {
-        return  661;
+        return 661;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MaxDirectionalVelocity
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

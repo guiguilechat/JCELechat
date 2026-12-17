@@ -35,10 +35,10 @@ public class HybridWeaponBlueprint
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -60,15 +60,15 @@ public class HybridWeaponBlueprint
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1955 :
+            case 1955:
             {
                 return industryblueprintrank;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
@@ -102,7 +102,7 @@ public class HybridWeaponBlueprint
 
         @Override
         public int getGroupId() {
-            return  154;
+            return 154;
         }
 
         @Override

@@ -41,7 +41,7 @@ public class CyberElectronicsImplantBlueprints
 
         @Override
         public int getGroupId() {
-            return  2023;
+            return 2023;
         }
 
         @Override

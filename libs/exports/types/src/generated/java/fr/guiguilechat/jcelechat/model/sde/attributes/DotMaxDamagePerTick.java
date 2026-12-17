@@ -10,7 +10,7 @@ public class DotMaxDamagePerTick
 
     @Override
     public int getId() {
-        return  5736;
+        return 5736;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class DotMaxDamagePerTick
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

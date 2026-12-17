@@ -395,159 +395,159 @@ public class CommandShip
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6364 :
+            case 6364:
             {
                 return basejumpbridgecapacitorcost;
             }
-            case  1000 :
+            case 1000:
             {
                 return elitebonuscommandships1;
             }
-            case  999 :
+            case 999:
             {
                 return elitebonuscommandships2;
             }
-            case  1924 :
+            case 1924:
             {
                 return elitebonuscommandships3;
             }
-            case  5772 :
+            case 5772:
             {
                 return elitebonuscommandships4;
             }
-            case  1555 :
+            case 1555:
             {
                 return fwlpkill;
             }
-            case  1259 :
+            case 1259:
             {
                 return heatattenuationhi;
             }
-            case  1262 :
+            case 1262:
             {
                 return heatattenuationlow;
             }
-            case  1261 :
+            case 1261:
             {
                 return heatattenuationmed;
             }
-            case  14 :
+            case 14:
             {
                 return hislots;
             }
-            case  12 :
+            case 12:
             {
                 return lowslots;
             }
-            case  124 :
+            case 124:
             {
                 return maincolor;
             }
-            case  661 :
+            case 661:
             {
                 return maxdirectionalvelocity;
             }
-            case  435 :
+            case 435:
             {
                 return maxgangmodules;
             }
-            case  129 :
+            case 129:
             {
                 return maxpassengers;
             }
-            case  13 :
+            case 13:
             {
                 return medslots;
             }
-            case  662 :
+            case 662:
             {
                 return mintargetveldmgmultiplier;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  1137 :
+            case 1137:
             {
                 return rigslots;
             }
-            case  2574 :
+            case 2574:
             {
                 return rolebonuscommandburstaoerange;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  79 :
+            case 79:
             {
                 return scanspeed;
             }
-            case  795 :
+            case 795:
             {
                 return shipbonusabc1;
             }
-            case  1889 :
+            case 1889:
             {
                 return shipbonusabc2;
             }
-            case  743 :
+            case 743:
             {
                 return shipbonuscbc1;
             }
-            case  745 :
+            case 745:
             {
                 return shipbonuscbc2;
             }
-            case  747 :
+            case 747:
             {
                 return shipbonusgbc1;
             }
-            case  746 :
+            case 746:
             {
                 return shipbonusgbc2;
             }
-            case  5046 :
+            case 5046:
             {
                 return shipbonusgbc3;
             }
-            case  748 :
+            case 748:
             {
                 return shipbonusmbc1;
             }
-            case  749 :
+            case 749:
             {
                 return shipbonusmbc2;
             }
-            case  1768 :
+            case 1768:
             {
                 return typecolorscheme;
             }
-            case  1132 :
+            case 1132:
             {
                 return upgradecapacity;
             }
-            case  1154 :
+            case 1154:
             {
                 return upgradeslotsleft;
             }
-            case  834 :
+            case 834:
             {
                 return wingcommandbonus;
             }
@@ -581,7 +581,7 @@ public class CommandShip
 
         @Override
         public int getGroupId() {
-            return  540;
+            return 540;
         }
 
         @Override

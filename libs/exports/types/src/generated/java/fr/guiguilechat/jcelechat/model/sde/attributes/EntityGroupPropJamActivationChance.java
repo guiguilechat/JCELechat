@@ -13,7 +13,7 @@ public class EntityGroupPropJamActivationChance
 
     @Override
     public int getId() {
-        return  1680;
+        return 1680;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityGroupPropJamActivationChance
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

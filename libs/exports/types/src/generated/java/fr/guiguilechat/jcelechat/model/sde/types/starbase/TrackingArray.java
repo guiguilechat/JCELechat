@@ -106,35 +106,35 @@ public class TrackingArray
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  156 :
+            case 156:
             {
                 return incapacitationratio;
             }
-            case  769 :
+            case 769:
             {
                 return maxrangebonus2;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  484 :
+            case 484:
             {
                 return shielduniformity;
             }
-            case  767 :
+            case 767:
             {
                 return trackingspeedbonus;
             }
-            case  136 :
+            case 136:
             {
                 return uniformity;
             }
@@ -168,7 +168,7 @@ public class TrackingArray
 
         @Override
         public int getGroupId() {
-            return  473;
+            return 473;
         }
 
         @Override

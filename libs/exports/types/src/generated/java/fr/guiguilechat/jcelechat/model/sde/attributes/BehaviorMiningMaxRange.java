@@ -13,7 +13,7 @@ public class BehaviorMiningMaxRange
 
     @Override
     public int getId() {
-        return  2673;
+        return 2673;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorMiningMaxRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

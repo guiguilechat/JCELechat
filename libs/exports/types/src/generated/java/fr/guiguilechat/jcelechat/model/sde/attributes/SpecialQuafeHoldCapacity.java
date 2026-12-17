@@ -13,7 +13,7 @@ public class SpecialQuafeHoldCapacity
 
     @Override
     public int getId() {
-        return  1804;
+        return 1804;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SpecialQuafeHoldCapacity
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

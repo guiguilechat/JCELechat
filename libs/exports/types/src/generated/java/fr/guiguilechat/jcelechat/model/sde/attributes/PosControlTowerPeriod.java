@@ -13,7 +13,7 @@ public class PosControlTowerPeriod
 
     @Override
     public int getId() {
-        return  722;
+        return 722;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class PosControlTowerPeriod
 
     @Override
     public Number getDefaultValue() {
-        return  10000.0;
+        return 10000.0;
     }
 
     @Override

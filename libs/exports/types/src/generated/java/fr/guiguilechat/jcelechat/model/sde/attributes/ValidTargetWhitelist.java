@@ -13,7 +13,7 @@ public class ValidTargetWhitelist
 
     @Override
     public int getId() {
-        return  5745;
+        return 5745;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ValidTargetWhitelist
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

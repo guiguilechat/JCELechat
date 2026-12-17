@@ -6342,3 +6342,35 @@ types:
     published: true
     techlevel: 1
     volume: 0.01
+  98749:
+    id: 98749
+    industryblueprintrank: 5.0
+    name: Medium Cryonic Synchronizer Blueprint
+    portionSize: 1
+    price: 2000000.0
+    published: true
+    techlevel: 1
+    volume: 0.01
+  98750:
+    id: 98750
+    industryblueprintrank: 5.0
+    name: Large Cryonic Synchronizer Blueprint
+    portionSize: 1
+    price: 2000000.0
+    published: true
+    techlevel: 1
+    volume: 0.01
+  98751:
+    id: 98751
+    name: Kattar's Modified Medium Cryonic Synchronizer Blueprint
+    portionSize: 1
+    published: true
+    techlevel: 1
+    volume: 0.01
+  98752:
+    id: 98752
+    name: Kattar's Modified Large Cryonic Synchronizer Blueprint
+    portionSize: 1
+    published: true
+    techlevel: 1
+    volume: 0.01

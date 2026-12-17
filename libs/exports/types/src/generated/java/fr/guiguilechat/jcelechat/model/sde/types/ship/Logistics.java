@@ -280,10 +280,10 @@ public class Logistics
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -521,215 +521,215 @@ public class Logistics
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6364 :
+            case 6364:
             {
                 return basejumpbridgecapacitorcost;
             }
-            case  1034 :
+            case 1034:
             {
                 return covertopsandreconopscloakmoduledelay;
             }
-            case  1035 :
+            case 1035:
             {
                 return covertopsstealthbombertargettingdelay;
             }
-            case  1219 :
+            case 1219:
             {
                 return dronearmordamageamountbonus;
             }
-            case  1220 :
+            case 1220:
             {
                 return droneshieldbonusbonus;
             }
-            case  678 :
+            case 678:
             {
                 return elitebonuslogistics1;
             }
-            case  679 :
+            case 679:
             {
                 return elitebonuslogistics2;
             }
-            case  2460 :
+            case 2460:
             {
                 return elitebonuslogistics3;
             }
-            case  5792 :
+            case 5792:
             {
                 return elitebonuslogistics4;
             }
-            case  1555 :
+            case 1555:
             {
                 return fwlpkill;
             }
-            case  1259 :
+            case 1259:
             {
                 return heatattenuationhi;
             }
-            case  1262 :
+            case 1262:
             {
                 return heatattenuationlow;
             }
-            case  1261 :
+            case 1261:
             {
                 return heatattenuationmed;
             }
-            case  14 :
+            case 14:
             {
                 return hislots;
             }
-            case  3322 :
+            case 3322:
             {
                 return isblackopsjumpconduitpassenger;
             }
-            case  3320 :
+            case 3320:
             {
                 return isblackopsjumpportalpassenger;
             }
-            case  12 :
+            case 12:
             {
                 return lowslots;
             }
-            case  124 :
+            case 124:
             {
                 return maincolor;
             }
-            case  129 :
+            case 129:
             {
                 return maxpassengers;
             }
-            case  13 :
+            case 13:
             {
                 return medslots;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  1945 :
+            case 1945:
             {
                 return nosoverride;
             }
-            case  1218 :
+            case 1218:
             {
                 return powertransferpowerneedbonus;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  184 :
+            case 184:
             {
                 return requiredskill3;
             }
-            case  279 :
+            case 279:
             {
                 return requiredskill3level;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  1137 :
+            case 1137:
             {
                 return rigslots;
             }
-            case  2462 :
+            case 2462:
             {
                 return rolebonusrepairrange;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  79 :
+            case 79:
             {
                 return scanspeed;
             }
-            case  1216 :
+            case 1216:
             {
                 return shieldtransportcpuneedbonus;
             }
-            case  478 :
+            case 478:
             {
                 return shipbonusac;
             }
-            case  656 :
+            case 656:
             {
                 return shipbonusac2;
             }
-            case  1576 :
+            case 1576:
             {
                 return shipbonusatf1;
             }
-            case  487 :
+            case 487:
             {
                 return shipbonuscc;
             }
-            case  657 :
+            case 657:
             {
                 return shipbonuscc2;
             }
-            case  486 :
+            case 486:
             {
                 return shipbonusgc;
             }
-            case  658 :
+            case 658:
             {
                 return shipbonusgc2;
             }
-            case  489 :
+            case 489:
             {
                 return shipbonusmc;
             }
-            case  659 :
+            case 659:
             {
                 return shipbonusmc2;
             }
-            case  2764 :
+            case 2764:
             {
                 return shipbonuspc1;
             }
-            case  2298 :
+            case 2298:
             {
                 return shipbonusrole1;
             }
-            case  2299 :
+            case 2299:
             {
                 return shipbonusrole2;
             }
-            case  2301 :
+            case 2301:
             {
                 return shipbonusrole4;
             }
-            case  2302 :
+            case 2302:
             {
                 return shipbonusrole5;
             }
-            case  2467 :
+            case 2467:
             {
                 return specialcorpseholdcapacity;
             }
-            case  1768 :
+            case 1768:
             {
                 return typecolorscheme;
             }
-            case  1132 :
+            case 1132:
             {
                 return upgradecapacity;
             }
-            case  1154 :
+            case 1154:
             {
                 return upgradeslotsleft;
             }
@@ -763,7 +763,7 @@ public class Logistics
 
         @Override
         public int getGroupId() {
-            return  832;
+            return 832;
         }
 
         @Override

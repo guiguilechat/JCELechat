@@ -10,7 +10,7 @@ public class ShipBonusGasCloudDurationRoleBonusOreMiningDestroyer
 
     @Override
     public int getId() {
-        return  5952;
+        return 5952;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ShipBonusGasCloudDurationRoleBonusOreMiningDestroyer
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -10,7 +10,7 @@ public class ShipRoleBonusOreMiningDuration
 
     @Override
     public int getId() {
-        return  3230;
+        return 3230;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ShipRoleBonusOreMiningDuration
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class CpuLoadLevelModifier
 
     @Override
     public int getId() {
-        return  1635;
+        return 1635;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CpuLoadLevelModifier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

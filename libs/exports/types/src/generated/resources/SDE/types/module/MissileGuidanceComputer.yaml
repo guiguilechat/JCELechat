@@ -140,3 +140,33 @@ types:
     rigsetminmatarfleetmodule: 1
     techlevel: 1
     volume: 5.0
+  98711:
+    aoecloudsizebonus: -7.8375
+    aoevelocitybonus: 7.8375
+    capacitorneed: 7.0
+    chargegroup1: 1400
+    chargesize: 1
+    cpu: 35.0
+    cryostormsetmodule: 1
+    duration: 10000.0
+    explosiondelaybonus: 5.225
+    heatabsorbtionratemodifier: 0.02
+    heatdamage: 3.3
+    hp: 40.0
+    id: 98711
+    marketGroup: 2032
+    maxtypefitted: 1
+    metalevelold: 8.0
+    missilevelocitybonus: 5.225
+    name: Cryonic Missile Guidance Computer
+    overloadtrackingmodulestrengthbonus: 30
+    portionSize: 1
+    power: 1
+    price: 9900.0
+    published: true
+    reloadtime: 0.01
+    requiredskill1: 12441
+    requiredskill1level: 4
+    requiredthermodynamicsskill: 1
+    techlevel: 1
+    volume: 5.0

@@ -13,7 +13,7 @@ public class CharismaSkillTrainingTimeMultiplierBonus
 
     @Override
     public int getId() {
-        return  228;
+        return 228;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CharismaSkillTrainingTimeMultiplierBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

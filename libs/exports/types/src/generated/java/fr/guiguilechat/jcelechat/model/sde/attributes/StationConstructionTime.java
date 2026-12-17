@@ -13,7 +13,7 @@ public class StationConstructionTime
 
     @Override
     public int getId() {
-        return  395;
+        return 395;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class StationConstructionTime
 
     @Override
     public Number getDefaultValue() {
-        return  100.0;
+        return 100.0;
     }
 
     @Override

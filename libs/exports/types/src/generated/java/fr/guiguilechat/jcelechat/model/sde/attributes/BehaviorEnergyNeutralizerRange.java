@@ -13,7 +13,7 @@ public class BehaviorEnergyNeutralizerRange
 
     @Override
     public int getId() {
-        return  2520;
+        return 2520;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorEnergyNeutralizerRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

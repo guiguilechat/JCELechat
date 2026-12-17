@@ -13,7 +13,7 @@ public class FastTalkPercentage
 
     @Override
     public int getId() {
-        return  359;
+        return 359;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FastTalkPercentage
 
     @Override
     public Number getDefaultValue() {
-        return  100.0;
+        return 100.0;
     }
 
     @Override

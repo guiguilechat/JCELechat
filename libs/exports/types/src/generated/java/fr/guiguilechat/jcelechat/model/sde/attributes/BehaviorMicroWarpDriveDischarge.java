@@ -13,7 +13,7 @@ public class BehaviorMicroWarpDriveDischarge
 
     @Override
     public int getId() {
-        return  2614;
+        return 2614;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorMicroWarpDriveDischarge
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

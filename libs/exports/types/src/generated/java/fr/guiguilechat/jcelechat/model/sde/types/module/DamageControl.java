@@ -241,10 +241,10 @@ public class DamageControl
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -325,151 +325,151 @@ public class DamageControl
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6325 :
+            case 6325:
             {
                 return academyitem;
             }
-            case  267 :
+            case 267:
             {
                 return armoremdamageresonance;
             }
-            case  268 :
+            case 268:
             {
                 return armorexplosivedamageresonance;
             }
-            case  269 :
+            case 269:
             {
                 return armorkineticdamageresonance;
             }
-            case  270 :
+            case 270:
             {
                 return armorthermaldamageresonance;
             }
-            case  6257 :
+            case 6257:
             {
                 return breacherpodactivateddamagereceivedpercentage;
             }
-            case  1298 :
+            case 1298:
             {
                 return canfitshipgroup01;
             }
-            case  1299 :
+            case 1299:
             {
                 return canfitshipgroup02;
             }
-            case  1300 :
+            case 1300:
             {
                 return canfitshipgroup03;
             }
-            case  1301 :
+            case 1301:
             {
                 return canfitshipgroup04;
             }
-            case  1872 :
+            case 1872:
             {
                 return canfitshipgroup05;
             }
-            case  1879 :
+            case 1879:
             {
                 return canfitshipgroup06;
             }
-            case  1880 :
+            case 1880:
             {
                 return canfitshipgroup07;
             }
-            case  2476 :
+            case 2476:
             {
                 return canfitshipgroup11;
             }
-            case  1302 :
+            case 1302:
             {
                 return canfitshiptype1;
             }
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  1014 :
+            case 1014:
             {
                 return disallowrepeatingactivation;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  6326 :
+            case 6326:
             {
                 return equivalentstandarditem;
             }
-            case  974 :
+            case 974:
             {
                 return hullemdamageresonance;
             }
-            case  975 :
+            case 975:
             {
                 return hullexplosivedamageresonance;
             }
-            case  976 :
+            case 976:
             {
                 return hullkineticdamageresonance;
             }
-            case  977 :
+            case 977:
             {
                 return hullthermaldamageresonance;
             }
-            case  763 :
+            case 763:
             {
                 return maxgroupactive;
             }
-            case  1544 :
+            case 1544:
             {
                 return maxgroupfitted;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  669 :
+            case 669:
             {
                 return modulereactivationdelay;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  2746 :
+            case 2746:
             {
                 return resistancemultiplier;
             }
-            case  6375 :
+            case 6375:
             {
                 return rigsetshadowserpentismodule;
             }
-            case  271 :
+            case 271:
             {
                 return shieldemdamageresonance;
             }
-            case  272 :
+            case 272:
             {
                 return shieldexplosivedamageresonance;
             }
-            case  273 :
+            case 273:
             {
                 return shieldkineticdamageresonance;
             }
-            case  274 :
+            case 274:
             {
                 return shieldthermaldamageresonance;
             }
@@ -503,7 +503,7 @@ public class DamageControl
 
         @Override
         public int getGroupId() {
-            return  60;
+            return 60;
         }
 
         @Override

@@ -13,7 +13,7 @@ public class FighterBonusVelocityPercent
 
     @Override
     public int getId() {
-        return  2336;
+        return 2336;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterBonusVelocityPercent
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

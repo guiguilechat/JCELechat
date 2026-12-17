@@ -6,7 +6,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.categories.Ecategories;
 public class EskinrComponentPointValues
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/skinrComponentPointValues.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261217T111834Z/skinrComponentPointValues.schema.json";
     /**
      * PK field
      */

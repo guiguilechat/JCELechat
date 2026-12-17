@@ -13,7 +13,7 @@ public class MissileLaunchDuration
 
     @Override
     public int getId() {
-        return  506;
+        return 506;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MissileLaunchDuration
 
     @Override
     public Number getDefaultValue() {
-        return  20000.0;
+        return 20000.0;
     }
 
     @Override

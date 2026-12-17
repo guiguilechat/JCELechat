@@ -14,7 +14,7 @@ public class ReactionTimeBonus
 
     @Override
     public int getId() {
-        return  2660;
+        return 2660;
     }
 
     @Override
@@ -24,7 +24,7 @@ public class ReactionTimeBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

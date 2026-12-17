@@ -10,7 +10,7 @@ public class ShipRoleBonusDroneHitPoints
 
     @Override
     public int getId() {
-        return  3180;
+        return 3180;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ShipRoleBonusDroneHitPoints
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

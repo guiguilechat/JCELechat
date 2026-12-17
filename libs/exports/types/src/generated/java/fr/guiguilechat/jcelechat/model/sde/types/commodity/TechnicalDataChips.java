@@ -41,7 +41,7 @@ public class TechnicalDataChips
 
         @Override
         public int getGroupId() {
-            return  1886;
+            return 1886;
         }
 
         @Override

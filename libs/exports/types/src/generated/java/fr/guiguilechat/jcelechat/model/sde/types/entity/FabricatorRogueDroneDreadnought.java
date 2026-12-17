@@ -423,207 +423,207 @@ public class FabricatorRogueDroneDreadnought
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  70 :
+            case 70:
             {
                 return agility;
             }
-            case  267 :
+            case 267:
             {
                 return armoremdamageresonance;
             }
-            case  268 :
+            case 268:
             {
                 return armorexplosivedamageresonance;
             }
-            case  265 :
+            case 265:
             {
                 return armorhp;
             }
-            case  269 :
+            case 269:
             {
                 return armorkineticdamageresonance;
             }
-            case  270 :
+            case 270:
             {
                 return armorthermaldamageresonance;
             }
-            case  2522 :
+            case 2522:
             {
                 return behaviorenergyneutralizerdischarge;
             }
-            case  2519 :
+            case 2519:
             {
                 return behaviorenergyneutralizerduration;
             }
-            case  2521 :
+            case 2521:
             {
                 return behaviorenergyneutralizerfalloff;
             }
-            case  2520 :
+            case 2520:
             {
                 return behaviorenergyneutralizerrange;
             }
-            case  6185 :
+            case 6185:
             {
                 return bombdamageresistance;
             }
-            case  482 :
+            case 482:
             {
                 return capacitorcapacity;
             }
-            case  6186 :
+            case 6186:
             {
                 return chainlightningdamageresistance;
             }
-            case  6363 :
+            case 6363:
             {
                 return debufflancedamageresistance;
             }
-            case  114 :
+            case 114:
             {
                 return emdamage;
             }
-            case  97 :
+            case 97:
             {
                 return energyneutralizeramount;
             }
-            case  508 :
+            case 508:
             {
                 return entitycruisespeed;
             }
-            case  562 :
+            case 562:
             {
                 return entityfactionloss;
             }
-            case  481 :
+            case 481:
             {
                 return entitykillbounty;
             }
-            case  116 :
+            case 116:
             {
                 return explosivedamage;
             }
-            case  158 :
+            case 158:
             {
                 return falloff;
             }
-            case  2189 :
+            case 2189:
             {
                 return fighterabilityantifightermissileresistance;
             }
-            case  246 :
+            case 246:
             {
                 return gfxboosterid;
             }
-            case  245 :
+            case 245:
             {
                 return gfxturretid;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  117 :
+            case 117:
             {
                 return kineticdamage;
             }
-            case  192 :
+            case 192:
             {
                 return maxlockedtargets;
             }
-            case  54 :
+            case 54:
             {
                 return maxrange;
             }
-            case  76 :
+            case 76:
             {
                 return maxtargetrange;
             }
-            case  37 :
+            case 37:
             {
                 return maxvelocity;
             }
-            case  620 :
+            case 620:
             {
                 return optimalsigradius;
             }
-            case  55 :
+            case 55:
             {
                 return rechargerate;
             }
-            case  211 :
+            case 211:
             {
                 return scangravimetricstrength;
             }
-            case  209 :
+            case 209:
             {
                 return scanladarstrength;
             }
-            case  210 :
+            case 210:
             {
                 return scanmagnetometricstrength;
             }
-            case  208 :
+            case 208:
             {
                 return scanradarstrength;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  263 :
+            case 263:
             {
                 return shieldcapacity;
             }
-            case  271 :
+            case 271:
             {
                 return shieldemdamageresonance;
             }
-            case  272 :
+            case 272:
             {
                 return shieldexplosivedamageresonance;
             }
-            case  273 :
+            case 273:
             {
                 return shieldkineticdamageresonance;
             }
-            case  479 :
+            case 479:
             {
                 return shieldrechargerate;
             }
-            case  274 :
+            case 274:
             {
                 return shieldthermaldamageresonance;
             }
-            case  484 :
+            case 484:
             {
                 return shielduniformity;
             }
-            case  552 :
+            case 552:
             {
                 return signatureradius;
             }
-            case  6184 :
+            case 6184:
             {
                 return smartbombdamageresistance;
             }
-            case  51 :
+            case 51:
             {
                 return speed;
             }
-            case  118 :
+            case 118:
             {
                 return thermaldamage;
             }
-            case  160 :
+            case 160:
             {
                 return trackingspeed;
             }
-            case  1538 :
+            case 1538:
             {
                 return warpbubbleimmune;
             }
-            case  104 :
+            case 104:
             {
                 return warpscramblestatus;
             }
@@ -657,7 +657,7 @@ public class FabricatorRogueDroneDreadnought
 
         @Override
         public int getGroupId() {
-            return  5154;
+            return 5154;
         }
 
         @Override

@@ -13,7 +13,7 @@ public class EntityChaseMaxDurationChance
 
     @Override
     public int getId() {
-        return  583;
+        return 583;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityChaseMaxDurationChance
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

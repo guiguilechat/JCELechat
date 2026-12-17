@@ -10,7 +10,7 @@ public class ExhumersBonusIceHarvestingDuration
 
     @Override
     public int getId() {
-        return  3194;
+        return 3194;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ExhumersBonusIceHarvestingDuration
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

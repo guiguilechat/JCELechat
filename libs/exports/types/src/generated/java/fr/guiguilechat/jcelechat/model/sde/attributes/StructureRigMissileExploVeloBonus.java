@@ -13,7 +13,7 @@ public class StructureRigMissileExploVeloBonus
 
     @Override
     public int getId() {
-        return  2438;
+        return 2438;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class StructureRigMissileExploVeloBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

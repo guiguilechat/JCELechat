@@ -34,7 +34,7 @@ public class CarrierBlueprint
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1955 :
+            case 1955:
             {
                 return industryblueprintrank;
             }
@@ -68,7 +68,7 @@ public class CarrierBlueprint
 
         @Override
         public int getGroupId() {
-            return  643;
+            return 643;
         }
 
         @Override

@@ -8681,6 +8681,500 @@ types:
     socialbonus: 100
     speedfactor: 1.0
     volume: 1.0
+  98229:
+    boosterduration: 8.64E7
+    boosterlastinjectiondatetime: 20832.45763888889
+    boosterness: 10
+    charismabonus: 4
+    damagemultiplier: 1.0
+    followsjumpclones: 1
+    id: 98229
+    intelligencebonus: 4
+    marketGroup: 2487
+    memorybonus: 4
+    name: Basic 'Brainfreeze' Cerebral Accelerator
+    nondestructible: 1
+    nondiminishingskillinjectoruses: 1
+    perceptionbonus: 4
+    portionSize: 1
+    price: 32768.0
+    published: true
+    requiredskill1: 3402
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    volume: 1.0
+    willpowerbonus: 4
+  98230:
+    boosterduration: 8.64E7
+    boosterlastinjectiondatetime: 20832.45763888889
+    boosterness: 10
+    charismabonus: 8
+    damagemultiplier: 1.0
+    followsjumpclones: 1
+    id: 98230
+    intelligencebonus: 8
+    marketGroup: 2487
+    memorybonus: 8
+    name: Potent 'Brainfreeze' Cerebral Accelerator
+    nondestructible: 1
+    nondiminishingskillinjectoruses: 1
+    perceptionbonus: 8
+    portionSize: 1
+    price: 32768.0
+    published: true
+    requiredskill1: 3402
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    volume: 1.0
+    willpowerbonus: 8
+  98231:
+    boosterduration: 2.592E8
+    boosterlastinjectiondatetime: 20832.45763888889
+    boosterness: 10
+    charismabonus: 6
+    damagemultiplier: 1.0
+    followsjumpclones: 1
+    id: 98231
+    intelligencebonus: 6
+    marketGroup: 2487
+    memorybonus: 6
+    name: Extended 'Brainfreeze' Cerebral Accelerator
+    nondestructible: 1
+    nondiminishingskillinjectoruses: 1
+    perceptionbonus: 6
+    portionSize: 1
+    price: 32768.0
+    published: true
+    requiredskill1: 3402
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    volume: 1.0
+    willpowerbonus: 6
+  98232:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20832.45763888889
+    boosterness: 14
+    damagemultiplier: 1.0
+    id: 98232
+    marketGroup: 2531
+    name: Wightstorm Sunyata Booster I
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    thermodynamicsheatdamage: -8
+    volume: 1.0
+  98233:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20832.45763888889
+    boosterness: 14
+    damagemultiplier: 1.0
+    id: 98233
+    marketGroup: 2531
+    metalevelold: 3.0
+    name: Wightstorm Sunyata Booster II
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    thermodynamicsheatdamage: -12
+    volume: 1.0
+  98234:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20832.45763888889
+    boosterness: 14
+    damagemultiplier: 1.0
+    id: 98234
+    marketGroup: 2531
+    metalevelold: 5.0
+    name: Wightstorm Sunyata Booster III
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    thermodynamicsheatdamage: -16
+    volume: 1.0
+  98235:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20832.45763888889
+    boosterness: 14
+    damagemultiplier: 1.0
+    id: 98235
+    marketGroup: 2531
+    metalevelold: 6.0
+    name: Wightstorm Sunyata Booster IV
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    thermodynamicsheatdamage: -20
+    volume: 1.0
+  98236:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20832.45763888889
+    boosterness: 15
+    damagemultiplier: 1.0
+    id: 98236
+    marketGroup: 2790
+    name: Wightstorm Nirvana Booster I
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    shieldcapacitybonus: 4.0
+    socialbonus: 100
+    speedfactor: 1.0
+    volume: 1.0
+  98237:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20832.45763888889
+    boosterness: 15
+    damagemultiplier: 1.0
+    id: 98237
+    marketGroup: 2790
+    metalevelold: 3.0
+    name: Wightstorm Nirvana Booster II
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    shieldcapacitybonus: 6.0
+    socialbonus: 100
+    speedfactor: 1.0
+    volume: 1.0
+  98238:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20832.45763888889
+    boosterness: 15
+    damagemultiplier: 1.0
+    id: 98238
+    marketGroup: 2790
+    metalevelold: 5.0
+    name: Wightstorm Nirvana Booster III
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    shieldcapacitybonus: 8.0
+    socialbonus: 100
+    speedfactor: 1.0
+    volume: 1.0
+  98239:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20832.45763888889
+    boosterness: 15
+    damagemultiplier: 1.0
+    id: 98239
+    marketGroup: 2790
+    metalevelold: 6.0
+    name: Wightstorm Nirvana Booster IV
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    shieldcapacitybonus: 10.0
+    socialbonus: 100
+    speedfactor: 1.0
+    volume: 1.0
+  98240:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20832.45763888889
+    boosterness: 15
+    caprechargebonus: -4.0
+    damagemultiplier: 1.0
+    id: 98240
+    marketGroup: 2790
+    name: Wightstorm Rapture Booster I
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    volume: 1.0
+  98241:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20832.45763888889
+    boosterness: 15
+    caprechargebonus: -6.0
+    damagemultiplier: 1.0
+    id: 98241
+    marketGroup: 2790
+    metalevelold: 3.0
+    name: Wightstorm Rapture Booster II
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    volume: 1.0
+  98242:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20832.45763888889
+    boosterness: 15
+    caprechargebonus: -8.0
+    damagemultiplier: 1.0
+    id: 98242
+    marketGroup: 2790
+    metalevelold: 5.0
+    name: Wightstorm Rapture Booster III
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    volume: 1.0
+  98243:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20832.45763888889
+    boosterness: 15
+    caprechargebonus: -10.0
+    damagemultiplier: 1.0
+    id: 98243
+    marketGroup: 2790
+    metalevelold: 6.0
+    name: Wightstorm Rapture Booster IV
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    volume: 1.0
+  98244:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20832.45763888889
+    boosterness: 16
+    damagemultiplier: 1.0
+    id: 98244
+    marketGroup: 2791
+    name: Wightstorm Cetana Booster I
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    speedfbonus: 8
+    volume: 1.0
+  98245:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20832.45763888889
+    boosterness: 16
+    damagemultiplier: 1.0
+    id: 98245
+    marketGroup: 2791
+    metalevelold: 3.0
+    name: Wightstorm Cetana Booster II
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    speedfbonus: 12
+    volume: 1.0
+  98246:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20832.45763888889
+    boosterness: 16
+    damagemultiplier: 1.0
+    id: 98246
+    marketGroup: 2791
+    metalevelold: 5.0
+    name: Wightstorm Cetana Booster III
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    speedfbonus: 16
+    volume: 1.0
+  98247:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20832.45763888889
+    boosterness: 16
+    damagemultiplier: 1.0
+    id: 98247
+    marketGroup: 2791
+    metalevelold: 6.0
+    name: Wightstorm Cetana Booster IV
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    speedfbonus: 20
+    volume: 1.0
+  98248:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20832.45763888889
+    boosterness: 17
+    damagemultiplier: 1.04
+    id: 98248
+    marketGroup: 2792
+    name: Wightstorm Vitarka Booster I
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    volume: 1.0
+  98249:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20832.45763888889
+    boosterness: 17
+    damagemultiplier: 1.06
+    id: 98249
+    marketGroup: 2792
+    metalevelold: 3.0
+    name: Wightstorm Vitarka Booster II
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    volume: 1.0
+  98250:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20832.45763888889
+    boosterness: 17
+    damagemultiplier: 1.08
+    id: 98250
+    marketGroup: 2792
+    metalevelold: 5.0
+    name: Wightstorm Vitarka Booster III
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    volume: 1.0
+  98251:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20832.45763888889
+    boosterness: 17
+    damagemultiplier: 1.1
+    id: 98251
+    marketGroup: 2792
+    metalevelold: 6.0
+    name: Wightstorm Vitarka Booster IV
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    volume: 1.0
+  98252:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20832.45763888889
+    boosterness: 17
+    damagemultiplier: 1.0
+    id: 98252
+    marketGroup: 2792
+    name: Wightstorm Manasikara Booster I
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    trackingspeedbonus: 8.0
+    volume: 1.0
+  98253:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20832.45763888889
+    boosterness: 17
+    damagemultiplier: 1.0
+    id: 98253
+    marketGroup: 2792
+    metalevelold: 3.0
+    name: Wightstorm Manasikara Booster II
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    trackingspeedbonus: 12.0
+    volume: 1.0
+  98254:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20832.45763888889
+    boosterness: 17
+    damagemultiplier: 1.0
+    id: 98254
+    marketGroup: 2792
+    metalevelold: 5.0
+    name: Wightstorm Manasikara Booster III
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    trackingspeedbonus: 16.0
+    volume: 1.0
+  98255:
+    boosterduration: 7200000.0
+    boosterlastinjectiondatetime: 20832.45763888889
+    boosterness: 17
+    damagemultiplier: 1.0
+    id: 98255
+    marketGroup: 2792
+    metalevelold: 6.0
+    name: Wightstorm Manasikara Booster IV
+    nondiminishingskillinjectoruses: 1
+    portionSize: 1
+    published: true
+    requiredskill1: 3405
+    requiredskill1level: 1
+    socialbonus: 100
+    speedfactor: 1.0
+    trackingspeedbonus: 20.0
+    volume: 1.0
   98408:
     boosterduration: 7200000.0
     boosterlastinjectiondatetime: 20851.45763888889

@@ -13,7 +13,7 @@ public class CapacitorNeedMultiplier
 
     @Override
     public int getId() {
-        return  216;
+        return 216;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CapacitorNeedMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -10,7 +10,7 @@ public class ChainLightningDamageResistance
 
     @Override
     public int getId() {
-        return  6186;
+        return 6186;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ChainLightningDamageResistance
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

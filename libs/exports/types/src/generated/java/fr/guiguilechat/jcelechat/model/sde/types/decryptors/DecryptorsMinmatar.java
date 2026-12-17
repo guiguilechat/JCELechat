@@ -47,7 +47,7 @@ public class DecryptorsMinmatar
 
         @Override
         public int getGroupId() {
-            return  729;
+            return 729;
         }
 
         @Override

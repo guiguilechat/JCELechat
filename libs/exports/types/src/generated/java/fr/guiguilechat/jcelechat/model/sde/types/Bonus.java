@@ -40,7 +40,7 @@ public abstract class Bonus
 
         @Override
         public int getCategoryId() {
-            return  14;
+            return 14;
         }
 
         @Override

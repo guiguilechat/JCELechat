@@ -10,7 +10,7 @@ public class ISAFighterExplosionRadiusReductionBonusActive
 
     @Override
     public int getId() {
-        return  6477;
+        return 6477;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ISAFighterExplosionRadiusReductionBonusActive
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

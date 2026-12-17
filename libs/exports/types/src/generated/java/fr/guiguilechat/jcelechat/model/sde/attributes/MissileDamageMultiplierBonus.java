@@ -13,7 +13,7 @@ public class MissileDamageMultiplierBonus
 
     @Override
     public int getId() {
-        return  213;
+        return 213;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MissileDamageMultiplierBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

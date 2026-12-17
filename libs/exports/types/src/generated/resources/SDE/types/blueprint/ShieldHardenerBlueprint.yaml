@@ -170,3 +170,19 @@ types:
     published: true
     techlevel: 1
     volume: 0.01
+  98753:
+    id: 98753
+    industryblueprintrank: 6.0
+    name: Cryonic Thermal Shield Hardener Blueprint
+    portionSize: 1
+    published: true
+    techlevel: 1
+    volume: 0.01
+  99057:
+    id: 99057
+    marketGroup: 1548
+    name: True Sansha Multispectrum Shield Hardener Blueprint
+    portionSize: 1
+    published: true
+    techlevel: 1
+    volume: 0.01

@@ -13,7 +13,7 @@ public class CaldariTechMutator
 
     @Override
     public int getId() {
-        return  371;
+        return 371;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CaldariTechMutator
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

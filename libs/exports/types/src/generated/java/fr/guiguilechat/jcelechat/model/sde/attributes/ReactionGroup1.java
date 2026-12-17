@@ -13,7 +13,7 @@ public class ReactionGroup1
 
     @Override
     public int getId() {
-        return  842;
+        return 842;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ReactionGroup1
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

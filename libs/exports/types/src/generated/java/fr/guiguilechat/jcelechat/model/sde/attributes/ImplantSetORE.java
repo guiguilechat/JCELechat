@@ -13,7 +13,7 @@ public class ImplantSetORE
 
     @Override
     public int getId() {
-        return  1292;
+        return 1292;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ImplantSetORE
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class MaxJumpClonesBonus
 
     @Override
     public int getId() {
-        return  1073;
+        return 1073;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MaxJumpClonesBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

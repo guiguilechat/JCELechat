@@ -10,7 +10,7 @@ public class FilamentCharacterAgeLimit
 
     @Override
     public int getId() {
-        return  6215;
+        return 6215;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class FilamentCharacterAgeLimit
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

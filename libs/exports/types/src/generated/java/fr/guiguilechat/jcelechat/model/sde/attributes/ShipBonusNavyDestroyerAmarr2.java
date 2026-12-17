@@ -13,7 +13,7 @@ public class ShipBonusNavyDestroyerAmarr2
 
     @Override
     public int getId() {
-        return  5219;
+        return 5219;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShipBonusNavyDestroyerAmarr2
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

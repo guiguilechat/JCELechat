@@ -41,7 +41,7 @@ public class TradeSession
 
         @Override
         public int getGroupId() {
-            return  95;
+            return 95;
         }
 
         @Override

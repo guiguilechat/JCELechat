@@ -13,7 +13,7 @@ public class FighterAbilityKamikazeSignatureRadius
 
     @Override
     public int getId() {
-        return  2329;
+        return 2329;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterAbilityKamikazeSignatureRadius
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

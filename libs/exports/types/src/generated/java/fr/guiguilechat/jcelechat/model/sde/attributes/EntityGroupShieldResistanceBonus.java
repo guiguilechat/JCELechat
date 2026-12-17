@@ -13,7 +13,7 @@ public class EntityGroupShieldResistanceBonus
 
     @Override
     public int getId() {
-        return  1671;
+        return 1671;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityGroupShieldResistanceBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

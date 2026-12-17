@@ -82,31 +82,31 @@ public class PhysicalBenefit
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  205 :
+            case 205:
             {
                 return accuracymultiplier;
             }
-            case  169 :
+            case 169:
             {
                 return agilitymultiplier;
             }
-            case  222 :
+            case 222:
             {
                 return blueprintmanufacturetimemultiplierbonus;
             }
-            case  220 :
+            case 220:
             {
                 return blueprintresearchtimemultiplierbonus;
             }
-            case  202 :
+            case 202:
             {
                 return cpumultiplier;
             }
-            case  207 :
+            case 207:
             {
                 return miningamountmultiplier;
             }
-            case  213 :
+            case 213:
             {
                 return missiledamagemultiplierbonus;
             }
@@ -140,7 +140,7 @@ public class PhysicalBenefit
 
         @Override
         public int getGroupId() {
-            return  191;
+            return 191;
         }
 
         @Override

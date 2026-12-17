@@ -443,195 +443,195 @@ public class ExpeditionFrigate
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  2464 :
+            case 2464:
             {
                 return affectedbyindustrialinvulnmodule;
             }
-            case  1891 :
+            case 1891:
             {
                 return allowedincapindustrialmaintenancebay;
             }
-            case  6364 :
+            case 6364:
             {
                 return basejumpbridgecapacitorcost;
             }
-            case  1034 :
+            case 1034:
             {
                 return covertopsandreconopscloakmoduledelay;
             }
-            case  1035 :
+            case 1035:
             {
                 return covertopsstealthbombertargettingdelay;
             }
-            case  3167 :
+            case 3167:
             {
                 return expeditionfrigatebonusiceharvestingduration;
             }
-            case  3191 :
+            case 3191:
             {
                 return expeditionfrigatebonusoreminingyield;
             }
-            case  3192 :
+            case 3192:
             {
                 return expeditionfrigatebonusshieldresistance;
             }
-            case  3190 :
+            case 3190:
             {
                 return expeditionfrigatebonussignatureradius;
             }
-            case  1555 :
+            case 1555:
             {
                 return fwlpkill;
             }
-            case  1556 :
+            case 1556:
             {
                 return generalminingholdcapacity;
             }
-            case  1259 :
+            case 1259:
             {
                 return heatattenuationhi;
             }
-            case  1262 :
+            case 1262:
             {
                 return heatattenuationlow;
             }
-            case  1261 :
+            case 1261:
             {
                 return heatattenuationmed;
             }
-            case  14 :
+            case 14:
             {
                 return hislots;
             }
-            case  2102 :
+            case 2102:
             {
                 return ignorecloakvelocitypenalty;
             }
-            case  5978 :
+            case 5978:
             {
                 return integratedminingscanner;
             }
-            case  3322 :
+            case 3322:
             {
                 return isblackopsjumpconduitpassenger;
             }
-            case  3320 :
+            case 3320:
             {
                 return isblackopsjumpportalpassenger;
             }
-            case  3324 :
+            case 3324:
             {
                 return isindustrialjumpconduitpassenger;
             }
-            case  3325 :
+            case 3325:
             {
                 return isindustrialjumpportalpassenger;
             }
-            case  12 :
+            case 12:
             {
                 return lowslots;
             }
-            case  124 :
+            case 124:
             {
                 return maincolor;
             }
-            case  661 :
+            case 661:
             {
                 return maxdirectionalvelocity;
             }
-            case  129 :
+            case 129:
             {
                 return maxpassengers;
             }
-            case  13 :
+            case 13:
             {
                 return medslots;
             }
-            case  662 :
+            case 662:
             {
                 return mintargetveldmgmultiplier;
             }
-            case  207 :
+            case 207:
             {
                 return miningamountmultiplier;
             }
-            case  3237 :
+            case 3237:
             {
                 return miningfrigatebonusgascloudharvestingduration;
             }
-            case  3240 :
+            case 3240:
             {
                 return miningfrigatebonusiceharvestingduration;
             }
-            case  1842 :
+            case 1842:
             {
                 return miningfrigatesbonusoreminingyield;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  1137 :
+            case 1137:
             {
                 return rigslots;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  79 :
+            case 79:
             {
                 return scanspeed;
             }
-            case  793 :
+            case 793:
             {
                 return shipbonusrole7;
             }
-            case  3239 :
+            case 3239:
             {
                 return shiprolebonusgasharvestingyield;
             }
-            case  3178 :
+            case 3178:
             {
                 return shiprolebonusiceharvestingduration;
             }
-            case  3177 :
+            case 3177:
             {
                 return shiprolebonusoreminingyield;
             }
-            case  511 :
+            case 511:
             {
                 return shipscanresistance;
             }
-            case  280 :
+            case 280:
             {
                 return skilllevel;
             }
-            case  1768 :
+            case 1768:
             {
                 return typecolorscheme;
             }
-            case  1132 :
+            case 1132:
             {
                 return upgradecapacity;
             }
-            case  1154 :
+            case 1154:
             {
                 return upgradeslotsleft;
             }
@@ -665,7 +665,7 @@ public class ExpeditionFrigate
 
         @Override
         public int getGroupId() {
-            return  1283;
+            return 1283;
         }
 
         @Override

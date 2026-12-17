@@ -62,19 +62,19 @@ public class Mutanite
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1981 :
+            case 1981:
             {
                 return asteroidradiusunitsize;
             }
-            case  6108 :
+            case 6108:
             {
                 return ignoreminingcrits;
             }
-            case  3236 :
+            case 3236:
             {
                 return ignoreminingwaste;
             }
-            case  2711 :
+            case 2711:
             {
                 return orebasictype;
             }
@@ -108,7 +108,7 @@ public class Mutanite
 
         @Override
         public int getGroupId() {
-            return  4568;
+            return 4568;
         }
 
         @Override

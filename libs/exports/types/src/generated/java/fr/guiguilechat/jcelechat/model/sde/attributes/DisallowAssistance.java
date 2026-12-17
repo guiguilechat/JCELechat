@@ -13,7 +13,7 @@ public class DisallowAssistance
 
     @Override
     public int getId() {
-        return  854;
+        return 854;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DisallowAssistance
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

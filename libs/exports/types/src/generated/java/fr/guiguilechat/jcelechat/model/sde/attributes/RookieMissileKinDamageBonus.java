@@ -13,7 +13,7 @@ public class RookieMissileKinDamageBonus
 
     @Override
     public int getId() {
-        return  1827;
+        return 1827;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RookieMissileKinDamageBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

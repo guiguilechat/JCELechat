@@ -13,7 +13,7 @@ public class PerceptionSkillTrainingTimeMultiplierBonus
 
     @Override
     public int getId() {
-        return  231;
+        return 231;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class PerceptionSkillTrainingTimeMultiplierBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

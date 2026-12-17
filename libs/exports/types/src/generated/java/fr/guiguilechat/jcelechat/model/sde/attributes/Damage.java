@@ -13,7 +13,7 @@ public class Damage
 
     @Override
     public int getId() {
-        return  3;
+        return 3;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class Damage
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

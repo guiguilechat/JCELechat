@@ -13,7 +13,7 @@ public class AutoFractureDelay
 
     @Override
     public int getId() {
-        return  2698;
+        return 2698;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AutoFractureDelay
 
     @Override
     public Number getDefaultValue() {
-        return  10800.0;
+        return 10800.0;
     }
 
     @Override

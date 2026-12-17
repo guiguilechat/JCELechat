@@ -13,7 +13,7 @@ public class MoonAsteroidDecayDisplayValue
 
     @Override
     public int getId() {
-        return  2728;
+        return 2728;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MoonAsteroidDecayDisplayValue
 
     @Override
     public Number getDefaultValue() {
-        return  48.0;
+        return 48.0;
     }
 
     @Override

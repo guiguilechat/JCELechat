@@ -13,7 +13,7 @@ public class AITargetSwitchTimer
 
     @Override
     public int getId() {
-        return  1416;
+        return 1416;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AITargetSwitchTimer
 
     @Override
     public Number getDefaultValue() {
-        return  60000.0;
+        return 60000.0;
     }
 
     @Override

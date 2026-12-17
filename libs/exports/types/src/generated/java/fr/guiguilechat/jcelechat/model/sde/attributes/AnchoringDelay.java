@@ -13,7 +13,7 @@ public class AnchoringDelay
 
     @Override
     public int getId() {
-        return  556;
+        return 556;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AnchoringDelay
 
     @Override
     public Number getDefaultValue() {
-        return  60000.0;
+        return 60000.0;
     }
 
     @Override

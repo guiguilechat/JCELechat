@@ -13,7 +13,7 @@ public class HeatAttenuationLow
 
     @Override
     public int getId() {
-        return  1262;
+        return 1262;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class HeatAttenuationLow
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

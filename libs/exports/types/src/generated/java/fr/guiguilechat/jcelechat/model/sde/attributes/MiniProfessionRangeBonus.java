@@ -13,7 +13,7 @@ public class MiniProfessionRangeBonus
 
     @Override
     public int getId() {
-        return  1838;
+        return 1838;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MiniProfessionRangeBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

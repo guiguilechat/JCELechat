@@ -13,7 +13,7 @@ public class ShipBonusMC2
 
     @Override
     public int getId() {
-        return  659;
+        return 659;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShipBonusMC2
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

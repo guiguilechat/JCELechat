@@ -13,7 +13,7 @@ public class BehaviorSiegeMaxVelocityModifier
 
     @Override
     public int getId() {
-        return  2643;
+        return 2643;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorSiegeMaxVelocityModifier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -10,7 +10,7 @@ public class DroneBandwidthPercentage
 
     @Override
     public int getId() {
-        return  3124;
+        return 3124;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class DroneBandwidthPercentage
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class ContainedSkillPoints
 
     @Override
     public int getId() {
-        return  2461;
+        return 2461;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ContainedSkillPoints
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class RefRigTimeBonus
 
     @Override
     public int getId() {
-        return  2713;
+        return 2713;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RefRigTimeBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

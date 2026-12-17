@@ -13,7 +13,7 @@ public class BehaviorWebifierDuration
 
     @Override
     public int getId() {
-        return  2499;
+        return 2499;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorWebifierDuration
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

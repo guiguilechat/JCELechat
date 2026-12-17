@@ -13,7 +13,7 @@ public class SpecialCorpseHoldCapacity
 
     @Override
     public int getId() {
-        return  2467;
+        return 2467;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SpecialCorpseHoldCapacity
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

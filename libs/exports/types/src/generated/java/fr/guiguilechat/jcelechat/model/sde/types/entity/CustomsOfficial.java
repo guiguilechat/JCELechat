@@ -209,9 +209,9 @@ public class CustomsOfficial
     @DefaultIntValue(15000)
     public int entityattackrange;
     /**
-     *  0: white (default)
-     *  1: red (hostile NPC)
-     *  2: blue (Neutral NPC)
+     * 0: white (default)
+     * 1: red (hostile NPC)
+     * 2: blue (Neutral NPC)
      */
     @HighIsGood(true)
     @Stackable(true)
@@ -629,303 +629,303 @@ public class CustomsOfficial
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  929 :
+            case 929:
             {
                 return ecmduration;
             }
-            case  930 :
+            case 930:
             {
                 return ecmentitychance;
             }
-            case  953 :
+            case 953:
             {
                 return ecmrangefalloff;
             }
-            case  267 :
+            case 267:
             {
                 return armoremdamageresonance;
             }
-            case  268 :
+            case 268:
             {
                 return armorexplosivedamageresonance;
             }
-            case  265 :
+            case 265:
             {
                 return armorhp;
             }
-            case  269 :
+            case 269:
             {
                 return armorkineticdamageresonance;
             }
-            case  270 :
+            case 270:
             {
                 return armorthermaldamageresonance;
             }
-            case  482 :
+            case 482:
             {
                 return capacitorcapacity;
             }
-            case  723 :
+            case 723:
             {
                 return contrabanddetectionchance;
             }
-            case  725 :
+            case 725:
             {
                 return contrabandscanchance;
             }
-            case  64 :
+            case 64:
             {
                 return damagemultiplier;
             }
-            case  854 :
+            case 854:
             {
                 return disallowassistance;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  114 :
+            case 114:
             {
                 return emdamage;
             }
-            case  247 :
+            case 247:
             {
                 return entityattackrange;
             }
-            case  798 :
+            case 798:
             {
                 return entitybracketcolour;
             }
-            case  665 :
+            case 665:
             {
                 return entitychasemaxdistance;
             }
-            case  508 :
+            case 508:
             {
                 return entitycruisespeed;
             }
-            case  497 :
+            case 497:
             {
                 return entitydefenderchance;
             }
-            case  465 :
+            case 465:
             {
                 return entityequipmentgroupmax;
             }
-            case  457 :
+            case 457:
             {
                 return entityequipmentmax;
             }
-            case  456 :
+            case 456:
             {
                 return entityequipmentmin;
             }
-            case  562 :
+            case 562:
             {
                 return entityfactionloss;
             }
-            case  416 :
+            case 416:
             {
                 return entityflyrange;
             }
-            case  481 :
+            case 481:
             {
                 return entitykillbounty;
             }
-            case  250 :
+            case 250:
             {
                 return entitylootcountmin;
             }
-            case  248 :
+            case 248:
             {
                 return entitylootvaluemin;
             }
-            case  1766 :
+            case 1766:
             {
                 return entityoverviewshipgroupid;
             }
-            case  928 :
+            case 928:
             {
                 return entitytargetjam;
             }
-            case  504 :
+            case 504:
             {
                 return entitywarpscramblechance;
             }
-            case  116 :
+            case 116:
             {
                 return explosivedamage;
             }
-            case  158 :
+            case 158:
             {
                 return falloff;
             }
-            case  246 :
+            case 246:
             {
                 return gfxboosterid;
             }
-            case  245 :
+            case 245:
             {
                 return gfxturretid;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  117 :
+            case 117:
             {
                 return kineticdamage;
             }
-            case  193 :
+            case 193:
             {
                 return maxattacktargets;
             }
-            case  192 :
+            case 192:
             {
                 return maxlockedtargets;
             }
-            case  54 :
+            case 54:
             {
                 return maxrange;
             }
-            case  37 :
+            case 37:
             {
                 return maxvelocity;
             }
-            case  646 :
+            case 646:
             {
                 return missileentityflighttimemultiplier;
             }
-            case  645 :
+            case 645:
             {
                 return missileentityvelocitymultiplier;
             }
-            case  512 :
+            case 512:
             {
                 return modifytargetspeedchance;
             }
-            case  513 :
+            case 513:
             {
                 return modifytargetspeedduration;
             }
-            case  514 :
+            case 514:
             {
                 return modifytargetspeedrange;
             }
-            case  620 :
+            case 620:
             {
                 return optimalsigradius;
             }
-            case  217 :
+            case 217:
             {
                 return propulsiongraphicid;
             }
-            case  55 :
+            case 55:
             {
                 return rechargerate;
             }
-            case  211 :
+            case 211:
             {
                 return scangravimetricstrength;
             }
-            case  238 :
+            case 238:
             {
                 return scangravimetricstrengthbonus;
             }
-            case  209 :
+            case 209:
             {
                 return scanladarstrength;
             }
-            case  239 :
+            case 239:
             {
                 return scanladarstrengthbonus;
             }
-            case  210 :
+            case 210:
             {
                 return scanmagnetometricstrength;
             }
-            case  240 :
+            case 240:
             {
                 return scanmagnetometricstrengthbonus;
             }
-            case  208 :
+            case 208:
             {
                 return scanradarstrength;
             }
-            case  241 :
+            case 241:
             {
                 return scanradarstrengthbonus;
             }
-            case  79 :
+            case 79:
             {
                 return scanspeed;
             }
-            case  263 :
+            case 263:
             {
                 return shieldcapacity;
             }
-            case  271 :
+            case 271:
             {
                 return shieldemdamageresonance;
             }
-            case  272 :
+            case 272:
             {
                 return shieldexplosivedamageresonance;
             }
-            case  273 :
+            case 273:
             {
                 return shieldkineticdamageresonance;
             }
-            case  479 :
+            case 479:
             {
                 return shieldrechargerate;
             }
-            case  274 :
+            case 274:
             {
                 return shieldthermaldamageresonance;
             }
-            case  484 :
+            case 484:
             {
                 return shielduniformity;
             }
-            case  51 :
+            case 51:
             {
                 return speed;
             }
-            case  20 :
+            case 20:
             {
                 return speedfactor;
             }
-            case  2266 :
+            case 2266:
             {
                 return speedfactorfloor;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
-            case  118 :
+            case 118:
             {
                 return thermaldamage;
             }
-            case  160 :
+            case 160:
             {
                 return trackingspeed;
             }
-            case  505 :
+            case 505:
             {
                 return warpscrambleduration;
             }
-            case  103 :
+            case 103:
             {
                 return warpscramblerange;
             }
-            case  104 :
+            case 104:
             {
                 return warpscramblestatus;
             }
-            case  105 :
+            case 105:
             {
                 return warpscramblestrength;
             }
@@ -959,7 +959,7 @@ public class CustomsOfficial
 
         @Override
         public int getGroupId() {
-            return  446;
+            return 446;
         }
 
         @Override

@@ -13,7 +13,7 @@ public class BoosterCapacitorCapacityPenalty
 
     @Override
     public int getId() {
-        return  1150;
+        return 1150;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BoosterCapacitorCapacityPenalty
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

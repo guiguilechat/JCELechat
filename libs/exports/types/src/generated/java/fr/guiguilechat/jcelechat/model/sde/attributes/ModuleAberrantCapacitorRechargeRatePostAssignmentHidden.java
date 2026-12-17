@@ -14,7 +14,7 @@ public class ModuleAberrantCapacitorRechargeRatePostAssignmentHidden
 
     @Override
     public int getId() {
-        return  6557;
+        return 6557;
     }
 
     @Override
@@ -24,7 +24,7 @@ public class ModuleAberrantCapacitorRechargeRatePostAssignmentHidden
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

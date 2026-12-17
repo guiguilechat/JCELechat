@@ -13,7 +13,7 @@ public class ShipBonusForceAuxiliaryC4
 
     @Override
     public int getId() {
-        return  2321;
+        return 2321;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShipBonusForceAuxiliaryC4
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

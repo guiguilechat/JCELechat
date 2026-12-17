@@ -13,7 +13,7 @@ public class SiegeModeWarpStatus
 
     @Override
     public int getId() {
-        return  852;
+        return 852;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SiegeModeWarpStatus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class ShipBrokenModuleRepairCostMultiplier
 
     @Override
     public int getId() {
-        return  1277;
+        return 1277;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShipBrokenModuleRepairCostMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  0.5;
+        return 0.5;
     }
 
     @Override

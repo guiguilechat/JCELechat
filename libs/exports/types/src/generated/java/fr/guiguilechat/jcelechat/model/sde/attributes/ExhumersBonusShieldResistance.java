@@ -10,7 +10,7 @@ public class ExhumersBonusShieldResistance
 
     @Override
     public int getId() {
-        return  3199;
+        return 3199;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ExhumersBonusShieldResistance
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

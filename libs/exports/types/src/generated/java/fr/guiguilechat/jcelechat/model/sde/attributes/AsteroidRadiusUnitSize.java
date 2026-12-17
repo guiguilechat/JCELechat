@@ -13,7 +13,7 @@ public class AsteroidRadiusUnitSize
 
     @Override
     public int getId() {
-        return  1981;
+        return 1981;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AsteroidRadiusUnitSize
 
     @Override
     public Number getDefaultValue() {
-        return  90.0;
+        return 90.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class FighterAbilityTackleWebSpeedPenaltyInterim
 
     @Override
     public int getId() {
-        return  2243;
+        return 2243;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterAbilityTackleWebSpeedPenaltyInterim
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

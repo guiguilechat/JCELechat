@@ -13,7 +13,7 @@ public class IgnoreCloakVelocityPenalty
 
     @Override
     public int getId() {
-        return  2102;
+        return 2102;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class IgnoreCloakVelocityPenalty
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

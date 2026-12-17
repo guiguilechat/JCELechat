@@ -10,7 +10,7 @@ public class RigNosferatuNeutralizerFalloffRange
 
     @Override
     public int getId() {
-        return  6387;
+        return 6387;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class RigNosferatuNeutralizerFalloffRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

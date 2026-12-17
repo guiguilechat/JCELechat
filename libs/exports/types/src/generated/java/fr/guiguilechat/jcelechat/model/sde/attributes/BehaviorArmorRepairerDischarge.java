@@ -13,7 +13,7 @@ public class BehaviorArmorRepairerDischarge
 
     @Override
     public int getId() {
-        return  2634;
+        return 2634;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorArmorRepairerDischarge
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

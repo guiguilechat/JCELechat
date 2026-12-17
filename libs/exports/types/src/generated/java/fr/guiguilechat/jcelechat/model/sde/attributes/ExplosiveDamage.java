@@ -13,7 +13,7 @@ public class ExplosiveDamage
 
     @Override
     public int getId() {
-        return  116;
+        return 116;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ExplosiveDamage
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

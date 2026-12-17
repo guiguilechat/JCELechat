@@ -117,47 +117,47 @@ public class StructureFittingModule
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1298 :
+            case 1298:
             {
                 return canfitshipgroup01;
             }
-            case  1299 :
+            case 1299:
             {
                 return canfitshipgroup02;
             }
-            case  1300 :
+            case 1300:
             {
                 return canfitshipgroup03;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  202 :
+            case 202:
             {
                 return cpumultiplier;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  633 :
+            case 633:
             {
                 return metalevelold;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  145 :
+            case 145:
             {
                 return poweroutputmultiplier;
             }
-            case  2334 :
+            case 2334:
             {
                 return structureitemvisualflag;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
@@ -191,7 +191,7 @@ public class StructureFittingModule
 
         @Override
         public int getGroupId() {
-            return  1430;
+            return 1430;
         }
 
         @Override

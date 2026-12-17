@@ -276,10 +276,10 @@ public class ExpeditionCommandShip
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -474,199 +474,199 @@ public class ExpeditionCommandShip
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6364 :
+            case 6364:
             {
                 return basejumpbridgecapacitorcost;
             }
-            case  1034 :
+            case 1034:
             {
                 return covertopsandreconopscloakmoduledelay;
             }
-            case  912 :
+            case 912:
             {
                 return fleethangarcapacity;
             }
-            case  1555 :
+            case 1555:
             {
                 return fwlpkill;
             }
-            case  911 :
+            case 911:
             {
                 return hasfleethangars;
             }
-            case  907 :
+            case 907:
             {
                 return hasshipmaintenancebay;
             }
-            case  1259 :
+            case 1259:
             {
                 return heatattenuationhi;
             }
-            case  1262 :
+            case 1262:
             {
                 return heatattenuationlow;
             }
-            case  1261 :
+            case 1261:
             {
                 return heatattenuationmed;
             }
-            case  14 :
+            case 14:
             {
                 return hislots;
             }
-            case  3322 :
+            case 3322:
             {
                 return isblackopsjumpconduitpassenger;
             }
-            case  3320 :
+            case 3320:
             {
                 return isblackopsjumpportalpassenger;
             }
-            case  12 :
+            case 12:
             {
                 return lowslots;
             }
-            case  124 :
+            case 124:
             {
                 return maincolor;
             }
-            case  661 :
+            case 661:
             {
                 return maxdirectionalvelocity;
             }
-            case  435 :
+            case 435:
             {
                 return maxgangmodules;
             }
-            case  715 :
+            case 715:
             {
                 return maxoperationaldistance;
             }
-            case  716 :
+            case 716:
             {
                 return maxoperationalusers;
             }
-            case  129 :
+            case 129:
             {
                 return maxpassengers;
             }
-            case  13 :
+            case 13:
             {
                 return medslots;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  662 :
+            case 662:
             {
                 return mintargetveldmgmultiplier;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  184 :
+            case 184:
             {
                 return requiredskill3;
             }
-            case  279 :
+            case 279:
             {
                 return requiredskill3level;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  1137 :
+            case 1137:
             {
                 return rigslots;
             }
-            case  2574 :
+            case 2574:
             {
                 return rolebonuscommandburstaoerange;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  79 :
+            case 79:
             {
                 return scanspeed;
             }
-            case  795 :
+            case 795:
             {
                 return shipbonusabc1;
             }
-            case  747 :
+            case 747:
             {
                 return shipbonusgbc1;
             }
-            case  5945 :
+            case 5945:
             {
                 return shipbonusgascloudscoopcpureductionsoeecsrole;
             }
-            case  2303 :
+            case 2303:
             {
                 return shipbonusrole6;
             }
-            case  793 :
+            case 793:
             {
                 return shipbonusrole7;
             }
-            case  1688 :
+            case 1688:
             {
                 return shipbonusrole8;
             }
-            case  5939 :
+            case 5939:
             {
                 return shipbonussoeecs1;
             }
-            case  5940 :
+            case 5940:
             {
                 return shipbonussoeecs2;
             }
-            case  5941 :
+            case 5941:
             {
                 return shipbonussoeecs3;
             }
-            case  5942 :
+            case 5942:
             {
                 return shipbonussoeecs4;
             }
-            case  908 :
+            case 908:
             {
                 return shipmaintenancebaycapacity;
             }
-            case  5944 :
+            case 5944:
             {
                 return specialexpeditionholdcapacity;
             }
-            case  1768 :
+            case 1768:
             {
                 return typecolorscheme;
             }
-            case  1132 :
+            case 1132:
             {
                 return upgradecapacity;
             }
-            case  1154 :
+            case 1154:
             {
                 return upgradeslotsleft;
             }
-            case  1918 :
+            case 1918:
             {
                 return virusstrengthbonus;
             }
@@ -700,7 +700,7 @@ public class ExpeditionCommandShip
 
         @Override
         public int getGroupId() {
-            return  4902;
+            return 4902;
         }
 
         @Override

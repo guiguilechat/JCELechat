@@ -13,7 +13,7 @@ public class BehaviorWarpScrambleDischarge
 
     @Override
     public int getId() {
-        return  2508;
+        return 2508;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorWarpScrambleDischarge
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

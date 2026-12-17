@@ -13,7 +13,7 @@ public class FighterAbilityKamikazeDamageTherm
 
     @Override
     public int getId() {
-        return  2326;
+        return 2326;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterAbilityKamikazeDamageTherm
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -31,7 +31,7 @@ public class ExpiredAbyssalBattlefieldsFilaments
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  3026 :
+            case 3026:
             {
                 return filamentdescriptionmessageid;
             }
@@ -65,7 +65,7 @@ public class ExpiredAbyssalBattlefieldsFilaments
 
         @Override
         public int getGroupId() {
-            return  4776;
+            return 4776;
         }
 
         @Override

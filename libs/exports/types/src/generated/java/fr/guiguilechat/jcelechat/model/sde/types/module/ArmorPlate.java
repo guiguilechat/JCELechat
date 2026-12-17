@@ -60,10 +60,10 @@ public class ArmorPlate
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -114,47 +114,47 @@ public class ArmorPlate
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1159 :
+            case 1159:
             {
                 return armorhpbonusadd;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  796 :
+            case 796:
             {
                 return massaddition;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  6312 :
+            case 6312:
             {
                 return rigsetamarrnavymodule;
             }
-            case  6372 :
+            case 6372:
             {
                 return rigsetdarkbloodmodule;
             }
-            case  6314 :
+            case 6314:
             {
                 return rigsetgallentenavymodule;
             }
-            case  6375 :
+            case 6375:
             {
                 return rigsetshadowserpentismodule;
             }
@@ -188,7 +188,7 @@ public class ArmorPlate
 
         @Override
         public int getGroupId() {
-            return  329;
+            return 329;
         }
 
         @Override

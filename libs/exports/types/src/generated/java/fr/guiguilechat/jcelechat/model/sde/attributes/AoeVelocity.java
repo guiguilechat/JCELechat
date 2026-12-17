@@ -13,7 +13,7 @@ public class AoeVelocity
 
     @Override
     public int getId() {
-        return  653;
+        return 653;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AoeVelocity
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

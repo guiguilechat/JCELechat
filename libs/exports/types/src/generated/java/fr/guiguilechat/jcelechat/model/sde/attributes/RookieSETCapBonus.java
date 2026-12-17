@@ -13,7 +13,7 @@ public class RookieSETCapBonus
 
     @Override
     public int getId() {
-        return  1822;
+        return 1822;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RookieSETCapBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

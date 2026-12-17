@@ -41,7 +41,7 @@ public class EmpireInsigniaDrops
 
         @Override
         public int getGroupId() {
-            return  409;
+            return 409;
         }
 
         @Override

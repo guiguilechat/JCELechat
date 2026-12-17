@@ -13,7 +13,7 @@ public class ScanRange
 
     @Override
     public int getId() {
-        return  765;
+        return 765;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ScanRange
 
     @Override
     public Number getDefaultValue() {
-        return  10.0;
+        return 10.0;
     }
 
     @Override

@@ -45,7 +45,7 @@ public class PlanetSolidRawResource
 
         @Override
         public int getGroupId() {
-            return  1032;
+            return 1032;
         }
 
         @Override

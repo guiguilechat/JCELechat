@@ -140,7 +140,7 @@ public abstract class StructureModule
 
         @Override
         public int getCategoryId() {
-            return  66;
+            return 66;
         }
 
         @Override

@@ -13,7 +13,7 @@ public class WarpSBonus
 
     @Override
     public int getId() {
-        return  624;
+        return 624;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class WarpSBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

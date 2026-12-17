@@ -13,7 +13,7 @@ public class EntityShieldBoostDelayChanceLarge
 
     @Override
     public int getId() {
-        return  1008;
+        return 1008;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityShieldBoostDelayChanceLarge
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

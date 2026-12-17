@@ -13,7 +13,7 @@ public class ShieldCapacity
 
     @Override
     public int getId() {
-        return  263;
+        return 263;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShieldCapacity
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

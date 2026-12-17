@@ -10,7 +10,7 @@ public class BehaviorCommandBurstRange
 
     @Override
     public int getId() {
-        return  5971;
+        return 5971;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class BehaviorCommandBurstRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

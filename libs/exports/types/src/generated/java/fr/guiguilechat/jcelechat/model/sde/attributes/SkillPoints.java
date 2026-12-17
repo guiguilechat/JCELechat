@@ -13,7 +13,7 @@ public class SkillPoints
 
     @Override
     public int getId() {
-        return  276;
+        return 276;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SkillPoints
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

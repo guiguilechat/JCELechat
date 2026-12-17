@@ -13,7 +13,7 @@ public class EntityRemoteECMIntendedNumPlayers
 
     @Override
     public int getId() {
-        return  1663;
+        return 1663;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityRemoteECMIntendedNumPlayers
 
     @Override
     public Number getDefaultValue() {
-        return  40.0;
+        return 40.0;
     }
 
     @Override

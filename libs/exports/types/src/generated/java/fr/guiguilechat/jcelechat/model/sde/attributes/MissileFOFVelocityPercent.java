@@ -13,7 +13,7 @@ public class MissileFOFVelocityPercent
 
     @Override
     public int getId() {
-        return  406;
+        return 406;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MissileFOFVelocityPercent
 
     @Override
     public Number getDefaultValue() {
-        return  100.0;
+        return 100.0;
     }
 
     @Override

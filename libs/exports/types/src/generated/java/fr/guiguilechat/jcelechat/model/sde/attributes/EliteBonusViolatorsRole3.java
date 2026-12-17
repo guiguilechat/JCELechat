@@ -13,7 +13,7 @@ public class EliteBonusViolatorsRole3
 
     @Override
     public int getId() {
-        return  1279;
+        return 1279;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EliteBonusViolatorsRole3
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -1787,7 +1787,7 @@ types:
     energywarfareresistance: 1.0
     explosivedamageresonance: 0.67
     fwlpkill: 40
-    generalminingholdcapacity: 21000
+    generalminingholdcapacity: 28000
     gfxboosterid: 394
     heatattenuationhi: 0.63
     heatattenuationlow: 0.25
@@ -1814,8 +1814,8 @@ types:
     maxdirectionalvelocity: 3000
     maxlockedtargets: 6
     maxpassengers: 2
-    maxtargetrange: 42500.0
-    maxvelocity: 210.0
+    maxtargetrange: 45000.0
+    maxvelocity: 250.0
     medslots: 4
     mintargetveldmgmultiplier: 0.05
     name: Perseverance

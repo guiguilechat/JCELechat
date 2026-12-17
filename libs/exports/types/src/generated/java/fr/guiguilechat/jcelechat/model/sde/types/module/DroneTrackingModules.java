@@ -125,10 +125,10 @@ public class DroneTrackingModules
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -195,83 +195,83 @@ public class DroneTrackingModules
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  848 :
+            case 848:
             {
                 return aoecloudsizebonus;
             }
-            case  847 :
+            case 847:
             {
                 return aoevelocitybonus;
             }
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  604 :
+            case 604:
             {
                 return chargegroup1;
             }
-            case  128 :
+            case 128:
             {
                 return chargesize;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  349 :
+            case 349:
             {
                 return falloffbonus;
             }
-            case  1180 :
+            case 1180:
             {
                 return heatabsorbtionratemodifier;
             }
-            case  1211 :
+            case 1211:
             {
                 return heatdamage;
             }
-            case  351 :
+            case 351:
             {
                 return maxrangebonus;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  1935 :
+            case 1935:
             {
                 return overloadtrackingmodulestrengthbonus;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  1795 :
+            case 1795:
             {
                 return reloadtime;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  1212 :
+            case 1212:
             {
                 return requiredthermodynamicsskill;
             }
-            case  6314 :
+            case 6314:
             {
                 return rigsetgallentenavymodule;
             }
-            case  767 :
+            case 767:
             {
                 return trackingspeedbonus;
             }
@@ -305,7 +305,7 @@ public class DroneTrackingModules
 
         @Override
         public int getGroupId() {
-            return  646;
+            return 646;
         }
 
         @Override

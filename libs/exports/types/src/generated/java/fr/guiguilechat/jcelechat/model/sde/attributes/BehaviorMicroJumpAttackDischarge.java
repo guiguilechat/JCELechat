@@ -13,7 +13,7 @@ public class BehaviorMicroJumpAttackDischarge
 
     @Override
     public int getId() {
-        return  2815;
+        return 2815;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorMicroJumpAttackDischarge
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

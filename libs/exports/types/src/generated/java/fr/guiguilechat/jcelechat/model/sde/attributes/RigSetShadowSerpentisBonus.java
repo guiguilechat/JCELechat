@@ -10,7 +10,7 @@ public class RigSetShadowSerpentisBonus
 
     @Override
     public int getId() {
-        return  6380;
+        return 6380;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class RigSetShadowSerpentisBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

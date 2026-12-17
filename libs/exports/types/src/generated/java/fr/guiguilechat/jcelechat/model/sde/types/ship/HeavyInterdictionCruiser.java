@@ -235,10 +235,10 @@ public class HeavyInterdictionCruiser
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -441,175 +441,175 @@ public class HeavyInterdictionCruiser
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6364 :
+            case 6364:
             {
                 return basejumpbridgecapacitorcost;
             }
-            case  310 :
+            case 310:
             {
                 return cpuneedbonus;
             }
-            case  1246 :
+            case 1246:
             {
                 return elitebonusheavyinterdictors1;
             }
-            case  1247 :
+            case 1247:
             {
                 return elitebonusheavyinterdictors2;
             }
-            case  3250 :
+            case 3250:
             {
                 return elitebonusheavyinterdictors3;
             }
-            case  1555 :
+            case 1555:
             {
                 return fwlpkill;
             }
-            case  1259 :
+            case 1259:
             {
                 return heatattenuationhi;
             }
-            case  1262 :
+            case 1262:
             {
                 return heatattenuationlow;
             }
-            case  1261 :
+            case 1261:
             {
                 return heatattenuationmed;
             }
-            case  14 :
+            case 14:
             {
                 return hislots;
             }
-            case  12 :
+            case 12:
             {
                 return lowslots;
             }
-            case  124 :
+            case 124:
             {
                 return maincolor;
             }
-            case  661 :
+            case 661:
             {
                 return maxdirectionalvelocity;
             }
-            case  129 :
+            case 129:
             {
                 return maxpassengers;
             }
-            case  13 :
+            case 13:
             {
                 return medslots;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  662 :
+            case 662:
             {
                 return mintargetveldmgmultiplier;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  184 :
+            case 184:
             {
                 return requiredskill3;
             }
-            case  279 :
+            case 279:
             {
                 return requiredskill3level;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  1137 :
+            case 1137:
             {
                 return rigslots;
             }
-            case  1825 :
+            case 1825:
             {
                 return rookiearmorresistancebonus;
             }
-            case  1829 :
+            case 1829:
             {
                 return rookieshieldresistbonus;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  79 :
+            case 79:
             {
                 return scanspeed;
             }
-            case  478 :
+            case 478:
             {
                 return shipbonusac;
             }
-            case  656 :
+            case 656:
             {
                 return shipbonusac2;
             }
-            case  2020 :
+            case 2020:
             {
                 return shipbonusat;
             }
-            case  487 :
+            case 487:
             {
                 return shipbonuscc;
             }
-            case  657 :
+            case 657:
             {
                 return shipbonuscc2;
             }
-            case  486 :
+            case 486:
             {
                 return shipbonusgc;
             }
-            case  658 :
+            case 658:
             {
                 return shipbonusgc2;
             }
-            case  489 :
+            case 489:
             {
                 return shipbonusmc;
             }
-            case  659 :
+            case 659:
             {
                 return shipbonusmc2;
             }
-            case  793 :
+            case 793:
             {
                 return shipbonusrole7;
             }
-            case  1688 :
+            case 1688:
             {
                 return shipbonusrole8;
             }
-            case  1768 :
+            case 1768:
             {
                 return typecolorscheme;
             }
-            case  1132 :
+            case 1132:
             {
                 return upgradecapacity;
             }
-            case  1154 :
+            case 1154:
             {
                 return upgradeslotsleft;
             }
@@ -643,7 +643,7 @@ public class HeavyInterdictionCruiser
 
         @Override
         public int getGroupId() {
-            return  894;
+            return 894;
         }
 
         @Override

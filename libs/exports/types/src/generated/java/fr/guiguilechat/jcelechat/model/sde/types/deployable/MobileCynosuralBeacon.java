@@ -131,51 +131,51 @@ public class MobileCynosuralBeacon
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  524 :
+            case 524:
             {
                 return armoruniformity;
             }
-            case  1252 :
+            case 1252:
             {
                 return iscovert;
             }
-            case  633 :
+            case 633:
             {
                 return metalevelold;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  211 :
+            case 211:
             {
                 return scangravimetricstrength;
             }
-            case  210 :
+            case 210:
             {
                 return scanmagnetometricstrength;
             }
-            case  208 :
+            case 208:
             {
                 return scanradarstrength;
             }
-            case  484 :
+            case 484:
             {
                 return shielduniformity;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
@@ -209,7 +209,7 @@ public class MobileCynosuralBeacon
 
         @Override
         public int getGroupId() {
-            return  4093;
+            return 4093;
         }
 
         @Override

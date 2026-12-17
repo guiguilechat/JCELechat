@@ -13,7 +13,7 @@ public class SurveyProbeDurationBonus
 
     @Override
     public int getId() {
-        return  2701;
+        return 2701;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SurveyProbeDurationBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

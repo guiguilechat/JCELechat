@@ -350,163 +350,163 @@ public class CommandBurst
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  2535 :
+            case 2535:
             {
                 return buffduration;
             }
-            case  1298 :
+            case 1298:
             {
                 return canfitshipgroup01;
             }
-            case  1299 :
+            case 1299:
             {
                 return canfitshipgroup02;
             }
-            case  1300 :
+            case 1300:
             {
                 return canfitshipgroup03;
             }
-            case  1301 :
+            case 1301:
             {
                 return canfitshipgroup04;
             }
-            case  1872 :
+            case 1872:
             {
                 return canfitshipgroup05;
             }
-            case  1879 :
+            case 1879:
             {
                 return canfitshipgroup06;
             }
-            case  1880 :
+            case 1880:
             {
                 return canfitshipgroup07;
             }
-            case  1881 :
+            case 1881:
             {
                 return canfitshipgroup08;
             }
-            case  2065 :
+            case 2065:
             {
                 return canfitshipgroup09;
             }
-            case  2396 :
+            case 2396:
             {
                 return canfitshipgroup10;
             }
-            case  2476 :
+            case 2476:
             {
                 return canfitshipgroup11;
             }
-            case  2477 :
+            case 2477:
             {
                 return canfitshipgroup12;
             }
-            case  1302 :
+            case 1302:
             {
                 return canfitshiptype1;
             }
-            case  1303 :
+            case 1303:
             {
                 return canfitshiptype2;
             }
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  604 :
+            case 604:
             {
                 return chargegroup1;
             }
-            case  56 :
+            case 56:
             {
                 return chargerate;
             }
-            case  5949 :
+            case 5949:
             {
                 return commandburstdbuffeffectstrengthfake;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  1920 :
+            case 1920:
             {
                 return disallowactivateinforcefield;
             }
-            case  2354 :
+            case 2354:
             {
                 return disallowdocking;
             }
-            case  2343 :
+            case 2343:
             {
                 return disallowtethering;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  763 :
+            case 763:
             {
                 return maxgroupactive;
             }
-            case  978 :
+            case 978:
             {
                 return maxgrouponline;
             }
-            case  54 :
+            case 54:
             {
                 return maxrange;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  1795 :
+            case 1795:
             {
                 return reloadtime;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  184 :
+            case 184:
             {
                 return requiredskill3;
             }
-            case  279 :
+            case 279:
             {
                 return requiredskill3level;
             }
-            case  2469 :
+            case 2469:
             {
                 return warfarebuff1value;
             }
-            case  2471 :
+            case 2471:
             {
                 return warfarebuff2value;
             }
-            case  2473 :
+            case 2473:
             {
                 return warfarebuff3value;
             }
-            case  2537 :
+            case 2537:
             {
                 return warfarebuff4value;
             }
-            case  1882 :
+            case 1882:
             {
                 return warfarelinkcpuadd;
             }
@@ -540,7 +540,7 @@ public class CommandBurst
 
         @Override
         public int getGroupId() {
-            return  1770;
+            return 1770;
         }
 
         @Override

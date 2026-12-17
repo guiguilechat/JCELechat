@@ -13,7 +13,7 @@ public class ShipBonus3MF
 
     @Override
     public int getId() {
-        return  1626;
+        return 1626;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShipBonus3MF
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

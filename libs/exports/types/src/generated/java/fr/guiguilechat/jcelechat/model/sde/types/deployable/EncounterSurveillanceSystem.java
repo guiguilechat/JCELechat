@@ -130,51 +130,51 @@ public class EncounterSurveillanceSystem
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  524 :
+            case 524:
             {
                 return armoruniformity;
             }
-            case  192 :
+            case 192:
             {
                 return maxlockedtargets;
             }
-            case  76 :
+            case 76:
             {
                 return maxtargetrange;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  211 :
+            case 211:
             {
                 return scangravimetricstrength;
             }
-            case  210 :
+            case 210:
             {
                 return scanmagnetometricstrength;
             }
-            case  208 :
+            case 208:
             {
                 return scanradarstrength;
             }
-            case  484 :
+            case 484:
             {
                 return shielduniformity;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
-            case  136 :
+            case 136:
             {
                 return uniformity;
             }
-            case  105 :
+            case 105:
             {
                 return warpscramblestrength;
             }
@@ -208,7 +208,7 @@ public class EncounterSurveillanceSystem
 
         @Override
         public int getGroupId() {
-            return  1273;
+            return 1273;
         }
 
         @Override

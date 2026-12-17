@@ -13,7 +13,7 @@ public class SpecialBoosterHoldCapacity
 
     @Override
     public int getId() {
-        return  2657;
+        return 2657;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SpecialBoosterHoldCapacity
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

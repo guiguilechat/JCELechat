@@ -13,7 +13,7 @@ public class SurveyScanRange
 
     @Override
     public int getId() {
-        return  197;
+        return 197;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SurveyScanRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

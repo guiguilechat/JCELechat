@@ -10,7 +10,7 @@ public class ExpeditionFrigateBonusOreMiningYield
 
     @Override
     public int getId() {
-        return  3191;
+        return 3191;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ExpeditionFrigateBonusOreMiningYield
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

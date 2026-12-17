@@ -13,7 +13,7 @@ public class CpuOutputBonus2
 
     @Override
     public int getId() {
-        return  424;
+        return 424;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CpuOutputBonus2
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

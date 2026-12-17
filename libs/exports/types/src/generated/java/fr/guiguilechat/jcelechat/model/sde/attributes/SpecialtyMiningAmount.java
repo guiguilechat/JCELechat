@@ -13,7 +13,7 @@ public class SpecialtyMiningAmount
 
     @Override
     public int getId() {
-        return  789;
+        return 789;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SpecialtyMiningAmount
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

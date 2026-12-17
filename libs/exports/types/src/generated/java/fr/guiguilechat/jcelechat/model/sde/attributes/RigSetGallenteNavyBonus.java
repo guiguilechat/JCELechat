@@ -10,7 +10,7 @@ public class RigSetGallenteNavyBonus
 
     @Override
     public int getId() {
-        return  6318;
+        return 6318;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class RigSetGallenteNavyBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class WarfareLinkCPUAdd
 
     @Override
     public int getId() {
-        return  1882;
+        return 1882;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class WarfareLinkCPUAdd
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

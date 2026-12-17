@@ -75,27 +75,27 @@ public class SensorDampenerScript
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  128 :
+            case 128:
             {
                 return chargesize;
             }
-            case  137 :
+            case 137:
             {
                 return launchergroup;
             }
-            case  124 :
+            case 124:
             {
                 return maincolor;
             }
-            case  1313 :
+            case 1313:
             {
                 return maxtargetrangebonusbonus;
             }
-            case  1314 :
+            case 1314:
             {
                 return scanresolutionbonusbonus;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
@@ -129,7 +129,7 @@ public class SensorDampenerScript
 
         @Override
         public int getGroupId() {
-            return  911;
+            return 911;
         }
 
         @Override

@@ -41,7 +41,7 @@ public class ResearchData
 
         @Override
         public int getGroupId() {
-            return  1141;
+            return 1141;
         }
 
         @Override

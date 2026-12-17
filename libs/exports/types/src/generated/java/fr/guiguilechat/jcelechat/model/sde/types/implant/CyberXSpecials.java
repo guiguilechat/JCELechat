@@ -94,35 +94,35 @@ public class CyberXSpecials
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1083 :
+            case 1083:
             {
                 return armorhpbonus2;
             }
-            case  331 :
+            case 331:
             {
                 return implantness;
             }
-            case  176 :
+            case 176:
             {
                 return intelligencebonus;
             }
-            case  177 :
+            case 177:
             {
                 return memorybonus;
             }
-            case  178 :
+            case 178:
             {
                 return perceptionbonus;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
-            case  1084 :
+            case 1084:
             {
                 return velocitybonus2;
             }
-            case  179 :
+            case 179:
             {
                 return willpowerbonus;
             }
@@ -156,7 +156,7 @@ public class CyberXSpecials
 
         @Override
         public int getGroupId() {
-            return  783;
+            return 783;
         }
 
         @Override

@@ -13,7 +13,7 @@ public class HiSecModifier
 
     @Override
     public int getId() {
-        return  2355;
+        return 2355;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class HiSecModifier
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

@@ -67,23 +67,23 @@ public class Spaceports
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  49 :
+            case 49:
             {
                 return cpuload;
             }
-            case  1639 :
+            case 1639:
             {
                 return exporttax;
             }
-            case  1638 :
+            case 1638:
             {
                 return importtax;
             }
-            case  1632 :
+            case 1632:
             {
                 return planetrestriction;
             }
-            case  15 :
+            case 15:
             {
                 return powerload;
             }
@@ -117,7 +117,7 @@ public class Spaceports
 
         @Override
         public int getGroupId() {
-            return  1030;
+            return 1030;
         }
 
         @Override

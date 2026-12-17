@@ -13,7 +13,7 @@ public class BehaviorSiegeWeaponDisruptionResistanceModifier
 
     @Override
     public int getId() {
-        return  2641;
+        return 2641;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorSiegeWeaponDisruptionResistanceModifier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

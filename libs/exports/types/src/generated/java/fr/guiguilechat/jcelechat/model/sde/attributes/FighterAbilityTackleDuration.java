@@ -13,7 +13,7 @@ public class FighterAbilityTackleDuration
 
     @Override
     public int getId() {
-        return  2238;
+        return 2238;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterAbilityTackleDuration
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -10,7 +10,7 @@ public class RigSetDreadGuristasBonus
 
     @Override
     public int getId() {
-        return  6379;
+        return 6379;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class RigSetDreadGuristasBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -10,7 +10,7 @@ public class RigSetDominationAngelBonus
 
     @Override
     public int getId() {
-        return  6381;
+        return 6381;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class RigSetDominationAngelBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

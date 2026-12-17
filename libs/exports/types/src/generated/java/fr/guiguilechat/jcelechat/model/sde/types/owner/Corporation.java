@@ -41,7 +41,7 @@ public class Corporation
 
         @Override
         public int getGroupId() {
-            return  2;
+            return 2;
         }
 
         @Override

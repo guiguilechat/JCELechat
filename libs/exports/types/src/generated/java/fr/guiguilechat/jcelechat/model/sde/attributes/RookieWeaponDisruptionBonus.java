@@ -13,7 +13,7 @@ public class RookieWeaponDisruptionBonus
 
     @Override
     public int getId() {
-        return  1824;
+        return 1824;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RookieWeaponDisruptionBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

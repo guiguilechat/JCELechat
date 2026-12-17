@@ -13,7 +13,7 @@ public class MaxTargetBonus
 
     @Override
     public int getId() {
-        return  311;
+        return 311;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MaxTargetBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

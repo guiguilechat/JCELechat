@@ -41,7 +41,7 @@ public class CyberScanningImplantBlueprints
 
         @Override
         public int getGroupId() {
-            return  1948;
+            return 1948;
         }
 
         @Override

@@ -13,7 +13,7 @@ public class ImplantSetGuristas
 
     @Override
     public int getId() {
-        return  838;
+        return 838;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ImplantSetGuristas
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

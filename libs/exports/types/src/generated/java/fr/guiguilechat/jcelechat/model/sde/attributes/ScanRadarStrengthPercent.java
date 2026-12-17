@@ -13,7 +13,7 @@ public class ScanRadarStrengthPercent
 
     @Override
     public int getId() {
-        return  1030;
+        return 1030;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ScanRadarStrengthPercent
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

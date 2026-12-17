@@ -13,7 +13,7 @@ public class PowerOutput
 
     @Override
     public int getId() {
-        return  11;
+        return 11;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class PowerOutput
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

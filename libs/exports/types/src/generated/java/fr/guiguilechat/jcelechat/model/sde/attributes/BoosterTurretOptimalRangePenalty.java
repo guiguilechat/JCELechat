@@ -13,7 +13,7 @@ public class BoosterTurretOptimalRangePenalty
 
     @Override
     public int getId() {
-        return  1144;
+        return 1144;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BoosterTurretOptimalRangePenalty
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -10,7 +10,7 @@ public class BoosterOverheatMicrowarpScramBenefits
 
     @Override
     public int getId() {
-        return  6498;
+        return 6498;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class BoosterOverheatMicrowarpScramBenefits
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

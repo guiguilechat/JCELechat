@@ -170,10 +170,10 @@ public class BurstProjectors
     @DefaultIntValue(0)
     public int doomsdayaoerange;
     /**
-     *  1: Fixed Cylinder (Beam)
-     *  2: Cylinder moving in an arc (Slash)
-     *  3: Fixed Cone
-     *  4: Projected Sphere
+     * 1: Fixed Cylinder (Beam)
+     * 2: Cylinder moving in an arc (Slash)
+     * 3: Fixed Cone
+     * 4: Projected Sphere
      */
     @HighIsGood(true)
     @Stackable(true)
@@ -409,191 +409,191 @@ public class BurstProjectors
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  848 :
+            case 848:
             {
                 return aoecloudsizebonus;
             }
-            case  847 :
+            case 847:
             {
                 return aoevelocitybonus;
             }
-            case  1163 :
+            case 1163:
             {
                 return cancloak;
             }
-            case  1298 :
+            case 1298:
             {
                 return canfitshipgroup01;
             }
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  714 :
+            case 714:
             {
                 return consumptionquantity;
             }
-            case  713 :
+            case 713:
             {
                 return consumptiontype;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  2354 :
+            case 2354:
             {
                 return disallowdocking;
             }
-            case  906 :
+            case 906:
             {
                 return disallowearlydeactivation;
             }
-            case  1074 :
+            case 1074:
             {
                 return disallowinempirespace;
             }
-            case  1014 :
+            case 1014:
             {
                 return disallowrepeatingactivation;
             }
-            case  2280 :
+            case 2280:
             {
                 return doomsdayaoeduration;
             }
-            case  2279 :
+            case 2279:
             {
                 return doomsdayaoerange;
             }
-            case  2429 :
+            case 2429:
             {
                 return doomsdayaoeshape;
             }
-            case  2281 :
+            case 2281:
             {
                 return doomsdayaoesignatureradius;
             }
-            case  2430 :
+            case 2430:
             {
                 return doomsdayrangeisfixed;
             }
-            case  2262 :
+            case 2262:
             {
                 return doomsdaywarningduration;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  2398 :
+            case 2398:
             {
                 return durationecmjammerburstprojector;
             }
-            case  2399 :
+            case 2399:
             {
                 return durationsensordampeningburstprojector;
             }
-            case  2400 :
+            case 2400:
             {
                 return durationtargetilluminationburstprojector;
             }
-            case  2397 :
+            case 2397:
             {
                 return durationweapondisruptionburstprojector;
             }
-            case  97 :
+            case 97:
             {
                 return energyneutralizeramount;
             }
-            case  596 :
+            case 596:
             {
                 return explosiondelaybonus;
             }
-            case  349 :
+            case 349:
             {
                 return falloffbonus;
             }
-            case  2269 :
+            case 2269:
             {
                 return ispointtargeted;
             }
-            case  763 :
+            case 763:
             {
                 return maxgroupactive;
             }
-            case  1544 :
+            case 1544:
             {
                 return maxgroupfitted;
             }
-            case  54 :
+            case 54:
             {
                 return maxrange;
             }
-            case  351 :
+            case 351:
             {
                 return maxrangebonus;
             }
-            case  309 :
+            case 309:
             {
                 return maxtargetrangebonus;
             }
-            case  547 :
+            case 547:
             {
                 return missilevelocitybonus;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  2138 :
+            case 2138:
             {
                 return remoteresistanceid;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  238 :
+            case 238:
             {
                 return scangravimetricstrengthbonus;
             }
-            case  239 :
+            case 239:
             {
                 return scanladarstrengthbonus;
             }
-            case  240 :
+            case 240:
             {
                 return scanmagnetometricstrengthbonus;
             }
-            case  241 :
+            case 241:
             {
                 return scanradarstrengthbonus;
             }
-            case  566 :
+            case 566:
             {
                 return scanresolutionbonus;
             }
-            case  852 :
+            case 852:
             {
                 return siegemodewarpstatus;
             }
-            case  552 :
+            case 552:
             {
                 return signatureradius;
             }
-            case  554 :
+            case 554:
             {
                 return signatureradiusbonus;
             }
-            case  20 :
+            case 20:
             {
                 return speedfactor;
             }
-            case  767 :
+            case 767:
             {
                 return trackingspeedbonus;
             }
@@ -627,7 +627,7 @@ public class BurstProjectors
 
         @Override
         public int getGroupId() {
-            return  842;
+            return 842;
         }
 
         @Override

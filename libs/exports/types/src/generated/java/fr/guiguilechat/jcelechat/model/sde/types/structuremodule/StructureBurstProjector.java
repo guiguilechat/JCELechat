@@ -248,10 +248,10 @@ public class StructureBurstProjector
     @DefaultIntValue(0)
     public int doomsdayaoerange;
     /**
-     *  1: Fixed Cylinder (Beam)
-     *  2: Cylinder moving in an arc (Slash)
-     *  3: Fixed Cone
-     *  4: Projected Sphere
+     * 1: Fixed Cylinder (Beam)
+     * 2: Cylinder moving in an arc (Slash)
+     * 3: Fixed Cone
+     * 4: Projected Sphere
      */
     @HighIsGood(true)
     @Stackable(true)
@@ -401,9 +401,9 @@ public class StructureBurstProjector
     /**
      * Determines the maximum security class that a module can be onlined within. Used for structure modules.
      * 
-     *  0=Nullsec
-     *  1=Lowsec
-     *  2=Highsec
+     * 0=Nullsec
+     * 1=Lowsec
+     * 2=Highsec
      */
     @HighIsGood(true)
     @Stackable(true)
@@ -500,235 +500,235 @@ public class StructureBurstProjector
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  848 :
+            case 848:
             {
                 return aoecloudsizebonus;
             }
-            case  847 :
+            case 847:
             {
                 return aoevelocitybonus;
             }
-            case  1298 :
+            case 1298:
             {
                 return canfitshipgroup01;
             }
-            case  1299 :
+            case 1299:
             {
                 return canfitshipgroup02;
             }
-            case  1300 :
+            case 1300:
             {
                 return canfitshipgroup03;
             }
-            case  1302 :
+            case 1302:
             {
                 return canfitshiptype1;
             }
-            case  2488 :
+            case 2488:
             {
                 return canfitshiptype10;
             }
-            case  2758 :
+            case 2758:
             {
                 return canfitshiptype11;
             }
-            case  1303 :
+            case 1303:
             {
                 return canfitshiptype2;
             }
-            case  1304 :
+            case 1304:
             {
                 return canfitshiptype3;
             }
-            case  1305 :
+            case 1305:
             {
                 return canfitshiptype4;
             }
-            case  1944 :
+            case 1944:
             {
                 return canfitshiptype5;
             }
-            case  2103 :
+            case 2103:
             {
                 return canfitshiptype6;
             }
-            case  2463 :
+            case 2463:
             {
                 return canfitshiptype7;
             }
-            case  2486 :
+            case 2486:
             {
                 return canfitshiptype8;
             }
-            case  2487 :
+            case 2487:
             {
                 return canfitshiptype9;
             }
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  906 :
+            case 906:
             {
                 return disallowearlydeactivation;
             }
-            case  1074 :
+            case 1074:
             {
                 return disallowinempirespace;
             }
-            case  1970 :
+            case 1970:
             {
                 return disallowinhighsec;
             }
-            case  1014 :
+            case 1014:
             {
                 return disallowrepeatingactivation;
             }
-            case  2280 :
+            case 2280:
             {
                 return doomsdayaoeduration;
             }
-            case  2279 :
+            case 2279:
             {
                 return doomsdayaoerange;
             }
-            case  2429 :
+            case 2429:
             {
                 return doomsdayaoeshape;
             }
-            case  2281 :
+            case 2281:
             {
                 return doomsdayaoesignatureradius;
             }
-            case  2430 :
+            case 2430:
             {
                 return doomsdayrangeisfixed;
             }
-            case  2262 :
+            case 2262:
             {
                 return doomsdaywarningduration;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  2398 :
+            case 2398:
             {
                 return durationecmjammerburstprojector;
             }
-            case  2399 :
+            case 2399:
             {
                 return durationsensordampeningburstprojector;
             }
-            case  2400 :
+            case 2400:
             {
                 return durationtargetilluminationburstprojector;
             }
-            case  2745 :
+            case 2745:
             {
                 return durationtargetwarpablebeacon;
             }
-            case  2397 :
+            case 2397:
             {
                 return durationweapondisruptionburstprojector;
             }
-            case  97 :
+            case 97:
             {
                 return energyneutralizeramount;
             }
-            case  596 :
+            case 596:
             {
                 return explosiondelaybonus;
             }
-            case  349 :
+            case 349:
             {
                 return falloffbonus;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  2269 :
+            case 2269:
             {
                 return ispointtargeted;
             }
-            case  54 :
+            case 54:
             {
                 return maxrange;
             }
-            case  351 :
+            case 351:
             {
                 return maxrangebonus;
             }
-            case  309 :
+            case 309:
             {
                 return maxtargetrangebonus;
             }
-            case  2431 :
+            case 2431:
             {
                 return maxtypefitted;
             }
-            case  633 :
+            case 633:
             {
                 return metalevelold;
             }
-            case  547 :
+            case 547:
             {
                 return missilevelocitybonus;
             }
-            case  2581 :
+            case 2581:
             {
                 return onlinemaxsecurityclass;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  2138 :
+            case 2138:
             {
                 return remoteresistanceid;
             }
-            case  238 :
+            case 238:
             {
                 return scangravimetricstrengthbonus;
             }
-            case  239 :
+            case 239:
             {
                 return scanladarstrengthbonus;
             }
-            case  240 :
+            case 240:
             {
                 return scanmagnetometricstrengthbonus;
             }
-            case  241 :
+            case 241:
             {
                 return scanradarstrengthbonus;
             }
-            case  566 :
+            case 566:
             {
                 return scanresolutionbonus;
             }
-            case  554 :
+            case 554:
             {
                 return signatureradiusbonus;
             }
-            case  20 :
+            case 20:
             {
                 return speedfactor;
             }
-            case  2334 :
+            case 2334:
             {
                 return structureitemvisualflag;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
-            case  767 :
+            case 767:
             {
                 return trackingspeedbonus;
             }
@@ -762,7 +762,7 @@ public class StructureBurstProjector
 
         @Override
         public int getGroupId() {
-            return  1331;
+            return 1331;
         }
 
         @Override

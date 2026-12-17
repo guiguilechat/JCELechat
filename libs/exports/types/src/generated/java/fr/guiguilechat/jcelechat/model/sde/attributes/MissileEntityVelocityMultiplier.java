@@ -13,7 +13,7 @@ public class MissileEntityVelocityMultiplier
 
     @Override
     public int getId() {
-        return  645;
+        return 645;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MissileEntityVelocityMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

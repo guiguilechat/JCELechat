@@ -66,23 +66,23 @@ public class CareerBonus
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  228 :
+            case 228:
             {
                 return charismaskilltrainingtimemultiplierbonus;
             }
-            case  229 :
+            case 229:
             {
                 return intelligenceskilltrainingtimemultiplierbonus;
             }
-            case  230 :
+            case 230:
             {
                 return memoryskilltrainingtimemultiplierbonus;
             }
-            case  231 :
+            case 231:
             {
                 return perceptionskilltrainingtimemultiplierbonus;
             }
-            case  232 :
+            case 232:
             {
                 return willpowerskilltrainingtimemultiplierbonus;
             }
@@ -116,7 +116,7 @@ public class CareerBonus
 
         @Override
         public int getGroupId() {
-            return  199;
+            return 199;
         }
 
         @Override

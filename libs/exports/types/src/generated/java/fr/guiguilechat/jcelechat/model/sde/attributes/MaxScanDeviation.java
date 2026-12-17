@@ -13,7 +13,7 @@ public class MaxScanDeviation
 
     @Override
     public int getId() {
-        return  788;
+        return 788;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MaxScanDeviation
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

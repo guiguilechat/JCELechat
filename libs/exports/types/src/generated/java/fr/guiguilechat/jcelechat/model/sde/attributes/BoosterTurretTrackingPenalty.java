@@ -13,7 +13,7 @@ public class BoosterTurretTrackingPenalty
 
     @Override
     public int getId() {
-        return  1145;
+        return 1145;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BoosterTurretTrackingPenalty
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

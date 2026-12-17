@@ -13,7 +13,7 @@ public class PowerLoadPerKm
 
     @Override
     public int getId() {
-        return  1633;
+        return 1633;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class PowerLoadPerKm
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

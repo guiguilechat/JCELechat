@@ -41,7 +41,7 @@ public class CriminalTags
 
         @Override
         public int getGroupId() {
-            return  370;
+            return 370;
         }
 
         @Override

@@ -13,7 +13,7 @@ public class RequiresSovereigntyDisplayOnly
 
     @Override
     public int getId() {
-        return  1806;
+        return 1806;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RequiresSovereigntyDisplayOnly
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

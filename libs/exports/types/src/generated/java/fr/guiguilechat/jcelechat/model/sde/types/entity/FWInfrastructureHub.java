@@ -115,47 +115,47 @@ public class FWInfrastructureHub
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  265 :
+            case 265:
             {
                 return armorhp;
             }
-            case  524 :
+            case 524:
             {
                 return armoruniformity;
             }
-            case  3 :
+            case 3:
             {
                 return damage;
             }
-            case  854 :
+            case 854:
             {
                 return disallowassistance;
             }
-            case  1341 :
+            case 1341:
             {
                 return factionid;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  263 :
+            case 263:
             {
                 return shieldcapacity;
             }
-            case  479 :
+            case 479:
             {
                 return shieldrechargerate;
             }
-            case  484 :
+            case 484:
             {
                 return shielduniformity;
             }
-            case  552 :
+            case 552:
             {
                 return signatureradius;
             }
-            case  136 :
+            case 136:
             {
                 return uniformity;
             }
@@ -189,7 +189,7 @@ public class FWInfrastructureHub
 
         @Override
         public int getGroupId() {
-            return  925;
+            return 925;
         }
 
         @Override

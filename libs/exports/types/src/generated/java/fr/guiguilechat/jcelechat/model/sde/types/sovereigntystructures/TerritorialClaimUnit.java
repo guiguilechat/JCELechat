@@ -48,7 +48,7 @@ public class TerritorialClaimUnit
 
         @Override
         public int getGroupId() {
-            return  1003;
+            return 1003;
         }
 
         @Override

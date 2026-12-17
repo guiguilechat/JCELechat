@@ -369,7 +369,7 @@ types:
     id: 92451
     marketGroup: 680
     maxrange: 52000.0
-    metalevelold: 5.0
+    metalevelold: 15.0
     missilevelocitybonus: -10.0
     name: Tenzin’s Modified Guidance Disruptor
     overloadtrackingmodulestrengthbonus: 20
@@ -381,4 +381,33 @@ types:
     requiredskill1level: 4
     requiredthermodynamicsskill: 1
     techlevel: 1
+    volume: 5.0
+  98831:
+    capacitorneed: 15.0
+    chargegroup1: 909
+    chargesize: 1
+    cpu: 40.0
+    duration: 10000.0
+    falloffbonus: -18.2
+    falloffeffectiveness: 26000
+    heatabsorbtionratemodifier: 0.02
+    heatdamage: 3.4
+    hp: 40.0
+    id: 98831
+    marketGroup: 680
+    maxrange: 52000.0
+    maxrangebonus: -18.2
+    metalevelold: 15.0
+    name: Kattar’s Modified Tracking Disruptor
+    overloadtrackingmodulestrengthbonus: 20
+    portionSize: 1
+    power: 1
+    price: 205296.0
+    published: true
+    reloadtime: 0.01
+    requiredskill1: 3434
+    requiredskill1level: 4
+    requiredthermodynamicsskill: 1
+    techlevel: 1
+    trackingspeedbonus: -18.2
     volume: 5.0

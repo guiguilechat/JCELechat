@@ -42,11 +42,11 @@ public class InfrastructureHubStrategicUpgrades
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1615 :
+            case 1615:
             {
                 return devindexsovereignty;
             }
-            case  1603 :
+            case 1603:
             {
                 return sovbillsystemcostdeprecated;
             }
@@ -80,7 +80,7 @@ public class InfrastructureHubStrategicUpgrades
 
         @Override
         public int getGroupId() {
-            return  1016;
+            return 1016;
         }
 
         @Override

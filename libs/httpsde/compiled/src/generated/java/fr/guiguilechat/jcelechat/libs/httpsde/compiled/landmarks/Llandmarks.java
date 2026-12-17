@@ -18,7 +18,7 @@ public class Llandmarks
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261216T110833Z/landmarks.jsonl";
+        return "https://sde.evetech.net/tranquility/20261217T111834Z/landmarks.jsonl";
     }
 
     public SDECatalog datasource() {

@@ -226,10 +226,10 @@ public class SuperWeapon
     @DefaultIntValue(0)
     public int doomsdayaoerange;
     /**
-     *  1: Fixed Cylinder (Beam)
-     *  2: Cylinder moving in an arc (Slash)
-     *  3: Fixed Cone
-     *  4: Projected Sphere
+     * 1: Fixed Cylinder (Beam)
+     * 2: Cylinder moving in an arc (Slash)
+     * 3: Fixed Cone
+     * 4: Projected Sphere
      */
     @HighIsGood(true)
     @Stackable(true)
@@ -486,231 +486,231 @@ public class SuperWeapon
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  5426 :
+            case 5426:
             {
                 return activationrequiresactivesiegemodule;
             }
-            case  2535 :
+            case 2535:
             {
                 return buffduration;
             }
-            case  1163 :
+            case 1163:
             {
                 return cancloak;
             }
-            case  1298 :
+            case 1298:
             {
                 return canfitshipgroup01;
             }
-            case  1302 :
+            case 1302:
             {
                 return canfitshiptype1;
             }
-            case  1303 :
+            case 1303:
             {
                 return canfitshiptype2;
             }
-            case  1304 :
+            case 1304:
             {
                 return canfitshiptype3;
             }
-            case  1305 :
+            case 1305:
             {
                 return canfitshiptype4;
             }
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  714 :
+            case 714:
             {
                 return consumptionquantity;
             }
-            case  713 :
+            case 713:
             {
                 return consumptiontype;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  1839 :
+            case 1839:
             {
                 return damagedelayduration;
             }
-            case  1245 :
+            case 1245:
             {
                 return disallowactivateonwarp;
             }
-            case  2354 :
+            case 2354:
             {
                 return disallowdocking;
             }
-            case  906 :
+            case 906:
             {
                 return disallowearlydeactivation;
             }
-            case  1074 :
+            case 1074:
             {
                 return disallowinempirespace;
             }
-            case  1014 :
+            case 1014:
             {
                 return disallowrepeatingactivation;
             }
-            case  2343 :
+            case 2343:
             {
                 return disallowtethering;
             }
-            case  5425 :
+            case 5425:
             {
                 return disruptionlancedisallowcloaking;
             }
-            case  2279 :
+            case 2279:
             {
                 return doomsdayaoerange;
             }
-            case  2429 :
+            case 2429:
             {
                 return doomsdayaoeshape;
             }
-            case  5412 :
+            case 5412:
             {
                 return doomsdayapplieddbuffduration;
             }
-            case  2265 :
+            case 2265:
             {
                 return doomsdaydamagecycletime;
             }
-            case  2264 :
+            case 2264:
             {
                 return doomsdaydamageduration;
             }
-            case  2263 :
+            case 2263:
             {
                 return doomsdaydamageradius;
             }
-            case  2260 :
+            case 2260:
             {
                 return doomsdayenergyneutamount;
             }
-            case  2259 :
+            case 2259:
             {
                 return doomsdayenergyneutradius;
             }
-            case  2609 :
+            case 2609:
             {
                 return doomsdayenergyneutresistanceid;
             }
-            case  2261 :
+            case 2261:
             {
                 return doomsdayenergyneutsignatureradius;
             }
-            case  2428 :
+            case 2428:
             {
                 return doomsdayimmobilityduration;
             }
-            case  2427 :
+            case 2427:
             {
                 return doomsdaynojumporcloakduration;
             }
-            case  2430 :
+            case 2430:
             {
                 return doomsdayrangeisfixed;
             }
-            case  2262 :
+            case 2262:
             {
                 return doomsdaywarningduration;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  1579 :
+            case 1579:
             {
                 return effectdeactivationdelay;
             }
-            case  114 :
+            case 114:
             {
                 return emdamage;
             }
-            case  116 :
+            case 116:
             {
                 return explosivedamage;
             }
-            case  2269 :
+            case 2269:
             {
                 return ispointtargeted;
             }
-            case  1221 :
+            case 1221:
             {
                 return jumpdelayduration;
             }
-            case  117 :
+            case 117:
             {
                 return kineticdamage;
             }
-            case  763 :
+            case 763:
             {
                 return maxgroupactive;
             }
-            case  1544 :
+            case 1544:
             {
                 return maxgroupfitted;
             }
-            case  54 :
+            case 54:
             {
                 return maxrange;
             }
-            case  2431 :
+            case 2431:
             {
                 return maxtypefitted;
             }
-            case  669 :
+            case 669:
             {
                 return modulereactivationdelay;
             }
-            case  2788 :
+            case 2788:
             {
                 return panicduration;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  852 :
+            case 852:
             {
                 return siegemodewarpstatus;
             }
-            case  552 :
+            case 552:
             {
                 return signatureradius;
             }
-            case  20 :
+            case 20:
             {
                 return speedfactor;
             }
-            case  2266 :
+            case 2266:
             {
                 return speedfactorfloor;
             }
-            case  118 :
+            case 118:
             {
                 return thermaldamage;
             }
@@ -744,7 +744,7 @@ public class SuperWeapon
 
         @Override
         public int getGroupId() {
-            return  588;
+            return 588;
         }
 
         @Override

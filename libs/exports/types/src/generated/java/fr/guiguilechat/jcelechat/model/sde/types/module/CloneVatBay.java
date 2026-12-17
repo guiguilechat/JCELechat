@@ -206,91 +206,91 @@ public class CloneVatBay
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  981 :
+            case 981:
             {
                 return allowsclonejumpswhenactive;
             }
-            case  1163 :
+            case 1163:
             {
                 return cancloak;
             }
-            case  1298 :
+            case 1298:
             {
                 return canfitshipgroup01;
             }
-            case  1299 :
+            case 1299:
             {
                 return canfitshipgroup02;
             }
-            case  714 :
+            case 714:
             {
                 return consumptionquantity;
             }
-            case  713 :
+            case 713:
             {
                 return consumptiontype;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  801 :
+            case 801:
             {
                 return deadspaceunsafe;
             }
-            case  1245 :
+            case 1245:
             {
                 return disallowactivateonwarp;
             }
-            case  2354 :
+            case 2354:
             {
                 return disallowdocking;
             }
-            case  906 :
+            case 906:
             {
                 return disallowearlydeactivation;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  763 :
+            case 763:
             {
                 return maxgroupactive;
             }
-            case  1544 :
+            case 1544:
             {
                 return maxgroupfitted;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  3104 :
+            case 3104:
             {
                 return reclonerfuelquantity;
             }
-            case  3105 :
+            case 3105:
             {
                 return reclonerfueltype;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  852 :
+            case 852:
             {
                 return siegemodewarpstatus;
             }
-            case  20 :
+            case 20:
             {
                 return speedfactor;
             }
-            case  2266 :
+            case 2266:
             {
                 return speedfactorfloor;
             }
@@ -324,7 +324,7 @@ public class CloneVatBay
 
         @Override
         public int getGroupId() {
-            return  815;
+            return 815;
         }
 
         @Override

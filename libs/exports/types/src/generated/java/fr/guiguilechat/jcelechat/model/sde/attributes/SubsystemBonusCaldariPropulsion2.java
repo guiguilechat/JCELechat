@@ -13,7 +13,7 @@ public class SubsystemBonusCaldariPropulsion2
 
     @Override
     public int getId() {
-        return  1513;
+        return 1513;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SubsystemBonusCaldariPropulsion2
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

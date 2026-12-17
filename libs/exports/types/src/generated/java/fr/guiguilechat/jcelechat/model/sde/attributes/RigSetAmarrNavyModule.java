@@ -10,7 +10,7 @@ public class RigSetAmarrNavyModule
 
     @Override
     public int getId() {
-        return  6312;
+        return 6312;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class RigSetAmarrNavyModule
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

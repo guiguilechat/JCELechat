@@ -13,7 +13,7 @@ public class AgentCommRange
 
     @Override
     public int getId() {
-        return  841;
+        return 841;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AgentCommRange
 
     @Override
     public Number getDefaultValue() {
-        return  100000.0;
+        return 100000.0;
     }
 
     @Override

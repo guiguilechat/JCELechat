@@ -10,7 +10,7 @@ public class ShipBonusSoEECS2
 
     @Override
     public int getId() {
-        return  5940;
+        return 5940;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ShipBonusSoEECS2
 
     @Override
     public Number getDefaultValue() {
-        return  5.0;
+        return 5.0;
     }
 
     @Override

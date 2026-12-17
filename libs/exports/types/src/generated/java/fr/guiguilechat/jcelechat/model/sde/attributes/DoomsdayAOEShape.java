@@ -4,10 +4,10 @@ import fr.guiguilechat.jcelechat.model.sde.IntAttribute;
 
 
 /**
- *  1: Fixed Cylinder (Beam)
- *  2: Cylinder moving in an arc (Slash)
- *  3: Fixed Cone
- *  4: Projected Sphere
+ * 1: Fixed Cylinder (Beam)
+ * 2: Cylinder moving in an arc (Slash)
+ * 3: Fixed Cone
+ * 4: Projected Sphere
  */
 public class DoomsdayAOEShape
     extends IntAttribute
@@ -16,7 +16,7 @@ public class DoomsdayAOEShape
 
     @Override
     public int getId() {
-        return  2429;
+        return 2429;
     }
 
     @Override
@@ -26,7 +26,7 @@ public class DoomsdayAOEShape
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

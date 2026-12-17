@@ -13,7 +13,7 @@ public class HullKineticDamageResonance
 
     @Override
     public int getId() {
-        return  976;
+        return 976;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class HullKineticDamageResonance
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

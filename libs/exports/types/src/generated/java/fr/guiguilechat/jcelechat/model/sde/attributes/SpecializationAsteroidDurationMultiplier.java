@@ -13,7 +13,7 @@ public class SpecializationAsteroidDurationMultiplier
 
     @Override
     public int getId() {
-        return  3161;
+        return 3161;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SpecializationAsteroidDurationMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

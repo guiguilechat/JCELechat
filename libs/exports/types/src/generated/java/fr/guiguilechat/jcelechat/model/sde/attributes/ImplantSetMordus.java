@@ -13,7 +13,7 @@ public class ImplantSetMordus
 
     @Override
     public int getId() {
-        return  1293;
+        return 1293;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ImplantSetMordus
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

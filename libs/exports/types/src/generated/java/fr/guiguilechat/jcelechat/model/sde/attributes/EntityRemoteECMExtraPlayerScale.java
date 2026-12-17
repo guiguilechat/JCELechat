@@ -13,7 +13,7 @@ public class EntityRemoteECMExtraPlayerScale
 
     @Override
     public int getId() {
-        return  1662;
+        return 1662;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityRemoteECMExtraPlayerScale
 
     @Override
     public Number getDefaultValue() {
-        return  8.0;
+        return 8.0;
     }
 
     @Override

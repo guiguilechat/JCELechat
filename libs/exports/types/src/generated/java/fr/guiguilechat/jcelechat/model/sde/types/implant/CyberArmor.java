@@ -86,31 +86,31 @@ public class CyberArmor
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1083 :
+            case 1083:
             {
                 return armorhpbonus2;
             }
-            case  317 :
+            case 317:
             {
                 return capneedbonus;
             }
-            case  312 :
+            case 312:
             {
                 return durationskillbonus;
             }
-            case  327 :
+            case 327:
             {
                 return hullhpbonus;
             }
-            case  331 :
+            case 331:
             {
                 return implantness;
             }
-            case  806 :
+            case 806:
             {
                 return repairbonus;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
@@ -144,7 +144,7 @@ public class CyberArmor
 
         @Override
         public int getGroupId() {
-            return  738;
+            return 738;
         }
 
         @Override

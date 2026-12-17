@@ -13,7 +13,7 @@ public class ShipBonusCarrierA4
 
     @Override
     public int getId() {
-        return  2362;
+        return 2362;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShipBonusCarrierA4
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class CargoScanRange
 
     @Override
     public int getId() {
-        return  126;
+        return 126;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CargoScanRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

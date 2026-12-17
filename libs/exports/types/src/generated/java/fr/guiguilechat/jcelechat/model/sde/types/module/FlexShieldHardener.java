@@ -201,10 +201,10 @@ public class FlexShieldHardener
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -293,135 +293,135 @@ public class FlexShieldHardener
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1298 :
+            case 1298:
             {
                 return canfitshipgroup01;
             }
-            case  1299 :
+            case 1299:
             {
                 return canfitshipgroup02;
             }
-            case  1300 :
+            case 1300:
             {
                 return canfitshipgroup03;
             }
-            case  1301 :
+            case 1301:
             {
                 return canfitshipgroup04;
             }
-            case  1872 :
+            case 1872:
             {
                 return canfitshipgroup05;
             }
-            case  1879 :
+            case 1879:
             {
                 return canfitshipgroup06;
             }
-            case  1880 :
+            case 1880:
             {
                 return canfitshipgroup07;
             }
-            case  1881 :
+            case 1881:
             {
                 return canfitshipgroup08;
             }
-            case  1302 :
+            case 1302:
             {
                 return canfitshiptype1;
             }
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  604 :
+            case 604:
             {
                 return chargegroup1;
             }
-            case  128 :
+            case 128:
             {
                 return chargesize;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  984 :
+            case 984:
             {
                 return emdamageresistancebonus;
             }
-            case  985 :
+            case 985:
             {
                 return explosivedamageresistancebonus;
             }
-            case  1180 :
+            case 1180:
             {
                 return heatabsorbtionratemodifier;
             }
-            case  1211 :
+            case 1211:
             {
                 return heatdamage;
             }
-            case  986 :
+            case 986:
             {
                 return kineticdamageresistancebonus;
             }
-            case  1544 :
+            case 1544:
             {
                 return maxgroupfitted;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  1208 :
+            case 1208:
             {
                 return overloadhardeningbonus;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  1795 :
+            case 1795:
             {
                 return reloadtime;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  1212 :
+            case 1212:
             {
                 return requiredthermodynamicsskill;
             }
-            case  6376 :
+            case 6376:
             {
                 return rigsetdominationangelmodule;
             }
-            case  6374 :
+            case 6374:
             {
                 return rigsetdreadguristasmodule;
             }
-            case  6373 :
+            case 6373:
             {
                 return rigsettruesanshamodule;
             }
-            case  987 :
+            case 987:
             {
                 return thermaldamageresistancebonus;
             }
@@ -455,7 +455,7 @@ public class FlexShieldHardener
 
         @Override
         public int getGroupId() {
-            return  1700;
+            return 1700;
         }
 
         @Override

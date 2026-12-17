@@ -104,39 +104,39 @@ public class Trade
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1047 :
+            case 1047:
             {
                 return cannotbetrainedontrial;
             }
-            case  614 :
+            case 614:
             {
                 return cargocapacitybonus;
             }
-            case  800 :
+            case 800:
             {
                 return contrabanddetectionchancebonus;
             }
-            case  1925 :
+            case 1925:
             {
                 return pitaxreductionmodifer;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  280 :
+            case 280:
             {
                 return skilllevel;
             }
-            case  447 :
+            case 447:
             {
                 return smugglingchancebonus;
             }
-            case  446 :
+            case 446:
             {
                 return tradepremiumbonus;
             }
@@ -170,7 +170,7 @@ public class Trade
 
         @Override
         public int getGroupId() {
-            return  274;
+            return 274;
         }
 
         @Override

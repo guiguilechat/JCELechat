@@ -441,179 +441,179 @@ public class StrategicCruiser
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6364 :
+            case 6364:
             {
                 return basejumpbridgecapacitorcost;
             }
-            case  1555 :
+            case 1555:
             {
                 return fwlpkill;
             }
-            case  1259 :
+            case 1259:
             {
                 return heatattenuationhi;
             }
-            case  1262 :
+            case 1262:
             {
                 return heatattenuationlow;
             }
-            case  1261 :
+            case 1261:
             {
                 return heatattenuationmed;
             }
-            case  14 :
+            case 14:
             {
                 return hislots;
             }
-            case  974 :
+            case 974:
             {
                 return hullemdamageresonance;
             }
-            case  975 :
+            case 975:
             {
                 return hullexplosivedamageresonance;
             }
-            case  976 :
+            case 976:
             {
                 return hullkineticdamageresonance;
             }
-            case  977 :
+            case 977:
             {
                 return hullthermaldamageresonance;
             }
-            case  12 :
+            case 12:
             {
                 return lowslots;
             }
-            case  124 :
+            case 124:
             {
                 return maincolor;
             }
-            case  661 :
+            case 661:
             {
                 return maxdirectionalvelocity;
             }
-            case  129 :
+            case 129:
             {
                 return maxpassengers;
             }
-            case  1367 :
+            case 1367:
             {
                 return maxsubsystems;
             }
-            case  13 :
+            case 13:
             {
                 return medslots;
             }
-            case  662 :
+            case 662:
             {
                 return mintargetveldmgmultiplier;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  184 :
+            case 184:
             {
                 return requiredskill3;
             }
-            case  279 :
+            case 279:
             {
                 return requiredskill3level;
             }
-            case  1285 :
+            case 1285:
             {
                 return requiredskill4;
             }
-            case  1286 :
+            case 1286:
             {
                 return requiredskill4level;
             }
-            case  1289 :
+            case 1289:
             {
                 return requiredskill5;
             }
-            case  1287 :
+            case 1287:
             {
                 return requiredskill5level;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  1137 :
+            case 1137:
             {
                 return rigslots;
             }
-            case  1989 :
+            case 1989:
             {
                 return rolebonust3probecpu;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  79 :
+            case 79:
             {
                 return scanspeed;
             }
-            case  1503 :
+            case 1503:
             {
                 return shipbonusstrategiccruiseramarr1;
             }
-            case  2677 :
+            case 2677:
             {
                 return shipbonusstrategiccruiseramarr2;
             }
-            case  1504 :
+            case 1504:
             {
                 return shipbonusstrategiccruisercaldari1;
             }
-            case  2676 :
+            case 2676:
             {
                 return shipbonusstrategiccruisercaldari2;
             }
-            case  1505 :
+            case 1505:
             {
                 return shipbonusstrategiccruisergallente1;
             }
-            case  2678 :
+            case 2678:
             {
                 return shipbonusstrategiccruisergallente2;
             }
-            case  1506 :
+            case 1506:
             {
                 return shipbonusstrategiccruiserminmatar1;
             }
-            case  2679 :
+            case 2679:
             {
                 return shipbonusstrategiccruiserminmatar2;
             }
-            case  2675 :
+            case 2675:
             {
                 return specialsubsystemholdcapacity;
             }
-            case  1768 :
+            case 1768:
             {
                 return typecolorscheme;
             }
-            case  1132 :
+            case 1132:
             {
                 return upgradecapacity;
             }
-            case  1154 :
+            case 1154:
             {
                 return upgradeslotsleft;
             }
@@ -647,7 +647,7 @@ public class StrategicCruiser
 
         @Override
         public int getGroupId() {
-            return  963;
+            return 963;
         }
 
         @Override

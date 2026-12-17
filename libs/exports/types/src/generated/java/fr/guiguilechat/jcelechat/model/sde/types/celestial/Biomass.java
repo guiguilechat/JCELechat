@@ -42,11 +42,11 @@ public class Biomass
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  552 :
+            case 552:
             {
                 return signatureradius;
             }
@@ -80,7 +80,7 @@ public class Biomass
 
         @Override
         public int getGroupId() {
-            return  14;
+            return 14;
         }
 
         @Override

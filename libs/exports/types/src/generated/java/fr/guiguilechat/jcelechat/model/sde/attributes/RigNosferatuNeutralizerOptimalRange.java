@@ -10,7 +10,7 @@ public class RigNosferatuNeutralizerOptimalRange
 
     @Override
     public int getId() {
-        return  6386;
+        return 6386;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class RigNosferatuNeutralizerOptimalRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

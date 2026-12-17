@@ -29277,7 +29277,7 @@ types:
     volume: 0.01
   60579:
     id: 60579
-    marketGroup: 1996
+    marketGroup: 2108
     name: Dominix Quafe Green Apple SKIN
     portionSize: 1
     published: true
@@ -31076,6 +31076,7 @@ types:
     volume: 0.01
   63402:
     id: 63402
+    marketGroup: 2142
     name: Pontifex Halcyon Dawn SKIN
     portionSize: 1
     published: true
@@ -31412,6 +31413,7 @@ types:
     volume: 0.01
   63458:
     id: 63458
+    marketGroup: 2143
     name: Stork Halcyon Dawn SKIN
     portionSize: 1
     published: true
@@ -31742,6 +31744,7 @@ types:
     volume: 0.01
   63513:
     id: 63513
+    marketGroup: 2144
     name: Magus Halcyon Dawn SKIN
     portionSize: 1
     published: true
@@ -32162,6 +32165,7 @@ types:
     volume: 0.01
   63583:
     id: 63583
+    marketGroup: 2145
     name: Bifrost Halcyon Dawn SKIN
     portionSize: 1
     published: true
@@ -38630,7 +38634,7 @@ types:
     volume: 0.01
   90015:
     id: 90015
-    marketGroup: 2105
+    marketGroup: 2048
     name: Hawk Deathglow Remnant SKIN
     portionSize: 1
     published: true
@@ -39063,42 +39067,49 @@ types:
     volume: 0.01
   91235:
     id: 91235
+    marketGroup: 2051
     name: Anathema Aurora Universalis SKIN
     portionSize: 1
     published: true
     volume: 0.01
   91236:
     id: 91236
+    marketGroup: 1963
     name: Bhaalgorn Aurora Universalis SKIN
     portionSize: 1
     published: true
     volume: 0.01
   91237:
     id: 91237
+    marketGroup: 2310
     name: Confessor Aurora Universalis SKIN
     portionSize: 1
     published: true
     volume: 0.01
   91238:
     id: 91238
+    marketGroup: 2024
     name: Paladin Aurora Universalis SKIN
     portionSize: 1
     published: true
     volume: 0.01
   91239:
     id: 91239
+    marketGroup: 3794
     name: Babaroga Aurora Universalis SKIN
     portionSize: 1
     published: true
     volume: 0.01
   91240:
     id: 91240
+    marketGroup: 2052
     name: Buzzard Aurora Universalis SKIN
     portionSize: 1
     published: true
     volume: 0.01
   91241:
     id: 91241
+    marketGroup: 2025
     name: Golem Aurora Universalis SKIN
     portionSize: 1
     published: true
@@ -39119,24 +39130,28 @@ types:
     volume: 0.01
   91244:
     id: 91244
+    marketGroup: 2392
     name: Svipul Aurora Universalis SKIN
     portionSize: 1
     published: true
     volume: 0.01
   91245:
     id: 91245
+    marketGroup: 2054
     name: Cheetah Aurora Universalis SKIN
     portionSize: 1
     published: true
     volume: 0.01
   91246:
     id: 91246
+    marketGroup: 2320
     name: Endurance Aurora Universalis SKIN
     portionSize: 1
     published: true
     volume: 0.01
   91247:
     id: 91247
+    marketGroup: 2012
     name: Hulk Aurora Universalis SKIN
     portionSize: 1
     published: true
@@ -39150,12 +39165,14 @@ types:
     volume: 0.01
   91249:
     id: 91249
+    marketGroup: 3813
     name: Perseverance Aurora Universalis SKIN
     portionSize: 1
     published: true
     volume: 0.01
   91250:
     id: 91250
+    marketGroup: 3813
     name: Pioneer Aurora Universalis SKIN
     portionSize: 1
     published: true
@@ -39176,6 +39193,7 @@ types:
     volume: 0.01
   91253:
     id: 91253
+    marketGroup: 2321
     name: Venture Aurora Universalis SKIN
     portionSize: 1
     published: true
@@ -39210,12 +39228,14 @@ types:
     volume: 0.01
   91258:
     id: 91258
+    marketGroup: 1963
     name: Machariel Aurora Universalis SKIN
     portionSize: 1
     published: true
     volume: 0.01
   91259:
     id: 91259
+    marketGroup: 1963
     name: Nightmare Aurora Universalis SKIN
     portionSize: 1
     published: true
@@ -41566,6 +41586,187 @@ types:
     portionSize: 1
     published: true
     volume: 0.01
+  99213:
+    id: 99213
+    marketGroup: 2103
+    name: Oracle Navy Issue Frost Thorn SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99214:
+    id: 99214
+    marketGroup: 3497
+    name: Coercer Navy Issue Frost Thorn SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99215:
+    id: 99215
+    marketGroup: 2103
+    name: Naga Navy Issue Frost Thorn SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99216:
+    id: 99216
+    marketGroup: 3497
+    name: Cormorant Navy Issue Frost Thorn SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99217:
+    id: 99217
+    marketGroup: 2103
+    name: Talos Navy Issue Frost Thorn SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99218:
+    id: 99218
+    marketGroup: 3497
+    name: Catalyst Navy Issue Frost Thorn SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99219:
+    id: 99219
+    marketGroup: 2103
+    name: Tornado Fleet Issue Frost Thorn SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99220:
+    id: 99220
+    marketGroup: 3497
+    name: Thrasher Fleet Issue Frost Thorn SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99226:
+    id: 99226
+    name: Procurer Frostline HazOps SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99227:
+    id: 99227
+    marketGroup: 2319
+    name: Retriever Frostline HazOps SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99228:
+    id: 99228
+    marketGroup: 2319
+    name: Covetor Frostline HazOps SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99229:
+    id: 99229
+    name: Orca Frostline HazOps SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99230:
+    id: 99230
+    marketGroup: 1969
+    name: Rorqual Frostline HazOps SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99231:
+    id: 99231
+    name: Perseverance Frostline HazOps SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99232:
+    id: 99232
+    name: Endurance Frostline HazOps SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99233:
+    id: 99233
+    marketGroup: 2012
+    name: Skiff Frostline HazOps SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99234:
+    id: 99234
+    name: Mackinaw Frostline HazOps SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99235:
+    id: 99235
+    name: Hulk Frostline HazOps SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99236:
+    id: 99236
+    marketGroup: 2338
+    name: Porpoise Frostline HazOps SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99237:
+    id: 99237
+    name: Akoman Aurora Universalis SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99238:
+    id: 99238
+    name: Oracle Navy Issue Aurora Universalis SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99239:
+    id: 99239
+    name: Dragoon Navy Issue Aurora Universalis SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99240:
+    id: 99240
+    name: Naga Navy Issue Aurora Universalis SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99241:
+    id: 99241
+    name: Corax Navy Issue Aurora Universalis SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99242:
+    id: 99242
+    name: Talos Navy Issue Aurora Universalis SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99243:
+    id: 99243
+    name: Algos Navy Issue Aurora Universalis SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99244:
+    id: 99244
+    name: Tornado Fleet Issue Aurora Universalis SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99245:
+    id: 99245
+    name: Talwar Fleet Issue Aurora Universalis SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
   99265:
     id: 99265
     marketGroup: 2007
@@ -41626,6 +41827,34 @@ types:
     id: 99273
     marketGroup: 3746
     name: Avalanche Mabebu Exchange SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99634:
+    id: 99634
+    marketGroup: 3672
+    name: Squall Arkombine Arisen SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99635:
+    id: 99635
+    marketGroup: 3673
+    name: Torrent Arkombine Arisen SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99636:
+    id: 99636
+    marketGroup: 3673
+    name: Deluge Arkombine Arisen SKIN
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99637:
+    id: 99637
+    marketGroup: 3746
+    name: Avalanche Arkombine Arisen SKIN
     portionSize: 1
     published: true
     volume: 0.01

@@ -148,63 +148,63 @@ public class SurveyProbe
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  70 :
+            case 70:
             {
                 return agility;
             }
-            case  281 :
+            case 281:
             {
                 return explosiondelay;
             }
-            case  107 :
+            case 107:
             {
                 return explosionrange;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  137 :
+            case 137:
             {
                 return launchergroup;
             }
-            case  2697 :
+            case 2697:
             {
                 return maxscanrange;
             }
-            case  37 :
+            case 37:
             {
                 return maxvelocity;
             }
-            case  794 :
+            case 794:
             {
                 return probesingroup;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  765 :
+            case 765:
             {
                 return scanrange;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
@@ -238,7 +238,7 @@ public class SurveyProbe
 
         @Override
         public int getGroupId() {
-            return  492;
+            return 492;
         }
 
         @Override

@@ -13,7 +13,7 @@ public class HeatCapacityLow
 
     @Override
     public int getId() {
-        return  1200;
+        return 1200;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class HeatCapacityLow
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

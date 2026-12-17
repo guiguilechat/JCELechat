@@ -13,7 +13,7 @@ public class DamageCloudChanceReduction
 
     @Override
     public int getId() {
-        return  543;
+        return 543;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DamageCloudChanceReduction
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

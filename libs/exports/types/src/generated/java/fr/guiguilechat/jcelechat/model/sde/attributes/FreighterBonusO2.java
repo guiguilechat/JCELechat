@@ -13,7 +13,7 @@ public class FreighterBonusO2
 
     @Override
     public int getId() {
-        return  1984;
+        return 1984;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FreighterBonusO2
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

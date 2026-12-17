@@ -139,59 +139,59 @@ public class Salvager
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6325 :
+            case 6325:
             {
                 return academyitem;
             }
-            case  902 :
+            case 902:
             {
                 return accessdifficultybonus;
             }
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  6326 :
+            case 6326:
             {
                 return equivalentstandarditem;
             }
-            case  1331 :
+            case 1331:
             {
                 return isarcheology;
             }
-            case  54 :
+            case 54:
             {
                 return maxrange;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  1768 :
+            case 1768:
             {
                 return typecolorscheme;
             }
@@ -225,7 +225,7 @@ public class Salvager
 
         @Override
         public int getGroupId() {
-            return  1122;
+            return 1122;
         }
 
         @Override

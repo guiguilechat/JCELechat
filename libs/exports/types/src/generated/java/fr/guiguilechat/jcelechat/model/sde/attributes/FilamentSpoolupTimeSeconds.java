@@ -10,7 +10,7 @@ public class FilamentSpoolupTimeSeconds
 
     @Override
     public int getId() {
-        return  5783;
+        return 5783;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class FilamentSpoolupTimeSeconds
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

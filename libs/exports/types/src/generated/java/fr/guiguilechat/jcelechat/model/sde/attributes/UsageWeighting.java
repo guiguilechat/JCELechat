@@ -13,7 +13,7 @@ public class UsageWeighting
 
     @Override
     public int getId() {
-        return  862;
+        return 862;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class UsageWeighting
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

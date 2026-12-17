@@ -118,47 +118,47 @@ public class CyberNavigation
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  624 :
+            case 624:
             {
                 return warpsbonus;
             }
-            case  151 :
+            case 151:
             {
                 return agilitybonus;
             }
-            case  317 :
+            case 317:
             {
                 return capneedbonus;
             }
-            case  66 :
+            case 66:
             {
                 return durationbonus;
             }
-            case  1076 :
+            case 1076:
             {
                 return implantbonusvelocity;
             }
-            case  331 :
+            case 331:
             {
                 return implantness;
             }
-            case  1890 :
+            case 1890:
             {
                 return nondestructible;
             }
-            case  318 :
+            case 318:
             {
                 return speedfbonus;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
-            case  319 :
+            case 319:
             {
                 return warpcapacitorneedbonus;
             }
-            case  601 :
+            case 601:
             {
                 return warpspeedbonus;
             }
@@ -192,7 +192,7 @@ public class CyberNavigation
 
         @Override
         public int getGroupId() {
-            return  747;
+            return 747;
         }
 
         @Override

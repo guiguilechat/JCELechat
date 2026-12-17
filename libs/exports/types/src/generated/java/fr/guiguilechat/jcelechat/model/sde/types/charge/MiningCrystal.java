@@ -197,87 +197,87 @@ public class MiningCrystal
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  317 :
+            case 317:
             {
                 return capneedbonus;
             }
-            case  128 :
+            case 128:
             {
                 return chargesize;
             }
-            case  783 :
+            case 783:
             {
                 return crystalvolatilitychance;
             }
-            case  784 :
+            case 784:
             {
                 return crystalvolatilitydamage;
             }
-            case  786 :
+            case 786:
             {
                 return crystalsgetdamaged;
             }
-            case  3 :
+            case 3:
             {
                 return damage;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  137 :
+            case 137:
             {
                 return launchergroup;
             }
-            case  124 :
+            case 124:
             {
                 return maincolor;
             }
-            case  633 :
+            case 633:
             {
                 return metalevelold;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  3161 :
+            case 3161:
             {
                 return specializationasteroiddurationmultiplier;
             }
-            case  3148 :
+            case 3148:
             {
                 return specializationasteroidtypelist;
             }
-            case  782 :
+            case 782:
             {
                 return specializationasteroidyieldmultiplier;
             }
-            case  3160 :
+            case 3160:
             {
                 return specializationcrystalminingwasteprobabilitybonus;
             }
-            case  3159 :
+            case 3159:
             {
                 return specializationcrystalminingwastedvolumemultiplierbonus;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
-            case  785 :
+            case 785:
             {
                 return unfitcapcost;
             }
@@ -311,7 +311,7 @@ public class MiningCrystal
 
         @Override
         public int getGroupId() {
-            return  482;
+            return 482;
         }
 
         @Override

@@ -41,7 +41,7 @@ public class EDENCOMData
 
         @Override
         public int getGroupId() {
-            return  4827;
+            return 4827;
         }
 
         @Override

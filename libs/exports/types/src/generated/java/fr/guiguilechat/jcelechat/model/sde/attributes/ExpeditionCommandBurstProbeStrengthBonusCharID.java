@@ -10,7 +10,7 @@ public class ExpeditionCommandBurstProbeStrengthBonusCharID
 
     @Override
     public int getId() {
-        return  6118;
+        return 6118;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ExpeditionCommandBurstProbeStrengthBonusCharID
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

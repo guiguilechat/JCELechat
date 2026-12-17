@@ -13,7 +13,7 @@ public class EliteBonusLogistics4
 
     @Override
     public int getId() {
-        return  5792;
+        return 5792;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EliteBonusLogistics4
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

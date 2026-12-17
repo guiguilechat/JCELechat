@@ -413,171 +413,171 @@ public class BlockadeRunner
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  5705 :
+            case 5705:
             {
                 return upwellhaulersmediummissilefittingbonus;
             }
-            case  2464 :
+            case 2464:
             {
                 return affectedbyindustrialinvulnmodule;
             }
-            case  1891 :
+            case 1891:
             {
                 return allowedincapindustrialmaintenancebay;
             }
-            case  6364 :
+            case 6364:
             {
                 return basejumpbridgecapacitorcost;
             }
-            case  1034 :
+            case 1034:
             {
                 return covertopsandreconopscloakmoduledelay;
             }
-            case  807 :
+            case 807:
             {
                 return elitebonusindustrial1;
             }
-            case  808 :
+            case 808:
             {
                 return elitebonusindustrial2;
             }
-            case  1361 :
+            case 1361:
             {
                 return eliteindustrialcovertcloakbonus;
             }
-            case  1555 :
+            case 1555:
             {
                 return fwlpkill;
             }
-            case  1259 :
+            case 1259:
             {
                 return heatattenuationhi;
             }
-            case  1262 :
+            case 1262:
             {
                 return heatattenuationlow;
             }
-            case  1261 :
+            case 1261:
             {
                 return heatattenuationmed;
             }
-            case  14 :
+            case 14:
             {
                 return hislots;
             }
-            case  2580 :
+            case 2580:
             {
                 return industrialbonusdronedamage;
             }
-            case  3322 :
+            case 3322:
             {
                 return isblackopsjumpconduitpassenger;
             }
-            case  3320 :
+            case 3320:
             {
                 return isblackopsjumpportalpassenger;
             }
-            case  5682 :
+            case 5682:
             {
                 return iscarrierjumpconduitpassenger;
             }
-            case  1971 :
+            case 1971:
             {
                 return jumpfatiguemultiplier;
             }
-            case  12 :
+            case 12:
             {
                 return lowslots;
             }
-            case  124 :
+            case 124:
             {
                 return maincolor;
             }
-            case  129 :
+            case 129:
             {
                 return maxpassengers;
             }
-            case  13 :
+            case 13:
             {
                 return medslots;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  1137 :
+            case 1137:
             {
                 return rigslots;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  79 :
+            case 79:
             {
                 return scanspeed;
             }
-            case  494 :
+            case 494:
             {
                 return shipbonusai;
             }
-            case  495 :
+            case 495:
             {
                 return shipbonusci;
             }
-            case  496 :
+            case 496:
             {
                 return shipbonusgi;
             }
-            case  493 :
+            case 493:
             {
                 return shipbonusmi;
             }
-            case  5647 :
+            case 5647:
             {
                 return shipbonusuh1;
             }
-            case  5648 :
+            case 5648:
             {
                 return shipbonusuh2;
             }
-            case  2789 :
+            case 2789:
             {
                 return shiprolebonuswarpspeed;
             }
-            case  5646 :
+            case 5646:
             {
                 return specialcolonyresourcesholdcapacity;
             }
-            case  1768 :
+            case 1768:
             {
                 return typecolorscheme;
             }
-            case  1132 :
+            case 1132:
             {
                 return upgradecapacity;
             }
-            case  1154 :
+            case 1154:
             {
                 return upgradeslotsleft;
             }
-            case  104 :
+            case 104:
             {
                 return warpscramblestatus;
             }
@@ -611,7 +611,7 @@ public class BlockadeRunner
 
         @Override
         public int getGroupId() {
-            return  1202;
+            return 1202;
         }
 
         @Override

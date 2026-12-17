@@ -84,31 +84,31 @@ public class CommandCenters
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  48 :
+            case 48:
             {
                 return cpuoutput;
             }
-            case  1639 :
+            case 1639:
             {
                 return exporttax;
             }
-            case  633 :
+            case 633:
             {
                 return metalevelold;
             }
-            case  1632 :
+            case 1632:
             {
                 return planetrestriction;
             }
-            case  11 :
+            case 11:
             {
                 return poweroutput;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
@@ -142,7 +142,7 @@ public class CommandCenters
 
         @Override
         public int getGroupId() {
-            return  1027;
+            return 1027;
         }
 
         @Override

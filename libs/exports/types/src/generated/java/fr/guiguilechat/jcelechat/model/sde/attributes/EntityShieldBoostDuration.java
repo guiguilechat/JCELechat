@@ -13,7 +13,7 @@ public class EntityShieldBoostDuration
 
     @Override
     public int getId() {
-        return  636;
+        return 636;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityShieldBoostDuration
 
     @Override
     public Number getDefaultValue() {
-        return  10000.0;
+        return 10000.0;
     }
 
     @Override

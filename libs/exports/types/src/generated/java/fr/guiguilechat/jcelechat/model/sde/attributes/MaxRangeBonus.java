@@ -13,7 +13,7 @@ public class MaxRangeBonus
 
     @Override
     public int getId() {
-        return  351;
+        return 351;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MaxRangeBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

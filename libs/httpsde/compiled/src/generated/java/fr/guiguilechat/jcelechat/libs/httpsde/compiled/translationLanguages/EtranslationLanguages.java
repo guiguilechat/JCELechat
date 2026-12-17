@@ -5,7 +5,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 public class EtranslationLanguages
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/translationLanguages.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261217T111834Z/translationLanguages.schema.json";
     /**
      * PK field
      */

@@ -13,7 +13,7 @@ public class BehaviorArmorRepairerAmount
 
     @Override
     public int getId() {
-        return  2635;
+        return 2635;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorArmorRepairerAmount
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -10,7 +10,7 @@ public class SubsystemBonusMassAddition
 
     @Override
     public int getId() {
-        return  3328;
+        return 3328;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class SubsystemBonusMassAddition
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

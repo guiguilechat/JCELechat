@@ -41,7 +41,7 @@ public class InfantrySkillEnhancers
 
         @Override
         public int getGroupId() {
-            return  354641;
+            return 354641;
         }
 
         @Override

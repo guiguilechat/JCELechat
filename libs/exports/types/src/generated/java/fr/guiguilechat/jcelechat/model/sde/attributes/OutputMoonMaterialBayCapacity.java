@@ -10,7 +10,7 @@ public class OutputMoonMaterialBayCapacity
 
     @Override
     public int getId() {
-        return  5693;
+        return 5693;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class OutputMoonMaterialBayCapacity
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

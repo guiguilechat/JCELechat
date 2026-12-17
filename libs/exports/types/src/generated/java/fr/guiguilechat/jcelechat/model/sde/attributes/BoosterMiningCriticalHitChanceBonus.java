@@ -10,7 +10,7 @@ public class BoosterMiningCriticalHitChanceBonus
 
     @Override
     public int getId() {
-        return  6090;
+        return 6090;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class BoosterMiningCriticalHitChanceBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

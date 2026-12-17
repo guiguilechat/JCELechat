@@ -13,7 +13,7 @@ public class StrEngMatBonus
 
     @Override
     public int getId() {
-        return  2600;
+        return 2600;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class StrEngMatBonus
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

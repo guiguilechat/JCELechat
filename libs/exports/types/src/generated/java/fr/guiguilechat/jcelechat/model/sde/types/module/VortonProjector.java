@@ -286,131 +286,131 @@ public class VortonProjector
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  3036 :
+            case 3036:
             {
                 return vortonarcrange;
             }
-            case  3037 :
+            case 3037:
             {
                 return vortonarctargets;
             }
-            case  63 :
+            case 63:
             {
                 return accuracybonus;
             }
-            case  654 :
+            case 654:
             {
                 return aoecloudsize;
             }
-            case  1353 :
+            case 1353:
             {
                 return aoedamagereductionfactor;
             }
-            case  653 :
+            case 653:
             {
                 return aoevelocity;
             }
-            case  1302 :
+            case 1302:
             {
                 return canfitshiptype1;
             }
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  604 :
+            case 604:
             {
                 return chargegroup1;
             }
-            case  605 :
+            case 605:
             {
                 return chargegroup2;
             }
-            case  56 :
+            case 56:
             {
                 return chargerate;
             }
-            case  128 :
+            case 128:
             {
                 return chargesize;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  64 :
+            case 64:
             {
                 return damagemultiplier;
             }
-            case  1180 :
+            case 1180:
             {
                 return heatabsorbtionratemodifier;
             }
-            case  1211 :
+            case 1211:
             {
                 return heatdamage;
             }
-            case  124 :
+            case 124:
             {
                 return maincolor;
             }
-            case  54 :
+            case 54:
             {
                 return maxrange;
             }
-            case  1205 :
+            case 1205:
             {
                 return overloadrofbonus;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  1795 :
+            case 1795:
             {
                 return reloadtime;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  184 :
+            case 184:
             {
                 return requiredskill3;
             }
-            case  279 :
+            case 279:
             {
                 return requiredskill3level;
             }
-            case  1212 :
+            case 1212:
             {
                 return requiredthermodynamicsskill;
             }
-            case  47 :
+            case 47:
             {
                 return slots;
             }
-            case  51 :
+            case 51:
             {
                 return speed;
             }
-            case  61 :
+            case 61:
             {
                 return targetmodule;
             }
-            case  1768 :
+            case 1768:
             {
                 return typecolorscheme;
             }
@@ -444,7 +444,7 @@ public class VortonProjector
 
         @Override
         public int getGroupId() {
-            return  4060;
+            return 4060;
         }
 
         @Override

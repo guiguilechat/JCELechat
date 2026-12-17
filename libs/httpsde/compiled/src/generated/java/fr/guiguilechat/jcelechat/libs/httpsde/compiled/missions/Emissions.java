@@ -8,7 +8,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.factions.Efactions;
 public class Emissions
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/missions.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261217T111834Z/missions.schema.json";
     /**
      * PK field
      */

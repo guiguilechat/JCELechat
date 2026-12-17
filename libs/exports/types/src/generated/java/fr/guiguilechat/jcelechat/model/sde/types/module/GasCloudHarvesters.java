@@ -158,67 +158,67 @@ public class GasCloudHarvesters
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1298 :
+            case 1298:
             {
                 return canfitshipgroup01;
             }
-            case  1299 :
+            case 1299:
             {
                 return canfitshipgroup02;
             }
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  906 :
+            case 906:
             {
                 return disallowearlydeactivation;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  763 :
+            case 763:
             {
                 return maxgroupactive;
             }
-            case  54 :
+            case 54:
             {
                 return maxrange;
             }
-            case  77 :
+            case 77:
             {
                 return miningamount;
             }
-            case  3154 :
+            case 3154:
             {
                 return miningwasteprobability;
             }
-            case  3153 :
+            case 3153:
             {
                 return miningwastedvolumemultiplier;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  47 :
+            case 47:
             {
                 return slots;
             }
-            case  1768 :
+            case 1768:
             {
                 return typecolorscheme;
             }
@@ -252,7 +252,7 @@ public class GasCloudHarvesters
 
         @Override
         public int getGroupId() {
-            return  4138;
+            return 4138;
         }
 
         @Override

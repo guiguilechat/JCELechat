@@ -13,7 +13,7 @@ public class BehaviorWebifierFalloff
 
     @Override
     public int getId() {
-        return  2501;
+        return 2501;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorWebifierFalloff
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

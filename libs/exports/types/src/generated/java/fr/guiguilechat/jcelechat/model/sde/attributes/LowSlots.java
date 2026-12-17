@@ -13,7 +13,7 @@ public class LowSlots
 
     @Override
     public int getId() {
-        return  12;
+        return 12;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class LowSlots
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

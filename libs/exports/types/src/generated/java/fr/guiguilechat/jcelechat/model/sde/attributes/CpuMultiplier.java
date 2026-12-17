@@ -13,7 +13,7 @@ public class CpuMultiplier
 
     @Override
     public int getId() {
-        return  202;
+        return 202;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CpuMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

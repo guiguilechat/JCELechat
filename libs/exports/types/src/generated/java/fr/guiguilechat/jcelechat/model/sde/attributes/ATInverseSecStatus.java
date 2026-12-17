@@ -10,7 +10,7 @@ public class ATInverseSecStatus
 
     @Override
     public int getId() {
-        return  5728;
+        return 5728;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ATInverseSecStatus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

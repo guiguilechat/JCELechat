@@ -32,7 +32,7 @@ public abstract class Cells
 
         @Override
         public int getCategoryId() {
-            return  59;
+            return 59;
         }
 
         @Override

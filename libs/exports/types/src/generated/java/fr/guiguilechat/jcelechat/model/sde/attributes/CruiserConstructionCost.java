@@ -13,7 +13,7 @@ public class CruiserConstructionCost
 
     @Override
     public int getId() {
-        return  389;
+        return 389;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CruiserConstructionCost
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

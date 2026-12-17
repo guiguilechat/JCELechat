@@ -13,7 +13,7 @@ public class EliteBonusLogiFrig2
 
     @Override
     public int getId() {
-        return  2093;
+        return 2093;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EliteBonusLogiFrig2
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

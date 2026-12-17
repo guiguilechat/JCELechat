@@ -13,7 +13,7 @@ public class RepairCostPercent
 
     @Override
     public int getId() {
-        return  396;
+        return 396;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RepairCostPercent
 
     @Override
     public Number getDefaultValue() {
-        return  100.0;
+        return 100.0;
     }
 
     @Override

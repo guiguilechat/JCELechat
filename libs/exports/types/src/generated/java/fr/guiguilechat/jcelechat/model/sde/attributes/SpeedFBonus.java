@@ -13,7 +13,7 @@ public class SpeedFBonus
 
     @Override
     public int getId() {
-        return  318;
+        return 318;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SpeedFBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class CanHaveArmorPhases
 
     @Override
     public int getId() {
-        return  5771;
+        return 5771;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CanHaveArmorPhases
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

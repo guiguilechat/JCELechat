@@ -13,7 +13,7 @@ public class SpeedLimit
 
     @Override
     public int getId() {
-        return  2033;
+        return 2033;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SpeedLimit
 
     @Override
     public Number getDefaultValue() {
-        return  1000000.0;
+        return 1000000.0;
     }
 
     @Override

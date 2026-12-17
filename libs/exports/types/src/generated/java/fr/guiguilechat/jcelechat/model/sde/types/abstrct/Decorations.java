@@ -41,7 +41,7 @@ public class Decorations
 
         @Override
         public int getGroupId() {
-            return  937;
+            return 937;
         }
 
         @Override

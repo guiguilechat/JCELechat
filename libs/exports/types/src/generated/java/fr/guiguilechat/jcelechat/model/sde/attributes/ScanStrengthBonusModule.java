@@ -13,7 +13,7 @@ public class ScanStrengthBonusModule
 
     @Override
     public int getId() {
-        return  1907;
+        return 1907;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ScanStrengthBonusModule
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

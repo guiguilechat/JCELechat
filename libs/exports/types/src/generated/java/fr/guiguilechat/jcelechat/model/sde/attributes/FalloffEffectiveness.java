@@ -13,7 +13,7 @@ public class FalloffEffectiveness
 
     @Override
     public int getId() {
-        return  2044;
+        return 2044;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FalloffEffectiveness
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

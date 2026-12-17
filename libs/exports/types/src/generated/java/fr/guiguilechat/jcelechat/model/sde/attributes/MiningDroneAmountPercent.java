@@ -13,7 +13,7 @@ public class MiningDroneAmountPercent
 
     @Override
     public int getId() {
-        return  428;
+        return 428;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MiningDroneAmountPercent
 
     @Override
     public Number getDefaultValue() {
-        return  100.0;
+        return 100.0;
     }
 
     @Override

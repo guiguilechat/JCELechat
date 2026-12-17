@@ -13,7 +13,7 @@ public class DroneControlDistance
 
     @Override
     public int getId() {
-        return  458;
+        return 458;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DroneControlDistance
 
     @Override
     public Number getDefaultValue() {
-        return  20000.0;
+        return 20000.0;
     }
 
     @Override

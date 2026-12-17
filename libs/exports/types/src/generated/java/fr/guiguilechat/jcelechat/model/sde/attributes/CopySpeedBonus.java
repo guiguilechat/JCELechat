@@ -13,7 +13,7 @@ public class CopySpeedBonus
 
     @Override
     public int getId() {
-        return  452;
+        return 452;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CopySpeedBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

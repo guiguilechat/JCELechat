@@ -13,7 +13,7 @@ public class EntityFactionLoss
 
     @Override
     public int getId() {
-        return  562;
+        return 562;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityFactionLoss
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

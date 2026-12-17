@@ -10,7 +10,7 @@ public class PauseHullRepairDpsThreshold
 
     @Override
     public int getId() {
-        return  3356;
+        return 3356;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class PauseHullRepairDpsThreshold
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -10,7 +10,7 @@ public class RigSetMinmatarFleetModule
 
     @Override
     public int getId() {
-        return  6315;
+        return 6315;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class RigSetMinmatarFleetModule
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

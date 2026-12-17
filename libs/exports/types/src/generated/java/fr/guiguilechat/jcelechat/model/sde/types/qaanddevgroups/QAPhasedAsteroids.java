@@ -47,7 +47,7 @@ public class QAPhasedAsteroids
 
         @Override
         public int getGroupId() {
-            return  4941;
+            return 4941;
         }
 
         @Override

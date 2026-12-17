@@ -13,7 +13,7 @@ public class EntityGroupArmorResistanceBonus
 
     @Override
     public int getId() {
-        return  1676;
+        return 1676;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityGroupArmorResistanceBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

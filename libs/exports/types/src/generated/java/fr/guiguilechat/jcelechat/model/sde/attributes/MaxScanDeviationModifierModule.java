@@ -13,7 +13,7 @@ public class MaxScanDeviationModifierModule
 
     @Override
     public int getId() {
-        return  1905;
+        return 1905;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MaxScanDeviationModifierModule
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

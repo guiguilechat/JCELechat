@@ -13,7 +13,7 @@ public class EntityGroupSpeedBonus
 
     @Override
     public int getId() {
-        return  1674;
+        return 1674;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityGroupSpeedBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

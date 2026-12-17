@@ -13,7 +13,7 @@ public class RookieLightMissileVelocity
 
     @Override
     public int getId() {
-        return  1862;
+        return 1862;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RookieLightMissileVelocity
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

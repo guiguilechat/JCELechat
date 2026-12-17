@@ -13,7 +13,7 @@ public class AoeVelocityBonusBonus
 
     @Override
     public int getId() {
-        return  2024;
+        return 2024;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AoeVelocityBonusBonus
 
     @Override
     public Number getDefaultValue() {
-        return  1399.0;
+        return 1399.0;
     }
 
     @Override

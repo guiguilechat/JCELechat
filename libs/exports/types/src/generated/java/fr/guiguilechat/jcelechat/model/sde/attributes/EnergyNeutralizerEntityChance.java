@@ -13,7 +13,7 @@ public class EnergyNeutralizerEntityChance
 
     @Override
     public int getId() {
-        return  931;
+        return 931;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EnergyNeutralizerEntityChance
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

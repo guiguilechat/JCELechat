@@ -45,7 +45,7 @@ public class RefinedCommoditiesTier2
 
         @Override
         public int getGroupId() {
-            return  1034;
+            return 1034;
         }
 
         @Override

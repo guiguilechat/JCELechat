@@ -162,67 +162,67 @@ public class MobileSiphonUnit
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  556 :
+            case 556:
             {
                 return anchoringdelay;
             }
-            case  1032 :
+            case 1032:
             {
                 return anchoringsecuritylevelmax;
             }
-            case  524 :
+            case 524:
             {
                 return armoruniformity;
             }
-            case  1165 :
+            case 1165:
             {
                 return controltowerminimumdistance;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  211 :
+            case 211:
             {
                 return scangravimetricstrength;
             }
-            case  210 :
+            case 210:
             {
                 return scanmagnetometricstrength;
             }
-            case  208 :
+            case 208:
             {
                 return scanradarstrength;
             }
-            case  484 :
+            case 484:
             {
                 return shielduniformity;
             }
-            case  1933 :
+            case 1933:
             {
                 return siphonpolymaterial;
             }
-            case  1929 :
+            case 1929:
             {
                 return siphonpromaterial;
             }
-            case  1928 :
+            case 1928:
             {
                 return siphonrawmaterial;
             }
-            case  1930 :
+            case 1930:
             {
                 return siphonwasteamount;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
-            case  136 :
+            case 136:
             {
                 return uniformity;
             }
@@ -256,7 +256,7 @@ public class MobileSiphonUnit
 
         @Override
         public int getGroupId() {
-            return  1247;
+            return 1247;
         }
 
         @Override

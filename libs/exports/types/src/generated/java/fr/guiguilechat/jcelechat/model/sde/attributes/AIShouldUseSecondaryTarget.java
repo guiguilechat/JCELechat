@@ -13,7 +13,7 @@ public class AIShouldUseSecondaryTarget
 
     @Override
     public int getId() {
-        return  1649;
+        return 1649;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AIShouldUseSecondaryTarget
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

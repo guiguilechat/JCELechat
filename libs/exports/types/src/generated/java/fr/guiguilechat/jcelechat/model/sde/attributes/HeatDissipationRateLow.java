@@ -13,7 +13,7 @@ public class HeatDissipationRateLow
 
     @Override
     public int getId() {
-        return  1198;
+        return 1198;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class HeatDissipationRateLow
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

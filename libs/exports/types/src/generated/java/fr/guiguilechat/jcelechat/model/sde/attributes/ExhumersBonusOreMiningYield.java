@@ -10,7 +10,7 @@ public class ExhumersBonusOreMiningYield
 
     @Override
     public int getId() {
-        return  3197;
+        return 3197;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ExhumersBonusOreMiningYield
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

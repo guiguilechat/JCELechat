@@ -77,10 +77,10 @@ public class BallisticControlSystem
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -159,71 +159,71 @@ public class BallisticControlSystem
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6325 :
+            case 6325:
             {
                 return academyitem;
             }
-            case  847 :
+            case 847:
             {
                 return aoevelocitybonus;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  1255 :
+            case 1255:
             {
                 return dronedamagebonus;
             }
-            case  6326 :
+            case 6326:
             {
                 return equivalentstandarditem;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  213 :
+            case 213:
             {
                 return missiledamagemultiplierbonus;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  6313 :
+            case 6313:
             {
                 return rigsetcaldarinavymodule;
             }
-            case  6376 :
+            case 6376:
             {
                 return rigsetdominationangelmodule;
             }
-            case  6374 :
+            case 6374:
             {
                 return rigsetdreadguristasmodule;
             }
-            case  6315 :
+            case 6315:
             {
                 return rigsetminmatarfleetmodule;
             }
-            case  204 :
+            case 204:
             {
                 return speedmultiplier;
             }
@@ -257,7 +257,7 @@ public class BallisticControlSystem
 
         @Override
         public int getGroupId() {
-            return  367;
+            return 367;
         }
 
         @Override

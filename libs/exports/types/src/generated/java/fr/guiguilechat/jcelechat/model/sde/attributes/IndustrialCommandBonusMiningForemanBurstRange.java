@@ -10,7 +10,7 @@ public class IndustrialCommandBonusMiningForemanBurstRange
 
     @Override
     public int getId() {
-        return  3205;
+        return 3205;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class IndustrialCommandBonusMiningForemanBurstRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

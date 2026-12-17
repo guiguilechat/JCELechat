@@ -113,10 +113,10 @@ public class Capsule
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -137,23 +137,23 @@ public class Capsule
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6364 :
+            case 6364:
             {
                 return basejumpbridgecapacitorcost;
             }
-            case  1971 :
+            case 1971:
             {
                 return jumpfatiguemultiplier;
             }
-            case  129 :
+            case 129:
             {
                 return maxpassengers;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  79 :
+            case 79:
             {
                 return scanspeed;
             }
@@ -187,7 +187,7 @@ public class Capsule
 
         @Override
         public int getGroupId() {
-            return  29;
+            return 29;
         }
 
         @Override

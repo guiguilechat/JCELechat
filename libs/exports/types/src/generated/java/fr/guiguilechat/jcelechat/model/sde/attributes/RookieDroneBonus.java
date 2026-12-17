@@ -13,7 +13,7 @@ public class RookieDroneBonus
 
     @Override
     public int getId() {
-        return  1831;
+        return 1831;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RookieDroneBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

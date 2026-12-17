@@ -10,7 +10,7 @@ public class RigSetMinmatarFleetBonus
 
     @Override
     public int getId() {
-        return  6319;
+        return 6319;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class RigSetMinmatarFleetBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

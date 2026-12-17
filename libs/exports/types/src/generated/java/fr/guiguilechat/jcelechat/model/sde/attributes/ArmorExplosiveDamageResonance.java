@@ -13,7 +13,7 @@ public class ArmorExplosiveDamageResonance
 
     @Override
     public int getId() {
-        return  268;
+        return 268;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ArmorExplosiveDamageResonance
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

@@ -41,7 +41,7 @@ public class InfantryVehicles
 
         @Override
         public int getGroupId() {
-            return  351210;
+            return 351210;
         }
 
         @Override

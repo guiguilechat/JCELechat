@@ -13,7 +13,7 @@ public class MoonRigFractureDelayBonus
 
     @Override
     public int getId() {
-        return  2707;
+        return 2707;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MoonRigFractureDelayBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

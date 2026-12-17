@@ -83,31 +83,31 @@ public class TrackingDisruptionScript
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  128 :
+            case 128:
             {
                 return chargesize;
             }
-            case  1332 :
+            case 1332:
             {
                 return falloffbonusbonus;
             }
-            case  137 :
+            case 137:
             {
                 return launchergroup;
             }
-            case  124 :
+            case 124:
             {
                 return maincolor;
             }
-            case  1315 :
+            case 1315:
             {
                 return maxrangebonusbonus;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
-            case  1316 :
+            case 1316:
             {
                 return trackingspeedbonusbonus;
             }
@@ -141,7 +141,7 @@ public class TrackingDisruptionScript
 
         @Override
         public int getGroupId() {
-            return  909;
+            return 909;
         }
 
         @Override

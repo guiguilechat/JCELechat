@@ -13,7 +13,7 @@ public class SocialBonus
 
     @Override
     public int getId() {
-        return  362;
+        return 362;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SocialBonus
 
     @Override
     public Number getDefaultValue() {
-        return  100.0;
+        return 100.0;
     }
 
     @Override

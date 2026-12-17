@@ -13,7 +13,7 @@ public class ShipScanFalloff
 
     @Override
     public int getId() {
-        return  510;
+        return 510;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShipScanFalloff
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

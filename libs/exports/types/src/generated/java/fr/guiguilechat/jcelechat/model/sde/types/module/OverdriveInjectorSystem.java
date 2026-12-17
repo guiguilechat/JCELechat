@@ -31,6 +31,7 @@ import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1Level;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetDominationAngelModule;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetMinmatarFleetModule;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetTrueSanshaModule;
 import fr.guiguilechat.jcelechat.model.sde.attributes.TechLevel;
 import fr.guiguilechat.jcelechat.model.sde.types.Module;
 import org.yaml.snakeyaml.LoaderOptions;
@@ -96,10 +97,10 @@ public class OverdriveInjectorSystem
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -140,71 +141,79 @@ public class OverdriveInjectorSystem
     @Stackable(true)
     @DefaultIntValue(0)
     public int rigsetminmatarfleetmodule;
-    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {CapacitorNeed.INSTANCE, TechLevel.INSTANCE, RigSetDominationAngelModule.INSTANCE, Duration.INSTANCE, Hp.INSTANCE, RigSetMinmatarFleetModule.INSTANCE, ModuleAberrantOverdriveActiveSpeedBoostAmount.INSTANCE, ImplantBonusVelocity.INSTANCE, CargoCapacityMultiplier.INSTANCE, RequiredSkill1Level.INSTANCE, AcademyItem.INSTANCE, RequiredSkill1 .INSTANCE, EquivalentStandardItem.INSTANCE, DisallowRepeatingActivation.INSTANCE, MetaLevelOld.INSTANCE, MetaGroupID.INSTANCE, ModuleReactivationDelay.INSTANCE, MaxTypeFitted.INSTANCE })));
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsettruesanshamodule;
+    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {RigSetTrueSanshaModule.INSTANCE, CapacitorNeed.INSTANCE, TechLevel.INSTANCE, RigSetDominationAngelModule.INSTANCE, Duration.INSTANCE, Hp.INSTANCE, RigSetMinmatarFleetModule.INSTANCE, ModuleAberrantOverdriveActiveSpeedBoostAmount.INSTANCE, ImplantBonusVelocity.INSTANCE, CargoCapacityMultiplier.INSTANCE, RequiredSkill1Level.INSTANCE, AcademyItem.INSTANCE, RequiredSkill1 .INSTANCE, EquivalentStandardItem.INSTANCE, DisallowRepeatingActivation.INSTANCE, MetaLevelOld.INSTANCE, MetaGroupID.INSTANCE, ModuleReactivationDelay.INSTANCE, MaxTypeFitted.INSTANCE })));
     public static final OverdriveInjectorSystem.MetaGroup METAGROUP = new OverdriveInjectorSystem.MetaGroup();
 
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6325 :
+            case 6325:
             {
                 return academyitem;
             }
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  149 :
+            case 149:
             {
                 return cargocapacitymultiplier;
             }
-            case  1014 :
+            case 1014:
             {
                 return disallowrepeatingactivation;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  6326 :
+            case 6326:
             {
                 return equivalentstandarditem;
             }
-            case  1076 :
+            case 1076:
             {
                 return implantbonusvelocity;
             }
-            case  2431 :
+            case 2431:
             {
                 return maxtypefitted;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  6481 :
+            case 6481:
             {
                 return moduleaberrantoverdriveactivespeedboostamount;
             }
-            case  669 :
+            case 669:
             {
                 return modulereactivationdelay;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  6376 :
+            case 6376:
             {
                 return rigsetdominationangelmodule;
             }
-            case  6315 :
+            case 6315:
             {
                 return rigsetminmatarfleetmodule;
+            }
+            case 6373:
+            {
+                return rigsettruesanshamodule;
             }
             default:
             {
@@ -236,7 +245,7 @@ public class OverdriveInjectorSystem
 
         @Override
         public int getGroupId() {
-            return  764;
+            return 764;
         }
 
         @Override

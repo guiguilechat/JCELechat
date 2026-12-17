@@ -123,51 +123,51 @@ public class RigProjectileWeapon
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6325 :
+            case 6325:
             {
                 return academyitem;
             }
-            case  310 :
+            case 310:
             {
                 return cpuneedbonus;
             }
-            case  64 :
+            case 64:
             {
                 return damagemultiplier;
             }
-            case  1138 :
+            case 1138:
             {
                 return drawback;
             }
-            case  6326 :
+            case 6326:
             {
                 return equivalentstandarditem;
             }
-            case  349 :
+            case 349:
             {
                 return falloffbonus;
             }
-            case  351 :
+            case 351:
             {
                 return maxrangebonus;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  204 :
+            case 204:
             {
                 return speedmultiplier;
             }
-            case  767 :
+            case 767:
             {
                 return trackingspeedbonus;
             }
-            case  244 :
+            case 244:
             {
                 return trackingspeedmultiplier;
             }
-            case  1153 :
+            case 1153:
             {
                 return upgradecost;
             }
@@ -201,7 +201,7 @@ public class RigProjectileWeapon
 
         @Override
         public int getGroupId() {
-            return  777;
+            return 777;
         }
 
         @Override

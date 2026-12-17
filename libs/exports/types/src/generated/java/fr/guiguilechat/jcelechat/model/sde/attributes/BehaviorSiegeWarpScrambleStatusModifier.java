@@ -13,7 +13,7 @@ public class BehaviorSiegeWarpScrambleStatusModifier
 
     @Override
     public int getId() {
-        return  2644;
+        return 2644;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorSiegeWarpScrambleStatusModifier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

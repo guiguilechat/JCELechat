@@ -10,7 +10,7 @@ public class BehaviorCommandBurstDuration
 
     @Override
     public int getId() {
-        return  5970;
+        return 5970;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class BehaviorCommandBurstDuration
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -181,79 +181,79 @@ public class AdvancedRailgunCharge
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  317 :
+            case 317:
             {
                 return capneedbonus;
             }
-            case  128 :
+            case 128:
             {
                 return chargesize;
             }
-            case  114 :
+            case 114:
             {
                 return emdamage;
             }
-            case  779 :
+            case 779:
             {
                 return entityflyrangemultiplier;
             }
-            case  116 :
+            case 116:
             {
                 return explosivedamage;
             }
-            case  117 :
+            case 117:
             {
                 return kineticdamage;
             }
-            case  137 :
+            case 137:
             {
                 return launchergroup;
             }
-            case  124 :
+            case 124:
             {
                 return maincolor;
             }
-            case  306 :
+            case 306:
             {
                 return maxvelocitymodifier;
             }
-            case  633 :
+            case 633:
             {
                 return metalevelold;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  146 :
+            case 146:
             {
                 return shieldcapacitymultiplier;
             }
-            case  554 :
+            case 554:
             {
                 return signatureradiusbonus;
             }
-            case  204 :
+            case 204:
             {
                 return speedmultiplier;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
-            case  118 :
+            case 118:
             {
                 return thermaldamage;
             }
-            case  244 :
+            case 244:
             {
                 return trackingspeedmultiplier;
             }
-            case  120 :
+            case 120:
             {
                 return weaponrangemultiplier;
             }
@@ -287,7 +287,7 @@ public class AdvancedRailgunCharge
 
         @Override
         public int getGroupId() {
-            return  373;
+            return 373;
         }
 
         @Override

@@ -13,7 +13,7 @@ public class RocketVelocityPercent
 
     @Override
     public int getId() {
-        return  551;
+        return 551;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RocketVelocityPercent
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

@@ -41,7 +41,7 @@ public class PointLights
 
         @Override
         public int getGroupId() {
-            return  1110;
+            return 1110;
         }
 
         @Override

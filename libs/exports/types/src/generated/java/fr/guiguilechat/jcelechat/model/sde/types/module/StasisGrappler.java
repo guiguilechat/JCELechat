@@ -198,10 +198,10 @@ public class StasisGrappler
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -272,123 +272,123 @@ public class StasisGrappler
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1298 :
+            case 1298:
             {
                 return canfitshipgroup01;
             }
-            case  1299 :
+            case 1299:
             {
                 return canfitshipgroup02;
             }
-            case  1300 :
+            case 1300:
             {
                 return canfitshipgroup03;
             }
-            case  1301 :
+            case 1301:
             {
                 return canfitshipgroup04;
             }
-            case  1872 :
+            case 1872:
             {
                 return canfitshipgroup05;
             }
-            case  1879 :
+            case 1879:
             {
                 return canfitshipgroup06;
             }
-            case  1880 :
+            case 1880:
             {
                 return canfitshipgroup07;
             }
-            case  1881 :
+            case 1881:
             {
                 return canfitshipgroup08;
             }
-            case  2065 :
+            case 2065:
             {
                 return canfitshipgroup09;
             }
-            case  2396 :
+            case 2396:
             {
                 return canfitshipgroup10;
             }
-            case  2476 :
+            case 2476:
             {
                 return canfitshipgroup11;
             }
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  158 :
+            case 158:
             {
                 return falloff;
             }
-            case  2044 :
+            case 2044:
             {
                 return falloffeffectiveness;
             }
-            case  1180 :
+            case 1180:
             {
                 return heatabsorbtionratemodifier;
             }
-            case  1211 :
+            case 1211:
             {
                 return heatdamage;
             }
-            case  1544 :
+            case 1544:
             {
                 return maxgroupfitted;
             }
-            case  54 :
+            case 54:
             {
                 return maxrange;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  1222 :
+            case 1222:
             {
                 return overloadrangebonus;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  2138 :
+            case 2138:
             {
                 return remoteresistanceid;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  1212 :
+            case 1212:
             {
                 return requiredthermodynamicsskill;
             }
-            case  6376 :
+            case 6376:
             {
                 return rigsetdominationangelmodule;
             }
-            case  6375 :
+            case 6375:
             {
                 return rigsetshadowserpentismodule;
             }
-            case  20 :
+            case 20:
             {
                 return speedfactor;
             }
@@ -422,7 +422,7 @@ public class StasisGrappler
 
         @Override
         public int getGroupId() {
-            return  1672;
+            return 1672;
         }
 
         @Override

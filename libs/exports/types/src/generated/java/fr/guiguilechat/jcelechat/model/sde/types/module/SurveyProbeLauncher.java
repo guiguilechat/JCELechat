@@ -134,55 +134,55 @@ public class SurveyProbeLauncher
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  605 :
+            case 605:
             {
                 return chargegroup2;
             }
-            case  56 :
+            case 56:
             {
                 return chargerate;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  1014 :
+            case 1014:
             {
                 return disallowrepeatingactivation;
             }
-            case  763 :
+            case 763:
             {
                 return maxgroupactive;
             }
-            case  1544 :
+            case 1544:
             {
                 return maxgroupfitted;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  1795 :
+            case 1795:
             {
                 return reloadtime;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  47 :
+            case 47:
             {
                 return slots;
             }
-            case  51 :
+            case 51:
             {
                 return speed;
             }
-            case  2701 :
+            case 2701:
             {
                 return surveyprobedurationbonus;
             }
@@ -216,7 +216,7 @@ public class SurveyProbeLauncher
 
         @Override
         public int getGroupId() {
-            return  1226;
+            return 1226;
         }
 
         @Override

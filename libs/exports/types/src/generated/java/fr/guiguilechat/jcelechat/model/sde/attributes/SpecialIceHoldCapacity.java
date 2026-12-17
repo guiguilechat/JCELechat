@@ -13,7 +13,7 @@ public class SpecialIceHoldCapacity
 
     @Override
     public int getId() {
-        return  3136;
+        return 3136;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SpecialIceHoldCapacity
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

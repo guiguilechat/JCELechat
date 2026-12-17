@@ -414,167 +414,167 @@ public class TacticalDestroyer
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6364 :
+            case 6364:
             {
                 return basejumpbridgecapacitorcost;
             }
-            case  2059 :
+            case 2059:
             {
                 return elitebonuscommanddestroyer1;
             }
-            case  2060 :
+            case 2060:
             {
                 return elitebonuscommanddestroyer2;
             }
-            case  1555 :
+            case 1555:
             {
                 return fwlpkill;
             }
-            case  1259 :
+            case 1259:
             {
                 return heatattenuationhi;
             }
-            case  1262 :
+            case 1262:
             {
                 return heatattenuationlow;
             }
-            case  1261 :
+            case 1261:
             {
                 return heatattenuationmed;
             }
-            case  14 :
+            case 14:
             {
                 return hislots;
             }
-            case  12 :
+            case 12:
             {
                 return lowslots;
             }
-            case  124 :
+            case 124:
             {
                 return maincolor;
             }
-            case  661 :
+            case 661:
             {
                 return maxdirectionalvelocity;
             }
-            case  129 :
+            case 129:
             {
                 return maxpassengers;
             }
-            case  351 :
+            case 351:
             {
                 return maxrangebonus;
             }
-            case  13 :
+            case 13:
             {
                 return medslots;
             }
-            case  662 :
+            case 662:
             {
                 return mintargetveldmgmultiplier;
             }
-            case  6270 :
+            case 6270:
             {
                 return proximitydbuffeffecttacticaldestroyerhp;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  1137 :
+            case 1137:
             {
                 return rigslots;
             }
-            case  2064 :
+            case 2064:
             {
                 return rolebonuscd;
             }
-            case  1989 :
+            case 1989:
             {
                 return rolebonust3probecpu;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  79 :
+            case 79:
             {
                 return scanspeed;
             }
-            case  793 :
+            case 793:
             {
                 return shipbonusrole7;
             }
-            case  1986 :
+            case 1986:
             {
                 return shipbonustacticaldestroyeramarr1;
             }
-            case  1987 :
+            case 1987:
             {
                 return shipbonustacticaldestroyeramarr2;
             }
-            case  1988 :
+            case 1988:
             {
                 return shipbonustacticaldestroyeramarr3;
             }
-            case  2015 :
+            case 2015:
             {
                 return shipbonustacticaldestroyercaldari1;
             }
-            case  2016 :
+            case 2016:
             {
                 return shipbonustacticaldestroyercaldari2;
             }
-            case  2017 :
+            case 2017:
             {
                 return shipbonustacticaldestroyercaldari3;
             }
-            case  2027 :
+            case 2027:
             {
                 return shipbonustacticaldestroyergallente1;
             }
-            case  2028 :
+            case 2028:
             {
                 return shipbonustacticaldestroyergallente2;
             }
-            case  2029 :
+            case 2029:
             {
                 return shipbonustacticaldestroyergallente3;
             }
-            case  2004 :
+            case 2004:
             {
                 return shipbonustacticaldestroyerminmatar1;
             }
-            case  2005 :
+            case 2005:
             {
                 return shipbonustacticaldestroyerminmatar2;
             }
-            case  2006 :
+            case 2006:
             {
                 return shipbonustacticaldestroyerminmatar3;
             }
-            case  1985 :
+            case 1985:
             {
                 return stanceswitchtime;
             }
-            case  1768 :
+            case 1768:
             {
                 return typecolorscheme;
             }
-            case  1132 :
+            case 1132:
             {
                 return upgradecapacity;
             }
-            case  1154 :
+            case 1154:
             {
                 return upgradeslotsleft;
             }
@@ -608,7 +608,7 @@ public class TacticalDestroyer
 
         @Override
         public int getGroupId() {
-            return  1305;
+            return 1305;
         }
 
         @Override

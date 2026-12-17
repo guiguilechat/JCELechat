@@ -10,7 +10,7 @@ public class RigAfterburnerCapacitorCostPenalty
 
     @Override
     public int getId() {
-        return  6392;
+        return 6392;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class RigAfterburnerCapacitorCostPenalty
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -495,239 +495,239 @@ public class Exhumer
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  2464 :
+            case 2464:
             {
                 return affectedbyindustrialinvulnmodule;
             }
-            case  1891 :
+            case 1891:
             {
                 return allowedincapindustrialmaintenancebay;
             }
-            case  6364 :
+            case 6364:
             {
                 return basejumpbridgecapacitorcost;
             }
-            case  924 :
+            case 924:
             {
                 return elitebonusbarge1;
             }
-            case  925 :
+            case 925:
             {
                 return elitebonusbarge2;
             }
-            case  3226 :
+            case 3226:
             {
                 return exhumersbonusgasharvestingduration;
             }
-            case  3198 :
+            case 3198:
             {
                 return exhumersbonusgeneralminingholdcapacity;
             }
-            case  3194 :
+            case 3194:
             {
                 return exhumersbonusiceharvestingduration;
             }
-            case  3193 :
+            case 3193:
             {
                 return exhumersbonusoreminingduration;
             }
-            case  3197 :
+            case 3197:
             {
                 return exhumersbonusoreminingyield;
             }
-            case  3199 :
+            case 3199:
             {
                 return exhumersbonusshieldresistance;
             }
-            case  1555 :
+            case 1555:
             {
                 return fwlpkill;
             }
-            case  1556 :
+            case 1556:
             {
                 return generalminingholdcapacity;
             }
-            case  1259 :
+            case 1259:
             {
                 return heatattenuationhi;
             }
-            case  1262 :
+            case 1262:
             {
                 return heatattenuationlow;
             }
-            case  1261 :
+            case 1261:
             {
                 return heatattenuationmed;
             }
-            case  14 :
+            case 14:
             {
                 return hislots;
             }
-            case  780 :
+            case 780:
             {
                 return iceharvestcyclebonus;
             }
-            case  2580 :
+            case 2580:
             {
                 return industrialbonusdronedamage;
             }
-            case  5978 :
+            case 5978:
             {
                 return integratedminingscanner;
             }
-            case  5682 :
+            case 5682:
             {
                 return iscarrierjumpconduitpassenger;
             }
-            case  3324 :
+            case 3324:
             {
                 return isindustrialjumpconduitpassenger;
             }
-            case  3325 :
+            case 3325:
             {
                 return isindustrialjumpportalpassenger;
             }
-            case  12 :
+            case 12:
             {
                 return lowslots;
             }
-            case  124 :
+            case 124:
             {
                 return maincolor;
             }
-            case  661 :
+            case 661:
             {
                 return maxdirectionalvelocity;
             }
-            case  129 :
+            case 129:
             {
                 return maxpassengers;
             }
-            case  13 :
+            case 13:
             {
                 return medslots;
             }
-            case  662 :
+            case 662:
             {
                 return mintargetveldmgmultiplier;
             }
-            case  207 :
+            case 207:
             {
                 return miningamountmultiplier;
             }
-            case  3183 :
+            case 3183:
             {
                 return miningbargebonusgasharvestingduration;
             }
-            case  3187 :
+            case 3187:
             {
                 return miningbargebonusgeneralminingholdcapacity;
             }
-            case  3182 :
+            case 3182:
             {
                 return miningbargebonusiceharvestingduration;
             }
-            case  3185 :
+            case 3185:
             {
                 return miningbargebonusiceharvestingrange;
             }
-            case  3184 :
+            case 3184:
             {
                 return miningbargebonusoreminingrange;
             }
-            case  3181 :
+            case 3181:
             {
                 return miningbargebonusoreminingyield;
             }
-            case  3188 :
+            case 3188:
             {
                 return miningbargebonusshieldcapacity;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  1137 :
+            case 1137:
             {
                 return rigslots;
             }
-            case  1831 :
+            case 1831:
             {
                 return rookiedronebonus;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  79 :
+            case 79:
             {
                 return scanspeed;
             }
-            case  774 :
+            case 774:
             {
                 return shipbonusore2;
             }
-            case  926 :
+            case 926:
             {
                 return shipbonusore3;
             }
-            case  3179 :
+            case 3179:
             {
                 return shiprolebonusdronedamage;
             }
-            case  3180 :
+            case 3180:
             {
                 return shiprolebonusdronehitpoints;
             }
-            case  3225 :
+            case 3225:
             {
                 return shiprolebonusgasharvesterduration;
             }
-            case  3229 :
+            case 3229:
             {
                 return shiprolebonusiceharvesteractivationcost;
             }
-            case  3178 :
+            case 3178:
             {
                 return shiprolebonusiceharvestingduration;
             }
-            case  3230 :
+            case 3230:
             {
                 return shiprolebonusoreminingduration;
             }
-            case  3228 :
+            case 3228:
             {
                 return shiprolebonusstripmineractivationcost;
             }
-            case  511 :
+            case 511:
             {
                 return shipscanresistance;
             }
-            case  1768 :
+            case 1768:
             {
                 return typecolorscheme;
             }
-            case  1132 :
+            case 1132:
             {
                 return upgradecapacity;
             }
-            case  1154 :
+            case 1154:
             {
                 return upgradeslotsleft;
             }
@@ -761,7 +761,7 @@ public class Exhumer
 
         @Override
         public int getGroupId() {
-            return  543;
+            return 543;
         }
 
         @Override

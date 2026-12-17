@@ -13,7 +13,7 @@ public class PreFitServiceSlot0
 
     @Override
     public int getId() {
-        return  2792;
+        return 2792;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class PreFitServiceSlot0
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

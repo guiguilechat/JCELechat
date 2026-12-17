@@ -10,7 +10,7 @@ public class ExhumersBonusGasHarvestingDuration
 
     @Override
     public int getId() {
-        return  3226;
+        return 3226;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ExhumersBonusGasHarvestingDuration
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

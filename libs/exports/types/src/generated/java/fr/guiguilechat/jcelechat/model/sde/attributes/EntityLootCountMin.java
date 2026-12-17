@@ -13,7 +13,7 @@ public class EntityLootCountMin
 
     @Override
     public int getId() {
-        return  250;
+        return 250;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityLootCountMin
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

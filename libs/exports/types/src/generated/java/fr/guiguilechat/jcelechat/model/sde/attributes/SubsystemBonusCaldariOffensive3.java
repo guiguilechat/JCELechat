@@ -13,7 +13,7 @@ public class SubsystemBonusCaldariOffensive3
 
     @Override
     public int getId() {
-        return  1533;
+        return 1533;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SubsystemBonusCaldariOffensive3
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

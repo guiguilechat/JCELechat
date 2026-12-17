@@ -13,7 +13,7 @@ public class CanHaveAutoRepair
 
     @Override
     public int getId() {
-        return  5770;
+        return 5770;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CanHaveAutoRepair
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

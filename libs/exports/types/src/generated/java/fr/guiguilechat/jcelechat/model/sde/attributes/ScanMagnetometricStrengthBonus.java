@@ -13,7 +13,7 @@ public class ScanMagnetometricStrengthBonus
 
     @Override
     public int getId() {
-        return  240;
+        return 240;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ScanMagnetometricStrengthBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

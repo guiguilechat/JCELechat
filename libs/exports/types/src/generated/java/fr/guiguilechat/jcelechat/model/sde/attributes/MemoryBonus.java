@@ -13,7 +13,7 @@ public class MemoryBonus
 
     @Override
     public int getId() {
-        return  177;
+        return 177;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MemoryBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

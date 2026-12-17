@@ -13,7 +13,7 @@ public class AIChanceToNotTargetSwitch
 
     @Override
     public int getId() {
-        return  1651;
+        return 1651;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AIChanceToNotTargetSwitch
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

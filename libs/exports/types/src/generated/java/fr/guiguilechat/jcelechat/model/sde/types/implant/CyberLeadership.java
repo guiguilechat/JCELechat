@@ -41,10 +41,10 @@ public class CyberLeadership
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -101,35 +101,35 @@ public class CyberLeadership
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  331 :
+            case 331:
             {
                 return implantness;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  884 :
+            case 884:
             {
                 return mindlinkbonus;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  184 :
+            case 184:
             {
                 return requiredskill3;
             }
-            case  279 :
+            case 279:
             {
                 return requiredskill3level;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
@@ -163,7 +163,7 @@ public class CyberLeadership
 
         @Override
         public int getGroupId() {
-            return  744;
+            return 744;
         }
 
         @Override

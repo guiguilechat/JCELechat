@@ -13,7 +13,7 @@ public class FighterAbilityAttackMissileDamageTherm
 
     @Override
     public int getId() {
-        return  2228;
+        return 2228;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterAbilityAttackMissileDamageTherm
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class MaxStructureDistance
 
     @Override
     public int getId() {
-        return  650;
+        return 650;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MaxStructureDistance
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

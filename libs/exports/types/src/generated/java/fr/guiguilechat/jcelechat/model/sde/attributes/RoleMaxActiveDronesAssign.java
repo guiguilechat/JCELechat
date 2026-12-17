@@ -10,7 +10,7 @@ public class RoleMaxActiveDronesAssign
 
     @Override
     public int getId() {
-        return  6535;
+        return 6535;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class RoleMaxActiveDronesAssign
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

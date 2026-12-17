@@ -10,7 +10,7 @@ public class CanFitShipType12
 
     @Override
     public int getId() {
-        return  5948;
+        return 5948;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class CanFitShipType12
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

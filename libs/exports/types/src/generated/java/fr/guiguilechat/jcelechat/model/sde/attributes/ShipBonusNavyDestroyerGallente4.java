@@ -13,7 +13,7 @@ public class ShipBonusNavyDestroyerGallente4
 
     @Override
     public int getId() {
-        return  5234;
+        return 5234;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShipBonusNavyDestroyerGallente4
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

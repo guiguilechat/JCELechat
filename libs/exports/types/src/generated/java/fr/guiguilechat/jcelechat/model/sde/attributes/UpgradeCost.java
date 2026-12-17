@@ -13,7 +13,7 @@ public class UpgradeCost
 
     @Override
     public int getId() {
-        return  1153;
+        return 1153;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class UpgradeCost
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -41,7 +41,7 @@ public class CompositeReactionFormulas
 
         @Override
         public int getGroupId() {
-            return  1888;
+            return 1888;
         }
 
         @Override

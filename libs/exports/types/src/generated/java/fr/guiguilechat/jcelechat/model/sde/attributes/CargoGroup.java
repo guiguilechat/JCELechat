@@ -13,7 +13,7 @@ public class CargoGroup
 
     @Override
     public int getId() {
-        return  629;
+        return 629;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CargoGroup
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

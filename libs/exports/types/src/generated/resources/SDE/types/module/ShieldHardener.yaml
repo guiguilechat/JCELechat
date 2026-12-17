@@ -2613,3 +2613,57 @@ types:
     techlevel: 1
     thermaldamageresistancebonus: -45.38
     volume: 5.0
+  98707:
+    capacitorneed: 20.0
+    cpu: 44.0
+    cryostormsetmodule: 1
+    duration: 10000.0
+    heatabsorbtionratemodifier: 0.02
+    heatdamage: 3.4
+    hp: 40.0
+    id: 98707
+    marketGroup: 1692
+    mass: 10000.0
+    maxtypefitted: 1
+    metalevelold: 8.0
+    name: Cryonic Thermal Shield Hardener
+    overloadhardeningbonus: 30
+    passiveexplosivedamageresonancemultiplier: 1
+    portionSize: 1
+    power: 1
+    price: 273696.0
+    published: true
+    requiredskill1: 3420
+    requiredskill1level: 4
+    requiredthermodynamicsskill: 1
+    techlevel: 1
+    thermaldamageresistancebonus: -52.25
+    volume: 5.0
+  98823:
+    capacitorneed: 50.0
+    cpu: 29.0
+    duration: 12000.0
+    emdamageresistancebonus: -40.62
+    explosivedamageresistancebonus: -40.62
+    heatabsorbtionratemodifier: 0.01
+    heatdamage: 4.0
+    hp: 40.0
+    id: 98823
+    kineticdamageresistancebonus: -40.62
+    marketGroup: 1696
+    mass: 10000.0
+    metagroupid: 4
+    metalevelold: 8.0
+    name: True Sansha Multispectrum Shield Hardener
+    overloadhardeningbonus: 20
+    passiveexplosivedamageresonancemultiplier: 1
+    portionSize: 1
+    power: 1
+    published: true
+    requiredskill1: 3420
+    requiredskill1level: 1
+    requiredthermodynamicsskill: 1
+    rigsettruesanshamodule: 1
+    techlevel: 1
+    thermaldamageresistancebonus: -40.62
+    volume: 5.0

@@ -13,7 +13,7 @@ public class SubsystemBonusMinmatarOffensive2
 
     @Override
     public int getId() {
-        return  1522;
+        return 1522;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SubsystemBonusMinmatarOffensive2
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

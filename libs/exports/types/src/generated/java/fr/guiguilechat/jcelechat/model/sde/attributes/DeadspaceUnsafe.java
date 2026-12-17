@@ -13,7 +13,7 @@ public class DeadspaceUnsafe
 
     @Override
     public int getId() {
-        return  801;
+        return 801;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DeadspaceUnsafe
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

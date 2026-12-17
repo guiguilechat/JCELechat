@@ -13,7 +13,7 @@ public class DoomsdayWarningDuration
 
     @Override
     public int getId() {
-        return  2262;
+        return 2262;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DoomsdayWarningDuration
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

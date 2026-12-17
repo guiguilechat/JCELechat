@@ -13,7 +13,7 @@ public class CapNeedBonus
 
     @Override
     public int getId() {
-        return  317;
+        return 317;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CapNeedBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

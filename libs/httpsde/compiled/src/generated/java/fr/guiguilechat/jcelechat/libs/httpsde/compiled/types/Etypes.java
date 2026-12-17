@@ -13,7 +13,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.shipTreeGroups.EshipTreeG
 public class Etypes
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/types.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261217T111834Z/types.schema.json";
     /**
      * PK field
      */

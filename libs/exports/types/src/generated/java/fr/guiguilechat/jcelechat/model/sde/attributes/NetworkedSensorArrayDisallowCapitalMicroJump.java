@@ -13,7 +13,7 @@ public class NetworkedSensorArrayDisallowCapitalMicroJump
 
     @Override
     public int getId() {
-        return  5700;
+        return 5700;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class NetworkedSensorArrayDisallowCapitalMicroJump
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

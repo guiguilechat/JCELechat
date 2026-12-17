@@ -41,7 +41,7 @@ public class ShipSKINDesignElement
 
         @Override
         public int getGroupId() {
-            return  4726;
+            return 4726;
         }
 
         @Override

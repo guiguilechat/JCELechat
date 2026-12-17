@@ -61,10 +61,10 @@ public class SignalAmplifier
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -134,51 +134,51 @@ public class SignalAmplifier
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  235 :
+            case 235:
             {
                 return maxlockedtargetsbonus;
             }
-            case  309 :
+            case 309:
             {
                 return maxtargetrangebonus;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  1027 :
+            case 1027:
             {
                 return scangravimetricstrengthpercent;
             }
-            case  1028 :
+            case 1028:
             {
                 return scanladarstrengthpercent;
             }
-            case  1029 :
+            case 1029:
             {
                 return scanmagnetometricstrengthpercent;
             }
-            case  1030 :
+            case 1030:
             {
                 return scanradarstrengthpercent;
             }
-            case  566 :
+            case 566:
             {
                 return scanresolutionbonus;
             }
@@ -212,7 +212,7 @@ public class SignalAmplifier
 
         @Override
         public int getGroupId() {
-            return  210;
+            return 210;
         }
 
         @Override

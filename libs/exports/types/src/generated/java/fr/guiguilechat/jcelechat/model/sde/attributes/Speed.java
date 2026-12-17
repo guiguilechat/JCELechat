@@ -13,7 +13,7 @@ public class Speed
 
     @Override
     public int getId() {
-        return  51;
+        return 51;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class Speed
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

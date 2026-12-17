@@ -44,7 +44,7 @@ public class SleeperHullRelics
 
         @Override
         public int getGroupId() {
-            return  997;
+            return 997;
         }
 
         @Override

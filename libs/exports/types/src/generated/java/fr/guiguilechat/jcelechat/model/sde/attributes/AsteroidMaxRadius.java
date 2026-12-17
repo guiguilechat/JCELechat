@@ -13,7 +13,7 @@ public class AsteroidMaxRadius
 
     @Override
     public int getId() {
-        return  2727;
+        return 2727;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AsteroidMaxRadius
 
     @Override
     public Number getDefaultValue() {
-        return  16255.0;
+        return 16255.0;
     }
 
     @Override

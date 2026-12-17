@@ -13,7 +13,7 @@ public class ReloadTime
 
     @Override
     public int getId() {
-        return  1795;
+        return 1795;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ReloadTime
 
     @Override
     public Number getDefaultValue() {
-        return  10000.0;
+        return 10000.0;
     }
 
     @Override

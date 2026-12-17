@@ -13,7 +13,7 @@ public class OnlyTractorCorpses
 
     @Override
     public int getId() {
-        return  3102;
+        return 3102;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class OnlyTractorCorpses
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -235,3 +235,11 @@ types:
     published: true
     techlevel: 1
     volume: 0.01
+  98754:
+    id: 98754
+    industryblueprintrank: 3.0
+    name: Cryonic Thermal Armor Hardener Blueprint
+    portionSize: 1
+    published: true
+    techlevel: 1
+    volume: 0.01

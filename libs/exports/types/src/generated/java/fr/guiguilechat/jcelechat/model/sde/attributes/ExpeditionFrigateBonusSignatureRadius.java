@@ -10,7 +10,7 @@ public class ExpeditionFrigateBonusSignatureRadius
 
     @Override
     public int getId() {
-        return  3190;
+        return 3190;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ExpeditionFrigateBonusSignatureRadius
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

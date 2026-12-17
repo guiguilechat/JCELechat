@@ -267,123 +267,123 @@ public class LCODrone
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  265 :
+            case 265:
             {
                 return armorhp;
             }
-            case  482 :
+            case 482:
             {
                 return capacitorcapacity;
             }
-            case  64 :
+            case 64:
             {
                 return damagemultiplier;
             }
-            case  854 :
+            case 854:
             {
                 return disallowassistance;
             }
-            case  114 :
+            case 114:
             {
                 return emdamage;
             }
-            case  113 :
+            case 113:
             {
                 return emdamageresonance;
             }
-            case  116 :
+            case 116:
             {
                 return explosivedamage;
             }
-            case  111 :
+            case 111:
             {
                 return explosivedamageresonance;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  156 :
+            case 156:
             {
                 return incapacitationratio;
             }
-            case  117 :
+            case 117:
             {
                 return kineticdamage;
             }
-            case  109 :
+            case 109:
             {
                 return kineticdamageresonance;
             }
-            case  193 :
+            case 193:
             {
                 return maxattacktargets;
             }
-            case  192 :
+            case 192:
             {
                 return maxlockedtargets;
             }
-            case  37 :
+            case 37:
             {
                 return maxvelocity;
             }
-            case  157 :
+            case 157:
             {
                 return orbitrange;
             }
-            case  154 :
+            case 154:
             {
                 return proximityrange;
             }
-            case  55 :
+            case 55:
             {
                 return rechargerate;
             }
-            case  211 :
+            case 211:
             {
                 return scangravimetricstrength;
             }
-            case  209 :
+            case 209:
             {
                 return scanladarstrength;
             }
-            case  210 :
+            case 210:
             {
                 return scanmagnetometricstrength;
             }
-            case  208 :
+            case 208:
             {
                 return scanradarstrength;
             }
-            case  79 :
+            case 79:
             {
                 return scanspeed;
             }
-            case  263 :
+            case 263:
             {
                 return shieldcapacity;
             }
-            case  479 :
+            case 479:
             {
                 return shieldrechargerate;
             }
-            case  484 :
+            case 484:
             {
                 return shielduniformity;
             }
-            case  51 :
+            case 51:
             {
                 return speed;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
-            case  118 :
+            case 118:
             {
                 return thermaldamage;
             }
-            case  110 :
+            case 110:
             {
                 return thermaldamageresonance;
             }
@@ -417,7 +417,7 @@ public class LCODrone
 
         @Override
         public int getGroupId() {
-            return  279;
+            return 279;
         }
 
         @Override

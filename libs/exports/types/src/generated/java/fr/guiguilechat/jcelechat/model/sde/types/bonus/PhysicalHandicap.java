@@ -42,11 +42,11 @@ public class PhysicalHandicap
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  205 :
+            case 205:
             {
                 return accuracymultiplier;
             }
-            case  216 :
+            case 216:
             {
                 return capacitorneedmultiplier;
             }
@@ -80,7 +80,7 @@ public class PhysicalHandicap
 
         @Override
         public int getGroupId() {
-            return  192;
+            return 192;
         }
 
         @Override

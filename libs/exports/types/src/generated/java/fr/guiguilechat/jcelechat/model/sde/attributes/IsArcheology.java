@@ -13,7 +13,7 @@ public class IsArcheology
 
     @Override
     public int getId() {
-        return  1331;
+        return 1331;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class IsArcheology
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

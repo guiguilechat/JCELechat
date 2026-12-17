@@ -13,7 +13,7 @@ public class AdvancedAgility
 
     @Override
     public int getId() {
-        return  853;
+        return 853;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AdvancedAgility
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

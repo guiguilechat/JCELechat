@@ -13,7 +13,7 @@ public class ModuleReactivationDelay
 
     @Override
     public int getId() {
-        return  669;
+        return 669;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ModuleReactivationDelay
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

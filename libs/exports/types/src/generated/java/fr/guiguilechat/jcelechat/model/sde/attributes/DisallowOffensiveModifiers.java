@@ -13,7 +13,7 @@ public class DisallowOffensiveModifiers
 
     @Override
     public int getId() {
-        return  872;
+        return 872;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DisallowOffensiveModifiers
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

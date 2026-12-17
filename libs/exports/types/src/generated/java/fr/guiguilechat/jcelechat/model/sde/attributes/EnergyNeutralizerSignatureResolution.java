@@ -13,7 +13,7 @@ public class EnergyNeutralizerSignatureResolution
 
     @Override
     public int getId() {
-        return  2451;
+        return 2451;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EnergyNeutralizerSignatureResolution
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

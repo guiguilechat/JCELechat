@@ -13,7 +13,7 @@ public class DistributionIDGurista02
 
     @Override
     public int getId() {
-        return  1716;
+        return 1716;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DistributionIDGurista02
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

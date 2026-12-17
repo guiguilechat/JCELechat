@@ -13,7 +13,7 @@ public class BaseScanRange
 
     @Override
     public int getId() {
-        return  1370;
+        return 1370;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BaseScanRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

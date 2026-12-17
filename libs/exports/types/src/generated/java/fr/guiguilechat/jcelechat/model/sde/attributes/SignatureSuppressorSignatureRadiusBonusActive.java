@@ -13,7 +13,7 @@ public class SignatureSuppressorSignatureRadiusBonusActive
 
     @Override
     public int getId() {
-        return  3114;
+        return 3114;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SignatureSuppressorSignatureRadiusBonusActive
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

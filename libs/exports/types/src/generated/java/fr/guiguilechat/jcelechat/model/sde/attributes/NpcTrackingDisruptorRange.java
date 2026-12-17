@@ -13,7 +13,7 @@ public class NpcTrackingDisruptorRange
 
     @Override
     public int getId() {
-        return  2516;
+        return 2516;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class NpcTrackingDisruptorRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class ArmorUniformity
 
     @Override
     public int getId() {
-        return  524;
+        return 524;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ArmorUniformity
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

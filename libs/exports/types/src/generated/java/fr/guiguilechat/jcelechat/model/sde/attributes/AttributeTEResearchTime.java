@@ -13,7 +13,7 @@ public class AttributeTEResearchTime
 
     @Override
     public int getId() {
-        return  2779;
+        return 2779;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AttributeTEResearchTime
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

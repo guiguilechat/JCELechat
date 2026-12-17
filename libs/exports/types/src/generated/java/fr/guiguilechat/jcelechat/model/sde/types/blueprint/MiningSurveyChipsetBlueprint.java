@@ -44,11 +44,11 @@ public class MiningSurveyChipsetBlueprint
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1955 :
+            case 1955:
             {
                 return industryblueprintrank;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
@@ -82,7 +82,7 @@ public class MiningSurveyChipsetBlueprint
 
         @Override
         public int getGroupId() {
-            return  129;
+            return 129;
         }
 
         @Override

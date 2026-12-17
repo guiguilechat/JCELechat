@@ -13,7 +13,7 @@ public class ExplosiveDamageResistanceBonusBonus
 
     @Override
     public int getId() {
-        return  2403;
+        return 2403;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ExplosiveDamageResistanceBonusBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

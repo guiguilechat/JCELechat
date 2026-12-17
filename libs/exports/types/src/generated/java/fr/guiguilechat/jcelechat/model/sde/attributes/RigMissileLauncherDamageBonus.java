@@ -10,7 +10,7 @@ public class RigMissileLauncherDamageBonus
 
     @Override
     public int getId() {
-        return  6407;
+        return 6407;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class RigMissileLauncherDamageBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class PosCargobayAcceptType
 
     @Override
     public int getId() {
-        return  1351;
+        return 1351;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class PosCargobayAcceptType
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

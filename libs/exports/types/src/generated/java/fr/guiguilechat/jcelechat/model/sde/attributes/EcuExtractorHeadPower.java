@@ -13,7 +13,7 @@ public class EcuExtractorHeadPower
 
     @Override
     public int getId() {
-        return  1691;
+        return 1691;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EcuExtractorHeadPower
 
     @Override
     public Number getDefaultValue() {
-        return  500.0;
+        return 500.0;
     }
 
     @Override

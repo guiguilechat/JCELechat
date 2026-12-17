@@ -91,35 +91,35 @@ public class SalvageContainers
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  482 :
+            case 482:
             {
                 return capacitorcapacity;
             }
-            case  457 :
+            case 457:
             {
                 return entityequipmentmax;
             }
-            case  456 :
+            case 456:
             {
                 return entityequipmentmin;
             }
-            case  562 :
+            case 562:
             {
                 return entityfactionloss;
             }
-            case  481 :
+            case 481:
             {
                 return entitykillbounty;
             }
-            case  55 :
+            case 55:
             {
                 return rechargerate;
             }
-            case  552 :
+            case 552:
             {
                 return signatureradius;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
@@ -153,7 +153,7 @@ public class SalvageContainers
 
         @Override
         public int getGroupId() {
-            return  367774;
+            return 367774;
         }
 
         @Override

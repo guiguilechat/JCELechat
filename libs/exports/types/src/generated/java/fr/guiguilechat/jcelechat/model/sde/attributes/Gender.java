@@ -6,9 +6,9 @@ import fr.guiguilechat.jcelechat.model.sde.IntAttribute;
 /**
  * Used to describe what sex a given item is meant for.
  * 
- *  1 = Male,
- *  2 = Unisex,
- *  3 = Female
+ * 1 = Male,
+ * 2 = Unisex,
+ * 3 = Female
  */
 public class Gender
     extends IntAttribute
@@ -17,7 +17,7 @@ public class Gender
 
     @Override
     public int getId() {
-        return  1773;
+        return 1773;
     }
 
     @Override
@@ -27,7 +27,7 @@ public class Gender
 
     @Override
     public Number getDefaultValue() {
-        return  2.0;
+        return 2.0;
     }
 
     @Override

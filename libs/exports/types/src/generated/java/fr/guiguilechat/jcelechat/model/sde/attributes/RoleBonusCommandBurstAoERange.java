@@ -13,7 +13,7 @@ public class RoleBonusCommandBurstAoERange
 
     @Override
     public int getId() {
-        return  2574;
+        return 2574;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RoleBonusCommandBurstAoERange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

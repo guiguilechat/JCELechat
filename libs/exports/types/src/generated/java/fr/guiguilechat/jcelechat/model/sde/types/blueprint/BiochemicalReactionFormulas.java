@@ -41,7 +41,7 @@ public class BiochemicalReactionFormulas
 
         @Override
         public int getGroupId() {
-            return  1890;
+            return 1890;
         }
 
         @Override

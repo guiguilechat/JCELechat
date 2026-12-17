@@ -13,7 +13,7 @@ public class SubsystemBonusMinmatarCore3
 
     @Override
     public int getId() {
-        return  2687;
+        return 2687;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SubsystemBonusMinmatarCore3
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

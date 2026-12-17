@@ -13,7 +13,7 @@ public class EntityTargetJam
 
     @Override
     public int getId() {
-        return  928;
+        return 928;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityTargetJam
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

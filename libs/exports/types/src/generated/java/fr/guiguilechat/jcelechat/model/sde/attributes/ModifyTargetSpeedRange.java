@@ -13,7 +13,7 @@ public class ModifyTargetSpeedRange
 
     @Override
     public int getId() {
-        return  514;
+        return 514;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ModifyTargetSpeedRange
 
     @Override
     public Number getDefaultValue() {
-        return  20000.0;
+        return 20000.0;
     }
 
     @Override

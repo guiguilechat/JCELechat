@@ -13,7 +13,7 @@ public class SovUpgradeRequiredUpgradeID
 
     @Override
     public int getId() {
-        return  1599;
+        return 1599;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SovUpgradeRequiredUpgradeID
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

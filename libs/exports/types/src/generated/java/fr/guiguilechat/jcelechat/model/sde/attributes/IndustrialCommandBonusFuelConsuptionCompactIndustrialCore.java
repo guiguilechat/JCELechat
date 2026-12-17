@@ -10,7 +10,7 @@ public class IndustrialCommandBonusFuelConsuptionCompactIndustrialCore
 
     @Override
     public int getId() {
-        return  3204;
+        return 3204;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class IndustrialCommandBonusFuelConsuptionCompactIndustrialCore
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

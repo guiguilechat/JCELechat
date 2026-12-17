@@ -104,43 +104,43 @@ public class MissileGuidanceEnhancer
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  848 :
+            case 848:
             {
                 return aoecloudsizebonus;
             }
-            case  847 :
+            case 847:
             {
                 return aoevelocitybonus;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  596 :
+            case 596:
             {
                 return explosiondelaybonus;
             }
-            case  547 :
+            case 547:
             {
                 return missilevelocitybonus;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  6313 :
+            case 6313:
             {
                 return rigsetcaldarinavymodule;
             }
-            case  6315 :
+            case 6315:
             {
                 return rigsetminmatarfleetmodule;
             }
@@ -174,7 +174,7 @@ public class MissileGuidanceEnhancer
 
         @Override
         public int getGroupId() {
-            return  1395;
+            return 1395;
         }
 
         @Override

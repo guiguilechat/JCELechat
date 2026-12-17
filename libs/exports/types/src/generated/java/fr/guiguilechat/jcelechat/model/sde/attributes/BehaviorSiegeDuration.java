@@ -13,7 +13,7 @@ public class BehaviorSiegeDuration
 
     @Override
     public int getId() {
-        return  2636;
+        return 2636;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorSiegeDuration
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

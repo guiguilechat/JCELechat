@@ -196,87 +196,87 @@ public class StructureCombatRigXLDoomsdayAndTargeting
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1298 :
+            case 1298:
             {
                 return canfitshipgroup01;
             }
-            case  1299 :
+            case 1299:
             {
                 return canfitshipgroup02;
             }
-            case  2355 :
+            case 2355:
             {
                 return hisecmodifier;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  2356 :
+            case 2356:
             {
                 return lowsecmodifier;
             }
-            case  1544 :
+            case 1544:
             {
                 return maxgroupfitted;
             }
-            case  2357 :
+            case 2357:
             {
                 return nullsecmodifier;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  2358 :
+            case 2358:
             {
                 return securitymodifier;
             }
-            case  2334 :
+            case 2334:
             {
                 return structureitemvisualflag;
             }
-            case  2278 :
+            case 2278:
             {
                 return structurerigdoomsdaydamagelosstargetbonus;
             }
-            case  2277 :
+            case 2277:
             {
                 return structurerigdoomsdaytargetamountbonus;
             }
-            case  2434 :
+            case 2434:
             {
                 return structurerigmaxtargetbonus;
             }
-            case  2748 :
+            case 2748:
             {
                 return structurerigmaxtargetrangebonus;
             }
-            case  2437 :
+            case 2437:
             {
                 return structurerigpdcapusebonus;
             }
-            case  2436 :
+            case 2436:
             {
                 return structurerigpdrangebonus;
             }
-            case  2435 :
+            case 2435:
             {
                 return structurerigscanresbonus;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
-            case  1153 :
+            case 1153:
             {
                 return upgradecost;
             }
@@ -310,7 +310,7 @@ public class StructureCombatRigXLDoomsdayAndTargeting
 
         @Override
         public int getGroupId() {
-            return  1642;
+            return 1642;
         }
 
         @Override

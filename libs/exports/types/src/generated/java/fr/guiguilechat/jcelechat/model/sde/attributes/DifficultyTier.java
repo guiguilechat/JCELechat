@@ -13,7 +13,7 @@ public class DifficultyTier
 
     @Override
     public int getId() {
-        return  2761;
+        return 2761;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DifficultyTier
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class AmmoLoaded
 
     @Override
     public int getId() {
-        return  127;
+        return 127;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AmmoLoaded
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

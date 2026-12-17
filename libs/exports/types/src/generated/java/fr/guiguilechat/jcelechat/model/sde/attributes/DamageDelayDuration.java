@@ -13,7 +13,7 @@ public class DamageDelayDuration
 
     @Override
     public int getId() {
-        return  1839;
+        return 1839;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DamageDelayDuration
 
     @Override
     public Number getDefaultValue() {
-        return  10000.0;
+        return 10000.0;
     }
 
     @Override

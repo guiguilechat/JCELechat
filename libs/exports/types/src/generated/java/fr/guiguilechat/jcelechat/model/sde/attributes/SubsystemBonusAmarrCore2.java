@@ -13,7 +13,7 @@ public class SubsystemBonusAmarrCore2
 
     @Override
     public int getId() {
-        return  1509;
+        return 1509;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SubsystemBonusAmarrCore2
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

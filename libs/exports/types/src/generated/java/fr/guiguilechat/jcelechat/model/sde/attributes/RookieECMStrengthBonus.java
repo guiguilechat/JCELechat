@@ -13,7 +13,7 @@ public class RookieECMStrengthBonus
 
     @Override
     public int getId() {
-        return  1828;
+        return 1828;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RookieECMStrengthBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

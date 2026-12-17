@@ -42,11 +42,11 @@ public class Datacores
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
@@ -80,7 +80,7 @@ public class Datacores
 
         @Override
         public int getGroupId() {
-            return  333;
+            return 333;
         }
 
         @Override

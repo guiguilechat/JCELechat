@@ -88,10 +88,10 @@ public class StripMiner
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -176,75 +176,75 @@ public class StripMiner
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1298 :
+            case 1298:
             {
                 return canfitshipgroup01;
             }
-            case  1299 :
+            case 1299:
             {
                 return canfitshipgroup02;
             }
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  54 :
+            case 54:
             {
                 return maxrange;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  77 :
+            case 77:
             {
                 return miningamount;
             }
-            case  5969 :
+            case 5969:
             {
                 return miningcritbonusyield;
             }
-            case  5967 :
+            case 5967:
             {
                 return miningcritchance;
             }
-            case  3154 :
+            case 3154:
             {
                 return miningwasteprobability;
             }
-            case  3153 :
+            case 3153:
             {
                 return miningwastedvolumemultiplier;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  1768 :
+            case 1768:
             {
                 return typecolorscheme;
             }
@@ -278,7 +278,7 @@ public class StripMiner
 
         @Override
         public int getGroupId() {
-            return  464;
+            return 464;
         }
 
         @Override

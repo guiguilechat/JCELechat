@@ -84,6 +84,14 @@ types:
     published: true
     techlevel: 1
     volume: 0.01
+  98758:
+    id: 98758
+    industryblueprintrank: 6.0
+    name: Cryonic Stasis Webifier Blueprint
+    portionSize: 1
+    published: true
+    techlevel: 1
+    volume: 0.01
   98846:
     id: 98846
     industryblueprintrank: 6.0

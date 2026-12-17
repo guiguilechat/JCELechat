@@ -13,7 +13,7 @@ public class FighterAbilityECMTargetSuccess
 
     @Override
     public int getId() {
-        return  2250;
+        return 2250;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterAbilityECMTargetSuccess
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

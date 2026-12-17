@@ -25,10 +25,10 @@ public class StrongBoxes
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -42,7 +42,7 @@ public class StrongBoxes
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
@@ -76,7 +76,7 @@ public class StrongBoxes
 
         @Override
         public int getGroupId() {
-            return  1818;
+            return 1818;
         }
 
         @Override

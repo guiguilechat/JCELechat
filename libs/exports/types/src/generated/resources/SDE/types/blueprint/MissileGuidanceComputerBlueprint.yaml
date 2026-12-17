@@ -17,3 +17,11 @@ types:
     published: true
     techlevel: 2
     volume: 0.01
+  98757:
+    id: 98757
+    industryblueprintrank: 6.0
+    name: Cryonic Missile Guidance Computer Blueprint
+    portionSize: 1
+    published: true
+    techlevel: 1
+    volume: 0.01

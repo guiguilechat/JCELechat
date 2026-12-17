@@ -114,10 +114,10 @@ public class MiningLaser
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -237,107 +237,107 @@ public class MiningLaser
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6325 :
+            case 6325:
             {
                 return academyitem;
             }
-            case  1298 :
+            case 1298:
             {
                 return canfitshipgroup01;
             }
-            case  1302 :
+            case 1302:
             {
                 return canfitshiptype1;
             }
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  522 :
+            case 522:
             {
                 return damagecloudchance;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  6326 :
+            case 6326:
             {
                 return equivalentstandarditem;
             }
-            case  54 :
+            case 54:
             {
                 return maxrange;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  77 :
+            case 77:
             {
                 return miningamount;
             }
-            case  5969 :
+            case 5969:
             {
                 return miningcritbonusyield;
             }
-            case  5967 :
+            case 5967:
             {
                 return miningcritchance;
             }
-            case  3154 :
+            case 3154:
             {
                 return miningwasteprobability;
             }
-            case  3153 :
+            case 3153:
             {
                 return miningwastedvolumemultiplier;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  184 :
+            case 184:
             {
                 return requiredskill3;
             }
-            case  279 :
+            case 279:
             {
                 return requiredskill3level;
             }
-            case  1285 :
+            case 1285:
             {
                 return requiredskill4;
             }
-            case  1286 :
+            case 1286:
             {
                 return requiredskill4level;
             }
-            case  47 :
+            case 47:
             {
                 return slots;
             }
-            case  1768 :
+            case 1768:
             {
                 return typecolorscheme;
             }
@@ -371,7 +371,7 @@ public class MiningLaser
 
         @Override
         public int getGroupId() {
-            return  54;
+            return 54;
         }
 
         @Override

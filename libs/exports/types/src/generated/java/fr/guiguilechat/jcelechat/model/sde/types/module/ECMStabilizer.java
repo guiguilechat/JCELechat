@@ -88,35 +88,35 @@ public class ECMStabilizer
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  1536 :
+            case 1536:
             {
                 return ecmrangebonus;
             }
-            case  1130 :
+            case 1130:
             {
                 return ecmstrengthbonuspercent;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  6313 :
+            case 6313:
             {
                 return rigsetcaldarinavymodule;
             }
-            case  6374 :
+            case 6374:
             {
                 return rigsetdreadguristasmodule;
             }
@@ -150,7 +150,7 @@ public class ECMStabilizer
 
         @Override
         public int getGroupId() {
-            return  514;
+            return 514;
         }
 
         @Override

@@ -13,7 +13,7 @@ public class SpecialCommandCenterHoldCapacity
 
     @Override
     public int getId() {
-        return  1646;
+        return 1646;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SpecialCommandCenterHoldCapacity
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

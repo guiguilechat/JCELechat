@@ -13,7 +13,7 @@ public class UpgradeCapacity
 
     @Override
     public int getId() {
-        return  1132;
+        return 1132;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class UpgradeCapacity
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -10,7 +10,7 @@ public class AnhingaLargeMissilePowerFittingBonus
 
     @Override
     public int getId() {
-        return  6054;
+        return 6054;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class AnhingaLargeMissilePowerFittingBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

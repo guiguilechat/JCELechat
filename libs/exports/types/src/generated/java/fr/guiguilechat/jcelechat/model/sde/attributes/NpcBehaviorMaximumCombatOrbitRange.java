@@ -13,7 +13,7 @@ public class NpcBehaviorMaximumCombatOrbitRange
 
     @Override
     public int getId() {
-        return  2786;
+        return 2786;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class NpcBehaviorMaximumCombatOrbitRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

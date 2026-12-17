@@ -13,7 +13,7 @@ public class HeatCapacityMed
 
     @Override
     public int getId() {
-        return  1199;
+        return 1199;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class HeatCapacityMed
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

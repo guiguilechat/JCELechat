@@ -236,79 +236,79 @@ public class EngineeringComplex
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1970 :
+            case 1970:
             {
                 return disallowinhighsec;
             }
-            case  2055 :
+            case 2055:
             {
                 return fightercapacity;
             }
-            case  2739 :
+            case 2739:
             {
                 return fighterstandupheavyslots;
             }
-            case  2737 :
+            case 2737:
             {
                 return fighterstanduplightslots;
             }
-            case  2738 :
+            case 2738:
             {
                 return fighterstandupsupportslots;
             }
-            case  2216 :
+            case 2216:
             {
                 return fightertubes;
             }
-            case  2750 :
+            case 2750:
             {
                 return hiddenmissiledamagemultiplier;
             }
-            case  6463 :
+            case 6463:
             {
                 return remotecapacitorimpedance;
             }
-            case  2116 :
+            case 2116:
             {
                 return remoterepairimpedance;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  2601 :
+            case 2601:
             {
                 return strengcostbonus;
             }
-            case  2600 :
+            case 2600:
             {
                 return strengmatbonus;
             }
-            case  2602 :
+            case 2602:
             {
                 return strengtimebonus;
             }
-            case  2749 :
+            case 2749:
             {
                 return structureaoerofrolebonus;
             }
-            case  3101 :
+            case 3101:
             {
                 return structurerequiresdeedtype;
             }
-            case  2339 :
+            case 2339:
             {
                 return structureservicerolebonus;
             }
-            case  2268 :
+            case 2268:
             {
                 return tetheringrange;
             }
-            case  1132 :
+            case 1132:
             {
                 return upgradecapacity;
             }
-            case  1154 :
+            case 1154:
             {
                 return upgradeslotsleft;
             }
@@ -342,7 +342,7 @@ public class EngineeringComplex
 
         @Override
         public int getGroupId() {
-            return  1404;
+            return 1404;
         }
 
         @Override

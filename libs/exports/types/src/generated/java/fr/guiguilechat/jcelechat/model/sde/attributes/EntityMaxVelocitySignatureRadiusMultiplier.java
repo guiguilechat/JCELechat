@@ -13,7 +13,7 @@ public class EntityMaxVelocitySignatureRadiusMultiplier
 
     @Override
     public int getId() {
-        return  1133;
+        return 1133;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityMaxVelocitySignatureRadiusMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  6.0;
+        return 6.0;
     }
 
     @Override

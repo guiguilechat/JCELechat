@@ -13,7 +13,7 @@ public class EntityGroupPropJamBonus
 
     @Override
     public int getId() {
-        return  1675;
+        return 1675;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityGroupPropJamBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

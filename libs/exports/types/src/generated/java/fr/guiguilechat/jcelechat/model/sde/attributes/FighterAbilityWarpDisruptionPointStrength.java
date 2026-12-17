@@ -13,7 +13,7 @@ public class FighterAbilityWarpDisruptionPointStrength
 
     @Override
     public int getId() {
-        return  2205;
+        return 2205;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterAbilityWarpDisruptionPointStrength
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

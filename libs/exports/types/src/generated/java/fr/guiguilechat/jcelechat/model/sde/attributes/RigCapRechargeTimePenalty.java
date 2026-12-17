@@ -10,7 +10,7 @@ public class RigCapRechargeTimePenalty
 
     @Override
     public int getId() {
-        return  6388;
+        return 6388;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class RigCapRechargeTimePenalty
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

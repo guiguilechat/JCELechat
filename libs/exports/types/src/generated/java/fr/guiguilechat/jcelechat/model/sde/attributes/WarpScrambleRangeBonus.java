@@ -13,7 +13,7 @@ public class WarpScrambleRangeBonus
 
     @Override
     public int getId() {
-        return  1327;
+        return 1327;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class WarpScrambleRangeBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -43,11 +43,11 @@ public class ScriptBlueprint
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1955 :
+            case 1955:
             {
                 return industryblueprintrank;
             }
-            case  2334 :
+            case 2334:
             {
                 return structureitemvisualflag;
             }
@@ -81,7 +81,7 @@ public class ScriptBlueprint
 
         @Override
         public int getGroupId() {
-            return  912;
+            return 912;
         }
 
         @Override

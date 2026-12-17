@@ -13,7 +13,7 @@ public class FighterAbilityMissilesRange
 
     @Override
     public int getId() {
-        return  2149;
+        return 2149;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterAbilityMissilesRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

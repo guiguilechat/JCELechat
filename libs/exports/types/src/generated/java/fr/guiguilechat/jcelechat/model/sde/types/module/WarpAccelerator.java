@@ -70,23 +70,23 @@ public class WarpAccelerator
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1544 :
+            case 1544:
             {
                 return maxgroupfitted;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  1950 :
+            case 1950:
             {
                 return warpspeedadd;
             }
@@ -120,7 +120,7 @@ public class WarpAccelerator
 
         @Override
         public int getGroupId() {
-            return  1289;
+            return 1289;
         }
 
         @Override

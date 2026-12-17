@@ -13,7 +13,7 @@ public class DisallowOffensiveModifierBonus
 
     @Override
     public int getId() {
-        return  1048;
+        return 1048;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DisallowOffensiveModifierBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

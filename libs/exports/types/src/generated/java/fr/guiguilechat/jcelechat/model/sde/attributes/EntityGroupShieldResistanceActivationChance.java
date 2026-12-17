@@ -13,7 +13,7 @@ public class EntityGroupShieldResistanceActivationChance
 
     @Override
     public int getId() {
-        return  1673;
+        return 1673;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityGroupShieldResistanceActivationChance
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

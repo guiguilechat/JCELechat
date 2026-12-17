@@ -13,7 +13,7 @@ public class ShipBonusTacticalDestroyerAmarr3
 
     @Override
     public int getId() {
-        return  1988;
+        return 1988;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShipBonusTacticalDestroyerAmarr3
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

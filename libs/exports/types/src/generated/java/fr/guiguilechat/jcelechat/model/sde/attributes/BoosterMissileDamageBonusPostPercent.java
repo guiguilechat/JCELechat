@@ -10,7 +10,7 @@ public class BoosterMissileDamageBonusPostPercent
 
     @Override
     public int getId() {
-        return  6125;
+        return 6125;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class BoosterMissileDamageBonusPostPercent
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

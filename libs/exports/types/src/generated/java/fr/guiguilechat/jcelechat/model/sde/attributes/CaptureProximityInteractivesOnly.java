@@ -13,7 +13,7 @@ public class CaptureProximityInteractivesOnly
 
     @Override
     public int getId() {
-        return  5602;
+        return 5602;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CaptureProximityInteractivesOnly
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

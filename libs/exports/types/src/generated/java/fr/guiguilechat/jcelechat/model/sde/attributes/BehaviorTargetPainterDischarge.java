@@ -13,7 +13,7 @@ public class BehaviorTargetPainterDischarge
 
     @Override
     public int getId() {
-        return  2526;
+        return 2526;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorTargetPainterDischarge
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

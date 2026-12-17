@@ -13,7 +13,7 @@ public class Duration
 
     @Override
     public int getId() {
-        return  73;
+        return 73;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class Duration
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

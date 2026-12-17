@@ -13,7 +13,7 @@ public class EliteBonusCommandDestroyer2
 
     @Override
     public int getId() {
-        return  2060;
+        return 2060;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EliteBonusCommandDestroyer2
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

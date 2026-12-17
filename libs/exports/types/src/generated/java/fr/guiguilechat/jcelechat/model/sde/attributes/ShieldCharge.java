@@ -14,7 +14,7 @@ public class ShieldCharge
 
     @Override
     public int getId() {
-        return  264;
+        return 264;
     }
 
     @Override
@@ -24,7 +24,7 @@ public class ShieldCharge
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

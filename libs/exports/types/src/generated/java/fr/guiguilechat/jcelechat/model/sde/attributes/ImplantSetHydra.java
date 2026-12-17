@@ -10,7 +10,7 @@ public class ImplantSetHydra
 
     @Override
     public int getId() {
-        return  3027;
+        return 3027;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ImplantSetHydra
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

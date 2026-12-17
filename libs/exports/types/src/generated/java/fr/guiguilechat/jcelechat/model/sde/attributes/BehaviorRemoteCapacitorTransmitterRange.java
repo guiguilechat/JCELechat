@@ -10,7 +10,7 @@ public class BehaviorRemoteCapacitorTransmitterRange
 
     @Override
     public int getId() {
-        return  5658;
+        return 5658;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class BehaviorRemoteCapacitorTransmitterRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

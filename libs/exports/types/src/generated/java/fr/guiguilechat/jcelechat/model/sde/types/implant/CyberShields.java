@@ -118,47 +118,47 @@ public class CyberShields
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  317 :
+            case 317:
             {
                 return capneedbonus;
             }
-            case  175 :
+            case 175:
             {
                 return charismabonus;
             }
-            case  331 :
+            case 331:
             {
                 return implantness;
             }
-            case  176 :
+            case 176:
             {
                 return intelligencebonus;
             }
-            case  177 :
+            case 177:
             {
                 return memorybonus;
             }
-            case  178 :
+            case 178:
             {
                 return perceptionbonus;
             }
-            case  323 :
+            case 323:
             {
                 return powerneedbonus;
             }
-            case  338 :
+            case 338:
             {
                 return rechargeratebonus;
             }
-            case  337 :
+            case 337:
             {
                 return shieldcapacitybonus;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
-            case  179 :
+            case 179:
             {
                 return willpowerbonus;
             }
@@ -192,7 +192,7 @@ public class CyberShields
 
         @Override
         public int getGroupId() {
-            return  749;
+            return 749;
         }
 
         @Override

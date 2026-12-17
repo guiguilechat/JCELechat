@@ -13,7 +13,7 @@ public class EliteBonusInterceptorRole
 
     @Override
     public int getId() {
-        return  1280;
+        return 1280;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EliteBonusInterceptorRole
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

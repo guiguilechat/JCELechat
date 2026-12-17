@@ -13,7 +13,7 @@ public class EliteBonusBombers
 
     @Override
     public int getId() {
-        return  570;
+        return 570;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EliteBonusBombers
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class BehaviorEnergyNosferatuDuration
 
     @Override
     public int getId() {
-        return  2630;
+        return 2630;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorEnergyNosferatuDuration
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

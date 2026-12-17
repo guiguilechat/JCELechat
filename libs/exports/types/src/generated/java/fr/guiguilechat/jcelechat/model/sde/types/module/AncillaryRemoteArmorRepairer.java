@@ -214,95 +214,95 @@ public class AncillaryRemoteArmorRepairer
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  84 :
+            case 84:
             {
                 return armordamageamount;
             }
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  604 :
+            case 604:
             {
                 return chargegroup1;
             }
-            case  56 :
+            case 56:
             {
                 return chargerate;
             }
-            case  1886 :
+            case 1886:
             {
                 return chargedarmordamagemultiplier;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  2044 :
+            case 2044:
             {
                 return falloffeffectiveness;
             }
-            case  1180 :
+            case 1180:
             {
                 return heatabsorbtionratemodifier;
             }
-            case  1211 :
+            case 1211:
             {
                 return heatdamage;
             }
-            case  1544 :
+            case 1544:
             {
                 return maxgroupfitted;
             }
-            case  54 :
+            case 54:
             {
                 return maxrange;
             }
-            case  2691 :
+            case 2691:
             {
                 return mediumremoterepfittingmultiplier;
             }
-            case  1230 :
+            case 1230:
             {
                 return overloadarmordamageamount;
             }
-            case  1206 :
+            case 1206:
             {
                 return overloadselfdurationbonus;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  1795 :
+            case 1795:
             {
                 return reloadtime;
             }
-            case  2138 :
+            case 2138:
             {
                 return remoteresistanceid;
             }
-            case  2797 :
+            case 2797:
             {
                 return repairmultiplierbonusmax;
             }
-            case  2796 :
+            case 2796:
             {
                 return repairmultiplierbonuspercycle;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  1212 :
+            case 1212:
             {
                 return requiredthermodynamicsskill;
             }
@@ -336,7 +336,7 @@ public class AncillaryRemoteArmorRepairer
 
         @Override
         public int getGroupId() {
-            return  1698;
+            return 1698;
         }
 
         @Override

@@ -13,7 +13,7 @@ public class RefiningYieldNormalOres
 
     @Override
     public int getId() {
-        return  2444;
+        return 2444;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RefiningYieldNormalOres
 
     @Override
     public Number getDefaultValue() {
-        return  0.5;
+        return 0.5;
     }
 
     @Override

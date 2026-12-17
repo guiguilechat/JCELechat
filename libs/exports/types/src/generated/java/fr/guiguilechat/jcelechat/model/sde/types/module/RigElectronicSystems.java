@@ -158,67 +158,67 @@ public class RigElectronicSystems
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  151 :
+            case 151:
             {
                 return agilitybonus;
             }
-            case  317 :
+            case 317:
             {
                 return capneedbonus;
             }
-            case  619 :
+            case 619:
             {
                 return cloakingtargetingdelaybonus;
             }
-            case  1138 :
+            case 1138:
             {
                 return drawback;
             }
-            case  66 :
+            case 66:
             {
                 return durationbonus;
             }
-            case  309 :
+            case 309:
             {
                 return maxtargetrangebonus;
             }
-            case  237 :
+            case 237:
             {
                 return maxtargetrangemultiplier;
             }
-            case  294 :
+            case 294:
             {
                 return rangeskillbonus;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  1027 :
+            case 1027:
             {
                 return scangravimetricstrengthpercent;
             }
-            case  1028 :
+            case 1028:
             {
                 return scanladarstrengthpercent;
             }
-            case  1029 :
+            case 1029:
             {
                 return scanmagnetometricstrengthpercent;
             }
-            case  1030 :
+            case 1030:
             {
                 return scanradarstrengthpercent;
             }
-            case  566 :
+            case 566:
             {
                 return scanresolutionbonus;
             }
-            case  828 :
+            case 828:
             {
                 return scanskillewstrengthbonus;
             }
-            case  1153 :
+            case 1153:
             {
                 return upgradecost;
             }
@@ -252,7 +252,7 @@ public class RigElectronicSystems
 
         @Override
         public int getGroupId() {
-            return  786;
+            return 786;
         }
 
         @Override

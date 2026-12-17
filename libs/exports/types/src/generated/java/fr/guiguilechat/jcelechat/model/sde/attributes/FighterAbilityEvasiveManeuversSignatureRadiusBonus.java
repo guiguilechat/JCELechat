@@ -13,7 +13,7 @@ public class FighterAbilityEvasiveManeuversSignatureRadiusBonus
 
     @Override
     public int getId() {
-        return  2225;
+        return 2225;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterAbilityEvasiveManeuversSignatureRadiusBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

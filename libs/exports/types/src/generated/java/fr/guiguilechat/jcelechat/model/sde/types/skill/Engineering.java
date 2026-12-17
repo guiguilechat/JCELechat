@@ -168,71 +168,71 @@ public class Engineering
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1047 :
+            case 1047:
             {
                 return cannotbetrainedontrial;
             }
-            case  317 :
+            case 317:
             {
                 return capneedbonus;
             }
-            case  314 :
+            case 314:
             {
                 return caprechargebonus;
             }
-            case  1079 :
+            case 1079:
             {
                 return capacitorcapacitybonus;
             }
-            case  310 :
+            case 310:
             {
                 return cpuneedbonus;
             }
-            case  424 :
+            case 424:
             {
                 return cpuoutputbonus2;
             }
-            case  66 :
+            case 66:
             {
                 return durationbonus;
             }
-            case  1295 :
+            case 1295:
             {
                 return modulerepairratebonus;
             }
-            case  313 :
+            case 313:
             {
                 return powerengineeringoutputbonus;
             }
-            case  323 :
+            case 323:
             {
                 return powerneedbonus;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  184 :
+            case 184:
             {
                 return requiredskill3;
             }
-            case  279 :
+            case 279:
             {
                 return requiredskill3level;
             }
-            case  1294 :
+            case 1294:
             {
                 return shipbrokenrepaircostmultiplierbonus;
             }
-            case  280 :
+            case 280:
             {
                 return skilllevel;
             }
-            case  1229 :
+            case 1229:
             {
                 return thermodynamicsheatdamage;
             }
@@ -266,7 +266,7 @@ public class Engineering
 
         @Override
         public int getGroupId() {
-            return  1216;
+            return 1216;
         }
 
         @Override

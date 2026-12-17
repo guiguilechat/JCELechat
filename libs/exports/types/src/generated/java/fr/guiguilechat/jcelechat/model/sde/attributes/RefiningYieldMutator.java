@@ -13,7 +13,7 @@ public class RefiningYieldMutator
 
     @Override
     public int getId() {
-        return  379;
+        return 379;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RefiningYieldMutator
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

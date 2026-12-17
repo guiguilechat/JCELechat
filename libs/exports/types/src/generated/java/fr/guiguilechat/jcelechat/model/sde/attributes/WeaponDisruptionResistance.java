@@ -13,7 +13,7 @@ public class WeaponDisruptionResistance
 
     @Override
     public int getId() {
-        return  2113;
+        return 2113;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class WeaponDisruptionResistance
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

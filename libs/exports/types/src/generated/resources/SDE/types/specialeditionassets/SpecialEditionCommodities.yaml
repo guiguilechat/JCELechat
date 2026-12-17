@@ -4035,14 +4035,6 @@ types:
     portionSize: 1
     published: true
     volume: 1.0
-  90736:
-    cpumultiplier: 1.0
-    id: 90736
-    marketGroup: 3841
-    name: Ice Storm Filaments Crate
-    portionSize: 1
-    published: true
-    volume: 1.0
   90739:
     cpumultiplier: 1.0
     id: 90739
@@ -4056,54 +4048,6 @@ types:
     id: 90740
     marketGroup: 3841
     name: Historic Yoiul Festival SKINR Crate
-    portionSize: 1
-    published: true
-    volume: 1.0
-  90741:
-    cpumultiplier: 1.0
-    id: 90741
-    marketGroup: 3841
-    name: ORE Green Salvage Package
-    portionSize: 1
-    published: true
-    volume: 1.0
-  90742:
-    cpumultiplier: 1.0
-    id: 90742
-    marketGroup: 3841
-    name: ORE White Salvage Package
-    portionSize: 1
-    published: true
-    volume: 1.0
-  90743:
-    cpumultiplier: 1.0
-    id: 90743
-    marketGroup: 3841
-    name: ORE Red Salvage Package
-    portionSize: 1
-    published: true
-    volume: 1.0
-  90744:
-    cpumultiplier: 1.0
-    id: 90744
-    marketGroup: 3841
-    name: Peculiar Icebound Salvage
-    portionSize: 1
-    published: true
-    volume: 1.0
-  90745:
-    cpumultiplier: 1.0
-    id: 90745
-    marketGroup: 3841
-    name: Rare Icebound Salvage
-    portionSize: 1
-    published: true
-    volume: 1.0
-  90746:
-    cpumultiplier: 1.0
-    id: 90746
-    marketGroup: 3841
-    name: Unusual Icebound Salvage
     portionSize: 1
     published: true
     volume: 1.0
@@ -4138,30 +4082,6 @@ types:
     portionSize: 1
     published: true
     volume: 30000.0
-  91085:
-    cpumultiplier: 1.0
-    id: 91085
-    marketGroup: 3841
-    name: ORE Faded Cache
-    portionSize: 1
-    published: true
-    volume: 1.0
-  91086:
-    cpumultiplier: 1.0
-    id: 91086
-    marketGroup: 3841
-    name: ORE Friable Cache
-    portionSize: 1
-    published: true
-    volume: 1.0
-  91087:
-    cpumultiplier: 1.0
-    id: 91087
-    marketGroup: 3841
-    name: ORE Fresh Cache
-    portionSize: 1
-    published: true
-    volume: 1.0
   91195:
     cpumultiplier: 1.0
     id: 91195
@@ -4199,14 +4119,6 @@ types:
     id: 91199
     marketGroup: 3832
     name: 1500 PLEX and Rare SKINR Supplies Crate
-    portionSize: 1
-    published: true
-    volume: 1.0
-  91204:
-    cpumultiplier: 1.0
-    id: 91204
-    marketGroup: 3833
-    name: Verity Tech Crate
     portionSize: 1
     published: true
     volume: 1.0
@@ -5153,6 +5065,108 @@ types:
     name: Fractured Background Crate
     portionSize: 1
     published: true
+  98280:
+    cpumultiplier: 1.0
+    id: 98280
+    marketGroup: 3841
+    name: Ice Storm Filaments Crate
+    portionSize: 1
+    published: true
+    volume: 1.0
+  98281:
+    cpumultiplier: 1.0
+    id: 98281
+    name: Yoiul Festival Booster Crate
+    portionSize: 1
+    published: true
+    volume: 1.0
+  98282:
+    cpumultiplier: 1.0
+    id: 98282
+    name: Yoiul Festival Brainfreeze Crate
+    portionSize: 1
+    published: true
+    volume: 1.0
+  98283:
+    cpumultiplier: 1.0
+    id: 98283
+    marketGroup: 3841
+    name: ORE Green Salvage Package
+    portionSize: 1
+    published: true
+    volume: 1.0
+  98284:
+    cpumultiplier: 1.0
+    id: 98284
+    marketGroup: 3841
+    name: ORE White Salvage Package
+    portionSize: 1
+    published: true
+    volume: 1.0
+  98285:
+    cpumultiplier: 1.0
+    id: 98285
+    marketGroup: 3841
+    name: ORE Red Salvage Package
+    portionSize: 1
+    published: true
+    volume: 1.0
+  98286:
+    cpumultiplier: 1.0
+    id: 98286
+    marketGroup: 3841
+    name: Peculiar Icebound Salvage
+    portionSize: 1
+    published: true
+    volume: 1.0
+  98287:
+    cpumultiplier: 1.0
+    id: 98287
+    marketGroup: 3841
+    name: Rare Icebound Salvage
+    portionSize: 1
+    published: true
+    volume: 1.0
+  98288:
+    cpumultiplier: 1.0
+    id: 98288
+    marketGroup: 3841
+    name: Unusual Icebound Salvage
+    portionSize: 1
+    published: true
+    volume: 1.0
+  98289:
+    cpumultiplier: 1.0
+    id: 98289
+    marketGroup: 3833
+    name: Verity Tech Crate
+    portionSize: 1
+    published: true
+    volume: 1.0
+  98290:
+    cpumultiplier: 1.0
+    id: 98290
+    marketGroup: 3841
+    name: ORE Faded Cache
+    portionSize: 1
+    published: true
+    volume: 1.0
+  98291:
+    cpumultiplier: 1.0
+    id: 98291
+    marketGroup: 3841
+    name: ORE Friable Cache
+    portionSize: 1
+    published: true
+    volume: 1.0
+  98292:
+    cpumultiplier: 1.0
+    id: 98292
+    marketGroup: 3841
+    name: ORE Fresh Cache
+    portionSize: 1
+    published: true
+    volume: 1.0
   98456:
     cpumultiplier: 1.0
     id: 98456
@@ -5182,6 +5196,281 @@ types:
     id: 98459
     marketGroup: 3887
     name: Minmatar Conquest Booster Crate
+    portionSize: 1
+    published: true
+    volume: 1.0
+  98839:
+    cpumultiplier: 1.0
+    id: 98839
+    marketGroup: 3841
+    mass: 0.001
+    name: Cryonic Component
+    portionSize: 1
+    published: true
+    volume: 0.001
+  98840:
+    cpumultiplier: 1.0
+    id: 98840
+    marketGroup: 3841
+    mass: 0.001
+    name: True Cryonic Component
+    portionSize: 1
+    published: true
+    volume: 0.001
+  98869:
+    cpumultiplier: 1.0
+    id: 98869
+    marketGroup: 3841
+    name: Sansha Ship Blueprint Crate
+    portionSize: 1
+    published: true
+    volume: 1.0
+  98870:
+    cpumultiplier: 1.0
+    id: 98870
+    marketGroup: 3841
+    name: Yoiul Kattar Mask Crate
+    portionSize: 1
+    published: true
+    volume: 1.0
+  98874:
+    cpumultiplier: 1.0
+    id: 98874
+    marketGroup: 3841
+    name: Yoiul Festival Nanocoating Crate
+    portionSize: 1
+    published: true
+    volume: 1.0
+  98875:
+    cpumultiplier: 1.0
+    id: 98875
+    marketGroup: 3841
+    name: Yoiul Festival Pattern Crate
+    portionSize: 1
+    published: true
+    volume: 1.0
+  99448:
+    cpumultiplier: 1.0
+    id: 99448
+    marketGroup: 3835
+    mass: 1.0
+    name: Revised Exordium Safety Guidelines
+    portionSize: 1
+    published: true
+    volume: 1.0
+  99449:
+    cpumultiplier: 1.0
+    id: 99449
+    marketGroup: 3835
+    mass: 1.0
+    name: Harbinger Candle
+    portionSize: 1
+    published: true
+    volume: 1.0
+  99450:
+    cpumultiplier: 1.0
+    id: 99450
+    marketGroup: 3835
+    mass: 1.0
+    name: Burnt-out Wheel Generator
+    portionSize: 1
+    published: true
+    volume: 1.0
+  99452:
+    cpumultiplier: 1.0
+    id: 99452
+    marketGroup: 3835
+    mass: 1.0
+    name: “Remember the Dalamo” Commemorative Tapestry
+    portionSize: 1
+    published: true
+    volume: 1.0
+  99453:
+    cpumultiplier: 1.0
+    id: 99453
+    marketGroup: 3835
+    mass: 1.0
+    name: Alliance Tournament XXII Script
+    portionSize: 1
+    published: true
+    volume: 1.0
+  99454:
+    cpumultiplier: 1.0
+    id: 99454
+    marketGroup: 3835
+    mass: 1.0
+    name: One Star Raider Review
+    portionSize: 1
+    published: true
+    volume: 1.0
+  99455:
+    cpumultiplier: 1.0
+    id: 99455
+    marketGroup: 3835
+    mass: 1.0
+    name: Gallente ‘First!’ Pendant
+    portionSize: 1
+    published: true
+    volume: 1.0
+  99456:
+    cpumultiplier: 1.0
+    id: 99456
+    marketGroup: 3835
+    mass: 0.01
+    name: Rorqual Supply Key
+    portionSize: 1
+    published: true
+    volume: 0.01
+  99457:
+    cpumultiplier: 1.0
+    id: 99457
+    marketGroup: 3835
+    mass: 0.1
+    name: Cheevos Snack Bag
+    portionSize: 1
+    published: true
+    volume: 0.1
+  99458:
+    cpumultiplier: 1.0
+    id: 99458
+    marketGroup: 3835
+    mass: 1.0
+    name: CSM 21 Electee Archive Script
+    portionSize: 1
+    published: true
+    volume: 1.0
+  99459:
+    cpumultiplier: 1.0
+    id: 99459
+    marketGroup: 3835
+    mass: 1.0
+    name: Astrahus Snow Globe
+    portionSize: 1
+    published: true
+    volume: 1.0
+  99460:
+    cpumultiplier: 1.0
+    id: 99460
+    marketGroup: 3835
+    mass: 1.0
+    name: Rejected Anoikis War Names
+    portionSize: 1
+    published: true
+    volume: 1.0
+  99461:
+    cpumultiplier: 1.0
+    id: 99461
+    marketGroup: 3835
+    mass: 1.0
+    name: Anoikis UN Meeting Minutes
+    portionSize: 1
+    published: true
+    volume: 1.0
+  99463:
+    cpumultiplier: 1.0
+    id: 99463
+    marketGroup: 3835
+    mass: 1.0
+    name: Crime Report Number 3V3R00K135
+    portionSize: 1
+    published: true
+    volume: 1.0
+  99465:
+    cpumultiplier: 1.0
+    id: 99465
+    marketGroup: 3835
+    mass: 1.0
+    name: Span's Spring Trap
+    portionSize: 1
+    published: true
+    volume: 1.0
+  99466:
+    cpumultiplier: 1.0
+    id: 99466
+    marketGroup: 3835
+    mass: 1.0
+    name: Strontium Resupply Container
+    portionSize: 1
+    published: true
+    volume: 1.0
+  99467:
+    cpumultiplier: 1.0
+    id: 99467
+    marketGroup: 3835
+    mass: 1.0
+    name: Shattered Model Piece
+    portionSize: 1
+    published: true
+    volume: 1.0
+  99468:
+    cpumultiplier: 1.0
+    id: 99468
+    marketGroup: 3835
+    mass: 1.0
+    name: Tome of Capital Conjuring
+    portionSize: 1
+    published: true
+    volume: 1.0
+  99469:
+    cpumultiplier: 1.0
+    id: 99469
+    marketGroup: 3835
+    mass: 1.0
+    name: Low-Sectron Action Figure
+    portionSize: 1
+    published: true
+    volume: 1.0
+  99470:
+    cpumultiplier: 1.0
+    id: 99470
+    marketGroup: 3835
+    mass: 150.0
+    name: Tome of Little Things
+    portionSize: 1
+    published: true
+    volume: 0.1
+  99471:
+    cpumultiplier: 1.0
+    id: 99471
+    marketGroup: 3835
+    mass: 1.0
+    name: 'Holoreel: The Podfather'
+    portionSize: 1
+    published: true
+    volume: 1.0
+  99472:
+    cpumultiplier: 1.0
+    id: 99472
+    marketGroup: 3835
+    mass: 1.0
+    name: 9-5 Receipt of Work
+    portionSize: 1
+    published: true
+    volume: 1.0
+  99473:
+    cpumultiplier: 1.0
+    id: 99473
+    marketGroup: 3835
+    mass: 1.0
+    name: Premier’s Escape Capsule
+    portionSize: 1
+    published: true
+    volume: 1.0
+  99474:
+    cpumultiplier: 1.0
+    id: 99474
+    marketGroup: 3835
+    mass: 0.1
+    name: Unclaimed Tea
+    portionSize: 1
+    published: true
+    volume: 0.1
+  99475:
+    cpumultiplier: 1.0
+    id: 99475
+    marketGroup: 3835
+    mass: 1.0
+    name: Melted Cargo Container
     portionSize: 1
     published: true
     volume: 1.0

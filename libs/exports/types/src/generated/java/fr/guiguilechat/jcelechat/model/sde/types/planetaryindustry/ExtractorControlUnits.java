@@ -98,39 +98,39 @@ public class ExtractorControlUnits
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  49 :
+            case 49:
             {
                 return cpuload;
             }
-            case  1690 :
+            case 1690:
             {
                 return ecuextractorheadcpu;
             }
-            case  1691 :
+            case 1691:
             {
                 return ecuextractorheadpower;
             }
-            case  1644 :
+            case 1644:
             {
                 return extractordepletionrange;
             }
-            case  1645 :
+            case 1645:
             {
                 return extractordepletionrate;
             }
-            case  1643 :
+            case 1643:
             {
                 return pincycletime;
             }
-            case  1642 :
+            case 1642:
             {
                 return pinextractionquantity;
             }
-            case  1632 :
+            case 1632:
             {
                 return planetrestriction;
             }
-            case  15 :
+            case 15:
             {
                 return powerload;
             }
@@ -164,7 +164,7 @@ public class ExtractorControlUnits
 
         @Override
         public int getGroupId() {
-            return  1063;
+            return 1063;
         }
 
         @Override

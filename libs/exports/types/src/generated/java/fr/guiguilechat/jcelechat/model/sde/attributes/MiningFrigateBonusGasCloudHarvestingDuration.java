@@ -10,7 +10,7 @@ public class MiningFrigateBonusGasCloudHarvestingDuration
 
     @Override
     public int getId() {
-        return  3237;
+        return 3237;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class MiningFrigateBonusGasCloudHarvestingDuration
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

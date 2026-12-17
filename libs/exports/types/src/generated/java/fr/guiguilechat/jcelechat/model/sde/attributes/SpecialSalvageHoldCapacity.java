@@ -13,7 +13,7 @@ public class SpecialSalvageHoldCapacity
 
     @Override
     public int getId() {
-        return  1559;
+        return 1559;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SpecialSalvageHoldCapacity
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

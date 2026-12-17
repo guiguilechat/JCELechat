@@ -10,7 +10,7 @@ public class MiningBargeBonusGeneralMiningHoldCapacity
 
     @Override
     public int getId() {
-        return  3187;
+        return 3187;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class MiningBargeBonusGeneralMiningHoldCapacity
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

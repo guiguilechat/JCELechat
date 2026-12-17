@@ -102,39 +102,39 @@ public class CyberEngineering
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  317 :
+            case 317:
             {
                 return capneedbonus;
             }
-            case  314 :
+            case 314:
             {
                 return caprechargebonus;
             }
-            case  1079 :
+            case 1079:
             {
                 return capacitorcapacitybonus;
             }
-            case  310 :
+            case 310:
             {
                 return cpuneedbonus;
             }
-            case  424 :
+            case 424:
             {
                 return cpuoutputbonus2;
             }
-            case  66 :
+            case 66:
             {
                 return durationbonus;
             }
-            case  331 :
+            case 331:
             {
                 return implantness;
             }
-            case  313 :
+            case 313:
             {
                 return powerengineeringoutputbonus;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
@@ -168,7 +168,7 @@ public class CyberEngineering
 
         @Override
         public int getGroupId() {
-            return  741;
+            return 741;
         }
 
         @Override

@@ -13,7 +13,7 @@ public class CrystalsGetDamaged
 
     @Override
     public int getId() {
-        return  786;
+        return 786;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CrystalsGetDamaged
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

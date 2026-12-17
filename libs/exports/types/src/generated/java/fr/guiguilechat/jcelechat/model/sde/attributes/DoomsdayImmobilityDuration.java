@@ -13,7 +13,7 @@ public class DoomsdayImmobilityDuration
 
     @Override
     public int getId() {
-        return  2428;
+        return 2428;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DoomsdayImmobilityDuration
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

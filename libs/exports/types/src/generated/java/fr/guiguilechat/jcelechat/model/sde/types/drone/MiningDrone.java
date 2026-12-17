@@ -147,10 +147,10 @@ public class MiningDrone
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -270,107 +270,107 @@ public class MiningDrone
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  267 :
+            case 267:
             {
                 return armoremdamageresonance;
             }
-            case  268 :
+            case 268:
             {
                 return armorexplosivedamageresonance;
             }
-            case  269 :
+            case 269:
             {
                 return armorkineticdamageresonance;
             }
-            case  270 :
+            case 270:
             {
                 return armorthermaldamageresonance;
             }
-            case  64 :
+            case 64:
             {
                 return damagemultiplier;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  113 :
+            case 113:
             {
                 return emdamageresonance;
             }
-            case  111 :
+            case 111:
             {
                 return explosivedamageresonance;
             }
-            case  109 :
+            case 109:
             {
                 return kineticdamageresonance;
             }
-            case  54 :
+            case 54:
             {
                 return maxrange;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  633 :
+            case 633:
             {
                 return metalevelold;
             }
-            case  77 :
+            case 77:
             {
                 return miningamount;
             }
-            case  3154 :
+            case 3154:
             {
                 return miningwasteprobability;
             }
-            case  3153 :
+            case 3153:
             {
                 return miningwastedvolumemultiplier;
             }
-            case  157 :
+            case 157:
             {
                 return orbitrange;
             }
-            case  1285 :
+            case 1285:
             {
                 return requiredskill4;
             }
-            case  1286 :
+            case 1286:
             {
                 return requiredskill4level;
             }
-            case  1289 :
+            case 1289:
             {
                 return requiredskill5;
             }
-            case  1287 :
+            case 1287:
             {
                 return requiredskill5level;
             }
-            case  271 :
+            case 271:
             {
                 return shieldemdamageresonance;
             }
-            case  272 :
+            case 272:
             {
                 return shieldexplosivedamageresonance;
             }
-            case  273 :
+            case 273:
             {
                 return shieldkineticdamageresonance;
             }
-            case  274 :
+            case 274:
             {
                 return shieldthermaldamageresonance;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
-            case  110 :
+            case 110:
             {
                 return thermaldamageresonance;
             }
@@ -404,7 +404,7 @@ public class MiningDrone
 
         @Override
         public int getGroupId() {
-            return  101;
+            return 101;
         }
 
         @Override

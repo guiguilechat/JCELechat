@@ -160,67 +160,67 @@ public class ElectronicSystems
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1047 :
+            case 1047:
             {
                 return cannotbetrainedontrial;
             }
-            case  317 :
+            case 317:
             {
                 return capneedbonus;
             }
-            case  555 :
+            case 555:
             {
                 return cloakvelocitybonus;
             }
-            case  619 :
+            case 619:
             {
                 return cloakingtargetingdelaybonus;
             }
-            case  885 :
+            case 885:
             {
                 return consumptionquantitybonus;
             }
-            case  310 :
+            case 310:
             {
                 return cpuneedbonus;
             }
-            case  66 :
+            case 66:
             {
                 return durationbonus;
             }
-            case  349 :
+            case 349:
             {
                 return falloffbonus;
             }
-            case  311 :
+            case 311:
             {
                 return maxtargetbonus;
             }
-            case  1193 :
+            case 1193:
             {
                 return projecmdurationbonus;
             }
-            case  294 :
+            case 294:
             {
                 return rangeskillbonus;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  828 :
+            case 828:
             {
                 return scanskillewstrengthbonus;
             }
-            case  832 :
+            case 832:
             {
                 return scanskilltargetpaintstrengthbonus;
             }
-            case  280 :
+            case 280:
             {
                 return skilllevel;
             }
@@ -254,7 +254,7 @@ public class ElectronicSystems
 
         @Override
         public int getGroupId() {
-            return  272;
+            return 272;
         }
 
         @Override

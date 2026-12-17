@@ -13,7 +13,7 @@ public class ShipBonusTacticalDestroyerMinmatar2
 
     @Override
     public int getId() {
-        return  2005;
+        return 2005;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShipBonusTacticalDestroyerMinmatar2
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class BehaviorMicroJumpAttackDuration
 
     @Override
     public int getId() {
-        return  2819;
+        return 2819;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorMicroJumpAttackDuration
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

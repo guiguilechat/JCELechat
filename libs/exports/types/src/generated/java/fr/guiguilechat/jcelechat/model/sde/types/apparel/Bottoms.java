@@ -40,9 +40,9 @@ public class Bottoms
     /**
      * Used to describe what sex a given item is meant for.
      * 
-     *  1 = Male,
-     *  2 = Unisex,
-     *  3 = Female
+     * 1 = Male,
+     * 2 = Unisex,
+     * 3 = Female
      */
     @HighIsGood(true)
     @Stackable(true)
@@ -54,15 +54,15 @@ public class Bottoms
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1797 :
+            case 1797:
             {
                 return clothingalsocoverscategory;
             }
-            case  1956 :
+            case 1956:
             {
                 return clothingremovescategory;
             }
-            case  1773 :
+            case 1773:
             {
                 return gender;
             }
@@ -96,7 +96,7 @@ public class Bottoms
 
         @Override
         public int getGroupId() {
-            return  1090;
+            return 1090;
         }
 
         @Override

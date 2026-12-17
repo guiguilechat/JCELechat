@@ -152,63 +152,63 @@ public class SpaceshipCommand
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  151 :
+            case 151:
             {
                 return agilitybonus;
             }
-            case  1047 :
+            case 1047:
             {
                 return cannotbetrainedontrial;
             }
-            case  2450 :
+            case 2450:
             {
                 return isskilliobsolete;
             }
-            case  193 :
+            case 193:
             {
                 return maxattacktargets;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  184 :
+            case 184:
             {
                 return requiredskill3;
             }
-            case  279 :
+            case 279:
             {
                 return requiredskill3level;
             }
-            case  1285 :
+            case 1285:
             {
                 return requiredskill4;
             }
-            case  1286 :
+            case 1286:
             {
                 return requiredskill4level;
             }
-            case  1289 :
+            case 1289:
             {
                 return requiredskill5;
             }
-            case  1287 :
+            case 1287:
             {
                 return requiredskill5level;
             }
-            case  334 :
+            case 334:
             {
                 return shippowerbonus;
             }
-            case  280 :
+            case 280:
             {
                 return skilllevel;
             }
-            case  1366 :
+            case 1366:
             {
                 return subsystemslot;
             }
@@ -242,7 +242,7 @@ public class SpaceshipCommand
 
         @Override
         public int getGroupId() {
-            return  257;
+            return 257;
         }
 
         @Override

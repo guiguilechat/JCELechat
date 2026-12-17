@@ -82,31 +82,31 @@ public class StructureECMScript
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  128 :
+            case 128:
             {
                 return chargesize;
             }
-            case  137 :
+            case 137:
             {
                 return launchergroup;
             }
-            case  2072 :
+            case 2072:
             {
                 return scangravimetricstrengthbonusbonus;
             }
-            case  2073 :
+            case 2073:
             {
                 return scanladarstrengthbonusbonus;
             }
-            case  2074 :
+            case 2074:
             {
                 return scanmagnetometricstrengthbonusbonus;
             }
-            case  2075 :
+            case 2075:
             {
                 return scanradarstrengthbonusbonus;
             }
-            case  2334 :
+            case 2334:
             {
                 return structureitemvisualflag;
             }
@@ -140,7 +140,7 @@ public class StructureECMScript
 
         @Override
         public int getGroupId() {
-            return  1549;
+            return 1549;
         }
 
         @Override

@@ -41,7 +41,7 @@ public class BountyEncryptedBonds
 
         @Override
         public int getGroupId() {
-            return  1248;
+            return 1248;
         }
 
         @Override

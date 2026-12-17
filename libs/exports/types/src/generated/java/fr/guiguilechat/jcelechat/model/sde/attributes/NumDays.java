@@ -13,7 +13,7 @@ public class NumDays
 
     @Override
     public int getId() {
-        return  1551;
+        return 1551;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class NumDays
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -80,6 +80,24 @@ types:
     published: true
     techlevel: 1
     volume: 0.01
+  31931:
+    id: 31931
+    industryblueprintrank: 6.0
+    name: Caldari Navy Large Shield Extender Blueprint
+    portionSize: 1
+    price: 312420.0
+    published: true
+    techlevel: 1
+    volume: 0.01
+  31933:
+    id: 31933
+    industryblueprintrank: 6.0
+    name: Republic Fleet Large Shield Extender Blueprint
+    portionSize: 1
+    price: 312420.0
+    published: true
+    techlevel: 1
+    volume: 0.01
   41599:
     id: 41599
     marketGroup: 1549
@@ -138,6 +156,27 @@ types:
   41606:
     id: 41606
     name: Domination Capital Shield Extender Blueprint
+    portionSize: 1
+    published: true
+    techlevel: 1
+    volume: 0.01
+  99051:
+    id: 99051
+    name: True Sansha Small Shield Extender Blueprint
+    portionSize: 1
+    published: true
+    techlevel: 1
+    volume: 0.01
+  99052:
+    id: 99052
+    name: True Sansha Medium Shield Extender Blueprint
+    portionSize: 1
+    published: true
+    techlevel: 1
+    volume: 0.01
+  99053:
+    id: 99053
+    name: True Sansha Large Shield Extender Blueprint
     portionSize: 1
     published: true
     techlevel: 1

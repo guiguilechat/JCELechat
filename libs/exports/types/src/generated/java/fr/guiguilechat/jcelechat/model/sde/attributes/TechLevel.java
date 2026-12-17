@@ -14,7 +14,7 @@ public class TechLevel
 
     @Override
     public int getId() {
-        return  422;
+        return 422;
     }
 
     @Override
@@ -24,7 +24,7 @@ public class TechLevel
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

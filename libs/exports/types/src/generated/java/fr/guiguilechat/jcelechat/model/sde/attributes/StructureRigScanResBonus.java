@@ -13,7 +13,7 @@ public class StructureRigScanResBonus
 
     @Override
     public int getId() {
-        return  2435;
+        return 2435;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class StructureRigScanResBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

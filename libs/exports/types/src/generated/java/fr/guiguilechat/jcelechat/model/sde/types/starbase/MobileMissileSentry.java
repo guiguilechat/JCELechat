@@ -177,10 +177,10 @@ public class MobileMissileSentry
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -306,131 +306,131 @@ public class MobileMissileSentry
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  771 :
+            case 771:
             {
                 return ammocapacity;
             }
-            case  604 :
+            case 604:
             {
                 return chargegroup1;
             }
-            case  1165 :
+            case 1165:
             {
                 return controltowerminimumdistance;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  113 :
+            case 113:
             {
                 return emdamageresonance;
             }
-            case  476 :
+            case 476:
             {
                 return entityattackdelaymax;
             }
-            case  475 :
+            case 475:
             {
                 return entityattackdelaymin;
             }
-            case  416 :
+            case 416:
             {
                 return entityflyrange;
             }
-            case  466 :
+            case 466:
             {
                 return entityreactionfactor;
             }
-            case  111 :
+            case 111:
             {
                 return explosivedamageresonance;
             }
-            case  2244 :
+            case 2244:
             {
                 return fighterabilityanticapitalmissileresistance;
             }
-            case  156 :
+            case 156:
             {
                 return incapacitationratio;
             }
-            case  109 :
+            case 109:
             {
                 return kineticdamageresonance;
             }
-            case  192 :
+            case 192:
             {
                 return maxlockedtargets;
             }
-            case  76 :
+            case 76:
             {
                 return maxtargetrange;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  212 :
+            case 212:
             {
                 return missiledamagemultiplier;
             }
-            case  858 :
+            case 858:
             {
                 return missileentityaoecloudsizemultiplier;
             }
-            case  859 :
+            case 859:
             {
                 return missileentityaoevelocitymultiplier;
             }
-            case  646 :
+            case 646:
             {
                 return missileentityflighttimemultiplier;
             }
-            case  645 :
+            case 645:
             {
                 return missileentityvelocitymultiplier;
             }
-            case  506 :
+            case 506:
             {
                 return missilelaunchduration;
             }
-            case  1167 :
+            case 1167:
             {
                 return posplayercontrolstructure;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  154 :
+            case 154:
             {
                 return proximityrange;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  484 :
+            case 484:
             {
                 return shielduniformity;
             }
-            case  691 :
+            case 691:
             {
                 return targetswitchdelay;
             }
-            case  110 :
+            case 110:
             {
                 return thermaldamageresonance;
             }
-            case  136 :
+            case 136:
             {
                 return uniformity;
             }
@@ -464,7 +464,7 @@ public class MobileMissileSentry
 
         @Override
         public int getGroupId() {
-            return  417;
+            return 417;
         }
 
         @Override

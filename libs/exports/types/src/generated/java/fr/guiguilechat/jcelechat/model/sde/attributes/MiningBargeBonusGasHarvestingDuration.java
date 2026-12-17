@@ -10,7 +10,7 @@ public class MiningBargeBonusGasHarvestingDuration
 
     @Override
     public int getId() {
-        return  3183;
+        return 3183;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class MiningBargeBonusGasHarvestingDuration
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class AccessDifficulty
 
     @Override
     public int getId() {
-        return  901;
+        return 901;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AccessDifficulty
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

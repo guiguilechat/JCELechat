@@ -18,7 +18,7 @@ public class LmilitaryCampaigns
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261216T110833Z/militaryCampaigns.jsonl";
+        return "https://sde.evetech.net/tranquility/20261217T111834Z/militaryCampaigns.jsonl";
     }
 
     public SDECatalog datasource() {

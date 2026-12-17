@@ -194,79 +194,79 @@ public class JumpPortalArray
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1032 :
+            case 1032:
             {
                 return anchoringsecuritylevelmax;
             }
-            case  1165 :
+            case 1165:
             {
                 return controltowerminimumdistance;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  113 :
+            case 113:
             {
                 return emdamageresonance;
             }
-            case  111 :
+            case 111:
             {
                 return explosivedamageresonance;
             }
-            case  2244 :
+            case 2244:
             {
                 return fighterabilityanticapitalmissileresistance;
             }
-            case  156 :
+            case 156:
             {
                 return incapacitationratio;
             }
-            case  868 :
+            case 868:
             {
                 return jumpdriveconsumptionamount;
             }
-            case  866 :
+            case 866:
             {
                 return jumpdriveconsumptiontype;
             }
-            case  867 :
+            case 867:
             {
                 return jumpdriverange;
             }
-            case  1001 :
+            case 1001:
             {
                 return jumpportalconsumptionmassfactor;
             }
-            case  109 :
+            case 109:
             {
                 return kineticdamageresonance;
             }
-            case  1195 :
+            case 1195:
             {
                 return posanchoredpersolarsystemamount;
             }
-            case  1351 :
+            case 1351:
             {
                 return poscargobayaccepttype;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  1595 :
+            case 1595:
             {
                 return requiresihubupgrade;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  110 :
+            case 110:
             {
                 return thermaldamageresonance;
             }
-            case  136 :
+            case 136:
             {
                 return uniformity;
             }
@@ -300,7 +300,7 @@ public class JumpPortalArray
 
         @Override
         public int getGroupId() {
-            return  707;
+            return 707;
         }
 
         @Override

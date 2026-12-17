@@ -13,7 +13,7 @@ public class RemoteRepairImpedanceBonus
 
     @Override
     public int getId() {
-        return  2342;
+        return 2342;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RemoteRepairImpedanceBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

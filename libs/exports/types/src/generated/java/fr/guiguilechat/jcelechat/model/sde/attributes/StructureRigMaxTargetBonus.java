@@ -13,7 +13,7 @@ public class StructureRigMaxTargetBonus
 
     @Override
     public int getId() {
-        return  2434;
+        return 2434;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class StructureRigMaxTargetBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

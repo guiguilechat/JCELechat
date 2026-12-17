@@ -13,7 +13,7 @@ public class FighterAbilityEvasiveManeuversSpeedBonus
 
     @Override
     public int getId() {
-        return  2224;
+        return 2224;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterAbilityEvasiveManeuversSpeedBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

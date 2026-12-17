@@ -13,7 +13,7 @@ public class IgnoreMiningWaste
 
     @Override
     public int getId() {
-        return  3236;
+        return 3236;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class IgnoreMiningWaste
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

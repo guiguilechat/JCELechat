@@ -13,7 +13,7 @@ public class SiegeMassMultiplier
 
     @Override
     public int getId() {
-        return  1471;
+        return 1471;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SiegeMassMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

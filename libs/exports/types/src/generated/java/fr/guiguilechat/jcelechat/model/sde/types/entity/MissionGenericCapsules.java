@@ -120,9 +120,9 @@ public class MissionGenericCapsules
     @DefaultIntValue(15000)
     public int entityattackrange;
     /**
-     *  0: white (default)
-     *  1: red (hostile NPC)
-     *  2: blue (Neutral NPC)
+     * 0: white (default)
+     * 1: red (hostile NPC)
+     * 2: blue (Neutral NPC)
      */
     @HighIsGood(true)
     @Stackable(true)
@@ -247,111 +247,111 @@ public class MissionGenericCapsules
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1651 :
+            case 1651:
             {
                 return aichancetonottargetswitch;
             }
-            case  1855 :
+            case 1855:
             {
                 return aiignoredronesbelowsignatureradius;
             }
-            case  1652 :
+            case 1652:
             {
                 return aishoulduseeffectmultiplier;
             }
-            case  1650 :
+            case 1650:
             {
                 return aishouldusesignatureradius;
             }
-            case  1648 :
+            case 1648:
             {
                 return aishouldusetargetswitching;
             }
-            case  1656 :
+            case 1656:
             {
                 return aitankingmodifierdrone;
             }
-            case  265 :
+            case 265:
             {
                 return armorhp;
             }
-            case  482 :
+            case 482:
             {
                 return capacitorcapacity;
             }
-            case  854 :
+            case 854:
             {
                 return disallowassistance;
             }
-            case  247 :
+            case 247:
             {
                 return entityattackrange;
             }
-            case  798 :
+            case 798:
             {
                 return entitybracketcolour;
             }
-            case  665 :
+            case 665:
             {
                 return entitychasemaxdistance;
             }
-            case  562 :
+            case 562:
             {
                 return entityfactionloss;
             }
-            case  416 :
+            case 416:
             {
                 return entityflyrange;
             }
-            case  481 :
+            case 481:
             {
                 return entitykillbounty;
             }
-            case  1766 :
+            case 1766:
             {
                 return entityoverviewshipgroupid;
             }
-            case  563 :
+            case 563:
             {
                 return entitysecuritymaxgain;
             }
-            case  252 :
+            case 252:
             {
                 return entitysecuritystatuskillbonus;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  55 :
+            case 55:
             {
                 return rechargerate;
             }
-            case  211 :
+            case 211:
             {
                 return scangravimetricstrength;
             }
-            case  209 :
+            case 209:
             {
                 return scanladarstrength;
             }
-            case  210 :
+            case 210:
             {
                 return scanmagnetometricstrength;
             }
-            case  208 :
+            case 208:
             {
                 return scanradarstrength;
             }
-            case  263 :
+            case 263:
             {
                 return shieldcapacity;
             }
-            case  479 :
+            case 479:
             {
                 return shieldrechargerate;
             }
-            case  552 :
+            case 552:
             {
                 return signatureradius;
             }
@@ -385,7 +385,7 @@ public class MissionGenericCapsules
 
         @Override
         public int getGroupId() {
-            return  4501;
+            return 4501;
         }
 
         @Override

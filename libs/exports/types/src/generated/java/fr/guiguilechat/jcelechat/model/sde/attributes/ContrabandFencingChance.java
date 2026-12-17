@@ -13,7 +13,7 @@ public class ContrabandFencingChance
 
     @Override
     public int getId() {
-        return  444;
+        return 444;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ContrabandFencingChance
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

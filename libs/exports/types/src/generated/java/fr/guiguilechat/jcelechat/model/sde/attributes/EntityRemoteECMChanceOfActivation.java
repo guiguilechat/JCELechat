@@ -13,7 +13,7 @@ public class EntityRemoteECMChanceOfActivation
 
     @Override
     public int getId() {
-        return  1664;
+        return 1664;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityRemoteECMChanceOfActivation
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

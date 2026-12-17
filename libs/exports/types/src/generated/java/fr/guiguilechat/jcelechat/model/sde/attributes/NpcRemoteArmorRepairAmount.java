@@ -13,7 +13,7 @@ public class NpcRemoteArmorRepairAmount
 
     @Override
     public int getId() {
-        return  1455;
+        return 1455;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class NpcRemoteArmorRepairAmount
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

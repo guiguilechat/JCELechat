@@ -13,7 +13,7 @@ public class ArmorHP
 
     @Override
     public int getId() {
-        return  265;
+        return 265;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ArmorHP
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

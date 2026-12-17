@@ -238,9 +238,9 @@ public class StructureAreaDenialModule
     /**
      * Determines the maximum security class that a module can be onlined within. Used for structure modules.
      * 
-     *  0=Nullsec
-     *  1=Lowsec
-     *  2=Highsec
+     * 0=Nullsec
+     * 1=Lowsec
+     * 2=Highsec
      */
     @HighIsGood(true)
     @Stackable(true)
@@ -281,127 +281,127 @@ public class StructureAreaDenialModule
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1302 :
+            case 1302:
             {
                 return canfitshiptype1;
             }
-            case  2488 :
+            case 2488:
             {
                 return canfitshiptype10;
             }
-            case  2758 :
+            case 2758:
             {
                 return canfitshiptype11;
             }
-            case  1303 :
+            case 1303:
             {
                 return canfitshiptype2;
             }
-            case  1304 :
+            case 1304:
             {
                 return canfitshiptype3;
             }
-            case  1305 :
+            case 1305:
             {
                 return canfitshiptype4;
             }
-            case  1944 :
+            case 1944:
             {
                 return canfitshiptype5;
             }
-            case  2103 :
+            case 2103:
             {
                 return canfitshiptype6;
             }
-            case  2463 :
+            case 2463:
             {
                 return canfitshiptype7;
             }
-            case  2486 :
+            case 2486:
             {
                 return canfitshiptype8;
             }
-            case  2487 :
+            case 2487:
             {
                 return canfitshiptype9;
             }
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  604 :
+            case 604:
             {
                 return chargegroup1;
             }
-            case  56 :
+            case 56:
             {
                 return chargerate;
             }
-            case  128 :
+            case 128:
             {
                 return chargesize;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  64 :
+            case 64:
             {
                 return damagemultiplier;
             }
-            case  801 :
+            case 801:
             {
                 return deadspaceunsafe;
             }
-            case  1970 :
+            case 1970:
             {
                 return disallowinhighsec;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  99 :
+            case 99:
             {
                 return empfieldrange;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  763 :
+            case 763:
             {
                 return maxgroupactive;
             }
-            case  1544 :
+            case 1544:
             {
                 return maxgroupfitted;
             }
-            case  978 :
+            case 978:
             {
                 return maxgrouponline;
             }
-            case  633 :
+            case 633:
             {
                 return metalevelold;
             }
-            case  2581 :
+            case 2581:
             {
                 return onlinemaxsecurityclass;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  1795 :
+            case 1795:
             {
                 return reloadtime;
             }
-            case  2334 :
+            case 2334:
             {
                 return structureitemvisualflag;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
@@ -435,7 +435,7 @@ public class StructureAreaDenialModule
 
         @Override
         public int getGroupId() {
-            return  1330;
+            return 1330;
         }
 
         @Override

@@ -41,7 +41,7 @@ public class SubsystemBlueprints
 
         @Override
         public int getGroupId() {
-            return  973;
+            return 973;
         }
 
         @Override

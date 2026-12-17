@@ -191,9 +191,9 @@ public class AmarrNavyRoamingCapital
     @DefaultIntValue(0)
     public int entityarmorrepairduration;
     /**
-     *  0: white (default)
-     *  1: red (hostile NPC)
-     *  2: blue (Neutral NPC)
+     * 0: white (default)
+     * 1: red (hostile NPC)
+     * 2: blue (Neutral NPC)
      */
     @HighIsGood(true)
     @Stackable(true)
@@ -320,8 +320,8 @@ public class AmarrNavyRoamingCapital
     public int npcremotearmorrepairmaxtargets;
     /**
      * How damaged does a teammate's armor need to be before it will be repaired.
-     *  0.1 means: Must be below 90% armor to get repairs
-     *  0.9 means: Must be below 10% armor to get repairs
+     * 0.1 means: Must be below 90% armor to get repairs
+     * 0.9 means: Must be below 10% armor to get repairs
      */
     @HighIsGood(true)
     @Stackable(true)
@@ -424,199 +424,199 @@ public class AmarrNavyRoamingCapital
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1651 :
+            case 1651:
             {
                 return aichancetonottargetswitch;
             }
-            case  1652 :
+            case 1652:
             {
                 return aishoulduseeffectmultiplier;
             }
-            case  1649 :
+            case 1649:
             {
                 return aishouldusesecondarytarget;
             }
-            case  1650 :
+            case 1650:
             {
                 return aishouldusesignatureradius;
             }
-            case  1648 :
+            case 1648:
             {
                 return aishouldusetargetswitching;
             }
-            case  70 :
+            case 70:
             {
                 return agility;
             }
-            case  267 :
+            case 267:
             {
                 return armoremdamageresonance;
             }
-            case  268 :
+            case 268:
             {
                 return armorexplosivedamageresonance;
             }
-            case  265 :
+            case 265:
             {
                 return armorhp;
             }
-            case  269 :
+            case 269:
             {
                 return armorkineticdamageresonance;
             }
-            case  270 :
+            case 270:
             {
                 return armorthermaldamageresonance;
             }
-            case  524 :
+            case 524:
             {
                 return armoruniformity;
             }
-            case  1281 :
+            case 1281:
             {
                 return basewarpspeed;
             }
-            case  482 :
+            case 482:
             {
                 return capacitorcapacity;
             }
-            case  631 :
+            case 631:
             {
                 return entityarmorrepairamount;
             }
-            case  1011 :
+            case 1011:
             {
                 return entityarmorrepairdelaychancelarge;
             }
-            case  630 :
+            case 630:
             {
                 return entityarmorrepairduration;
             }
-            case  798 :
+            case 798:
             {
                 return entitybracketcolour;
             }
-            case  580 :
+            case 580:
             {
                 return entitychasemaxdelay;
             }
-            case  581 :
+            case 581:
             {
                 return entitychasemaxdelaychance;
             }
-            case  665 :
+            case 665:
             {
                 return entitychasemaxdistance;
             }
-            case  582 :
+            case 582:
             {
                 return entitychasemaxduration;
             }
-            case  583 :
+            case 583:
             {
                 return entitychasemaxdurationchance;
             }
-            case  508 :
+            case 508:
             {
                 return entitycruisespeed;
             }
-            case  562 :
+            case 562:
             {
                 return entityfactionloss;
             }
-            case  416 :
+            case 416:
             {
                 return entityflyrange;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  1785 :
+            case 1785:
             {
                 return iscapitalsize;
             }
-            case  192 :
+            case 192:
             {
                 return maxlockedtargets;
             }
-            case  37 :
+            case 37:
             {
                 return maxvelocity;
             }
-            case  1464 :
+            case 1464:
             {
                 return npcassistancerange;
             }
-            case  1455 :
+            case 1455:
             {
                 return npcremotearmorrepairamount;
             }
-            case  1453 :
+            case 1453:
             {
                 return npcremotearmorrepairchance;
             }
-            case  1454 :
+            case 1454:
             {
                 return npcremotearmorrepairduration;
             }
-            case  1501 :
+            case 1501:
             {
                 return npcremotearmorrepairmaxtargets;
             }
-            case  1456 :
+            case 1456:
             {
                 return npcremotearmorrepairthreshold;
             }
-            case  55 :
+            case 55:
             {
                 return rechargerate;
             }
-            case  208 :
+            case 208:
             {
                 return scanradarstrength;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  263 :
+            case 263:
             {
                 return shieldcapacity;
             }
-            case  271 :
+            case 271:
             {
                 return shieldemdamageresonance;
             }
-            case  272 :
+            case 272:
             {
                 return shieldexplosivedamageresonance;
             }
-            case  273 :
+            case 273:
             {
                 return shieldkineticdamageresonance;
             }
-            case  479 :
+            case 479:
             {
                 return shieldrechargerate;
             }
-            case  274 :
+            case 274:
             {
                 return shieldthermaldamageresonance;
             }
-            case  484 :
+            case 484:
             {
                 return shielduniformity;
             }
-            case  552 :
+            case 552:
             {
                 return signatureradius;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
-            case  600 :
+            case 600:
             {
                 return warpspeedmultiplier;
             }
@@ -650,7 +650,7 @@ public class AmarrNavyRoamingCapital
 
         @Override
         public int getGroupId() {
-            return  1412;
+            return 1412;
         }
 
         @Override

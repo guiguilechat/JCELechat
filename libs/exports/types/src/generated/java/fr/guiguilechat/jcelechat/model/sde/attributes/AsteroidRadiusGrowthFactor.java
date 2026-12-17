@@ -13,7 +13,7 @@ public class AsteroidRadiusGrowthFactor
 
     @Override
     public int getId() {
-        return  1980;
+        return 1980;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AsteroidRadiusGrowthFactor
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

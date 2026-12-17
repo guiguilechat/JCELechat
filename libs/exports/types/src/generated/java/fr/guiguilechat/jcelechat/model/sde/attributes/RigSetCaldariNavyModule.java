@@ -10,7 +10,7 @@ public class RigSetCaldariNavyModule
 
     @Override
     public int getId() {
-        return  6313;
+        return 6313;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class RigSetCaldariNavyModule
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -7,10 +7,10 @@ import fr.guiguilechat.jcelechat.model.sde.IntAttribute;
  * Authoring has been moved to FSD.
  * meta group of type
  * 
- *  3: Story-line (Cosmos)
- *  4: Faction
- *  5: Officer (rare asteroid NPCs)
- *  6: Deadspace
+ * 3: Story-line (Cosmos)
+ * 4: Faction
+ * 5: Officer (rare asteroid NPCs)
+ * 6: Deadspace
  * 
  * 
  */
@@ -21,7 +21,7 @@ public class MetaGroupID
 
     @Override
     public int getId() {
-        return  1692;
+        return 1692;
     }
 
     @Override
@@ -31,7 +31,7 @@ public class MetaGroupID
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

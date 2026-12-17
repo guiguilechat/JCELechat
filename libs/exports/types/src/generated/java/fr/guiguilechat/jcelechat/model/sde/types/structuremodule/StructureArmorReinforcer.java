@@ -85,31 +85,31 @@ public class StructureArmorReinforcer
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  335 :
+            case 335:
             {
                 return armorhpbonus;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  633 :
+            case 633:
             {
                 return metalevelold;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  2334 :
+            case 2334:
             {
                 return structureitemvisualflag;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
@@ -143,7 +143,7 @@ public class StructureArmorReinforcer
 
         @Override
         public int getGroupId() {
-            return  1968;
+            return 1968;
         }
 
         @Override

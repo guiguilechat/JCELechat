@@ -13,7 +13,7 @@ public class OverloadSpeedFactorBonus
 
     @Override
     public int getId() {
-        return  1223;
+        return 1223;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class OverloadSpeedFactorBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

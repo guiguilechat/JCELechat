@@ -13,7 +13,7 @@ public class AttributeAdvCompManufactureTime
 
     @Override
     public int getId() {
-        return  2775;
+        return 2775;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AttributeAdvCompManufactureTime
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

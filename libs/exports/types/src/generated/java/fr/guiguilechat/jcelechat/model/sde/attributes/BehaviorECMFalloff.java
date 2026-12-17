@@ -13,7 +13,7 @@ public class BehaviorECMFalloff
 
     @Override
     public int getId() {
-        return  2533;
+        return 2533;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorECMFalloff
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

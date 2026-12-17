@@ -13,7 +13,7 @@ public class SecondaryAttribute
 
     @Override
     public int getId() {
-        return  181;
+        return 181;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SecondaryAttribute
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

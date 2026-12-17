@@ -107,10 +107,10 @@ public class CapacitorRecharger
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -168,75 +168,75 @@ public class CapacitorRecharger
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6557 :
+            case 6557:
             {
                 return moduleaberrantcapacitorrechargeratepostassignmenthidden;
             }
-            case  6325 :
+            case 6325:
             {
                 return academyitem;
             }
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  144 :
+            case 144:
             {
                 return capacitorrechargeratemultiplier;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  1014 :
+            case 1014:
             {
                 return disallowrepeatingactivation;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  6326 :
+            case 6326:
             {
                 return equivalentstandarditem;
             }
-            case  2431 :
+            case 2431:
             {
                 return maxtypefitted;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  6484 :
+            case 6484:
             {
                 return moduleaberrantcaprechargerbonuseffectfake;
             }
-            case  669 :
+            case 669:
             {
                 return modulereactivationdelay;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  6312 :
+            case 6312:
             {
                 return rigsetamarrnavymodule;
             }
-            case  6372 :
+            case 6372:
             {
                 return rigsetdarkbloodmodule;
             }
-            case  6373 :
+            case 6373:
             {
                 return rigsettruesanshamodule;
             }
@@ -270,7 +270,7 @@ public class CapacitorRecharger
 
         @Override
         public int getGroupId() {
-            return  43;
+            return 43;
         }
 
         @Override

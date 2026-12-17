@@ -13,7 +13,7 @@ public class StabilizeCloakDurationBonus
 
     @Override
     public int getId() {
-        return  3134;
+        return 3134;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class StabilizeCloakDurationBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

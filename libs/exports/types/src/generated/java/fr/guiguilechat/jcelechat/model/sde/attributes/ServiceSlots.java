@@ -13,7 +13,7 @@ public class ServiceSlots
 
     @Override
     public int getId() {
-        return  2056;
+        return 2056;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ServiceSlots
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

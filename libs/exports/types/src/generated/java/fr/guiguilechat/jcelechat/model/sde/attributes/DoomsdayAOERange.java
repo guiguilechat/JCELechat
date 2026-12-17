@@ -13,7 +13,7 @@ public class DoomsdayAOERange
 
     @Override
     public int getId() {
-        return  2279;
+        return 2279;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DoomsdayAOERange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

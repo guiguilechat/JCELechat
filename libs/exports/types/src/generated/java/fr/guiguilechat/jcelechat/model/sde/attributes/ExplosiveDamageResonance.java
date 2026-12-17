@@ -13,7 +13,7 @@ public class ExplosiveDamageResonance
 
     @Override
     public int getId() {
-        return  111;
+        return 111;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ExplosiveDamageResonance
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

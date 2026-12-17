@@ -13,7 +13,7 @@ public class BehaviorECMRange
 
     @Override
     public int getId() {
-        return  2532;
+        return 2532;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorECMRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

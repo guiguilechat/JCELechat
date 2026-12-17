@@ -115,47 +115,47 @@ public class StructureMoonDrillingServiceModule
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1032 :
+            case 1032:
             {
                 return anchoringsecuritylevelmax;
             }
-            case  1298 :
+            case 1298:
             {
                 return canfitshipgroup01;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  2431 :
+            case 2431:
             {
                 return maxtypefitted;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  2109 :
+            case 2109:
             {
                 return servicemodulefuelamount;
             }
-            case  2108 :
+            case 2108:
             {
                 return servicemodulefuelconsumptiongroup;
             }
-            case  2110 :
+            case 2110:
             {
                 return servicemodulefuelonlineamount;
             }
-            case  2804 :
+            case 2804:
             {
                 return servicemodulefullpowerstatearmorplatingmultiplier;
             }
-            case  2744 :
+            case 2744:
             {
                 return servicemodulefullpowerstatehitpointmultiplier;
             }
-            case  2334 :
+            case 2334:
             {
                 return structureitemvisualflag;
             }
@@ -189,7 +189,7 @@ public class StructureMoonDrillingServiceModule
 
         @Override
         public int getGroupId() {
-            return  1887;
+            return 1887;
         }
 
         @Override

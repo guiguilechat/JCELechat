@@ -13,7 +13,7 @@ public class NpcTrackingDisruptorDuration
 
     @Override
     public int getId() {
-        return  2515;
+        return 2515;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class NpcTrackingDisruptorDuration
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

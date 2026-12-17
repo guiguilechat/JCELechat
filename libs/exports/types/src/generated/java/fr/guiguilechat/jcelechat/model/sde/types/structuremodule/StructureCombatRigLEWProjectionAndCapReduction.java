@@ -172,75 +172,75 @@ public class StructureCombatRigLEWProjectionAndCapReduction
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1298 :
+            case 1298:
             {
                 return canfitshipgroup01;
             }
-            case  1299 :
+            case 1299:
             {
                 return canfitshipgroup02;
             }
-            case  1300 :
+            case 1300:
             {
                 return canfitshipgroup03;
             }
-            case  2355 :
+            case 2355:
             {
                 return hisecmodifier;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  2356 :
+            case 2356:
             {
                 return lowsecmodifier;
             }
-            case  1544 :
+            case 1544:
             {
                 return maxgroupfitted;
             }
-            case  2357 :
+            case 2357:
             {
                 return nullsecmodifier;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  2358 :
+            case 2358:
             {
                 return securitymodifier;
             }
-            case  2334 :
+            case 2334:
             {
                 return structureitemvisualflag;
             }
-            case  2442 :
+            case 2442:
             {
                 return structurerigewarcapusebonus;
             }
-            case  2441 :
+            case 2441:
             {
                 return structurerigewarfalloffbonus;
             }
-            case  2440 :
+            case 2440:
             {
                 return structurerigewaroptimalbonus;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
-            case  1153 :
+            case 1153:
             {
                 return upgradecost;
             }
@@ -274,7 +274,7 @@ public class StructureCombatRigLEWProjectionAndCapReduction
 
         @Override
         public int getGroupId() {
-            return  1632;
+            return 1632;
         }
 
         @Override

@@ -40,7 +40,7 @@ public class WorldSpace
 
         @Override
         public int getGroupId() {
-            return  935;
+            return 935;
         }
 
         @Override

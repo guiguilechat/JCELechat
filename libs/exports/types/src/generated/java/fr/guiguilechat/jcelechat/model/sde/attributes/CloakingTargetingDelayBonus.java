@@ -13,7 +13,7 @@ public class CloakingTargetingDelayBonus
 
     @Override
     public int getId() {
-        return  619;
+        return 619;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CloakingTargetingDelayBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

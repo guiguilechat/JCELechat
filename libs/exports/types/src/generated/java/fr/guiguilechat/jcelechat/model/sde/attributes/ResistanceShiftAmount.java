@@ -13,7 +13,7 @@ public class ResistanceShiftAmount
 
     @Override
     public int getId() {
-        return  1849;
+        return 1849;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ResistanceShiftAmount
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

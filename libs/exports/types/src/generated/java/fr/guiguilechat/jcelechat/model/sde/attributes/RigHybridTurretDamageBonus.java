@@ -10,7 +10,7 @@ public class RigHybridTurretDamageBonus
 
     @Override
     public int getId() {
-        return  6404;
+        return 6404;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class RigHybridTurretDamageBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

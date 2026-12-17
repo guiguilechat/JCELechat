@@ -13,7 +13,7 @@ public class PerceptionBonus
 
     @Override
     public int getId() {
-        return  178;
+        return 178;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class PerceptionBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class CovertCloakCPUAdd
 
     @Override
     public int getId() {
-        return  1870;
+        return 1870;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CovertCloakCPUAdd
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -41,7 +41,7 @@ public class NamedComponents
 
         @Override
         public int getGroupId() {
-            return  1676;
+            return 1676;
         }
 
         @Override

@@ -13,7 +13,7 @@ public class JumpThroughFatigueMultiplier
 
     @Override
     public int getId() {
-        return  1972;
+        return 1972;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class JumpThroughFatigueMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

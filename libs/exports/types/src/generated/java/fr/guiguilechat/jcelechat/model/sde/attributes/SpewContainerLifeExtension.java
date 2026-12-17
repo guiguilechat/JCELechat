@@ -13,7 +13,7 @@ public class SpewContainerLifeExtension
 
     @Override
     public int getId() {
-        return  1917;
+        return 1917;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SpewContainerLifeExtension
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

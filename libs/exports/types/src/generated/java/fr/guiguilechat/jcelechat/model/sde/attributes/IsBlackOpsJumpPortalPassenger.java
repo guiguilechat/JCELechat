@@ -13,7 +13,7 @@ public class IsBlackOpsJumpPortalPassenger
 
     @Override
     public int getId() {
-        return  3320;
+        return 3320;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class IsBlackOpsJumpPortalPassenger
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

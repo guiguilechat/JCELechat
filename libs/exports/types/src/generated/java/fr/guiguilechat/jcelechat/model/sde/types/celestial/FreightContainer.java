@@ -42,11 +42,11 @@ public class FreightContainer
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
@@ -80,7 +80,7 @@ public class FreightContainer
 
         @Override
         public int getGroupId() {
-            return  649;
+            return 649;
         }
 
         @Override

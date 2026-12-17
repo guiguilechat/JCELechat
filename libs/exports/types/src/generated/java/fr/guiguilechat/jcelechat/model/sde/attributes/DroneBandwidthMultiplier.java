@@ -13,7 +13,7 @@ public class DroneBandwidthMultiplier
 
     @Override
     public int getId() {
-        return  1328;
+        return 1328;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DroneBandwidthMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

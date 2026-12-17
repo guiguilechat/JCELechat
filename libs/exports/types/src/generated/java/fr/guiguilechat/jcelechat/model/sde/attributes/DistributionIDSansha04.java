@@ -13,7 +13,7 @@ public class DistributionIDSansha04
 
     @Override
     public int getId() {
-        return  1738;
+        return 1738;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DistributionIDSansha04
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -10,7 +10,7 @@ public class HullDamageResistanceBonus
 
     @Override
     public int getId() {
-        return  3258;
+        return 3258;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class HullDamageResistanceBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

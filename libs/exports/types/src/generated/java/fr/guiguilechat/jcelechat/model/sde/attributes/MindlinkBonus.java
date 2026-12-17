@@ -13,7 +13,7 @@ public class MindlinkBonus
 
     @Override
     public int getId() {
-        return  884;
+        return 884;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MindlinkBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

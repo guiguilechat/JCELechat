@@ -34,7 +34,7 @@ public class SovereigntyHubSystemEffectGeneratorUpgrades
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1755 :
+            case 1755:
             {
                 return distributionid01;
             }
@@ -68,7 +68,7 @@ public class SovereigntyHubSystemEffectGeneratorUpgrades
 
         @Override
         public int getGroupId() {
-            return  4839;
+            return 4839;
         }
 
         @Override

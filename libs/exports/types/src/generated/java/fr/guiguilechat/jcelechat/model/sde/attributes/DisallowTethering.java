@@ -13,7 +13,7 @@ public class DisallowTethering
 
     @Override
     public int getId() {
-        return  2343;
+        return 2343;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DisallowTethering
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

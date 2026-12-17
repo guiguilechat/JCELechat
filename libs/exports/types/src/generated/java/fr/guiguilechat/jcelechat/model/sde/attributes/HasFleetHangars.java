@@ -13,7 +13,7 @@ public class HasFleetHangars
 
     @Override
     public int getId() {
-        return  911;
+        return 911;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class HasFleetHangars
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

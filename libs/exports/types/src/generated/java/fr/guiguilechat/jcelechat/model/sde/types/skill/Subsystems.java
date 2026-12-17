@@ -71,23 +71,23 @@ public class Subsystems
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1047 :
+            case 1047:
             {
                 return cannotbetrainedontrial;
             }
-            case  2450 :
+            case 2450:
             {
                 return isskilliobsolete;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  280 :
+            case 280:
             {
                 return skilllevel;
             }
@@ -121,7 +121,7 @@ public class Subsystems
 
         @Override
         public int getGroupId() {
-            return  1240;
+            return 1240;
         }
 
         @Override

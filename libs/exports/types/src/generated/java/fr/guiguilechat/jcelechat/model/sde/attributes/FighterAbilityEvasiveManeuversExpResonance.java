@@ -13,7 +13,7 @@ public class FighterAbilityEvasiveManeuversExpResonance
 
     @Override
     public int getId() {
-        return  2121;
+        return 2121;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterAbilityEvasiveManeuversExpResonance
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

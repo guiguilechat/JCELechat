@@ -127,51 +127,51 @@ public class CorporationManagement
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1820 :
+            case 1820:
             {
                 return basedefenderallycost;
             }
-            case  1047 :
+            case 1047:
             {
                 return cannotbetrainedontrial;
             }
-            case  191 :
+            case 191:
             {
                 return corporationmemberbonus;
             }
-            case  312 :
+            case 312:
             {
                 return durationskillbonus;
             }
-            case  193 :
+            case 193:
             {
                 return maxattacktargets;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  184 :
+            case 184:
             {
                 return requiredskill3;
             }
-            case  279 :
+            case 279:
             {
                 return requiredskill3level;
             }
-            case  407 :
+            case 407:
             {
                 return researchgangsizebonus;
             }
-            case  1821 :
+            case 1821:
             {
                 return skillallycostmodifierbonus;
             }
-            case  280 :
+            case 280:
             {
                 return skilllevel;
             }
@@ -205,7 +205,7 @@ public class CorporationManagement
 
         @Override
         public int getGroupId() {
-            return  266;
+            return 266;
         }
 
         @Override

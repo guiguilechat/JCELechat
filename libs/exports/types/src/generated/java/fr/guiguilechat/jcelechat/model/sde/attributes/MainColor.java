@@ -13,7 +13,7 @@ public class MainColor
 
     @Override
     public int getId() {
-        return  124;
+        return 124;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MainColor
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

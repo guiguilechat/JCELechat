@@ -128,51 +128,51 @@ public class Armor
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  335 :
+            case 335:
             {
                 return armorhpbonus;
             }
-            case  1047 :
+            case 1047:
             {
                 return cannotbetrainedontrial;
             }
-            case  317 :
+            case 317:
             {
                 return capneedbonus;
             }
-            case  312 :
+            case 312:
             {
                 return durationskillbonus;
             }
-            case  958 :
+            case 958:
             {
                 return hardeningbonus;
             }
-            case  327 :
+            case 327:
             {
                 return hullhpbonus;
             }
-            case  1856 :
+            case 1856:
             {
                 return masspenaltyreduction;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  184 :
+            case 184:
             {
                 return requiredskill3;
             }
-            case  279 :
+            case 279:
             {
                 return requiredskill3level;
             }
-            case  280 :
+            case 280:
             {
                 return skilllevel;
             }
@@ -206,7 +206,7 @@ public class Armor
 
         @Override
         public int getGroupId() {
-            return  1210;
+            return 1210;
         }
 
         @Override

@@ -63,19 +63,19 @@ public class PlanetManagement
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1047 :
+            case 1047:
             {
                 return cannotbetrainedontrial;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  280 :
+            case 280:
             {
                 return skilllevel;
             }
@@ -109,7 +109,7 @@ public class PlanetManagement
 
         @Override
         public int getGroupId() {
-            return  1241;
+            return 1241;
         }
 
         @Override

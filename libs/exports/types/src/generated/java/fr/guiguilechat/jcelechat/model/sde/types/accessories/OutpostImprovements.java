@@ -41,7 +41,7 @@ public class OutpostImprovements
 
         @Override
         public int getGroupId() {
-            return  872;
+            return 872;
         }
 
         @Override

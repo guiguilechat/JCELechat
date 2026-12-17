@@ -13,7 +13,7 @@ public class GfxBoosterID
 
     @Override
     public int getId() {
-        return  246;
+        return 246;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class GfxBoosterID
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

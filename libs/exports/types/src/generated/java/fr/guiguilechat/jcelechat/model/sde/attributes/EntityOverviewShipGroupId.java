@@ -13,7 +13,7 @@ public class EntityOverviewShipGroupId
 
     @Override
     public int getId() {
-        return  1766;
+        return 1766;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityOverviewShipGroupId
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

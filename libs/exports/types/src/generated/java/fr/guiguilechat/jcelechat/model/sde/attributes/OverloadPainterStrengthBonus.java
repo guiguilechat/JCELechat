@@ -13,7 +13,7 @@ public class OverloadPainterStrengthBonus
 
     @Override
     public int getId() {
-        return  1937;
+        return 1937;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class OverloadPainterStrengthBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

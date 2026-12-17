@@ -13,7 +13,7 @@ public class AreaOfEffectBonus
 
     @Override
     public int getId() {
-        return  670;
+        return 670;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AreaOfEffectBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

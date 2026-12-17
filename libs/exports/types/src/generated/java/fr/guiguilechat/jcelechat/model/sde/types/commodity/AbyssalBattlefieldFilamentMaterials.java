@@ -41,7 +41,7 @@ public class AbyssalBattlefieldFilamentMaterials
 
         @Override
         public int getGroupId() {
-            return  4716;
+            return 4716;
         }
 
         @Override

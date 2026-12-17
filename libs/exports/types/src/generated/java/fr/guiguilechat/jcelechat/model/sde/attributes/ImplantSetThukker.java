@@ -13,7 +13,7 @@ public class ImplantSetThukker
 
     @Override
     public int getId() {
-        return  1282;
+        return 1282;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ImplantSetThukker
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

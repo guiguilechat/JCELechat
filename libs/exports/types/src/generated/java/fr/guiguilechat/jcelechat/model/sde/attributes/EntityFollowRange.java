@@ -13,7 +13,7 @@ public class EntityFollowRange
 
     @Override
     public int getId() {
-        return  257;
+        return 257;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityFollowRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

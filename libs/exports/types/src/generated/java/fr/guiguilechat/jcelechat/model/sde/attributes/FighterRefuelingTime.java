@@ -13,7 +13,7 @@ public class FighterRefuelingTime
 
     @Override
     public int getId() {
-        return  2426;
+        return 2426;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterRefuelingTime
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

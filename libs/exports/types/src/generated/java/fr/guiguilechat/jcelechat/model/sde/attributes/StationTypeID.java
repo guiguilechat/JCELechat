@@ -13,7 +13,7 @@ public class StationTypeID
 
     @Override
     public int getId() {
-        return  472;
+        return 472;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class StationTypeID
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

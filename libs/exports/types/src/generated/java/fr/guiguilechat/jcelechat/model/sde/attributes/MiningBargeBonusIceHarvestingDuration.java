@@ -10,7 +10,7 @@ public class MiningBargeBonusIceHarvestingDuration
 
     @Override
     public int getId() {
-        return  3182;
+        return 3182;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class MiningBargeBonusIceHarvestingDuration
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

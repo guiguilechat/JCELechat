@@ -13,7 +13,7 @@ public class ShipBonusRole6
 
     @Override
     public int getId() {
-        return  2303;
+        return 2303;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShipBonusRole6
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

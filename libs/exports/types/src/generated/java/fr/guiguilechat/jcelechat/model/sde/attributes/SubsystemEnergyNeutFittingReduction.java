@@ -13,7 +13,7 @@ public class SubsystemEnergyNeutFittingReduction
 
     @Override
     public int getId() {
-        return  2665;
+        return 2665;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SubsystemEnergyNeutFittingReduction
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

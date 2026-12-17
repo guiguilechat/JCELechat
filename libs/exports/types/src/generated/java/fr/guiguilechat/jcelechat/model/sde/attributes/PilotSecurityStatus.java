@@ -13,7 +13,7 @@ public class PilotSecurityStatus
 
     @Override
     public int getId() {
-        return  2610;
+        return 2610;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class PilotSecurityStatus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

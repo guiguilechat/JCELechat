@@ -10,7 +10,7 @@ public class FilamentDescriptionMessageID
 
     @Override
     public int getId() {
-        return  3026;
+        return 3026;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class FilamentDescriptionMessageID
 
     @Override
     public Number getDefaultValue() {
-        return  561098.0;
+        return 561098.0;
     }
 
     @Override

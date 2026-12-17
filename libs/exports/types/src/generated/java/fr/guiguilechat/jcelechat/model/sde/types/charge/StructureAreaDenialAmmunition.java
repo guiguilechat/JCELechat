@@ -75,27 +75,27 @@ public class StructureAreaDenialAmmunition
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  128 :
+            case 128:
             {
                 return chargesize;
             }
-            case  114 :
+            case 114:
             {
                 return emdamage;
             }
-            case  116 :
+            case 116:
             {
                 return explosivedamage;
             }
-            case  117 :
+            case 117:
             {
                 return kineticdamage;
             }
-            case  137 :
+            case 137:
             {
                 return launchergroup;
             }
-            case  118 :
+            case 118:
             {
                 return thermaldamage;
             }
@@ -129,7 +129,7 @@ public class StructureAreaDenialAmmunition
 
         @Override
         public int getGroupId() {
-            return  4186;
+            return 4186;
         }
 
         @Override

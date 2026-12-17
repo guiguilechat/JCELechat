@@ -10,7 +10,7 @@ public class ATcruiserStasisWebifierBonus
 
     @Override
     public int getId() {
-        return  5743;
+        return 5743;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ATcruiserStasisWebifierBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -41,7 +41,7 @@ public class MutadaptiveRemoteArmorRepairerBlueprint
 
         @Override
         public int getGroupId() {
-            return  2019;
+            return 2019;
         }
 
         @Override

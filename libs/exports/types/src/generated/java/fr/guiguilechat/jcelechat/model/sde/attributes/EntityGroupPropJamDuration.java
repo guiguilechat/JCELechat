@@ -13,7 +13,7 @@ public class EntityGroupPropJamDuration
 
     @Override
     public int getId() {
-        return  1679;
+        return 1679;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityGroupPropJamDuration
 
     @Override
     public Number getDefaultValue() {
-        return  10000.0;
+        return 10000.0;
     }
 
     @Override

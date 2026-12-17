@@ -13,7 +13,7 @@ public class EnergyNeutralizerDuration
 
     @Override
     public int getId() {
-        return  942;
+        return 942;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EnergyNeutralizerDuration
 
     @Override
     public Number getDefaultValue() {
-        return  30000.0;
+        return 30000.0;
     }
 
     @Override

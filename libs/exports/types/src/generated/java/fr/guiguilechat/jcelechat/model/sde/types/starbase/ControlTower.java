@@ -223,10 +223,10 @@ public class ControlTower
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -331,143 +331,143 @@ public class ControlTower
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  266 :
+            case 266:
             {
                 return armordamage;
             }
-            case  1233 :
+            case 1233:
             {
                 return capacitysecondary;
             }
-            case  770 :
+            case 770:
             {
                 return controltowerewtargetswitchdelaybonus;
             }
-            case  766 :
+            case 766:
             {
                 return controltowerhybriddamagebonus;
             }
-            case  728 :
+            case 728:
             {
                 return controltowerlaserdamagebonus;
             }
-            case  750 :
+            case 750:
             {
                 return controltowerlaseroptimalbonus;
             }
-            case  755 :
+            case 755:
             {
                 return controltowermissilerofbonus;
             }
-            case  792 :
+            case 792:
             {
                 return controltowermissilevelocitybonus;
             }
-            case  753 :
+            case 753:
             {
                 return controltowerprojectilefalloffbonus;
             }
-            case  752 :
+            case 752:
             {
                 return controltowerprojectileoptimalbonus;
             }
-            case  754 :
+            case 754:
             {
                 return controltowerprojectilerofbonus;
             }
-            case  757 :
+            case 757:
             {
                 return controltowersilocapacitybonus;
             }
-            case  1031 :
+            case 1031:
             {
                 return controltowersize;
             }
-            case  48 :
+            case 48:
             {
                 return cpuoutput;
             }
-            case  2244 :
+            case 2244:
             {
                 return fighterabilityanticapitalmissileresistance;
             }
-            case  974 :
+            case 974:
             {
                 return hullemdamageresonance;
             }
-            case  975 :
+            case 975:
             {
                 return hullexplosivedamageresonance;
             }
-            case  976 :
+            case 976:
             {
                 return hullkineticdamageresonance;
             }
-            case  977 :
+            case 977:
             {
                 return hullthermaldamageresonance;
             }
-            case  650 :
+            case 650:
             {
                 return maxstructuredistance;
             }
-            case  76 :
+            case 76:
             {
                 return maxtargetrange;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  711 :
+            case 711:
             {
                 return moonanchordistance;
             }
-            case  722 :
+            case 722:
             {
                 return poscontroltowerperiod;
             }
-            case  1214 :
+            case 1214:
             {
                 return posstructurecontroldistancemax;
             }
-            case  11 :
+            case 11:
             {
                 return poweroutput;
             }
-            case  473 :
+            case 473:
             {
                 return prototypingbonus;
             }
-            case  154 :
+            case 154:
             {
                 return proximityrange;
             }
-            case  271 :
+            case 271:
             {
                 return shieldemdamageresonance;
             }
-            case  272 :
+            case 272:
             {
                 return shieldexplosivedamageresonance;
             }
-            case  273 :
+            case 273:
             {
                 return shieldkineticdamageresonance;
             }
-            case  680 :
+            case 680:
             {
                 return shieldradius;
             }
-            case  274 :
+            case 274:
             {
                 return shieldthermaldamageresonance;
             }
-            case  484 :
+            case 484:
             {
                 return shielduniformity;
             }
-            case  136 :
+            case 136:
             {
                 return uniformity;
             }
@@ -501,7 +501,7 @@ public class ControlTower
 
         @Override
         public int getGroupId() {
-            return  365;
+            return 365;
         }
 
         @Override

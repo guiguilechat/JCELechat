@@ -10,7 +10,7 @@ public class DisruptionLanceSkillBoostCapacitorCost
 
     @Override
     public int getId() {
-        return  5419;
+        return 5419;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class DisruptionLanceSkillBoostCapacitorCost
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

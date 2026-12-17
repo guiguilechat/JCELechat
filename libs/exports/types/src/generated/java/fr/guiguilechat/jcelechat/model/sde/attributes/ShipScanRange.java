@@ -13,7 +13,7 @@ public class ShipScanRange
 
     @Override
     public int getId() {
-        return  125;
+        return 125;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShipScanRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

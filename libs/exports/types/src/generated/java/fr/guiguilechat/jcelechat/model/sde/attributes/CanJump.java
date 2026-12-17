@@ -4,7 +4,7 @@ import fr.guiguilechat.jcelechat.model.sde.IntAttribute;
 
 
 /**
- *  1 = ship can use jump drive
+ * 1 = ship can use jump drive
  */
 public class CanJump
     extends IntAttribute
@@ -13,7 +13,7 @@ public class CanJump
 
     @Override
     public int getId() {
-        return  861;
+        return 861;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CanJump
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

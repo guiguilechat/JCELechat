@@ -40,7 +40,7 @@ public abstract class Celestial
 
         @Override
         public int getCategoryId() {
-            return  2;
+            return 2;
         }
 
         @Override

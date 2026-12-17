@@ -13,7 +13,7 @@ public class SecurityProcessingFee
 
     @Override
     public int getId() {
-        return  1904;
+        return 1904;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SecurityProcessingFee
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

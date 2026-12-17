@@ -222,99 +222,99 @@ public class CapitalMobilityModules
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1298 :
+            case 1298:
             {
                 return canfitshipgroup01;
             }
-            case  1299 :
+            case 1299:
             {
                 return canfitshipgroup02;
             }
-            case  1302 :
+            case 1302:
             {
                 return canfitshiptype1;
             }
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  906 :
+            case 906:
             {
                 return disallowearlydeactivation;
             }
-            case  1970 :
+            case 1970:
             {
                 return disallowinhighsec;
             }
-            case  1014 :
+            case 1014:
             {
                 return disallowrepeatingactivation;
             }
-            case  2343 :
+            case 2343:
             {
                 return disallowtethering;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  763 :
+            case 763:
             {
                 return maxgroupactive;
             }
-            case  1544 :
+            case 1544:
             {
                 return maxgroupfitted;
             }
-            case  5686 :
+            case 5686:
             {
                 return mjdcapitalshipjumpcap;
             }
-            case  2066 :
+            case 2066:
             {
                 return mjdjumprange;
             }
-            case  5687 :
+            case 5687:
             {
                 return mjdpostactivationscramduration;
             }
-            case  2832 :
+            case 2832:
             {
                 return mjdshipjumpcap;
             }
-            case  2067 :
+            case 2067:
             {
                 return mjfgradius;
             }
-            case  669 :
+            case 669:
             {
                 return modulereactivationdelay;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  973 :
+            case 973:
             {
                 return signatureradiusbonuspercent;
             }
@@ -348,7 +348,7 @@ public class CapitalMobilityModules
 
         @Override
         public int getGroupId() {
-            return  4769;
+            return 4769;
         }
 
         @Override

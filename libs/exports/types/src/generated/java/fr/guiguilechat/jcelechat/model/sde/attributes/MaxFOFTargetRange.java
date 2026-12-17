@@ -13,7 +13,7 @@ public class MaxFOFTargetRange
 
     @Override
     public int getId() {
-        return  2700;
+        return 2700;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MaxFOFTargetRange
 
     @Override
     public Number getDefaultValue() {
-        return  200000.0;
+        return 200000.0;
     }
 
     @Override

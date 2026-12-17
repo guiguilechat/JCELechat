@@ -45,7 +45,7 @@ public class SpecializedCommoditiesTier3
 
         @Override
         public int getGroupId() {
-            return  1040;
+            return 1040;
         }
 
         @Override

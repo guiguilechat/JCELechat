@@ -13,7 +13,7 @@ public class AccessDifficultyBonus
 
     @Override
     public int getId() {
-        return  902;
+        return 902;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AccessDifficultyBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

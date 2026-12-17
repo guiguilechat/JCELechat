@@ -13,7 +13,7 @@ public class CorporationMemberBonus
 
     @Override
     public int getId() {
-        return  191;
+        return 191;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CorporationMemberBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

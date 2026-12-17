@@ -13,7 +13,7 @@ public class InventionBonus
 
     @Override
     public int getId() {
-        return  474;
+        return 474;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class InventionBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

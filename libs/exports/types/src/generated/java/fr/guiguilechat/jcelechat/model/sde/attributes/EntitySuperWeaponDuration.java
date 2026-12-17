@@ -13,7 +13,7 @@ public class EntitySuperWeaponDuration
 
     @Override
     public int getId() {
-        return  2009;
+        return 2009;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntitySuperWeaponDuration
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

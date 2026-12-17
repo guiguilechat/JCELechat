@@ -13,7 +13,7 @@ public class EntityTargetPaintDuration
 
     @Override
     public int getId() {
-        return  945;
+        return 945;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityTargetPaintDuration
 
     @Override
     public Number getDefaultValue() {
-        return  30000.0;
+        return 30000.0;
     }
 
     @Override

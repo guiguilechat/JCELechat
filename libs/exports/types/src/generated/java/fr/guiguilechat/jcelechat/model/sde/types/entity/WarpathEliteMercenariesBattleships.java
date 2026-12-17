@@ -667,323 +667,323 @@ public class WarpathEliteMercenariesBattleships
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  70 :
+            case 70:
             {
                 return agility;
             }
-            case  267 :
+            case 267:
             {
                 return armoremdamageresonance;
             }
-            case  268 :
+            case 268:
             {
                 return armorexplosivedamageresonance;
             }
-            case  265 :
+            case 265:
             {
                 return armorhp;
             }
-            case  269 :
+            case 269:
             {
                 return armorkineticdamageresonance;
             }
-            case  270 :
+            case 270:
             {
                 return armorthermaldamageresonance;
             }
-            case  2635 :
+            case 2635:
             {
                 return behaviorarmorrepaireramount;
             }
-            case  2634 :
+            case 2634:
             {
                 return behaviorarmorrepairerdischarge;
             }
-            case  2633 :
+            case 2633:
             {
                 return behaviorarmorrepairerduration;
             }
-            case  2522 :
+            case 2522:
             {
                 return behaviorenergyneutralizerdischarge;
             }
-            case  2519 :
+            case 2519:
             {
                 return behaviorenergyneutralizerduration;
             }
-            case  2521 :
+            case 2521:
             {
                 return behaviorenergyneutralizerfalloff;
             }
-            case  2520 :
+            case 2520:
             {
                 return behaviorenergyneutralizerrange;
             }
-            case  2723 :
+            case 2723:
             {
                 return behaviorshieldboosteramount;
             }
-            case  2724 :
+            case 2724:
             {
                 return behaviorshieldboosterdischarge;
             }
-            case  2725 :
+            case 2725:
             {
                 return behaviorshieldboosterduration;
             }
-            case  2505 :
+            case 2505:
             {
                 return behaviorwarpdisruptdischarge;
             }
-            case  2503 :
+            case 2503:
             {
                 return behaviorwarpdisruptduration;
             }
-            case  2504 :
+            case 2504:
             {
                 return behaviorwarpdisruptrange;
             }
-            case  2510 :
+            case 2510:
             {
                 return behaviorwarpdisruptstrength;
             }
-            case  2502 :
+            case 2502:
             {
                 return behaviorwebifierdischarge;
             }
-            case  2499 :
+            case 2499:
             {
                 return behaviorwebifierduration;
             }
-            case  2501 :
+            case 2501:
             {
                 return behaviorwebifierfalloff;
             }
-            case  2500 :
+            case 2500:
             {
                 return behaviorwebifierrange;
             }
-            case  482 :
+            case 482:
             {
                 return capacitorcapacity;
             }
-            case  64 :
+            case 64:
             {
                 return damagemultiplier;
             }
-            case  114 :
+            case 114:
             {
                 return emdamage;
             }
-            case  113 :
+            case 113:
             {
                 return emdamageresonance;
             }
-            case  97 :
+            case 97:
             {
                 return energyneutralizeramount;
             }
-            case  580 :
+            case 580:
             {
                 return entitychasemaxdelay;
             }
-            case  581 :
+            case 581:
             {
                 return entitychasemaxdelaychance;
             }
-            case  665 :
+            case 665:
             {
                 return entitychasemaxdistance;
             }
-            case  582 :
+            case 582:
             {
                 return entitychasemaxduration;
             }
-            case  583 :
+            case 583:
             {
                 return entitychasemaxdurationchance;
             }
-            case  508 :
+            case 508:
             {
                 return entitycruisespeed;
             }
-            case  562 :
+            case 562:
             {
                 return entityfactionloss;
             }
-            case  481 :
+            case 481:
             {
                 return entitykillbounty;
             }
-            case  1133 :
+            case 1133:
             {
                 return entitymaxvelocitysignatureradiusmultiplier;
             }
-            case  507 :
+            case 507:
             {
                 return entitymissiletypeid;
             }
-            case  116 :
+            case 116:
             {
                 return explosivedamage;
             }
-            case  111 :
+            case 111:
             {
                 return explosivedamageresonance;
             }
-            case  158 :
+            case 158:
             {
                 return falloff;
             }
-            case  246 :
+            case 246:
             {
                 return gfxboosterid;
             }
-            case  245 :
+            case 245:
             {
                 return gfxturretid;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  117 :
+            case 117:
             {
                 return kineticdamage;
             }
-            case  109 :
+            case 109:
             {
                 return kineticdamageresonance;
             }
-            case  192 :
+            case 192:
             {
                 return maxlockedtargets;
             }
-            case  54 :
+            case 54:
             {
                 return maxrange;
             }
-            case  76 :
+            case 76:
             {
                 return maxtargetrange;
             }
-            case  37 :
+            case 37:
             {
                 return maxvelocity;
             }
-            case  212 :
+            case 212:
             {
                 return missiledamagemultiplier;
             }
-            case  858 :
+            case 858:
             {
                 return missileentityaoecloudsizemultiplier;
             }
-            case  859 :
+            case 859:
             {
                 return missileentityaoevelocitymultiplier;
             }
-            case  646 :
+            case 646:
             {
                 return missileentityflighttimemultiplier;
             }
-            case  645 :
+            case 645:
             {
                 return missileentityvelocitymultiplier;
             }
-            case  506 :
+            case 506:
             {
                 return missilelaunchduration;
             }
-            case  2786 :
+            case 2786:
             {
                 return npcbehaviormaximumcombatorbitrange;
             }
-            case  620 :
+            case 620:
             {
                 return optimalsigradius;
             }
-            case  55 :
+            case 55:
             {
                 return rechargerate;
             }
-            case  211 :
+            case 211:
             {
                 return scangravimetricstrength;
             }
-            case  209 :
+            case 209:
             {
                 return scanladarstrength;
             }
-            case  210 :
+            case 210:
             {
                 return scanmagnetometricstrength;
             }
-            case  208 :
+            case 208:
             {
                 return scanradarstrength;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  263 :
+            case 263:
             {
                 return shieldcapacity;
             }
-            case  271 :
+            case 271:
             {
                 return shieldemdamageresonance;
             }
-            case  272 :
+            case 272:
             {
                 return shieldexplosivedamageresonance;
             }
-            case  273 :
+            case 273:
             {
                 return shieldkineticdamageresonance;
             }
-            case  479 :
+            case 479:
             {
                 return shieldrechargerate;
             }
-            case  274 :
+            case 274:
             {
                 return shieldthermaldamageresonance;
             }
-            case  484 :
+            case 484:
             {
                 return shielduniformity;
             }
-            case  552 :
+            case 552:
             {
                 return signatureradius;
             }
-            case  51 :
+            case 51:
             {
                 return speed;
             }
-            case  20 :
+            case 20:
             {
                 return speedfactor;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
-            case  118 :
+            case 118:
             {
                 return thermaldamage;
             }
-            case  110 :
+            case 110:
             {
                 return thermaldamageresonance;
             }
-            case  160 :
+            case 160:
             {
                 return trackingspeed;
             }
-            case  600 :
+            case 600:
             {
                 return warpspeedmultiplier;
             }
@@ -1017,7 +1017,7 @@ public class WarpathEliteMercenariesBattleships
 
         @Override
         public int getGroupId() {
-            return  5096;
+            return 5096;
         }
 
         @Override

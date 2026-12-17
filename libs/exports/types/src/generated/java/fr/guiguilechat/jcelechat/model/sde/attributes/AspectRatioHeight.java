@@ -13,7 +13,7 @@ public class AspectRatioHeight
 
     @Override
     public int getId() {
-        return  5760;
+        return 5760;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AspectRatioHeight
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

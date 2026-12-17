@@ -69,23 +69,23 @@ public class CyberElectronicSystems
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  317 :
+            case 317:
             {
                 return capneedbonus;
             }
-            case  331 :
+            case 331:
             {
                 return implantness;
             }
-            case  2747 :
+            case 2747:
             {
                 return stasiswebrangebonus;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
-            case  1327 :
+            case 1327:
             {
                 return warpscramblerangebonus;
             }
@@ -119,7 +119,7 @@ public class CyberElectronicSystems
 
         @Override
         public int getGroupId() {
-            return  740;
+            return 740;
         }
 
         @Override

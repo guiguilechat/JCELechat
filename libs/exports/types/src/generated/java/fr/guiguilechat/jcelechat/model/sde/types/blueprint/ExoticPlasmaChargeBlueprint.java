@@ -41,7 +41,7 @@ public class ExoticPlasmaChargeBlueprint
 
         @Override
         public int getGroupId() {
-            return  1993;
+            return 1993;
         }
 
         @Override

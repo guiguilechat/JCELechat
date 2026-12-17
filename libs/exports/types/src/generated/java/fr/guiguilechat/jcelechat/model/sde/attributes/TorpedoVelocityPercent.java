@@ -13,7 +13,7 @@ public class TorpedoVelocityPercent
 
     @Override
     public int getId() {
-        return  404;
+        return 404;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class TorpedoVelocityPercent
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -10,7 +10,7 @@ public class RigSetDominationAngelModule
 
     @Override
     public int getId() {
-        return  6376;
+        return 6376;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class RigSetDominationAngelModule
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

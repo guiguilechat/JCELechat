@@ -13,7 +13,7 @@ public class MinVelocityActivationLimit
 
     @Override
     public int getId() {
-        return  2608;
+        return 2608;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MinVelocityActivationLimit
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class MissileEntityAoeFalloffMultiplier
 
     @Override
     public int getId() {
-        return  860;
+        return 860;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MissileEntityAoeFalloffMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

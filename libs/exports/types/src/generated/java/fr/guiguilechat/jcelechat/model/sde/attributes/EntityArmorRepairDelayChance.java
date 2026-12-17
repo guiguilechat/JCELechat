@@ -13,7 +13,7 @@ public class EntityArmorRepairDelayChance
 
     @Override
     public int getId() {
-        return  638;
+        return 638;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityArmorRepairDelayChance
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

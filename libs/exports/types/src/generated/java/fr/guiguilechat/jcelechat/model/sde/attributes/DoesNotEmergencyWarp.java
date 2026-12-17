@@ -13,7 +13,7 @@ public class DoesNotEmergencyWarp
 
     @Override
     public int getId() {
-        return  1854;
+        return 1854;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DoesNotEmergencyWarp
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

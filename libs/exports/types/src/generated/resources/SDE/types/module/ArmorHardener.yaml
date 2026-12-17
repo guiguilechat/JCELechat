@@ -3559,3 +3559,28 @@ types:
     techlevel: 1
     thermaldamageresistancebonus: -55.0
     volume: 5.0
+  98708:
+    capacitorneed: 30.0
+    cpu: 36.0
+    cryostormsetmodule: 1
+    duration: 20000.0
+    heatabsorbtionratemodifier: 0.02
+    heatdamage: 6.6
+    hp: 40.0
+    id: 98708
+    marketGroup: 1678
+    mass: 1.0
+    maxtypefitted: 1
+    metalevelold: 8.0
+    name: Cryonic Thermal Armor Hardener
+    overloadhardeningbonus: 30
+    portionSize: 1
+    power: 1
+    published: true
+    radius: 10.0
+    requiredskill1: 3394
+    requiredskill1level: 5
+    requiredthermodynamicsskill: 1
+    techlevel: 1
+    thermaldamageresistancebonus: -52.25
+    volume: 5.0

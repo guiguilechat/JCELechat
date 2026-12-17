@@ -41,7 +41,7 @@ public class BattleSalvage
 
         @Override
         public int getGroupId() {
-            return  368656;
+            return 368656;
         }
 
         @Override

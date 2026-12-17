@@ -18,7 +18,7 @@ public class LtypeElements
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261216T110833Z/typeElements.jsonl";
+        return "https://sde.evetech.net/tranquility/20261217T111834Z/typeElements.jsonl";
     }
 
     public SDECatalog datasource() {

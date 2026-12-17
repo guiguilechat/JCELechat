@@ -13,7 +13,7 @@ public class StrEngCostBonus
 
     @Override
     public int getId() {
-        return  2601;
+        return 2601;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class StrEngCostBonus
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

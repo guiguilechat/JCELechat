@@ -13,7 +13,7 @@ public class EntitySuperWeaponTrackingSpeed
 
     @Override
     public int getId() {
-        return  2048;
+        return 2048;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntitySuperWeaponTrackingSpeed
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

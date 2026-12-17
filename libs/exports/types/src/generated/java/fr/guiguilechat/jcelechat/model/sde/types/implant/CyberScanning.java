@@ -102,39 +102,39 @@ public class CyberScanning
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  902 :
+            case 902:
             {
                 return accessdifficultybonus;
             }
-            case  1160 :
+            case 1160:
             {
                 return accessdifficultybonusmodifier;
             }
-            case  66 :
+            case 66:
             {
                 return durationbonus;
             }
-            case  331 :
+            case 331:
             {
                 return implantness;
             }
-            case  1156 :
+            case 1156:
             {
                 return maxscandeviationmodifier;
             }
-            case  846 :
+            case 846:
             {
                 return scanstrengthbonus;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
-            case  1915 :
+            case 1915:
             {
                 return viruscoherencebonus;
             }
-            case  1918 :
+            case 1918:
             {
                 return virusstrengthbonus;
             }
@@ -168,7 +168,7 @@ public class CyberScanning
 
         @Override
         public int getGroupId() {
-            return  1230;
+            return 1230;
         }
 
         @Override

@@ -13,7 +13,7 @@ public class MaxAttackTargets
 
     @Override
     public int getId() {
-        return  193;
+        return 193;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MaxAttackTargets
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

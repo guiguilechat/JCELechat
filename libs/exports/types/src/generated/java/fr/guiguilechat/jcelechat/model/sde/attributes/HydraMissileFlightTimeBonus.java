@@ -10,7 +10,7 @@ public class HydraMissileFlightTimeBonus
 
     @Override
     public int getId() {
-        return  3030;
+        return 3030;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class HydraMissileFlightTimeBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class ReprocessingSkillType
 
     @Override
     public int getId() {
-        return  790;
+        return 790;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ReprocessingSkillType
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

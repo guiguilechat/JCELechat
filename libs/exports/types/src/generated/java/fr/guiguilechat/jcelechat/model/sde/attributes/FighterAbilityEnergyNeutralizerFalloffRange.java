@@ -13,7 +13,7 @@ public class FighterAbilityEnergyNeutralizerFalloffRange
 
     @Override
     public int getId() {
-        return  2210;
+        return 2210;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterAbilityEnergyNeutralizerFalloffRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

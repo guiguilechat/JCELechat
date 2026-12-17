@@ -18,7 +18,7 @@ public class LindustryInstallationTypes
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261216T110833Z/industryInstallationTypes.jsonl";
+        return "https://sde.evetech.net/tranquility/20261217T111834Z/industryInstallationTypes.jsonl";
     }
 
     public SDECatalog datasource() {

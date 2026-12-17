@@ -13,7 +13,7 @@ public class DurationWeaponDisruptionBurstProjector
 
     @Override
     public int getId() {
-        return  2397;
+        return 2397;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DurationWeaponDisruptionBurstProjector
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

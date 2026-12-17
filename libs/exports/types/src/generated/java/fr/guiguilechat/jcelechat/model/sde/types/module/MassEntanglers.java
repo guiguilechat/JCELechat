@@ -166,71 +166,71 @@ public class MassEntanglers
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1350 :
+            case 1350:
             {
                 return activationblockedstrenght;
             }
-            case  1298 :
+            case 1298:
             {
                 return canfitshipgroup01;
             }
-            case  1302 :
+            case 1302:
             {
                 return canfitshiptype1;
             }
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  1180 :
+            case 1180:
             {
                 return heatabsorbtionratemodifier;
             }
-            case  1211 :
+            case 1211:
             {
                 return heatdamage;
             }
-            case  1131 :
+            case 1131:
             {
                 return massbonuspercentage;
             }
-            case  2603 :
+            case 2603:
             {
                 return maxvelocitybonus;
             }
-            case  1470 :
+            case 1470:
             {
                 return maxvelocitymultiplier;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  1270 :
+            case 1270:
             {
                 return speedboostfactorbonus;
             }
-            case  1164 :
+            case 1164:
             {
                 return speedfactorbonus;
             }
-            case  105 :
+            case 105:
             {
                 return warpscramblestrength;
             }
@@ -264,7 +264,7 @@ public class MassEntanglers
 
         @Override
         public int getGroupId() {
-            return  2008;
+            return 2008;
         }
 
         @Override

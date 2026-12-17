@@ -13,7 +13,7 @@ public class CloakingCpuNeedBonus
 
     @Override
     public int getId() {
-        return  649;
+        return 649;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CloakingCpuNeedBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

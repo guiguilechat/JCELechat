@@ -108,10 +108,10 @@ public class MissileLauncherRocket
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -236,111 +236,111 @@ public class MissileLauncherRocket
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6325 :
+            case 6325:
             {
                 return academyitem;
             }
-            case  604 :
+            case 604:
             {
                 return chargegroup1;
             }
-            case  606 :
+            case 606:
             {
                 return chargegroup3;
             }
-            case  56 :
+            case 56:
             {
                 return chargerate;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  6326 :
+            case 6326:
             {
                 return equivalentstandarditem;
             }
-            case  1180 :
+            case 1180:
             {
                 return heatabsorbtionratemodifier;
             }
-            case  1211 :
+            case 1211:
             {
                 return heatdamage;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  1205 :
+            case 1205:
             {
                 return overloadrofbonus;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  1795 :
+            case 1795:
             {
                 return reloadtime;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  1212 :
+            case 1212:
             {
                 return requiredthermodynamicsskill;
             }
-            case  1978 :
+            case 1978:
             {
                 return resistancekiller;
             }
-            case  1979 :
+            case 1979:
             {
                 return resistancekillerhull;
             }
-            case  6313 :
+            case 6313:
             {
                 return rigsetcaldarinavymodule;
             }
-            case  6376 :
+            case 6376:
             {
                 return rigsetdominationangelmodule;
             }
-            case  6374 :
+            case 6374:
             {
                 return rigsetdreadguristasmodule;
             }
-            case  6315 :
+            case 6315:
             {
                 return rigsetminmatarfleetmodule;
             }
-            case  6373 :
+            case 6373:
             {
                 return rigsettruesanshamodule;
             }
-            case  47 :
+            case 47:
             {
                 return slots;
             }
-            case  51 :
+            case 51:
             {
                 return speed;
             }
-            case  1768 :
+            case 1768:
             {
                 return typecolorscheme;
             }
@@ -374,7 +374,7 @@ public class MissileLauncherRocket
 
         @Override
         public int getGroupId() {
-            return  507;
+            return 507;
         }
 
         @Override

@@ -13,7 +13,7 @@ public class AurumConversionRate
 
     @Override
     public int getId() {
-        return  1818;
+        return 1818;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AurumConversionRate
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class Drawback
 
     @Override
     public int getId() {
-        return  1138;
+        return 1138;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class Drawback
 
     @Override
     public Number getDefaultValue() {
-        return  10.0;
+        return 10.0;
     }
 
     @Override

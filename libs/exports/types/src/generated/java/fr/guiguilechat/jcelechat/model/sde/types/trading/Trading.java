@@ -40,7 +40,7 @@ public class Trading
 
         @Override
         public int getGroupId() {
-            return  94;
+            return 94;
         }
 
         @Override

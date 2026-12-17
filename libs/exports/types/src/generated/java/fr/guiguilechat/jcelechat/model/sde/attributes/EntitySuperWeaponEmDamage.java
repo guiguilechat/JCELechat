@@ -13,7 +13,7 @@ public class EntitySuperWeaponEmDamage
 
     @Override
     public int getId() {
-        return  2010;
+        return 2010;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntitySuperWeaponEmDamage
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

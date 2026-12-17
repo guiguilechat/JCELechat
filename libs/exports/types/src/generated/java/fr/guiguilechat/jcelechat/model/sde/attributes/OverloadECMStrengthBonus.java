@@ -13,7 +13,7 @@ public class OverloadECMStrengthBonus
 
     @Override
     public int getId() {
-        return  1225;
+        return 1225;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class OverloadECMStrengthBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class BuffDuration
 
     @Override
     public int getId() {
-        return  2535;
+        return 2535;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BuffDuration
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

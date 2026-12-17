@@ -94,35 +94,35 @@ public class CargoScanner
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  126 :
+            case 126:
             {
                 return cargoscanrange;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  1014 :
+            case 1014:
             {
                 return disallowrepeatingactivation;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
@@ -156,7 +156,7 @@ public class CargoScanner
 
         @Override
         public int getGroupId() {
-            return  47;
+            return 47;
         }
 
         @Override

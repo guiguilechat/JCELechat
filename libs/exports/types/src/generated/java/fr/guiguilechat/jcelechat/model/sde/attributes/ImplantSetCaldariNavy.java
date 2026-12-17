@@ -13,7 +13,7 @@ public class ImplantSetCaldariNavy
 
     @Override
     public int getId() {
-        return  1552;
+        return 1552;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ImplantSetCaldariNavy
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

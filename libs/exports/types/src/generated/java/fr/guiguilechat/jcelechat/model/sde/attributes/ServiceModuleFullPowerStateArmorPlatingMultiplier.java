@@ -13,7 +13,7 @@ public class ServiceModuleFullPowerStateArmorPlatingMultiplier
 
     @Override
     public int getId() {
-        return  2804;
+        return 2804;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ServiceModuleFullPowerStateArmorPlatingMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

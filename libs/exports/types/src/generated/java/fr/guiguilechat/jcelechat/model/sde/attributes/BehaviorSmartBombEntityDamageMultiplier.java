@@ -13,7 +13,7 @@ public class BehaviorSmartBombEntityDamageMultiplier
 
     @Override
     public int getId() {
-        return  3039;
+        return 3039;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorSmartBombEntityDamageMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

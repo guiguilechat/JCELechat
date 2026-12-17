@@ -13,7 +13,7 @@ public class AttributeInventionTime
 
     @Override
     public int getId() {
-        return  2781;
+        return 2781;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AttributeInventionTime
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

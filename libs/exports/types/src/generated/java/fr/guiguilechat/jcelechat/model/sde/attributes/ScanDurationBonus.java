@@ -13,7 +13,7 @@ public class ScanDurationBonus
 
     @Override
     public int getId() {
-        return  1906;
+        return 1906;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ScanDurationBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

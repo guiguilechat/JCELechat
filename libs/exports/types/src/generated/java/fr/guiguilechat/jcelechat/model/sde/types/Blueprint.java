@@ -221,7 +221,7 @@ public abstract class Blueprint
 
         @Override
         public int getCategoryId() {
-            return  9;
+            return 9;
         }
 
         @Override

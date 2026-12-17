@@ -13,7 +13,7 @@ public class InventionReverseEngineeringResearchSpeed
 
     @Override
     public int getId() {
-        return  1959;
+        return 1959;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class InventionReverseEngineeringResearchSpeed
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class BoosterLastInjectionDatetime
 
     @Override
     public int getId() {
-        return  2422;
+        return 2422;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BoosterLastInjectionDatetime
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

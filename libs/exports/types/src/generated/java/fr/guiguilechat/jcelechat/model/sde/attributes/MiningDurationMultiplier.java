@@ -13,7 +13,7 @@ public class MiningDurationMultiplier
 
     @Override
     public int getId() {
-        return  203;
+        return 203;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MiningDurationMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

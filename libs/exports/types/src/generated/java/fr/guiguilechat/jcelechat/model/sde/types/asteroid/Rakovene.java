@@ -62,19 +62,19 @@ public class Rakovene
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1981 :
+            case 1981:
             {
                 return asteroidradiusunitsize;
             }
-            case  6108 :
+            case 6108:
             {
                 return ignoreminingcrits;
             }
-            case  3236 :
+            case 3236:
             {
                 return ignoreminingwaste;
             }
-            case  790 :
+            case 790:
             {
                 return reprocessingskilltype;
             }
@@ -108,7 +108,7 @@ public class Rakovene
 
         @Override
         public int getGroupId() {
-            return  4030;
+            return 4030;
         }
 
         @Override

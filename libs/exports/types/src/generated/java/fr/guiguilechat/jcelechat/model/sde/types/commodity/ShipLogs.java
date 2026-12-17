@@ -41,7 +41,7 @@ public class ShipLogs
 
         @Override
         public int getGroupId() {
-            return  369;
+            return 369;
         }
 
         @Override

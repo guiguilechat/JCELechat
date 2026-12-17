@@ -119,10 +119,10 @@ public class WarpScrambler
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -235,115 +235,115 @@ public class WarpScrambler
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1350 :
+            case 1350:
             {
                 return activationblockedstrenght;
             }
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  158 :
+            case 158:
             {
                 return falloff;
             }
-            case  1180 :
+            case 1180:
             {
                 return heatabsorbtionratemodifier;
             }
-            case  1211 :
+            case 1211:
             {
                 return heatdamage;
             }
-            case  54 :
+            case 54:
             {
                 return maxrange;
             }
-            case  1470 :
+            case 1470:
             {
                 return maxvelocitymultiplier;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  8 :
+            case 8:
             {
                 return minrange;
             }
-            case  1222 :
+            case 1222:
             {
                 return overloadrangebonus;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  1212 :
+            case 1212:
             {
                 return requiredthermodynamicsskill;
             }
-            case  6312 :
+            case 6312:
             {
                 return rigsetamarrnavymodule;
             }
-            case  6313 :
+            case 6313:
             {
                 return rigsetcaldarinavymodule;
             }
-            case  6372 :
+            case 6372:
             {
                 return rigsetdarkbloodmodule;
             }
-            case  6376 :
+            case 6376:
             {
                 return rigsetdominationangelmodule;
             }
-            case  6374 :
+            case 6374:
             {
                 return rigsetdreadguristasmodule;
             }
-            case  6314 :
+            case 6314:
             {
                 return rigsetgallentenavymodule;
             }
-            case  6315 :
+            case 6315:
             {
                 return rigsetminmatarfleetmodule;
             }
-            case  6375 :
+            case 6375:
             {
                 return rigsetshadowserpentismodule;
             }
-            case  6373 :
+            case 6373:
             {
                 return rigsettruesanshamodule;
             }
-            case  105 :
+            case 105:
             {
                 return warpscramblestrength;
             }
@@ -377,7 +377,7 @@ public class WarpScrambler
 
         @Override
         public int getGroupId() {
-            return  52;
+            return 52;
         }
 
         @Override

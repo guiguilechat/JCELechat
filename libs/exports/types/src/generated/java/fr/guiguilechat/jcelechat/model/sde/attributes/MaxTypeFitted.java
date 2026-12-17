@@ -13,7 +13,7 @@ public class MaxTypeFitted
 
     @Override
     public int getId() {
-        return  2431;
+        return 2431;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MaxTypeFitted
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

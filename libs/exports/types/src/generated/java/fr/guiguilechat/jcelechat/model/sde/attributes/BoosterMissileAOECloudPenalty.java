@@ -13,7 +13,7 @@ public class BoosterMissileAOECloudPenalty
 
     @Override
     public int getId() {
-        return  1149;
+        return 1149;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BoosterMissileAOECloudPenalty
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

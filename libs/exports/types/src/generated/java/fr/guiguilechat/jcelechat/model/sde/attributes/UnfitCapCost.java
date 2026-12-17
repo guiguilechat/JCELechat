@@ -13,7 +13,7 @@ public class UnfitCapCost
 
     @Override
     public int getId() {
-        return  785;
+        return 785;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class UnfitCapCost
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

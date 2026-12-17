@@ -13,7 +13,7 @@ public class EquivalentStandardItem
 
     @Override
     public int getId() {
-        return  6326;
+        return 6326;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EquivalentStandardItem
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

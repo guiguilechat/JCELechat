@@ -13,7 +13,7 @@ public class SpecializationCrystalMiningWasteProbabilityBonus
 
     @Override
     public int getId() {
-        return  3160;
+        return 3160;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SpecializationCrystalMiningWasteProbabilityBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

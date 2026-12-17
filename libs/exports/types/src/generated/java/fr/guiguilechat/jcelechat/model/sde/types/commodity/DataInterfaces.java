@@ -59,19 +59,19 @@ public class DataInterfaces
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1115 :
+            case 1115:
             {
                 return decryptorid;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
@@ -105,7 +105,7 @@ public class DataInterfaces
 
         @Override
         public int getGroupId() {
-            return  716;
+            return 716;
         }
 
         @Override

@@ -6,9 +6,9 @@ import fr.guiguilechat.jcelechat.model.sde.IntAttribute;
 /**
  * Determines the maximum security class that a module can be onlined within. Used for structure modules.
  * 
- *  0=Nullsec
- *  1=Lowsec
- *  2=Highsec
+ * 0=Nullsec
+ * 1=Lowsec
+ * 2=Highsec
  */
 public class OnlineMaxSecurityClass
     extends IntAttribute
@@ -17,7 +17,7 @@ public class OnlineMaxSecurityClass
 
     @Override
     public int getId() {
-        return  2581;
+        return 2581;
     }
 
     @Override
@@ -27,7 +27,7 @@ public class OnlineMaxSecurityClass
 
     @Override
     public Number getDefaultValue() {
-        return  2.0;
+        return 2.0;
     }
 
     @Override

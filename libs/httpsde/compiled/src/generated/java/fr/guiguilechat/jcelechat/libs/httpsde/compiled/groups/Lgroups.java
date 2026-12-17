@@ -18,7 +18,7 @@ public class Lgroups
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261216T110833Z/groups.jsonl";
+        return "https://sde.evetech.net/tranquility/20261217T111834Z/groups.jsonl";
     }
 
     public SDECatalog datasource() {

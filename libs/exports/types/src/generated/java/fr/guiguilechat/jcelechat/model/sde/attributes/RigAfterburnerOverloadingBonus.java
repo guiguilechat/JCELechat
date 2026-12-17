@@ -10,7 +10,7 @@ public class RigAfterburnerOverloadingBonus
 
     @Override
     public int getId() {
-        return  6390;
+        return 6390;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class RigAfterburnerOverloadingBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

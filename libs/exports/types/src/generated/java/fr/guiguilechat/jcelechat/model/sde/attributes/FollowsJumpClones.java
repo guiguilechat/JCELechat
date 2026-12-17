@@ -13,7 +13,7 @@ public class FollowsJumpClones
 
     @Override
     public int getId() {
-        return  1916;
+        return 1916;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FollowsJumpClones
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

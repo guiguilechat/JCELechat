@@ -99,10 +99,10 @@ public class MobileWarpDisruptor
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -187,75 +187,75 @@ public class MobileWarpDisruptor
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  556 :
+            case 556:
             {
                 return anchoringdelay;
             }
-            case  267 :
+            case 267:
             {
                 return armoremdamageresonance;
             }
-            case  268 :
+            case 268:
             {
                 return armorexplosivedamageresonance;
             }
-            case  269 :
+            case 269:
             {
                 return armorkineticdamageresonance;
             }
-            case  270 :
+            case 270:
             {
                 return armorthermaldamageresonance;
             }
-            case  1074 :
+            case 1074:
             {
                 return disallowinempirespace;
             }
-            case  5561 :
+            case 5561:
             {
                 return disallowinhazardsystem;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  633 :
+            case 633:
             {
                 return metalevelold;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  271 :
+            case 271:
             {
                 return shieldemdamageresonance;
             }
-            case  272 :
+            case 272:
             {
                 return shieldexplosivedamageresonance;
             }
-            case  273 :
+            case 273:
             {
                 return shieldkineticdamageresonance;
             }
-            case  274 :
+            case 274:
             {
                 return shieldthermaldamageresonance;
             }
-            case  103 :
+            case 103:
             {
                 return warpscramblerange;
             }
@@ -289,7 +289,7 @@ public class MobileWarpDisruptor
 
         @Override
         public int getGroupId() {
-            return  361;
+            return 361;
         }
 
         @Override

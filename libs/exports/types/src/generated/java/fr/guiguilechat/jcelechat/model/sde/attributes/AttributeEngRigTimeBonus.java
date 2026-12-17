@@ -13,7 +13,7 @@ public class AttributeEngRigTimeBonus
 
     @Override
     public int getId() {
-        return  2593;
+        return 2593;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AttributeEngRigTimeBonus
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

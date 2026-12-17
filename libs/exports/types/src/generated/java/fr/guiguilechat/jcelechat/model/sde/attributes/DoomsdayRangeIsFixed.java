@@ -13,7 +13,7 @@ public class DoomsdayRangeIsFixed
 
     @Override
     public int getId() {
-        return  2430;
+        return 2430;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DoomsdayRangeIsFixed
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

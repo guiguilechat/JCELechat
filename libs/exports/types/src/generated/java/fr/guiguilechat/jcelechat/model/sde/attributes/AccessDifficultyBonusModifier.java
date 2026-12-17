@@ -13,7 +13,7 @@ public class AccessDifficultyBonusModifier
 
     @Override
     public int getId() {
-        return  1160;
+        return 1160;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AccessDifficultyBonusModifier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

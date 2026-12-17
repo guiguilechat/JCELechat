@@ -13,7 +13,7 @@ public class EliteBonusHeavyInterdictors1
 
     @Override
     public int getId() {
-        return  1246;
+        return 1246;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EliteBonusHeavyInterdictors1
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -146,63 +146,63 @@ public class Missiles
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  848 :
+            case 848:
             {
                 return aoecloudsizebonus;
             }
-            case  847 :
+            case 847:
             {
                 return aoevelocitybonus;
             }
-            case  1047 :
+            case 1047:
             {
                 return cannotbetrainedontrial;
             }
-            case  292 :
+            case 292:
             {
                 return damagemultiplierbonus;
             }
-            case  5750 :
+            case 5750:
             {
                 return dotmaxdamagepertickbonus;
             }
-            case  5749 :
+            case 5749:
             {
                 return dotmaxhppercentagepertickbonus;
             }
-            case  66 :
+            case 66:
             {
                 return durationbonus;
             }
-            case  557 :
+            case 557:
             {
                 return maxflighttimebonus;
             }
-            case  547 :
+            case 547:
             {
                 return missilevelocitybonus;
             }
-            case  2807 :
+            case 2807:
             {
                 return reactivationdelaybonus;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  293 :
+            case 293:
             {
                 return rofbonus;
             }
-            case  280 :
+            case 280:
             {
                 return skilllevel;
             }
-            case  20 :
+            case 20:
             {
                 return speedfactor;
             }
@@ -236,7 +236,7 @@ public class Missiles
 
         @Override
         public int getGroupId() {
-            return  256;
+            return 256;
         }
 
         @Override

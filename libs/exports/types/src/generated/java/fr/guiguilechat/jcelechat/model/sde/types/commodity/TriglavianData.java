@@ -41,7 +41,7 @@ public class TriglavianData
 
         @Override
         public int getGroupId() {
-            return  1995;
+            return 1995;
         }
 
         @Override

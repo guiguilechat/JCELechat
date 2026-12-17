@@ -13,7 +13,7 @@ public class ShipRoleBonusWarpSpeed
 
     @Override
     public int getId() {
-        return  2789;
+        return 2789;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShipRoleBonusWarpSpeed
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

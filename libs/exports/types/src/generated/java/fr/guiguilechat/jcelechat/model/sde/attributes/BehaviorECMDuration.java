@@ -13,7 +13,7 @@ public class BehaviorECMDuration
 
     @Override
     public int getId() {
-        return  2531;
+        return 2531;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorECMDuration
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

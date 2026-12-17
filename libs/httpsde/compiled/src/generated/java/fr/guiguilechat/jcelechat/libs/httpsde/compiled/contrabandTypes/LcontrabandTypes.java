@@ -18,7 +18,7 @@ public class LcontrabandTypes
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261216T110833Z/contrabandTypes.jsonl";
+        return "https://sde.evetech.net/tranquility/20261217T111834Z/contrabandTypes.jsonl";
     }
 
     public SDECatalog datasource() {

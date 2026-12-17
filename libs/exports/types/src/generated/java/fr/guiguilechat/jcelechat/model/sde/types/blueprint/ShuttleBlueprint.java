@@ -34,7 +34,7 @@ public class ShuttleBlueprint
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1955 :
+            case 1955:
             {
                 return industryblueprintrank;
             }
@@ -68,7 +68,7 @@ public class ShuttleBlueprint
 
         @Override
         public int getGroupId() {
-            return  111;
+            return 111;
         }
 
         @Override

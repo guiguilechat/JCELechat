@@ -13,7 +13,7 @@ public class OnliningDelay
 
     @Override
     public int getId() {
-        return  677;
+        return 677;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class OnliningDelay
 
     @Override
     public Number getDefaultValue() {
-        return  60000.0;
+        return 60000.0;
     }
 
     @Override

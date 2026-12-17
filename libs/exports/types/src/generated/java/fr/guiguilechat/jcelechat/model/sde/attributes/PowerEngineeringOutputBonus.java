@@ -13,7 +13,7 @@ public class PowerEngineeringOutputBonus
 
     @Override
     public int getId() {
-        return  313;
+        return 313;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class PowerEngineeringOutputBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

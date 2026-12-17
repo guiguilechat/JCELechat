@@ -41,7 +41,7 @@ public class IrregularContainer
 
         @Override
         public int getGroupId() {
-            return  1928;
+            return 1928;
         }
 
         @Override

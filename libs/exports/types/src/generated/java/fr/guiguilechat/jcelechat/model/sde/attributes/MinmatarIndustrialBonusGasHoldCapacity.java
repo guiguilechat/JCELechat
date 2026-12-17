@@ -10,7 +10,7 @@ public class MinmatarIndustrialBonusGasHoldCapacity
 
     @Override
     public int getId() {
-        return  3210;
+        return 3210;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class MinmatarIndustrialBonusGasHoldCapacity
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

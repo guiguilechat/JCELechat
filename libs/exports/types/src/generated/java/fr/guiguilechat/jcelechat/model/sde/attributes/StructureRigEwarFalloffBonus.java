@@ -13,7 +13,7 @@ public class StructureRigEwarFalloffBonus
 
     @Override
     public int getId() {
-        return  2441;
+        return 2441;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class StructureRigEwarFalloffBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class ShipBonus2AF
 
     @Override
     public int getId() {
-        return  485;
+        return 485;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShipBonus2AF
 
     @Override
     public Number getDefaultValue() {
-        return  5.0;
+        return 5.0;
     }
 
     @Override

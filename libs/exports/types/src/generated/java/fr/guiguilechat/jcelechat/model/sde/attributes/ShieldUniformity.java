@@ -13,7 +13,7 @@ public class ShieldUniformity
 
     @Override
     public int getId() {
-        return  484;
+        return 484;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShieldUniformity
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

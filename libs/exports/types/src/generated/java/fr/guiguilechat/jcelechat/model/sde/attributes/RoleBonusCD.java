@@ -13,7 +13,7 @@ public class RoleBonusCD
 
     @Override
     public int getId() {
-        return  2064;
+        return 2064;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RoleBonusCD
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class AttributeThukkerEngRigMatBonus
 
     @Override
     public int getId() {
-        return  2653;
+        return 2653;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AttributeThukkerEngRigMatBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

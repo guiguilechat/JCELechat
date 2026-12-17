@@ -13,7 +13,7 @@ public class DoomsdayDamageCycleTime
 
     @Override
     public int getId() {
-        return  2265;
+        return 2265;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DoomsdayDamageCycleTime
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

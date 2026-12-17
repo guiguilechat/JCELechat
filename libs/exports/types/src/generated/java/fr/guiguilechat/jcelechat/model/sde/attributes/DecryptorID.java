@@ -13,7 +13,7 @@ public class DecryptorID
 
     @Override
     public int getId() {
-        return  1115;
+        return 1115;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DecryptorID
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

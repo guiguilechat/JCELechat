@@ -13,7 +13,7 @@ public class DoomsdayEnergyNeutRadius
 
     @Override
     public int getId() {
-        return  2259;
+        return 2259;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DoomsdayEnergyNeutRadius
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

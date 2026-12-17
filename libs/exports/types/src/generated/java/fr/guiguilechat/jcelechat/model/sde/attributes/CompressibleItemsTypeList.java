@@ -13,7 +13,7 @@ public class CompressibleItemsTypeList
 
     @Override
     public int getId() {
-        return  3255;
+        return 3255;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CompressibleItemsTypeList
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

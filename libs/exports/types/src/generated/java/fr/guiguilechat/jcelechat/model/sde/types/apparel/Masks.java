@@ -41,7 +41,7 @@ public class Masks
 
         @Override
         public int getGroupId() {
-            return  4057;
+            return 4057;
         }
 
         @Override

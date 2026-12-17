@@ -13,7 +13,7 @@ public class SiphonProMaterial
 
     @Override
     public int getId() {
-        return  1929;
+        return 1929;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SiphonProMaterial
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

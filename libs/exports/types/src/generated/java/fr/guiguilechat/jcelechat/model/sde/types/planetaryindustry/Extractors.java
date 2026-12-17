@@ -90,35 +90,35 @@ public class Extractors
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  49 :
+            case 49:
             {
                 return cpuload;
             }
-            case  1644 :
+            case 1644:
             {
                 return extractordepletionrange;
             }
-            case  1645 :
+            case 1645:
             {
                 return extractordepletionrate;
             }
-            case  709 :
+            case 709:
             {
                 return harvestertype;
             }
-            case  1643 :
+            case 1643:
             {
                 return pincycletime;
             }
-            case  1642 :
+            case 1642:
             {
                 return pinextractionquantity;
             }
-            case  1632 :
+            case 1632:
             {
                 return planetrestriction;
             }
-            case  15 :
+            case 15:
             {
                 return powerload;
             }
@@ -152,7 +152,7 @@ public class Extractors
 
         @Override
         public int getGroupId() {
-            return  1026;
+            return 1026;
         }
 
         @Override

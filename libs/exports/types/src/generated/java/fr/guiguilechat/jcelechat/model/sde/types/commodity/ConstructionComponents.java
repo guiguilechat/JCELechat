@@ -34,7 +34,7 @@ public class ConstructionComponents
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  726 :
+            case 726:
             {
                 return moonminingamount;
             }
@@ -68,7 +68,7 @@ public class ConstructionComponents
 
         @Override
         public int getGroupId() {
-            return  334;
+            return 334;
         }
 
         @Override

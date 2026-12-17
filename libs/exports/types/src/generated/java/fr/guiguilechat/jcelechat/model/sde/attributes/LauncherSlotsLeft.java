@@ -13,7 +13,7 @@ public class LauncherSlotsLeft
 
     @Override
     public int getId() {
-        return  101;
+        return 101;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class LauncherSlotsLeft
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

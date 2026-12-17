@@ -72,23 +72,23 @@ public class Targeting
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  311 :
+            case 311:
             {
                 return maxtargetbonus;
             }
-            case  309 :
+            case 309:
             {
                 return maxtargetrangebonus;
             }
-            case  566 :
+            case 566:
             {
                 return scanresolutionbonus;
             }
-            case  1851 :
+            case 1851:
             {
                 return sensorstrengthbonus;
             }
-            case  280 :
+            case 280:
             {
                 return skilllevel;
             }
@@ -122,7 +122,7 @@ public class Targeting
 
         @Override
         public int getGroupId() {
-            return  1213;
+            return 1213;
         }
 
         @Override

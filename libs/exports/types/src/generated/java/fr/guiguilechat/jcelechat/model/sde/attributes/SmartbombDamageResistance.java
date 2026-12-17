@@ -10,7 +10,7 @@ public class SmartbombDamageResistance
 
     @Override
     public int getId() {
-        return  6184;
+        return 6184;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class SmartbombDamageResistance
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

@@ -115,10 +115,10 @@ public class RemoteArmorRepairer
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -218,99 +218,99 @@ public class RemoteArmorRepairer
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  84 :
+            case 84:
             {
                 return armordamageamount;
             }
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  2044 :
+            case 2044:
             {
                 return falloffeffectiveness;
             }
-            case  1180 :
+            case 1180:
             {
                 return heatabsorbtionratemodifier;
             }
-            case  1211 :
+            case 1211:
             {
                 return heatdamage;
             }
-            case  54 :
+            case 54:
             {
                 return maxrange;
             }
-            case  2691 :
+            case 2691:
             {
                 return mediumremoterepfittingmultiplier;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  1230 :
+            case 1230:
             {
                 return overloadarmordamageamount;
             }
-            case  1206 :
+            case 1206:
             {
                 return overloadselfdurationbonus;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  2797 :
+            case 2797:
             {
                 return repairmultiplierbonusmax;
             }
-            case  2796 :
+            case 2796:
             {
                 return repairmultiplierbonuspercycle;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  1212 :
+            case 1212:
             {
                 return requiredthermodynamicsskill;
             }
-            case  6312 :
+            case 6312:
             {
                 return rigsetamarrnavymodule;
             }
-            case  6372 :
+            case 6372:
             {
                 return rigsetdarkbloodmodule;
             }
-            case  6314 :
+            case 6314:
             {
                 return rigsetgallentenavymodule;
             }
-            case  6375 :
+            case 6375:
             {
                 return rigsetshadowserpentismodule;
             }
-            case  2300 :
+            case 2300:
             {
                 return shipbonusrole3;
             }
-            case  2301 :
+            case 2301:
             {
                 return shipbonusrole4;
             }
@@ -344,7 +344,7 @@ public class RemoteArmorRepairer
 
         @Override
         public int getGroupId() {
-            return  325;
+            return 325;
         }
 
         @Override

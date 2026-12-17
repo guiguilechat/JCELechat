@@ -41,7 +41,7 @@ public class CommandBurstBlueprint
 
         @Override
         public int getGroupId() {
-            return  1812;
+            return 1812;
         }
 
         @Override

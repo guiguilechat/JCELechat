@@ -13,7 +13,7 @@ public class WarpBubbleImmuneBonus
 
     @Override
     public int getId() {
-        return  3120;
+        return 3120;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class WarpBubbleImmuneBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class InverseCappedSecStatus
 
     @Override
     public int getId() {
-        return  2621;
+        return 2621;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class InverseCappedSecStatus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

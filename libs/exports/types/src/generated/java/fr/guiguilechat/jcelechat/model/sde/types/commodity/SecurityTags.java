@@ -34,7 +34,7 @@ public class SecurityTags
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1904 :
+            case 1904:
             {
                 return securityprocessingfee;
             }
@@ -68,7 +68,7 @@ public class SecurityTags
 
         @Override
         public int getGroupId() {
-            return  1206;
+            return 1206;
         }
 
         @Override

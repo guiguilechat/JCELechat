@@ -13,7 +13,7 @@ public class ShieldCapacityMultiplier
 
     @Override
     public int getId() {
-        return  146;
+        return 146;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShieldCapacityMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

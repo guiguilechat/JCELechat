@@ -13,7 +13,7 @@ public class EliteBonusGunship1
 
     @Override
     public int getId() {
-        return  673;
+        return 673;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EliteBonusGunship1
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

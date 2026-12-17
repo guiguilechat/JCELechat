@@ -13,7 +13,7 @@ public class ClothingAlsoCoversCategory
 
     @Override
     public int getId() {
-        return  1797;
+        return 1797;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ClothingAlsoCoversCategory
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

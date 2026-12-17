@@ -13,7 +13,7 @@ public class ShieldTransportCpuNeedBonus
 
     @Override
     public int getId() {
-        return  1216;
+        return 1216;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShieldTransportCpuNeedBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

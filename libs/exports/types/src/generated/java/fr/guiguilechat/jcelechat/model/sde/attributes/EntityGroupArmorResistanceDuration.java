@@ -13,7 +13,7 @@ public class EntityGroupArmorResistanceDuration
 
     @Override
     public int getId() {
-        return  1681;
+        return 1681;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityGroupArmorResistanceDuration
 
     @Override
     public Number getDefaultValue() {
-        return  10000.0;
+        return 10000.0;
     }
 
     @Override

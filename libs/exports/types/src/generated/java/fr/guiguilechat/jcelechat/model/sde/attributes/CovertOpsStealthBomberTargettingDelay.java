@@ -13,7 +13,7 @@ public class CovertOpsStealthBomberTargettingDelay
 
     @Override
     public int getId() {
-        return  1035;
+        return 1035;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CovertOpsStealthBomberTargettingDelay
 
     @Override
     public Number getDefaultValue() {
-        return  20000.0;
+        return 20000.0;
     }
 
     @Override

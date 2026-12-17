@@ -13,7 +13,7 @@ public class JumpDriveDuration
 
     @Override
     public int getId() {
-        return  869;
+        return 869;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class JumpDriveDuration
 
     @Override
     public Number getDefaultValue() {
-        return  300000.0;
+        return 300000.0;
     }
 
     @Override

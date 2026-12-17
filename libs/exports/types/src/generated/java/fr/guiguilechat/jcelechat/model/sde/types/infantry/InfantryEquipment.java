@@ -41,7 +41,7 @@ public class InfantryEquipment
 
         @Override
         public int getGroupId() {
-            return  351844;
+            return 351844;
         }
 
         @Override

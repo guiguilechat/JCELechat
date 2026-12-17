@@ -161,7 +161,7 @@ public class LancerDreadnought
     @DefaultIntValue(1)
     public int advancedcapitalagility;
     /**
-     *  1 = ship can use jump drive
+     * 1 = ship can use jump drive
      */
     @HighIsGood(true)
     @Stackable(true)
@@ -590,255 +590,255 @@ public class LancerDreadnought
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  853 :
+            case 853:
             {
                 return advancedagility;
             }
-            case  874 :
+            case 874:
             {
                 return advancedcapitalagility;
             }
-            case  861 :
+            case 861:
             {
                 return canjump;
             }
-            case  1970 :
+            case 1970:
             {
                 return disallowinhighsec;
             }
-            case  2754 :
+            case 2754:
             {
                 return entosisassistanceimpedancemultiplier;
             }
-            case  2021 :
+            case 2021:
             {
                 return entosisdurationmultiplier;
             }
-            case  2244 :
+            case 2244:
             {
                 return fighterabilityanticapitalmissileresistance;
             }
-            case  2433 :
+            case 2433:
             {
                 return fighterabilitykamikazeresistance;
             }
-            case  912 :
+            case 912:
             {
                 return fleethangarcapacity;
             }
-            case  1555 :
+            case 1555:
             {
                 return fwlpkill;
             }
-            case  1973 :
+            case 1973:
             {
                 return gatescramblestatus;
             }
-            case  911 :
+            case 911:
             {
                 return hasfleethangars;
             }
-            case  907 :
+            case 907:
             {
                 return hasshipmaintenancebay;
             }
-            case  1259 :
+            case 1259:
             {
                 return heatattenuationhi;
             }
-            case  1262 :
+            case 1262:
             {
                 return heatattenuationlow;
             }
-            case  1261 :
+            case 1261:
             {
                 return heatattenuationmed;
             }
-            case  14 :
+            case 14:
             {
                 return hislots;
             }
-            case  1785 :
+            case 1785:
             {
                 return iscapitalsize;
             }
-            case  5682 :
+            case 5682:
             {
                 return iscarrierjumpconduitpassenger;
             }
-            case  3319 :
+            case 3319:
             {
                 return istitanjumpportalpassenger;
             }
-            case  898 :
+            case 898:
             {
                 return jumpdrivecapacitorneed;
             }
-            case  868 :
+            case 868:
             {
                 return jumpdriveconsumptionamount;
             }
-            case  866 :
+            case 866:
             {
                 return jumpdriveconsumptiontype;
             }
-            case  869 :
+            case 869:
             {
                 return jumpdriveduration;
             }
-            case  867 :
+            case 867:
             {
                 return jumpdriverange;
             }
-            case  3317 :
+            case 3317:
             {
                 return jumpdrivetargetbeacontypelistid;
             }
-            case  12 :
+            case 12:
             {
                 return lowslots;
             }
-            case  124 :
+            case 124:
             {
                 return maincolor;
             }
-            case  661 :
+            case 661:
             {
                 return maxdirectionalvelocity;
             }
-            case  715 :
+            case 715:
             {
                 return maxoperationaldistance;
             }
-            case  129 :
+            case 129:
             {
                 return maxpassengers;
             }
-            case  13 :
+            case 13:
             {
                 return medslots;
             }
-            case  662 :
+            case 662:
             {
                 return mintargetveldmgmultiplier;
             }
-            case  2135 :
+            case 2135:
             {
                 return remoteassistanceimpedance;
             }
-            case  6463 :
+            case 6463:
             {
                 return remotecapacitorimpedance;
             }
-            case  2116 :
+            case 2116:
             {
                 return remoterepairimpedance;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  184 :
+            case 184:
             {
                 return requiredskill3;
             }
-            case  279 :
+            case 279:
             {
                 return requiredskill3level;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  1137 :
+            case 1137:
             {
                 return rigslots;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  79 :
+            case 79:
             {
                 return scanspeed;
             }
-            case  5417 :
+            case 5417:
             {
                 return shipbonusadvanceddreadnought1;
             }
-            case  5418 :
+            case 5418:
             {
                 return shipbonusadvanceddreadnought2;
             }
-            case  2283 :
+            case 2283:
             {
                 return shipbonusdreadnoughta1;
             }
-            case  2284 :
+            case 2284:
             {
                 return shipbonusdreadnoughta2;
             }
-            case  2286 :
+            case 2286:
             {
                 return shipbonusdreadnoughtc1;
             }
-            case  2287 :
+            case 2287:
             {
                 return shipbonusdreadnoughtc2;
             }
-            case  2289 :
+            case 2289:
             {
                 return shipbonusdreadnoughtg1;
             }
-            case  2290 :
+            case 2290:
             {
                 return shipbonusdreadnoughtg2;
             }
-            case  2291 :
+            case 2291:
             {
                 return shipbonusdreadnoughtg3;
             }
-            case  2292 :
+            case 2292:
             {
                 return shipbonusdreadnoughtm1;
             }
-            case  2293 :
+            case 2293:
             {
                 return shipbonusdreadnoughtm2;
             }
-            case  908 :
+            case 908:
             {
                 return shipmaintenancebaycapacity;
             }
-            case  1549 :
+            case 1549:
             {
                 return specialfuelbaycapacity;
             }
-            case  2114 :
+            case 2114:
             {
                 return targetpainterresistance;
             }
-            case  1768 :
+            case 1768:
             {
                 return typecolorscheme;
             }
-            case  1132 :
+            case 1132:
             {
                 return upgradecapacity;
             }
-            case  1154 :
+            case 1154:
             {
                 return upgradeslotsleft;
             }
@@ -872,7 +872,7 @@ public class LancerDreadnought
 
         @Override
         public int getGroupId() {
-            return  4594;
+            return 4594;
         }
 
         @Override

@@ -10,7 +10,7 @@ public class CapitalMJDCapReductionBonus
 
     @Override
     public int getId() {
-        return  5683;
+        return 5683;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class CapitalMJDCapReductionBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

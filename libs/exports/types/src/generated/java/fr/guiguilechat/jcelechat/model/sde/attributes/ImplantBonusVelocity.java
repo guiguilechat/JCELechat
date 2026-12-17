@@ -13,7 +13,7 @@ public class ImplantBonusVelocity
 
     @Override
     public int getId() {
-        return  1076;
+        return 1076;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ImplantBonusVelocity
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

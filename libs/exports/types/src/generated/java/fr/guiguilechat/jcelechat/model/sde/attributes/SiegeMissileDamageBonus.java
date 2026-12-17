@@ -13,7 +13,7 @@ public class SiegeMissileDamageBonus
 
     @Override
     public int getId() {
-        return  2306;
+        return 2306;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SiegeMissileDamageBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

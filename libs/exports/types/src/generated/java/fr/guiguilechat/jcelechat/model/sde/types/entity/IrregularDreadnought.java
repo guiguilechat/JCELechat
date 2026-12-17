@@ -754,367 +754,367 @@ public class IrregularDreadnought
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  2645 :
+            case 2645:
             {
                 return behaviorsiegedisallowtetheringmodifier;
             }
-            case  2637 :
+            case 2637:
             {
                 return behaviorsiegedischarge;
             }
-            case  2636 :
+            case 2636:
             {
                 return behaviorsiegeduration;
             }
-            case  2642 :
+            case 2642:
             {
                 return behaviorsiegeecmresistancemodifier;
             }
-            case  2647 :
+            case 2647:
             {
                 return behaviorsiegelocallogisticsamountmodifier;
             }
-            case  2648 :
+            case 2648:
             {
                 return behaviorsiegelocallogisticsdurationmodifier;
             }
-            case  2646 :
+            case 2646:
             {
                 return behaviorsiegemassmodifier;
             }
-            case  2643 :
+            case 2643:
             {
                 return behaviorsiegemaxvelocitymodifier;
             }
-            case  2730 :
+            case 2730:
             {
                 return behaviorsiegemissiledamagemodifier;
             }
-            case  2639 :
+            case 2639:
             {
                 return behaviorsiegeremoteassistanceimpedancemodifier;
             }
-            case  6465 :
+            case 6465:
             {
                 return behaviorsiegeremotecapacitorimpedancemodifier;
             }
-            case  2638 :
+            case 2638:
             {
                 return behaviorsiegeremoterepairimpedancemodifier;
             }
-            case  2640 :
+            case 2640:
             {
                 return behaviorsiegesensordampenerresistancemodifier;
             }
-            case  2649 :
+            case 2649:
             {
                 return behaviorsiegeturretdamagemodifier;
             }
-            case  2644 :
+            case 2644:
             {
                 return behaviorsiegewarpscramblestatusmodifier;
             }
-            case  2641 :
+            case 2641:
             {
                 return behaviorsiegeweapondisruptionresistancemodifier;
             }
-            case  70 :
+            case 70:
             {
                 return agility;
             }
-            case  266 :
+            case 266:
             {
                 return armordamage;
             }
-            case  267 :
+            case 267:
             {
                 return armoremdamageresonance;
             }
-            case  268 :
+            case 268:
             {
                 return armorexplosivedamageresonance;
             }
-            case  265 :
+            case 265:
             {
                 return armorhp;
             }
-            case  269 :
+            case 269:
             {
                 return armorkineticdamageresonance;
             }
-            case  270 :
+            case 270:
             {
                 return armorthermaldamageresonance;
             }
-            case  482 :
+            case 482:
             {
                 return capacitorcapacity;
             }
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  18 :
+            case 18:
             {
                 return charge;
             }
-            case  3 :
+            case 3:
             {
                 return damage;
             }
-            case  64 :
+            case 64:
             {
                 return damagemultiplier;
             }
-            case  854 :
+            case 854:
             {
                 return disallowassistance;
             }
-            case  2260 :
+            case 2260:
             {
                 return doomsdayenergyneutamount;
             }
-            case  2259 :
+            case 2259:
             {
                 return doomsdayenergyneutradius;
             }
-            case  2609 :
+            case 2609:
             {
                 return doomsdayenergyneutresistanceid;
             }
-            case  2261 :
+            case 2261:
             {
                 return doomsdayenergyneutsignatureradius;
             }
-            case  114 :
+            case 114:
             {
                 return emdamage;
             }
-            case  113 :
+            case 113:
             {
                 return emdamageresonance;
             }
-            case  457 :
+            case 457:
             {
                 return entityequipmentmax;
             }
-            case  456 :
+            case 456:
             {
                 return entityequipmentmin;
             }
-            case  562 :
+            case 562:
             {
                 return entityfactionloss;
             }
-            case  481 :
+            case 481:
             {
                 return entitykillbounty;
             }
-            case  507 :
+            case 507:
             {
                 return entitymissiletypeid;
             }
-            case  563 :
+            case 563:
             {
                 return entitysecuritymaxgain;
             }
-            case  252 :
+            case 252:
             {
                 return entitysecuritystatuskillbonus;
             }
-            case  2009 :
+            case 2009:
             {
                 return entitysuperweaponduration;
             }
-            case  2010 :
+            case 2010:
             {
                 return entitysuperweaponemdamage;
             }
-            case  2013 :
+            case 2013:
             {
                 return entitysuperweaponexplosivedamage;
             }
-            case  2047 :
+            case 2047:
             {
                 return entitysuperweaponfalloff;
             }
-            case  2011 :
+            case 2011:
             {
                 return entitysuperweaponkineticdamage;
             }
-            case  2046 :
+            case 2046:
             {
                 return entitysuperweaponmaxrange;
             }
-            case  2049 :
+            case 2049:
             {
                 return entitysuperweaponoptimalsignatureradius;
             }
-            case  2012 :
+            case 2012:
             {
                 return entitysuperweaponthermaldamage;
             }
-            case  2048 :
+            case 2048:
             {
                 return entitysuperweapontrackingspeed;
             }
-            case  116 :
+            case 116:
             {
                 return explosivedamage;
             }
-            case  111 :
+            case 111:
             {
                 return explosivedamageresonance;
             }
-            case  158 :
+            case 158:
             {
                 return falloff;
             }
-            case  246 :
+            case 246:
             {
                 return gfxboosterid;
             }
-            case  2654 :
+            case 2654:
             {
                 return gfxturretcount;
             }
-            case  245 :
+            case 245:
             {
                 return gfxturretid;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  1785 :
+            case 1785:
             {
                 return iscapitalsize;
             }
-            case  117 :
+            case 117:
             {
                 return kineticdamage;
             }
-            case  109 :
+            case 109:
             {
                 return kineticdamageresonance;
             }
-            case  192 :
+            case 192:
             {
                 return maxlockedtargets;
             }
-            case  54 :
+            case 54:
             {
                 return maxrange;
             }
-            case  76 :
+            case 76:
             {
                 return maxtargetrange;
             }
-            case  37 :
+            case 37:
             {
                 return maxvelocity;
             }
-            case  212 :
+            case 212:
             {
                 return missiledamagemultiplier;
             }
-            case  506 :
+            case 506:
             {
                 return missilelaunchduration;
             }
-            case  2786 :
+            case 2786:
             {
                 return npcbehaviormaximumcombatorbitrange;
             }
-            case  620 :
+            case 620:
             {
                 return optimalsigradius;
             }
-            case  55 :
+            case 55:
             {
                 return rechargerate;
             }
-            case  6463 :
+            case 6463:
             {
                 return remotecapacitorimpedance;
             }
-            case  2116 :
+            case 2116:
             {
                 return remoterepairimpedance;
             }
-            case  211 :
+            case 211:
             {
                 return scangravimetricstrength;
             }
-            case  209 :
+            case 209:
             {
                 return scanladarstrength;
             }
-            case  210 :
+            case 210:
             {
                 return scanmagnetometricstrength;
             }
-            case  208 :
+            case 208:
             {
                 return scanradarstrength;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  263 :
+            case 263:
             {
                 return shieldcapacity;
             }
-            case  264 :
+            case 264:
             {
                 return shieldcharge;
             }
-            case  271 :
+            case 271:
             {
                 return shieldemdamageresonance;
             }
-            case  272 :
+            case 272:
             {
                 return shieldexplosivedamageresonance;
             }
-            case  273 :
+            case 273:
             {
                 return shieldkineticdamageresonance;
             }
-            case  479 :
+            case 479:
             {
                 return shieldrechargerate;
             }
-            case  274 :
+            case 274:
             {
                 return shieldthermaldamageresonance;
             }
-            case  484 :
+            case 484:
             {
                 return shielduniformity;
             }
-            case  552 :
+            case 552:
             {
                 return signatureradius;
             }
-            case  51 :
+            case 51:
             {
                 return speed;
             }
-            case  118 :
+            case 118:
             {
                 return thermaldamage;
             }
-            case  110 :
+            case 110:
             {
                 return thermaldamageresonance;
             }
-            case  160 :
+            case 160:
             {
                 return trackingspeed;
             }
-            case  600 :
+            case 600:
             {
                 return warpspeedmultiplier;
             }
@@ -1148,7 +1148,7 @@ public class IrregularDreadnought
 
         @Override
         public int getGroupId() {
-            return  1724;
+            return 1724;
         }
 
         @Override

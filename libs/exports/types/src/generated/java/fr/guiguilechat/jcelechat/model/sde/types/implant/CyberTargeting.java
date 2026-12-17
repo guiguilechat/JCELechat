@@ -62,19 +62,19 @@ public class CyberTargeting
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  331 :
+            case 331:
             {
                 return implantness;
             }
-            case  309 :
+            case 309:
             {
                 return maxtargetrangebonus;
             }
-            case  566 :
+            case 566:
             {
                 return scanresolutionbonus;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
@@ -108,7 +108,7 @@ public class CyberTargeting
 
         @Override
         public int getGroupId() {
-            return  1228;
+            return 1228;
         }
 
         @Override

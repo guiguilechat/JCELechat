@@ -13,7 +13,7 @@ public class ScanRadarStrengthModifier
 
     @Override
     public int getId() {
-        return  1565;
+        return 1565;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ScanRadarStrengthModifier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -10,7 +10,7 @@ public class ShipBonusCarrierA6
 
     @Override
     public int getId() {
-        return  6191;
+        return 6191;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ShipBonusCarrierA6
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

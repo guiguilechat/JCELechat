@@ -13,7 +13,7 @@ public class EntityCapacitorLevelModifierMedium
 
     @Override
     public int getId() {
-        return  1896;
+        return 1896;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityCapacitorLevelModifierMedium
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

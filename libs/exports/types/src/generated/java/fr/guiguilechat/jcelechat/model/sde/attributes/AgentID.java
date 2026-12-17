@@ -13,7 +13,7 @@ public class AgentID
 
     @Override
     public int getId() {
-        return  840;
+        return 840;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AgentID
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

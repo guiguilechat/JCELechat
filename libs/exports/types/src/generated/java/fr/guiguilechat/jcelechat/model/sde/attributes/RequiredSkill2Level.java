@@ -13,7 +13,7 @@ public class RequiredSkill2Level
 
     @Override
     public int getId() {
-        return  278;
+        return 278;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RequiredSkill2Level
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

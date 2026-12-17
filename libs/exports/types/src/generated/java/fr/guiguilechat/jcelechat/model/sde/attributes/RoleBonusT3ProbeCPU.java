@@ -13,7 +13,7 @@ public class RoleBonusT3ProbeCPU
 
     @Override
     public int getId() {
-        return  1989;
+        return 1989;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RoleBonusT3ProbeCPU
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

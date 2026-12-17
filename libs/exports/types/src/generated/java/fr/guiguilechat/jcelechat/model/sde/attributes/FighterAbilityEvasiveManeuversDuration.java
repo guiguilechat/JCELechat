@@ -13,7 +13,7 @@ public class FighterAbilityEvasiveManeuversDuration
 
     @Override
     public int getId() {
-        return  2123;
+        return 2123;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterAbilityEvasiveManeuversDuration
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

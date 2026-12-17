@@ -13,7 +13,7 @@ public class SiegeLauncherROFBonus
 
     @Override
     public int getId() {
-        return  2305;
+        return 2305;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SiegeLauncherROFBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

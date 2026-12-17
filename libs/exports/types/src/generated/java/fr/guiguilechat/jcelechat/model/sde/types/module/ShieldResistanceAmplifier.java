@@ -90,10 +90,10 @@ public class ShieldResistanceAmplifier
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -151,67 +151,67 @@ public class ShieldResistanceAmplifier
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6325 :
+            case 6325:
             {
                 return academyitem;
             }
-            case  72 :
+            case 72:
             {
                 return capacitybonus;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  984 :
+            case 984:
             {
                 return emdamageresistancebonus;
             }
-            case  6326 :
+            case 6326:
             {
                 return equivalentstandarditem;
             }
-            case  985 :
+            case 985:
             {
                 return explosivedamageresistancebonus;
             }
-            case  986 :
+            case 986:
             {
                 return kineticdamageresistancebonus;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  6313 :
+            case 6313:
             {
                 return rigsetcaldarinavymodule;
             }
-            case  6376 :
+            case 6376:
             {
                 return rigsetdominationangelmodule;
             }
-            case  6374 :
+            case 6374:
             {
                 return rigsetdreadguristasmodule;
             }
-            case  6315 :
+            case 6315:
             {
                 return rigsetminmatarfleetmodule;
             }
-            case  987 :
+            case 987:
             {
                 return thermaldamageresistancebonus;
             }
@@ -245,7 +245,7 @@ public class ShieldResistanceAmplifier
 
         @Override
         public int getGroupId() {
-            return  295;
+            return 295;
         }
 
         @Override

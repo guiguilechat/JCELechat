@@ -13,7 +13,7 @@ public class ProbesInGroup
 
     @Override
     public int getId() {
-        return  794;
+        return 794;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ProbesInGroup
 
     @Override
     public Number getDefaultValue() {
-        return  3.0;
+        return 3.0;
     }
 
     @Override

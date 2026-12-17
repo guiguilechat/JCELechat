@@ -240,107 +240,107 @@ public abstract class Drone
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  265 :
+            case 265:
             {
                 return armorhp;
             }
-            case  524 :
+            case 524:
             {
                 return armoruniformity;
             }
-            case  482 :
+            case 482:
             {
                 return capacitorcapacity;
             }
-            case  1272 :
+            case 1272:
             {
                 return dronebandwidthused;
             }
-            case  2189 :
+            case 2189:
             {
                 return fighterabilityantifightermissileresistance;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  192 :
+            case 192:
             {
                 return maxlockedtargets;
             }
-            case  37 :
+            case 37:
             {
                 return maxvelocity;
             }
-            case  154 :
+            case 154:
             {
                 return proximityrange;
             }
-            case  55 :
+            case 55:
             {
                 return rechargerate;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  184 :
+            case 184:
             {
                 return requiredskill3;
             }
-            case  279 :
+            case 279:
             {
                 return requiredskill3level;
             }
-            case  211 :
+            case 211:
             {
                 return scangravimetricstrength;
             }
-            case  209 :
+            case 209:
             {
                 return scanladarstrength;
             }
-            case  210 :
+            case 210:
             {
                 return scanmagnetometricstrength;
             }
-            case  208 :
+            case 208:
             {
                 return scanradarstrength;
             }
-            case  263 :
+            case 263:
             {
                 return shieldcapacity;
             }
-            case  479 :
+            case 479:
             {
                 return shieldrechargerate;
             }
-            case  484 :
+            case 484:
             {
                 return shielduniformity;
             }
-            case  552 :
+            case 552:
             {
                 return signatureradius;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
-            case  136 :
+            case 136:
             {
                 return uniformity;
             }
@@ -367,7 +367,7 @@ public abstract class Drone
 
         @Override
         public int getCategoryId() {
-            return  18;
+            return 18;
         }
 
         @Override

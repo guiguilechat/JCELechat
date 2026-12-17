@@ -18,7 +18,7 @@ public class LsovereigntyUpgrades
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261216T110833Z/sovereigntyUpgrades.jsonl";
+        return "https://sde.evetech.net/tranquility/20261217T111834Z/sovereigntyUpgrades.jsonl";
     }
 
     public SDECatalog datasource() {

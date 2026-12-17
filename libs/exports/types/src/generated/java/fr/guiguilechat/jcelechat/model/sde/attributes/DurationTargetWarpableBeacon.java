@@ -13,7 +13,7 @@ public class DurationTargetWarpableBeacon
 
     @Override
     public int getId() {
-        return  2745;
+        return 2745;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DurationTargetWarpableBeacon
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

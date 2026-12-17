@@ -401,159 +401,159 @@ public class Interdictor
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6364 :
+            case 6364:
             {
                 return basejumpbridgecapacitorcost;
             }
-            case  727 :
+            case 727:
             {
                 return destroyerrofpenality;
             }
-            case  1012 :
+            case 1012:
             {
                 return elitebonusinterdictors1;
             }
-            case  1013 :
+            case 1013:
             {
                 return elitebonusinterdictors2;
             }
-            case  1555 :
+            case 1555:
             {
                 return fwlpkill;
             }
-            case  1259 :
+            case 1259:
             {
                 return heatattenuationhi;
             }
-            case  1262 :
+            case 1262:
             {
                 return heatattenuationlow;
             }
-            case  1261 :
+            case 1261:
             {
                 return heatattenuationmed;
             }
-            case  14 :
+            case 14:
             {
                 return hislots;
             }
-            case  974 :
+            case 974:
             {
                 return hullemdamageresonance;
             }
-            case  975 :
+            case 975:
             {
                 return hullexplosivedamageresonance;
             }
-            case  976 :
+            case 976:
             {
                 return hullkineticdamageresonance;
             }
-            case  977 :
+            case 977:
             {
                 return hullthermaldamageresonance;
             }
-            case  12 :
+            case 12:
             {
                 return lowslots;
             }
-            case  124 :
+            case 124:
             {
                 return maincolor;
             }
-            case  661 :
+            case 661:
             {
                 return maxdirectionalvelocity;
             }
-            case  129 :
+            case 129:
             {
                 return maxpassengers;
             }
-            case  13 :
+            case 13:
             {
                 return medslots;
             }
-            case  662 :
+            case 662:
             {
                 return mintargetveldmgmultiplier;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  1137 :
+            case 1137:
             {
                 return rigslots;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  79 :
+            case 79:
             {
                 return scanspeed;
             }
-            case  1887 :
+            case 1887:
             {
                 return shipbonusad1;
             }
-            case  1888 :
+            case 1888:
             {
                 return shipbonusad2;
             }
-            case  734 :
+            case 734:
             {
                 return shipbonuscd1;
             }
-            case  735 :
+            case 735:
             {
                 return shipbonuscd2;
             }
-            case  738 :
+            case 738:
             {
                 return shipbonusgd1;
             }
-            case  739 :
+            case 739:
             {
                 return shipbonusgd2;
             }
-            case  729 :
+            case 729:
             {
                 return shipbonusmd1;
             }
-            case  740 :
+            case 740:
             {
                 return shipbonusmd2;
             }
-            case  2789 :
+            case 2789:
             {
                 return shiprolebonuswarpspeed;
             }
-            case  1768 :
+            case 1768:
             {
                 return typecolorscheme;
             }
-            case  1132 :
+            case 1132:
             {
                 return upgradecapacity;
             }
-            case  1154 :
+            case 1154:
             {
                 return upgradeslotsleft;
             }
@@ -587,7 +587,7 @@ public class Interdictor
 
         @Override
         public int getGroupId() {
-            return  541;
+            return 541;
         }
 
         @Override

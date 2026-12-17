@@ -13,7 +13,7 @@ public class BehaviorWarpScrambleStrength
 
     @Override
     public int getId() {
-        return  2509;
+        return 2509;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorWarpScrambleStrength
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

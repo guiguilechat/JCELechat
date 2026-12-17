@@ -13,7 +13,7 @@ public class MaxRangeHidden
 
     @Override
     public int getId() {
-        return  1317;
+        return 1317;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MaxRangeHidden
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class DisallowAgainstEwImmuneTarget
 
     @Override
     public int getId() {
-        return  1798;
+        return 1798;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DisallowAgainstEwImmuneTarget
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

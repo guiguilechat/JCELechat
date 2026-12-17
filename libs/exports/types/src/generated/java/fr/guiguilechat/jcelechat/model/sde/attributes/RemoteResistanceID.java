@@ -13,7 +13,7 @@ public class RemoteResistanceID
 
     @Override
     public int getId() {
-        return  2138;
+        return 2138;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RemoteResistanceID
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

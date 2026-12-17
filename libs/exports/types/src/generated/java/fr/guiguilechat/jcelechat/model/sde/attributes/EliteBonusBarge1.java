@@ -13,7 +13,7 @@ public class EliteBonusBarge1
 
     @Override
     public int getId() {
-        return  924;
+        return 924;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EliteBonusBarge1
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

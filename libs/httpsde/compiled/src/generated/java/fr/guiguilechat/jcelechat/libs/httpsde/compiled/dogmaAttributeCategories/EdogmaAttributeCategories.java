@@ -6,7 +6,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.categories.Ecategories;
 public class EdogmaAttributeCategories
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/dogmaAttributeCategories.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261217T111834Z/dogmaAttributeCategories.schema.json";
     /**
      * PK field
      */

@@ -13,7 +13,7 @@ public class MineralNeedResearchSpeed
 
     @Override
     public int getId() {
-        return  398;
+        return 398;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MineralNeedResearchSpeed
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

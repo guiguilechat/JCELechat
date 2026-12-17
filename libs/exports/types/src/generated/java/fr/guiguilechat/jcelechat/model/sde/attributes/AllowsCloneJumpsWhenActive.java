@@ -13,7 +13,7 @@ public class AllowsCloneJumpsWhenActive
 
     @Override
     public int getId() {
-        return  981;
+        return 981;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AllowsCloneJumpsWhenActive
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class FighterAbilityAttackMissileReductionFactor
 
     @Override
     public int getId() {
-        return  2231;
+        return 2231;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterAbilityAttackMissileReductionFactor
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

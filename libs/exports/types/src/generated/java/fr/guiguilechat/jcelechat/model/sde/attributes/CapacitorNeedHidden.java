@@ -13,7 +13,7 @@ public class CapacitorNeedHidden
 
     @Override
     public int getId() {
-        return  1319;
+        return 1319;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CapacitorNeedHidden
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

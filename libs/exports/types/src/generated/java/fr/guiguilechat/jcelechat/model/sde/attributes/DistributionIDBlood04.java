@@ -13,7 +13,7 @@ public class DistributionIDBlood04
 
     @Override
     public int getId() {
-        return  1708;
+        return 1708;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DistributionIDBlood04
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

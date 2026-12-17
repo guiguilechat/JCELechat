@@ -13,7 +13,7 @@ public class BehaviorWarpDisruptStrength
 
     @Override
     public int getId() {
-        return  2510;
+        return 2510;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorWarpDisruptStrength
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

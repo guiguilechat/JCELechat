@@ -32,7 +32,7 @@ public abstract class ColonyResources
 
         @Override
         public int getCategoryId() {
-            return  2143;
+            return 2143;
         }
 
         @Override

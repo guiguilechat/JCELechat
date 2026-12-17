@@ -325,10 +325,10 @@ public class Cruiser
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -581,251 +581,251 @@ public class Cruiser
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  5747 :
+            case 5747:
             {
                 return shipbonusmc3;
             }
-            case  6203 :
+            case 6203:
             {
                 return angelcartelprojectilereloadingspeed;
             }
-            case  6364 :
+            case 6364:
             {
                 return basejumpbridgecapacitorcost;
             }
-            case  1034 :
+            case 1034:
             {
                 return covertopsandreconopscloakmoduledelay;
             }
-            case  1219 :
+            case 1219:
             {
                 return dronearmordamageamountbonus;
             }
-            case  1220 :
+            case 1220:
             {
                 return droneshieldbonusbonus;
             }
-            case  1840 :
+            case 1840:
             {
                 return energytransferamountbonus;
             }
-            case  349 :
+            case 349:
             {
                 return falloffbonus;
             }
-            case  1555 :
+            case 1555:
             {
                 return fwlpkill;
             }
-            case  1259 :
+            case 1259:
             {
                 return heatattenuationhi;
             }
-            case  1262 :
+            case 1262:
             {
                 return heatattenuationlow;
             }
-            case  1261 :
+            case 1261:
             {
                 return heatattenuationmed;
             }
-            case  14 :
+            case 14:
             {
                 return hislots;
             }
-            case  974 :
+            case 974:
             {
                 return hullemdamageresonance;
             }
-            case  975 :
+            case 975:
             {
                 return hullexplosivedamageresonance;
             }
-            case  976 :
+            case 976:
             {
                 return hullkineticdamageresonance;
             }
-            case  977 :
+            case 977:
             {
                 return hullthermaldamageresonance;
             }
-            case  3322 :
+            case 3322:
             {
                 return isblackopsjumpconduitpassenger;
             }
-            case  3320 :
+            case 3320:
             {
                 return isblackopsjumpportalpassenger;
             }
-            case  12 :
+            case 12:
             {
                 return lowslots;
             }
-            case  124 :
+            case 124:
             {
                 return maincolor;
             }
-            case  661 :
+            case 661:
             {
                 return maxdirectionalvelocity;
             }
-            case  129 :
+            case 129:
             {
                 return maxpassengers;
             }
-            case  351 :
+            case 351:
             {
                 return maxrangebonus;
             }
-            case  769 :
+            case 769:
             {
                 return maxrangebonus2;
             }
-            case  13 :
+            case 13:
             {
                 return medslots;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  662 :
+            case 662:
             {
                 return mintargetveldmgmultiplier;
             }
-            case  1945 :
+            case 1945:
             {
                 return nosoverride;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  1137 :
+            case 1137:
             {
                 return rigslots;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  79 :
+            case 79:
             {
                 return scanspeed;
             }
-            case  478 :
+            case 478:
             {
                 return shipbonusac;
             }
-            case  656 :
+            case 656:
             {
                 return shipbonusac2;
             }
-            case  2070 :
+            case 2070:
             {
                 return shipbonusac3;
             }
-            case  487 :
+            case 487:
             {
                 return shipbonuscc;
             }
-            case  657 :
+            case 657:
             {
                 return shipbonuscc2;
             }
-            case  1535 :
+            case 1535:
             {
                 return shipbonuscc3;
             }
-            case  486 :
+            case 486:
             {
                 return shipbonusgc;
             }
-            case  658 :
+            case 658:
             {
                 return shipbonusgc2;
             }
-            case  2014 :
+            case 2014:
             {
                 return shipbonusgc3;
             }
-            case  489 :
+            case 489:
             {
                 return shipbonusmc;
             }
-            case  659 :
+            case 659:
             {
                 return shipbonusmc2;
             }
-            case  2764 :
+            case 2764:
             {
                 return shipbonuspc1;
             }
-            case  2765 :
+            case 2765:
             {
                 return shipbonuspc2;
             }
-            case  2298 :
+            case 2298:
             {
                 return shipbonusrole1;
             }
-            case  2299 :
+            case 2299:
             {
                 return shipbonusrole2;
             }
-            case  2300 :
+            case 2300:
             {
                 return shipbonusrole3;
             }
-            case  793 :
+            case 793:
             {
                 return shipbonusrole7;
             }
-            case  1688 :
+            case 1688:
             {
                 return shipbonusrole8;
             }
-            case  3043 :
+            case 3043:
             {
                 return shipbonusuc1;
             }
-            case  3044 :
+            case 3044:
             {
                 return shipbonusuc2;
             }
-            case  2789 :
+            case 2789:
             {
                 return shiprolebonuswarpspeed;
             }
-            case  1768 :
+            case 1768:
             {
                 return typecolorscheme;
             }
-            case  1132 :
+            case 1132:
             {
                 return upgradecapacity;
             }
-            case  1154 :
+            case 1154:
             {
                 return upgradeslotsleft;
             }
-            case  1918 :
+            case 1918:
             {
                 return virusstrengthbonus;
             }
@@ -859,7 +859,7 @@ public class Cruiser
 
         @Override
         public int getGroupId() {
-            return  26;
+            return 26;
         }
 
         @Override

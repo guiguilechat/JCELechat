@@ -10,7 +10,7 @@ public class GallenteIndustrialBonusMiningHoldCapacity
 
     @Override
     public int getId() {
-        return  3241;
+        return 3241;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class GallenteIndustrialBonusMiningHoldCapacity
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

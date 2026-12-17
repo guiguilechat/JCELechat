@@ -59,10 +59,10 @@ public class MiningUpgrade
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -118,43 +118,43 @@ public class MiningUpgrade
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  1082 :
+            case 1082:
             {
                 return cpupenaltypercent;
             }
-            case  780 :
+            case 780:
             {
                 return iceharvestcyclebonus;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  434 :
+            case 434:
             {
                 return miningamountbonus;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
@@ -188,7 +188,7 @@ public class MiningUpgrade
 
         @Override
         public int getGroupId() {
-            return  546;
+            return 546;
         }
 
         @Override

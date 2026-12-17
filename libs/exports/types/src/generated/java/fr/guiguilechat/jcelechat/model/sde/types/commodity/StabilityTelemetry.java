@@ -41,7 +41,7 @@ public class StabilityTelemetry
 
         @Override
         public int getGroupId() {
-            return  4900;
+            return 4900;
         }
 
         @Override

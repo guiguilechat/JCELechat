@@ -13,7 +13,7 @@ public class BehaviorWebifierDischarge
 
     @Override
     public int getId() {
-        return  2502;
+        return 2502;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorWebifierDischarge
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

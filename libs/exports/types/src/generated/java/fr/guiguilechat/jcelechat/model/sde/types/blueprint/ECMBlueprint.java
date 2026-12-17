@@ -44,11 +44,11 @@ public class ECMBlueprint
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1955 :
+            case 1955:
             {
                 return industryblueprintrank;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
@@ -82,7 +82,7 @@ public class ECMBlueprint
 
         @Override
         public int getGroupId() {
-            return  130;
+            return 130;
         }
 
         @Override

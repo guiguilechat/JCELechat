@@ -13,7 +13,7 @@ public class StructurePowerStateArmorPlatingMultiplier
 
     @Override
     public int getId() {
-        return  2805;
+        return 2805;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class StructurePowerStateArmorPlatingMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

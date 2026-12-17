@@ -13,7 +13,7 @@ public class ConduitJumpPassengerCount
 
     @Override
     public int getId() {
-        return  3133;
+        return 3133;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ConduitJumpPassengerCount
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

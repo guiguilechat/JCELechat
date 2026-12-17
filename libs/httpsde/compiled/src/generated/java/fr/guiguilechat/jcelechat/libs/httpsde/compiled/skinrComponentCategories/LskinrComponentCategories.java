@@ -18,7 +18,7 @@ public class LskinrComponentCategories
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261216T110833Z/skinrComponentCategories.jsonl";
+        return "https://sde.evetech.net/tranquility/20261217T111834Z/skinrComponentCategories.jsonl";
     }
 
     public SDECatalog datasource() {

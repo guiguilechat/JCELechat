@@ -13,7 +13,7 @@ public class MiningAmount
 
     @Override
     public int getId() {
-        return  77;
+        return 77;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MiningAmount
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

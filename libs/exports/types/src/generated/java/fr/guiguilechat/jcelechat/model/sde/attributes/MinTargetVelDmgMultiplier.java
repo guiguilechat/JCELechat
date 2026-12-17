@@ -13,7 +13,7 @@ public class MinTargetVelDmgMultiplier
 
     @Override
     public int getId() {
-        return  662;
+        return 662;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MinTargetVelDmgMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

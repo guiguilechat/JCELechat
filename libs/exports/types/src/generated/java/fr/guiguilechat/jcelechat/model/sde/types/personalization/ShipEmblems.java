@@ -41,7 +41,7 @@ public class ShipEmblems
 
         @Override
         public int getGroupId() {
-            return  4471;
+            return 4471;
         }
 
         @Override

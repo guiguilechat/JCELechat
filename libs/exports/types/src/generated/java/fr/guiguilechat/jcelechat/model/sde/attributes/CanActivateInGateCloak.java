@@ -13,7 +13,7 @@ public class CanActivateInGateCloak
 
     @Override
     public int getId() {
-        return  3123;
+        return 3123;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CanActivateInGateCloak
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

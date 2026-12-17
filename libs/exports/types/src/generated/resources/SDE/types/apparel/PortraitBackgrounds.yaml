@@ -175,3 +175,19 @@ types:
     portionSize: 1
     published: true
     volume: 1.0
+  99327:
+    id: 99327
+    marketGroup: 3846
+    mass: 0.5
+    name: LAD Foundry Background
+    portionSize: 1
+    published: true
+    volume: 0.1
+  99328:
+    id: 99328
+    marketGroup: 3846
+    mass: 0.5
+    name: Frozen Chaos Background
+    portionSize: 1
+    published: true
+    volume: 0.1

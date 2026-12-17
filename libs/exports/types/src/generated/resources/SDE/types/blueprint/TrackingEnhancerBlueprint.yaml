@@ -26,3 +26,10 @@ types:
     published: true
     techlevel: 1
     volume: 0.01
+  99055:
+    id: 99055
+    name: True Sansha Tracking Enhancer Blueprint
+    portionSize: 1
+    published: true
+    techlevel: 1
+    volume: 0.01

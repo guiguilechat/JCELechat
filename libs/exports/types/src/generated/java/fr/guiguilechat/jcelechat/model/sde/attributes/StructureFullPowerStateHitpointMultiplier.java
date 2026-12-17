@@ -13,7 +13,7 @@ public class StructureFullPowerStateHitpointMultiplier
 
     @Override
     public int getId() {
-        return  2743;
+        return 2743;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class StructureFullPowerStateHitpointMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

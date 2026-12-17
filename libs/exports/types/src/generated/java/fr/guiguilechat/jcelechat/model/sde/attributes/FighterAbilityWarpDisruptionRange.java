@@ -13,7 +13,7 @@ public class FighterAbilityWarpDisruptionRange
 
     @Override
     public int getId() {
-        return  2204;
+        return 2204;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterAbilityWarpDisruptionRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -34,7 +34,7 @@ public class MobileScanInhibitorBlueprint
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1955 :
+            case 1955:
             {
                 return industryblueprintrank;
             }
@@ -68,7 +68,7 @@ public class MobileScanInhibitorBlueprint
 
         @Override
         public int getGroupId() {
-            return  1293;
+            return 1293;
         }
 
         @Override

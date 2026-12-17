@@ -13,7 +13,7 @@ public class BaseArmorDamage
 
     @Override
     public int getId() {
-        return  613;
+        return 613;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BaseArmorDamage
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

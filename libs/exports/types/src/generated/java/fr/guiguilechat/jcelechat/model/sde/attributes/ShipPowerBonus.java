@@ -13,7 +13,7 @@ public class ShipPowerBonus
 
     @Override
     public int getId() {
-        return  334;
+        return 334;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShipPowerBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

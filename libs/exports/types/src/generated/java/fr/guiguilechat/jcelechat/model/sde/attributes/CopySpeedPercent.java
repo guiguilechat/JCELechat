@@ -13,7 +13,7 @@ public class CopySpeedPercent
 
     @Override
     public int getId() {
-        return  387;
+        return 387;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CopySpeedPercent
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

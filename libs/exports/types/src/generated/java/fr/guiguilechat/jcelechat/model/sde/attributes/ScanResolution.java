@@ -13,7 +13,7 @@ public class ScanResolution
 
     @Override
     public int getId() {
-        return  564;
+        return 564;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ScanResolution
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

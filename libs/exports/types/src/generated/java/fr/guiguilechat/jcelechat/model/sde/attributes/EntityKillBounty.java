@@ -13,7 +13,7 @@ public class EntityKillBounty
 
     @Override
     public int getId() {
-        return  481;
+        return 481;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityKillBounty
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

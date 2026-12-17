@@ -13,7 +13,7 @@ public class SensorStrengthBonusBonus
 
     @Override
     public int getId() {
-        return  2282;
+        return 2282;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SensorStrengthBonusBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

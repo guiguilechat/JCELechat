@@ -13,7 +13,7 @@ public class ShieldThermalDamageResonance
 
     @Override
     public int getId() {
-        return  274;
+        return 274;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShieldThermalDamageResonance
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

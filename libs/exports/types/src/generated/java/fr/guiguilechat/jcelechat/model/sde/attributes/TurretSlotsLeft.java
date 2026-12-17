@@ -13,7 +13,7 @@ public class TurretSlotsLeft
 
     @Override
     public int getId() {
-        return  102;
+        return 102;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class TurretSlotsLeft
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

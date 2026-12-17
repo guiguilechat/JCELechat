@@ -584,3 +584,56 @@ types:
     requiredskill1level: 4
     techlevel: 1
     volume: 20.0
+  98826:
+    capacitybonus: 550.0
+    cpu: 20.0
+    hp: 40.0
+    id: 98826
+    marketGroup: 605
+    metagroupid: 4
+    metalevelold: 8.0
+    name: True Sansha Small Shield Extender
+    portionSize: 1
+    power: 3
+    published: true
+    requiredskill1: 3425
+    requiredskill1level: 1
+    rigsettruesanshamodule: 1
+    techlevel: 1
+    volume: 5.0
+  98827:
+    capacitybonus: 1200.0
+    cpu: 28.0
+    hp: 40.0
+    id: 98827
+    marketGroup: 606
+    metagroupid: 4
+    metalevelold: 8.0
+    name: True Sansha Medium Shield Extender
+    portionSize: 1
+    power: 30
+    published: true
+    requiredskill1: 3425
+    requiredskill1level: 1
+    rigsettruesanshamodule: 1
+    signatureradiusadd: 3
+    techlevel: 1
+    volume: 10.0
+  98828:
+    capacitybonus: 2750.0
+    cpu: 40.0
+    hp: 40.0
+    id: 98828
+    marketGroup: 608
+    metagroupid: 4
+    metalevelold: 8.0
+    name: True Sansha Large Shield Extender
+    portionSize: 1
+    power: 155
+    published: true
+    requiredskill1: 3425
+    requiredskill1level: 1
+    rigsettruesanshamodule: 1
+    signatureradiusadd: 15
+    techlevel: 1
+    volume: 20.0

@@ -10,7 +10,7 @@ public class BoosterHackingVirusCoherenceModifier
 
     @Override
     public int getId() {
-        return  6092;
+        return 6092;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class BoosterHackingVirusCoherenceModifier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -41,7 +41,7 @@ public class VisualCustomization
 
         @Override
         public int getGroupId() {
-            return  367594;
+            return 367594;
         }
 
         @Override

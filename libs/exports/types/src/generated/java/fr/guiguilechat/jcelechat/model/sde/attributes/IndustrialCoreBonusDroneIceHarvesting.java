@@ -13,7 +13,7 @@ public class IndustrialCoreBonusDroneIceHarvesting
 
     @Override
     public int getId() {
-        return  2586;
+        return 2586;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class IndustrialCoreBonusDroneIceHarvesting
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

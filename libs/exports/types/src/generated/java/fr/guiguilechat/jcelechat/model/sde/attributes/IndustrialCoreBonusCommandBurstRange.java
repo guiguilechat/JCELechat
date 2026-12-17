@@ -13,7 +13,7 @@ public class IndustrialCoreBonusCommandBurstRange
 
     @Override
     public int getId() {
-        return  2588;
+        return 2588;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class IndustrialCoreBonusCommandBurstRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -181,75 +181,75 @@ public class CoreSubsystem
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1159 :
+            case 1159:
             {
                 return armorhpbonusadd;
             }
-            case  482 :
+            case 482:
             {
                 return capacitorcapacity;
             }
-            case  424 :
+            case 424:
             {
                 return cpuoutputbonus2;
             }
-            case  235 :
+            case 235:
             {
                 return maxlockedtargetsbonus;
             }
-            case  313 :
+            case 313:
             {
                 return powerengineeringoutputbonus;
             }
-            case  1431 :
+            case 1431:
             {
                 return subsystembonusamarrcore;
             }
-            case  1509 :
+            case 1509:
             {
                 return subsystembonusamarrcore2;
             }
-            case  2681 :
+            case 2681:
             {
                 return subsystembonusamarrcore3;
             }
-            case  1441 :
+            case 1441:
             {
                 return subsystembonuscaldaricore;
             }
-            case  1515 :
+            case 1515:
             {
                 return subsystembonuscaldaricore2;
             }
-            case  2683 :
+            case 2683:
             {
                 return subsystembonuscaldaricore3;
             }
-            case  1436 :
+            case 1436:
             {
                 return subsystembonusgallentecore;
             }
-            case  1519 :
+            case 1519:
             {
                 return subsystembonusgallentecore2;
             }
-            case  2685 :
+            case 2685:
             {
                 return subsystembonusgallentecore3;
             }
-            case  1446 :
+            case 1446:
             {
                 return subsystembonusminmatarcore;
             }
-            case  1525 :
+            case 1525:
             {
                 return subsystembonusminmatarcore2;
             }
-            case  2687 :
+            case 2687:
             {
                 return subsystembonusminmatarcore3;
             }
-            case  2665 :
+            case 2665:
             {
                 return subsystemenergyneutfittingreduction;
             }
@@ -283,7 +283,7 @@ public class CoreSubsystem
 
         @Override
         public int getGroupId() {
-            return  958;
+            return 958;
         }
 
         @Override

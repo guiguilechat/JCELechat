@@ -13,7 +13,7 @@ public class ImplantSetHalo
 
     @Override
     public int getId() {
-        return  863;
+        return 863;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ImplantSetHalo
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

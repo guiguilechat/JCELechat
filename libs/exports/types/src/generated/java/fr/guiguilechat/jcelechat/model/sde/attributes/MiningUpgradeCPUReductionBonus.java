@@ -13,7 +13,7 @@ public class MiningUpgradeCPUReductionBonus
 
     @Override
     public int getId() {
-        return  927;
+        return 927;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MiningUpgradeCPUReductionBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

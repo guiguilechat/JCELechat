@@ -13,7 +13,7 @@ public class ShipBonusTitanC5
 
     @Override
     public int getId() {
-        return  2423;
+        return 2423;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShipBonusTitanC5
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

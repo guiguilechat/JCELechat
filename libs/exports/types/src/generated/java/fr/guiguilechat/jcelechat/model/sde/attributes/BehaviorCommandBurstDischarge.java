@@ -10,7 +10,7 @@ public class BehaviorCommandBurstDischarge
 
     @Override
     public int getId() {
-        return  5972;
+        return 5972;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class BehaviorCommandBurstDischarge
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

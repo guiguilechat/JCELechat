@@ -47,12 +47,12 @@ public class Miscellaneous
     @DefaultIntValue(1)
     public int aspectratiowidth;
     /**
-     *  0: Mission/NPE Ore
-     *  1: Standard Ore/Ice
-     *  2: +5% Ore
-     *  3: +10% Ore
-     *  4: High Quality Ice or Extracted Ore
-     *  5: Jackpot Moon Ore
+     * 0: Mission/NPE Ore
+     * 1: Standard Ore/Ice
+     * 2: +5% Ore
+     * 3: +10% Ore
+     * 4: High Quality Ice or Extracted Ore
+     * 5: Jackpot Moon Ore
      */
     @HighIsGood(true)
     @Stackable(true)
@@ -120,47 +120,47 @@ public class Miscellaneous
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  5760 :
+            case 5760:
             {
                 return aspectratioheight;
             }
-            case  5759 :
+            case 5759:
             {
                 return aspectratiowidth;
             }
-            case  2699 :
+            case 2699:
             {
                 return asteroidmetalevel;
             }
-            case  1980 :
+            case 1980:
             {
                 return asteroidradiusgrowthfactor;
             }
-            case  1641 :
+            case 1641:
             {
                 return exporttaxmultiplier;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  6108 :
+            case 6108:
             {
                 return ignoreminingcrits;
             }
-            case  3236 :
+            case 3236:
             {
                 return ignoreminingwaste;
             }
-            case  1640 :
+            case 1640:
             {
                 return importtaxmultiplier;
             }
-            case  2711 :
+            case 2711:
             {
                 return orebasictype;
             }
-            case  2115 :
+            case 2115:
             {
                 return stasiswebifierresistance;
             }
@@ -194,7 +194,7 @@ public class Miscellaneous
 
         @Override
         public int getGroupId() {
-            return  314;
+            return 314;
         }
 
         @Override

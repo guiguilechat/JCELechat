@@ -142,59 +142,59 @@ public class RigDrones
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  39 :
+            case 39:
             {
                 return damagehp;
             }
-            case  292 :
+            case 292:
             {
                 return damagemultiplierbonus;
             }
-            case  432 :
+            case 432:
             {
                 return defendervelocitybonus;
             }
-            case  1138 :
+            case 1138:
             {
                 return drawback;
             }
-            case  591 :
+            case 591:
             {
                 return dronemaxvelocitybonus;
             }
-            case  459 :
+            case 459:
             {
                 return dronerangebonus;
             }
-            case  327 :
+            case 327:
             {
                 return hullhpbonus;
             }
-            case  434 :
+            case 434:
             {
                 return miningamountbonus;
             }
-            case  294 :
+            case 294:
             {
                 return rangeskillbonus;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  293 :
+            case 293:
             {
                 return rofbonus;
             }
-            case  1164 :
+            case 1164:
             {
                 return speedfactorbonus;
             }
-            case  1153 :
+            case 1153:
             {
                 return upgradecost;
             }
-            case  1619 :
+            case 1619:
             {
                 return webspeedfactorbonus;
             }
@@ -228,7 +228,7 @@ public class RigDrones
 
         @Override
         public int getGroupId() {
-            return  778;
+            return 778;
         }
 
         @Override

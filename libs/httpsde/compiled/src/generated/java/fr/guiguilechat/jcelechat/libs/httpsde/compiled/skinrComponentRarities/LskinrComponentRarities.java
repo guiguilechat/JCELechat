@@ -18,7 +18,7 @@ public class LskinrComponentRarities
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261216T110833Z/skinrComponentRarities.jsonl";
+        return "https://sde.evetech.net/tranquility/20261217T111834Z/skinrComponentRarities.jsonl";
     }
 
     public SDECatalog datasource() {

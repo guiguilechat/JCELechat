@@ -13,7 +13,7 @@ public class StructureRequiresDeedType
 
     @Override
     public int getId() {
-        return  3101;
+        return 3101;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class StructureRequiresDeedType
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

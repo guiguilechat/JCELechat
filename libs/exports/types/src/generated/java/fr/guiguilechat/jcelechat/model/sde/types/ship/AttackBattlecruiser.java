@@ -447,191 +447,191 @@ public class AttackBattlecruiser
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6055 :
+            case 6055:
             {
                 return anhingalargemissilecpufittingbonus;
             }
-            case  6054 :
+            case 6054:
             {
                 return anhingalargemissilepowerfittingbonus;
             }
-            case  6364 :
+            case 6364:
             {
                 return basejumpbridgecapacitorcost;
             }
-            case  6281 :
+            case 6281:
             {
                 return bclargelaunchercpu;
             }
-            case  6280 :
+            case 6280:
             {
                 return bclargelauncherpower;
             }
-            case  1787 :
+            case 1787:
             {
                 return bclargeturretcpu;
             }
-            case  1788 :
+            case 1788:
             {
                 return bclargeturretcap;
             }
-            case  1786 :
+            case 1786:
             {
                 return bclargeturretpower;
             }
-            case  1555 :
+            case 1555:
             {
                 return fwlpkill;
             }
-            case  1259 :
+            case 1259:
             {
                 return heatattenuationhi;
             }
-            case  1262 :
+            case 1262:
             {
                 return heatattenuationlow;
             }
-            case  1261 :
+            case 1261:
             {
                 return heatattenuationmed;
             }
-            case  14 :
+            case 14:
             {
                 return hislots;
             }
-            case  12 :
+            case 12:
             {
                 return lowslots;
             }
-            case  124 :
+            case 124:
             {
                 return maincolor;
             }
-            case  661 :
+            case 661:
             {
                 return maxdirectionalvelocity;
             }
-            case  129 :
+            case 129:
             {
                 return maxpassengers;
             }
-            case  13 :
+            case 13:
             {
                 return medslots;
             }
-            case  662 :
+            case 662:
             {
                 return mintargetveldmgmultiplier;
             }
-            case  1945 :
+            case 1945:
             {
                 return nosoverride;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  1137 :
+            case 1137:
             {
                 return rigslots;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  79 :
+            case 79:
             {
                 return scanspeed;
             }
-            case  795 :
+            case 795:
             {
                 return shipbonusabc1;
             }
-            case  1889 :
+            case 1889:
             {
                 return shipbonusabc2;
             }
-            case  5205 :
+            case 5205:
             {
                 return shipbonusabc3;
             }
-            case  743 :
+            case 743:
             {
                 return shipbonuscbc1;
             }
-            case  745 :
+            case 745:
             {
                 return shipbonuscbc2;
             }
-            case  5044 :
+            case 5044:
             {
                 return shipbonuscbc3;
             }
-            case  811 :
+            case 811:
             {
                 return shipbonusci2;
             }
-            case  747 :
+            case 747:
             {
                 return shipbonusgbc1;
             }
-            case  746 :
+            case 746:
             {
                 return shipbonusgbc2;
             }
-            case  5046 :
+            case 5046:
             {
                 return shipbonusgbc3;
             }
-            case  490 :
+            case 490:
             {
                 return shipbonusmb;
             }
-            case  748 :
+            case 748:
             {
                 return shipbonusmbc1;
             }
-            case  749 :
+            case 749:
             {
                 return shipbonusmbc2;
             }
-            case  5207 :
+            case 5207:
             {
                 return shipbonusmbc3;
             }
-            case  793 :
+            case 793:
             {
                 return shipbonusrole7;
             }
-            case  1985 :
+            case 1985:
             {
                 return stanceswitchtime;
             }
-            case  1768 :
+            case 1768:
             {
                 return typecolorscheme;
             }
-            case  1132 :
+            case 1132:
             {
                 return upgradecapacity;
             }
-            case  1154 :
+            case 1154:
             {
                 return upgradeslotsleft;
             }
@@ -665,7 +665,7 @@ public class AttackBattlecruiser
 
         @Override
         public int getGroupId() {
-            return  1201;
+            return 1201;
         }
 
         @Override

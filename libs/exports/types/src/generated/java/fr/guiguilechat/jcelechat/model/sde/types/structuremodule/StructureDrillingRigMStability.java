@@ -124,51 +124,51 @@ public class StructureDrillingRigMStability
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1300 :
+            case 1300:
             {
                 return canfitshipgroup03;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  1544 :
+            case 1544:
             {
                 return maxgroupfitted;
             }
-            case  2708 :
+            case 2708:
             {
                 return moonrigasteroiddecaybonus;
             }
-            case  2707 :
+            case 2707:
             {
                 return moonrigfracturedelaybonus;
             }
-            case  2709 :
+            case 2709:
             {
                 return moonrigspewradiusbonus;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  2334 :
+            case 2334:
             {
                 return structureitemvisualflag;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
-            case  1153 :
+            case 1153:
             {
                 return upgradecost;
             }
@@ -202,7 +202,7 @@ public class StructureDrillingRigMStability
 
         @Override
         public int getGroupId() {
-            return  1913;
+            return 1913;
         }
 
         @Override

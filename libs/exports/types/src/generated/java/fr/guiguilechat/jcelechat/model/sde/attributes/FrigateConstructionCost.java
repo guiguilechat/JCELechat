@@ -13,7 +13,7 @@ public class FrigateConstructionCost
 
     @Override
     public int getId() {
-        return  388;
+        return 388;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FrigateConstructionCost
 
     @Override
     public Number getDefaultValue() {
-        return  100.0;
+        return 100.0;
     }
 
     @Override

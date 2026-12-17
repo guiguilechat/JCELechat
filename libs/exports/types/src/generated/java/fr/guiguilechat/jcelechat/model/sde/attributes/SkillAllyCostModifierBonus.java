@@ -13,7 +13,7 @@ public class SkillAllyCostModifierBonus
 
     @Override
     public int getId() {
-        return  1821;
+        return 1821;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SkillAllyCostModifierBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

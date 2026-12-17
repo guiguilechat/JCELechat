@@ -211,95 +211,95 @@ public class StructureCitadelServiceModule
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1298 :
+            case 1298:
             {
                 return canfitshipgroup01;
             }
-            case  1299 :
+            case 1299:
             {
                 return canfitshipgroup02;
             }
-            case  1300 :
+            case 1300:
             {
                 return canfitshipgroup03;
             }
-            case  1302 :
+            case 1302:
             {
                 return canfitshiptype1;
             }
-            case  2488 :
+            case 2488:
             {
                 return canfitshiptype10;
             }
-            case  2758 :
+            case 2758:
             {
                 return canfitshiptype11;
             }
-            case  1303 :
+            case 1303:
             {
                 return canfitshiptype2;
             }
-            case  1304 :
+            case 1304:
             {
                 return canfitshiptype3;
             }
-            case  1305 :
+            case 1305:
             {
                 return canfitshiptype4;
             }
-            case  1944 :
+            case 1944:
             {
                 return canfitshiptype5;
             }
-            case  2103 :
+            case 2103:
             {
                 return canfitshiptype6;
             }
-            case  2463 :
+            case 2463:
             {
                 return canfitshiptype7;
             }
-            case  2486 :
+            case 2486:
             {
                 return canfitshiptype8;
             }
-            case  2487 :
+            case 2487:
             {
                 return canfitshiptype9;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  2431 :
+            case 2431:
             {
                 return maxtypefitted;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  2109 :
+            case 2109:
             {
                 return servicemodulefuelamount;
             }
-            case  2108 :
+            case 2108:
             {
                 return servicemodulefuelconsumptiongroup;
             }
-            case  2110 :
+            case 2110:
             {
                 return servicemodulefuelonlineamount;
             }
-            case  2804 :
+            case 2804:
             {
                 return servicemodulefullpowerstatearmorplatingmultiplier;
             }
-            case  2744 :
+            case 2744:
             {
                 return servicemodulefullpowerstatehitpointmultiplier;
             }
-            case  2334 :
+            case 2334:
             {
                 return structureitemvisualflag;
             }
@@ -333,7 +333,7 @@ public class StructureCitadelServiceModule
 
         @Override
         public int getGroupId() {
-            return  1321;
+            return 1321;
         }
 
         @Override

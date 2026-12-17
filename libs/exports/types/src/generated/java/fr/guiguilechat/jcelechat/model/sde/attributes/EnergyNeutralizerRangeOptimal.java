@@ -13,7 +13,7 @@ public class EnergyNeutralizerRangeOptimal
 
     @Override
     public int getId() {
-        return  98;
+        return 98;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EnergyNeutralizerRangeOptimal
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

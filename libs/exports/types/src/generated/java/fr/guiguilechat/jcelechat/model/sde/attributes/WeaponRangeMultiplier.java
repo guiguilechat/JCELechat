@@ -13,7 +13,7 @@ public class WeaponRangeMultiplier
 
     @Override
     public int getId() {
-        return  120;
+        return 120;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class WeaponRangeMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

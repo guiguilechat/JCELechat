@@ -10,7 +10,7 @@ public class DotMaxHPPercentagePerTick
 
     @Override
     public int getId() {
-        return  5737;
+        return 5737;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class DotMaxHPPercentagePerTick
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class BountyBonus
 
     @Override
     public int getId() {
-        return  625;
+        return 625;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BountyBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

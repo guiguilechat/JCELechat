@@ -148,63 +148,63 @@ public class InterdictionProbe
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  70 :
+            case 70:
             {
                 return agility;
             }
-            case  5599 :
+            case 5599:
             {
                 return allowinfullycorruptedlowsec;
             }
-            case  1074 :
+            case 1074:
             {
                 return disallowinempirespace;
             }
-            case  5561 :
+            case 5561:
             {
                 return disallowinhazardsystem;
             }
-            case  281 :
+            case 281:
             {
                 return explosiondelay;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  137 :
+            case 137:
             {
                 return launchergroup;
             }
-            case  37 :
+            case 37:
             {
                 return maxvelocity;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  552 :
+            case 552:
             {
                 return signatureradius;
             }
-            case  204 :
+            case 204:
             {
                 return speedmultiplier;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
-            case  103 :
+            case 103:
             {
                 return warpscramblerange;
             }
@@ -238,7 +238,7 @@ public class InterdictionProbe
 
         @Override
         public int getGroupId() {
-            return  548;
+            return 548;
         }
 
         @Override

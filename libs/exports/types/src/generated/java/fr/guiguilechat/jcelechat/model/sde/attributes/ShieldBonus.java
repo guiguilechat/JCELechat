@@ -13,7 +13,7 @@ public class ShieldBonus
 
     @Override
     public int getId() {
-        return  68;
+        return 68;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShieldBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

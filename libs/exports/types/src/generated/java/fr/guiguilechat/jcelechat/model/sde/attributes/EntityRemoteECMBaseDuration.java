@@ -13,7 +13,7 @@ public class EntityRemoteECMBaseDuration
 
     @Override
     public int getId() {
-        return  1661;
+        return 1661;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityRemoteECMBaseDuration
 
     @Override
     public Number getDefaultValue() {
-        return  300000.0;
+        return 300000.0;
     }
 
     @Override

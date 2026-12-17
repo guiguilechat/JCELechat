@@ -13,7 +13,7 @@ public class SignatureRadiusBonusPercent
 
     @Override
     public int getId() {
-        return  973;
+        return 973;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SignatureRadiusBonusPercent
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

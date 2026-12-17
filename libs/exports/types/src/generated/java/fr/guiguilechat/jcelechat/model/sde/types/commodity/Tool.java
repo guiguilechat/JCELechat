@@ -53,15 +53,15 @@ public class Tool
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  633 :
+            case 633:
             {
                 return metalevelold;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
@@ -95,7 +95,7 @@ public class Tool
 
         @Override
         public int getGroupId() {
-            return  332;
+            return 332;
         }
 
         @Override

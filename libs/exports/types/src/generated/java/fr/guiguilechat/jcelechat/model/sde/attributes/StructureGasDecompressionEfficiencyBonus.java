@@ -10,7 +10,7 @@ public class StructureGasDecompressionEfficiencyBonus
 
     @Override
     public int getId() {
-        return  3261;
+        return 3261;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class StructureGasDecompressionEfficiencyBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class ServiceModuleFuelOnlineAmount
 
     @Override
     public int getId() {
-        return  2110;
+        return 2110;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ServiceModuleFuelOnlineAmount
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

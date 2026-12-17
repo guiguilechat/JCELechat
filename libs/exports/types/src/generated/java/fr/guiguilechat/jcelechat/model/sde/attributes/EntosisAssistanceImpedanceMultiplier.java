@@ -13,7 +13,7 @@ public class EntosisAssistanceImpedanceMultiplier
 
     @Override
     public int getId() {
-        return  2754;
+        return 2754;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntosisAssistanceImpedanceMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

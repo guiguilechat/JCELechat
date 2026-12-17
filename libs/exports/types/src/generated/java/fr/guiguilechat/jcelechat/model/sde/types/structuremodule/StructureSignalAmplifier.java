@@ -125,51 +125,51 @@ public class StructureSignalAmplifier
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1298 :
+            case 1298:
             {
                 return canfitshipgroup01;
             }
-            case  1299 :
+            case 1299:
             {
                 return canfitshipgroup02;
             }
-            case  1300 :
+            case 1300:
             {
                 return canfitshipgroup03;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  235 :
+            case 235:
             {
                 return maxlockedtargetsbonus;
             }
-            case  309 :
+            case 309:
             {
                 return maxtargetrangebonus;
             }
-            case  633 :
+            case 633:
             {
                 return metalevelold;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  566 :
+            case 566:
             {
                 return scanresolutionbonus;
             }
-            case  2334 :
+            case 2334:
             {
                 return structureitemvisualflag;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
@@ -203,7 +203,7 @@ public class StructureSignalAmplifier
 
         @Override
         public int getGroupId() {
-            return  1535;
+            return 1535;
         }
 
         @Override

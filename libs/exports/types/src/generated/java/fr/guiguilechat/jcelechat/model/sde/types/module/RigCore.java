@@ -179,79 +179,79 @@ public class RigCore
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6325 :
+            case 6325:
             {
                 return academyitem;
             }
-            case  317 :
+            case 317:
             {
                 return capneedbonus;
             }
-            case  314 :
+            case 314:
             {
                 return caprechargebonus;
             }
-            case  1079 :
+            case 1079:
             {
                 return capacitorcapacitybonus;
             }
-            case  310 :
+            case 310:
             {
                 return cpuneedbonus;
             }
-            case  424 :
+            case 424:
             {
                 return cpuoutputbonus2;
             }
-            case  66 :
+            case 66:
             {
                 return durationbonus;
             }
-            case  6326 :
+            case 6326:
             {
                 return equivalentstandarditem;
             }
-            case  435 :
+            case 435:
             {
                 return maxgangmodules;
             }
-            case  434 :
+            case 434:
             {
                 return miningamountbonus;
             }
-            case  313 :
+            case 313:
             {
                 return powerengineeringoutputbonus;
             }
-            case  323 :
+            case 323:
             {
                 return powerneedbonus;
             }
-            case  829 :
+            case 829:
             {
                 return propulsionskillpropulsionstrengthbonus;
             }
-            case  294 :
+            case 294:
             {
                 return rangeskillbonus;
             }
-            case  338 :
+            case 338:
             {
                 return rechargeratebonus;
             }
-            case  806 :
+            case 806:
             {
                 return repairbonus;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  134 :
+            case 134:
             {
                 return shieldrechargeratemultiplier;
             }
-            case  1153 :
+            case 1153:
             {
                 return upgradecost;
             }
@@ -285,7 +285,7 @@ public class RigCore
 
         @Override
         public int getGroupId() {
-            return  781;
+            return 781;
         }
 
         @Override

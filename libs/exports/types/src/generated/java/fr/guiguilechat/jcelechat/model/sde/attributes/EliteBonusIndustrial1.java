@@ -13,7 +13,7 @@ public class EliteBonusIndustrial1
 
     @Override
     public int getId() {
-        return  807;
+        return 807;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EliteBonusIndustrial1
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

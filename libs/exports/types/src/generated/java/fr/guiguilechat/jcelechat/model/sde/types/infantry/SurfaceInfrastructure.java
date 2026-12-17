@@ -41,7 +41,7 @@ public class SurfaceInfrastructure
 
         @Override
         public int getGroupId() {
-            return  364204;
+            return 364204;
         }
 
         @Override

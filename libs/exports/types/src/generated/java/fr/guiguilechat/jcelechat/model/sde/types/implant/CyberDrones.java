@@ -110,43 +110,43 @@ public class CyberDrones
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  335 :
+            case 335:
             {
                 return armorhpbonus;
             }
-            case  39 :
+            case 39:
             {
                 return damagehp;
             }
-            case  292 :
+            case 292:
             {
                 return damagemultiplierbonus;
             }
-            case  591 :
+            case 591:
             {
                 return dronemaxvelocitybonus;
             }
-            case  327 :
+            case 327:
             {
                 return hullhpbonus;
             }
-            case  331 :
+            case 331:
             {
                 return implantness;
             }
-            case  2603 :
+            case 2603:
             {
                 return maxvelocitybonus;
             }
-            case  294 :
+            case 294:
             {
                 return rangeskillbonus;
             }
-            case  337 :
+            case 337:
             {
                 return shieldcapacitybonus;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
@@ -180,7 +180,7 @@ public class CyberDrones
 
         @Override
         public int getGroupId() {
-            return  739;
+            return 739;
         }
 
         @Override

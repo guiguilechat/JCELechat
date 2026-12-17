@@ -13,7 +13,7 @@ public class FighterSquadronOrbitRange
 
     @Override
     public int getId() {
-        return  2223;
+        return 2223;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterSquadronOrbitRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

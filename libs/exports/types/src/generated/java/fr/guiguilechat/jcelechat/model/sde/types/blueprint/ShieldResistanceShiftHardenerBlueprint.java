@@ -41,7 +41,7 @@ public class ShieldResistanceShiftHardenerBlueprint
 
         @Override
         public int getGroupId() {
-            return  1723;
+            return 1723;
         }
 
         @Override

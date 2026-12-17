@@ -392,3 +392,26 @@ types:
     published: true
     techlevel: 1
     volume: 0.01
+  98763:
+    id: 98763
+    industryblueprintrank: 6.0
+    name: Cryonic 10MN Afterburner Blueprint
+    portionSize: 1
+    published: true
+    techlevel: 1
+    volume: 0.01
+  98768:
+    id: 98768
+    industryblueprintrank: 9.0
+    name: Cryonic 100MN Afterburner Blueprint
+    portionSize: 1
+    published: true
+    techlevel: 1
+    volume: 0.01
+  99056:
+    id: 99056
+    name: True Sansha 100MN Afterburner Blueprint
+    portionSize: 1
+    published: true
+    techlevel: 1
+    volume: 0.01

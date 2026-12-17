@@ -703,347 +703,347 @@ public class SiegeModule
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  2253 :
+            case 2253:
             {
                 return ecmresistance;
             }
-            case  1350 :
+            case 1350:
             {
                 return activationblockedstrenght;
             }
-            case  895 :
+            case 895:
             {
                 return armordamageamountbonus;
             }
-            case  267 :
+            case 267:
             {
                 return armoremdamageresonance;
             }
-            case  268 :
+            case 268:
             {
                 return armorexplosivedamageresonance;
             }
-            case  269 :
+            case 269:
             {
                 return armorkineticdamageresonance;
             }
-            case  270 :
+            case 270:
             {
                 return armorthermaldamageresonance;
             }
-            case  3108 :
+            case 3108:
             {
                 return bastionmissilerofbonus;
             }
-            case  5964 :
+            case 5964:
             {
                 return bastionmodearmorrepaircapdurationbonus;
             }
-            case  6187 :
+            case 6187:
             {
                 return bastionmodeshieldboostercapdurationbonus;
             }
-            case  3109 :
+            case 3109:
             {
                 return bastionturretrofbonus;
             }
-            case  1298 :
+            case 1298:
             {
                 return canfitshipgroup01;
             }
-            case  1299 :
+            case 1299:
             {
                 return canfitshipgroup02;
             }
-            case  1302 :
+            case 1302:
             {
                 return canfitshiptype1;
             }
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  1238 :
+            case 1238:
             {
                 return commandbonuseffectiveadd;
             }
-            case  714 :
+            case 714:
             {
                 return consumptionquantity;
             }
-            case  713 :
+            case 713:
             {
                 return consumptiontype;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  1934 :
+            case 1934:
             {
                 return deactivateifoffensive;
             }
-            case  1245 :
+            case 1245:
             {
                 return disallowactivateonwarp;
             }
-            case  2354 :
+            case 2354:
             {
                 return disallowdocking;
             }
-            case  906 :
+            case 906:
             {
                 return disallowearlydeactivation;
             }
-            case  2343 :
+            case 2343:
             {
                 return disallowtethering;
             }
-            case  1255 :
+            case 1255:
             {
                 return dronedamagebonus;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  1190 :
+            case 1190:
             {
                 return ewcapacitorneedbonus;
             }
-            case  349 :
+            case 349:
             {
                 return falloffbonus;
             }
-            case  974 :
+            case 974:
             {
                 return hullemdamageresonance;
             }
-            case  975 :
+            case 975:
             {
                 return hullexplosivedamageresonance;
             }
-            case  976 :
+            case 976:
             {
                 return hullkineticdamageresonance;
             }
-            case  977 :
+            case 977:
             {
                 return hullthermaldamageresonance;
             }
-            case  2588 :
+            case 2588:
             {
                 return industrialcorebonuscommandburstrange;
             }
-            case  2583 :
+            case 2583:
             {
                 return industrialcorebonusdronedamagehp;
             }
-            case  2586 :
+            case 2586:
             {
                 return industrialcorebonusdroneiceharvesting;
             }
-            case  2585 :
+            case 2585:
             {
                 return industrialcorebonusdronemining;
             }
-            case  2584 :
+            case 2584:
             {
                 return industrialcorebonusdronevelocity;
             }
-            case  2587 :
+            case 2587:
             {
                 return industrialcorebonusminingburststrength;
             }
-            case  2607 :
+            case 2607:
             {
                 return industrialcorelocallogisticsamountbonus;
             }
-            case  2606 :
+            case 2606:
             {
                 return industrialcorelocallogisticsdurationbonus;
             }
-            case  2605 :
+            case 2605:
             {
                 return industrialcoreremotelogisticsdurationbonus;
             }
-            case  2604 :
+            case 2604:
             {
                 return industrialcoreremotelogisticsrangebonus;
             }
-            case  763 :
+            case 763:
             {
                 return maxgroupactive;
             }
-            case  1544 :
+            case 1544:
             {
                 return maxgroupfitted;
             }
-            case  235 :
+            case 235:
             {
                 return maxlockedtargetsbonus;
             }
-            case  351 :
+            case 351:
             {
                 return maxrangebonus;
             }
-            case  547 :
+            case 547:
             {
                 return missilevelocitybonus;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  2352 :
+            case 2352:
             {
                 return remoteassistanceimpedancebonus;
             }
-            case  6464 :
+            case 6464:
             {
                 return remotecapacitorimpedancebonus;
             }
-            case  2342 :
+            case 2342:
             {
                 return remoterepairimpedancebonus;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  6312 :
+            case 6312:
             {
                 return rigsetamarrnavymodule;
             }
-            case  6313 :
+            case 6313:
             {
                 return rigsetcaldarinavymodule;
             }
-            case  6314 :
+            case 6314:
             {
                 return rigsetgallentenavymodule;
             }
-            case  6315 :
+            case 6315:
             {
                 return rigsetminmatarfleetmodule;
             }
-            case  1027 :
+            case 1027:
             {
                 return scangravimetricstrengthpercent;
             }
-            case  1028 :
+            case 1028:
             {
                 return scanladarstrengthpercent;
             }
-            case  1029 :
+            case 1029:
             {
                 return scanmagnetometricstrengthpercent;
             }
-            case  1030 :
+            case 1030:
             {
                 return scanradarstrengthpercent;
             }
-            case  565 :
+            case 565:
             {
                 return scanresolutionmultiplier;
             }
-            case  2351 :
+            case 2351:
             {
                 return sensordampenerresistancebonus;
             }
-            case  548 :
+            case 548:
             {
                 return shieldboostmultiplier;
             }
-            case  271 :
+            case 271:
             {
                 return shieldemdamageresonance;
             }
-            case  272 :
+            case 272:
             {
                 return shieldexplosivedamageresonance;
             }
-            case  273 :
+            case 273:
             {
                 return shieldkineticdamageresonance;
             }
-            case  274 :
+            case 274:
             {
                 return shieldthermaldamageresonance;
             }
-            case  2821 :
+            case 2821:
             {
                 return siegehawmissilerofbonus;
             }
-            case  2305 :
+            case 2305:
             {
                 return siegelauncherrofbonus;
             }
-            case  2347 :
+            case 2347:
             {
                 return siegelocallogisticsamountbonus;
             }
-            case  2346 :
+            case 2346:
             {
                 return siegelocallogisticsdurationbonus;
             }
-            case  1471 :
+            case 1471:
             {
                 return siegemassmultiplier;
             }
-            case  2306 :
+            case 2306:
             {
                 return siegemissiledamagebonus;
             }
-            case  852 :
+            case 852:
             {
                 return siegemodewarpstatus;
             }
-            case  2345 :
+            case 2345:
             {
                 return siegeremotelogisticsamountbonus;
             }
-            case  2344 :
+            case 2344:
             {
                 return siegeremotelogisticsdurationbonus;
             }
-            case  2348 :
+            case 2348:
             {
                 return siegeremotelogisticsrangebonus;
             }
-            case  2304 :
+            case 2304:
             {
                 return siegetorpedovelocitybonus;
             }
-            case  2307 :
+            case 2307:
             {
                 return siegeturretdamagebonus;
             }
-            case  80 :
+            case 80:
             {
                 return speedbonus;
             }
-            case  20 :
+            case 20:
             {
                 return speedfactor;
             }
-            case  2266 :
+            case 2266:
             {
                 return speedfactorfloor;
             }
-            case  2353 :
+            case 2353:
             {
                 return weapondisruptionresistancebonus;
             }
@@ -1077,7 +1077,7 @@ public class SiegeModule
 
         @Override
         public int getGroupId() {
-            return  515;
+            return 515;
         }
 
         @Override

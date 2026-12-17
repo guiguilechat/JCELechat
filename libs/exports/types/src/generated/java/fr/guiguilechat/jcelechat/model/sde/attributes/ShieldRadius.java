@@ -13,7 +13,7 @@ public class ShieldRadius
 
     @Override
     public int getId() {
-        return  680;
+        return 680;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShieldRadius
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -10,7 +10,7 @@ public class BehaviorSiegeRemoteCapacitorImpedanceModifier
 
     @Override
     public int getId() {
-        return  6465;
+        return 6465;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class BehaviorSiegeRemoteCapacitorImpedanceModifier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class CanFitShipGroup07
 
     @Override
     public int getId() {
-        return  1880;
+        return 1880;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CanFitShipGroup07
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

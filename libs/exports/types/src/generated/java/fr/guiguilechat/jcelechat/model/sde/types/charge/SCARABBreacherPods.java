@@ -204,95 +204,95 @@ public class SCARABBreacherPods
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  70 :
+            case 70:
             {
                 return agility;
             }
-            case  644 :
+            case 644:
             {
                 return aimedlaunch;
             }
-            case  122 :
+            case 122:
             {
                 return armorpiercingchance;
             }
-            case  613 :
+            case 613:
             {
                 return basearmordamage;
             }
-            case  612 :
+            case 612:
             {
                 return baseshielddamage;
             }
-            case  128 :
+            case 128:
             {
                 return chargesize;
             }
-            case  108 :
+            case 108:
             {
                 return detonationrange;
             }
-            case  5735 :
+            case 5735:
             {
                 return dotduration;
             }
-            case  5736 :
+            case 5736:
             {
                 return dotmaxdamagepertick;
             }
-            case  5737 :
+            case 5737:
             {
                 return dotmaxhppercentagepertick;
             }
-            case  113 :
+            case 113:
             {
                 return emdamageresonance;
             }
-            case  281 :
+            case 281:
             {
                 return explosiondelay;
             }
-            case  111 :
+            case 111:
             {
                 return explosivedamageresonance;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  109 :
+            case 109:
             {
                 return kineticdamageresonance;
             }
-            case  137 :
+            case 137:
             {
                 return launchergroup;
             }
-            case  37 :
+            case 37:
             {
                 return maxvelocity;
             }
-            case  633 :
+            case 633:
             {
                 return metalevelold;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
-            case  110 :
+            case 110:
             {
                 return thermaldamageresonance;
             }
@@ -326,7 +326,7 @@ public class SCARABBreacherPods
 
         @Override
         public int getGroupId() {
-            return  4808;
+            return 4808;
         }
 
         @Override

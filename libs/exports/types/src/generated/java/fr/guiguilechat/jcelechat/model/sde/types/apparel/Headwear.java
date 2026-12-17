@@ -24,9 +24,9 @@ public class Headwear
     /**
      * Used to describe what sex a given item is meant for.
      * 
-     *  1 = Male,
-     *  2 = Unisex,
-     *  3 = Female
+     * 1 = Male,
+     * 2 = Unisex,
+     * 3 = Female
      */
     @HighIsGood(true)
     @Stackable(true)
@@ -38,7 +38,7 @@ public class Headwear
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1773 :
+            case 1773:
             {
                 return gender;
             }
@@ -72,7 +72,7 @@ public class Headwear
 
         @Override
         public int getGroupId() {
-            return  1092;
+            return 1092;
         }
 
         @Override

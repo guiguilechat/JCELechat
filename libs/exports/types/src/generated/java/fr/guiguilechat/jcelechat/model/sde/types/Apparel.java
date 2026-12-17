@@ -42,7 +42,7 @@ public abstract class Apparel
 
         @Override
         public int getCategoryId() {
-            return  30;
+            return 30;
         }
 
         @Override

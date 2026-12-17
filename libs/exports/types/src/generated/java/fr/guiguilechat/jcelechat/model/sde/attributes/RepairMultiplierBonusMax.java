@@ -13,7 +13,7 @@ public class RepairMultiplierBonusMax
 
     @Override
     public int getId() {
-        return  2797;
+        return 2797;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RepairMultiplierBonusMax
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

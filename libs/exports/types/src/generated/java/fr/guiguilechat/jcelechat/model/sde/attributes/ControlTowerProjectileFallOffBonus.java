@@ -13,7 +13,7 @@ public class ControlTowerProjectileFallOffBonus
 
     @Override
     public int getId() {
-        return  753;
+        return 753;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ControlTowerProjectileFallOffBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

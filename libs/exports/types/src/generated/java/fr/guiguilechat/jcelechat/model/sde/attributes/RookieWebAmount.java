@@ -13,7 +13,7 @@ public class RookieWebAmount
 
     @Override
     public int getId() {
-        return  1861;
+        return 1861;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RookieWebAmount
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

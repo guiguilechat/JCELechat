@@ -41,7 +41,7 @@ public class InfantryColorSkin
 
         @Override
         public int getGroupId() {
-            return  368726;
+            return 368726;
         }
 
         @Override

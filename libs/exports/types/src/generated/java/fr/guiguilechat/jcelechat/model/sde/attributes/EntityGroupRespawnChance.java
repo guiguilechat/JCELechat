@@ -13,7 +13,7 @@ public class EntityGroupRespawnChance
 
     @Override
     public int getId() {
-        return  640;
+        return 640;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityGroupRespawnChance
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

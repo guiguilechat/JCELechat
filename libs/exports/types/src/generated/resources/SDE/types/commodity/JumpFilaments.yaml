@@ -68,114 +68,6 @@ types:
     portionSize: 1
     published: true
     volume: 0.1
-  90697:
-    filamentdescriptionmessageid: 554517
-    filamentspooluptimeseconds: 45
-    id: 90697
-    marketGroup: 1663
-    mjdshipjumpcap: 10
-    mjfgradius: 6000
-    name: CPD-10N Nullsec Ice Storm Filament
-    portionSize: 1
-    price: 1000.0
-    published: true
-    volume: 0.1
-  90698:
-    filamentdescriptionmessageid: 554516
-    filamentspooluptimeseconds: 30
-    id: 90698
-    marketGroup: 1663
-    mjdshipjumpcap: 5
-    mjfgradius: 6000
-    name: CMT-05N Nullsec Ice Storm Filament
-    portionSize: 1
-    price: 1000.0
-    published: true
-    volume: 0.1
-  90699:
-    filamentdescriptionmessageid: 554519
-    filamentspooluptimeseconds: 30
-    id: 90699
-    marketGroup: 1663
-    mjdshipjumpcap: 5
-    mjfgradius: 6000
-    name: BLTZN-05L Lowsec Ice Storm Filament
-    portionSize: 1
-    price: 1000.0
-    published: true
-    volume: 0.1
-  90700:
-    filamentdescriptionmessageid: 554515
-    filamentspooluptimeseconds: 15
-    id: 90700
-    marketGroup: 1663
-    mjdshipjumpcap: 1
-    mjfgradius: 6000
-    name: VXN-01N Nullsec Ice Storm Filament
-    portionSize: 1
-    price: 1000.0
-    published: true
-    volume: 0.1
-  90701:
-    filamentdescriptionmessageid: 554520
-    filamentspooluptimeseconds: 45
-    id: 90701
-    marketGroup: 1663
-    mjdshipjumpcap: 10
-    mjfgradius: 6000
-    name: RDLF-10L Lowsec Ice Storm Filament
-    portionSize: 1
-    price: 1000.0
-    published: true
-    volume: 0.1
-  90702:
-    filamentdescriptionmessageid: 554514
-    filamentspooluptimeseconds: 45
-    id: 90702
-    marketGroup: 1663
-    mjdshipjumpcap: 10
-    mjfgradius: 6000
-    name: PRNCR-10H Highsec Ice Storm Filament
-    portionSize: 1
-    price: 1000.0
-    published: true
-    volume: 0.1
-  90703:
-    filamentdescriptionmessageid: 554512
-    filamentspooluptimeseconds: 15
-    id: 90703
-    marketGroup: 1663
-    mjdshipjumpcap: 1
-    mjfgradius: 6000
-    name: DSHR-01H Highsec Ice Storm Filament
-    portionSize: 1
-    price: 1000.0
-    published: true
-    volume: 0.1
-  90704:
-    filamentdescriptionmessageid: 554518
-    filamentspooluptimeseconds: 15
-    id: 90704
-    marketGroup: 1663
-    mjdshipjumpcap: 1
-    mjfgradius: 6000
-    name: DNNR-01L Lowsec Ice Storm Filament
-    portionSize: 1
-    price: 1000.0
-    published: true
-    volume: 0.1
-  90705:
-    filamentdescriptionmessageid: 554513
-    filamentspooluptimeseconds: 30
-    id: 90705
-    marketGroup: 1663
-    mjdshipjumpcap: 5
-    mjfgradius: 6000
-    name: DNCR-05H Highsec Ice Storm Filament
-    portionSize: 1
-    price: 1000.0
-    published: true
-    volume: 0.1
   95274:
     filamentcharacteragelimit: 840
     filamentcharactersplimit: 2000000
@@ -188,5 +80,113 @@ types:
     mjfgradius: 6000
     name: Exordium Filament
     portionSize: 1
+    published: true
+    volume: 0.1
+  98256:
+    filamentdescriptionmessageid: 554517
+    filamentspooluptimeseconds: 45
+    id: 98256
+    marketGroup: 3841
+    mjdshipjumpcap: 10
+    mjfgradius: 6000
+    name: CPD-10N Nullsec Ice Storm Filament
+    portionSize: 1
+    price: 1000.0
+    published: true
+    volume: 0.1
+  98257:
+    filamentdescriptionmessageid: 554516
+    filamentspooluptimeseconds: 30
+    id: 98257
+    marketGroup: 3841
+    mjdshipjumpcap: 5
+    mjfgradius: 6000
+    name: CMT-05N Nullsec Ice Storm Filament
+    portionSize: 1
+    price: 1000.0
+    published: true
+    volume: 0.1
+  98258:
+    filamentdescriptionmessageid: 554519
+    filamentspooluptimeseconds: 30
+    id: 98258
+    marketGroup: 3841
+    mjdshipjumpcap: 5
+    mjfgradius: 6000
+    name: BLTZN-05L Lowsec Ice Storm Filament
+    portionSize: 1
+    price: 1000.0
+    published: true
+    volume: 0.1
+  98259:
+    filamentdescriptionmessageid: 554515
+    filamentspooluptimeseconds: 15
+    id: 98259
+    marketGroup: 3841
+    mjdshipjumpcap: 1
+    mjfgradius: 6000
+    name: VXN-01N Nullsec Ice Storm Filament
+    portionSize: 1
+    price: 1000.0
+    published: true
+    volume: 0.1
+  98260:
+    filamentdescriptionmessageid: 554520
+    filamentspooluptimeseconds: 45
+    id: 98260
+    marketGroup: 3841
+    mjdshipjumpcap: 10
+    mjfgradius: 6000
+    name: RDLF-10L Lowsec Ice Storm Filament
+    portionSize: 1
+    price: 1000.0
+    published: true
+    volume: 0.1
+  98261:
+    filamentdescriptionmessageid: 554514
+    filamentspooluptimeseconds: 45
+    id: 98261
+    marketGroup: 3841
+    mjdshipjumpcap: 10
+    mjfgradius: 6000
+    name: PRNCR-10H Highsec Ice Storm Filament
+    portionSize: 1
+    price: 1000.0
+    published: true
+    volume: 0.1
+  98262:
+    filamentdescriptionmessageid: 554512
+    filamentspooluptimeseconds: 15
+    id: 98262
+    marketGroup: 3841
+    mjdshipjumpcap: 1
+    mjfgradius: 6000
+    name: DSHR-01H Highsec Ice Storm Filament
+    portionSize: 1
+    price: 1000.0
+    published: true
+    volume: 0.1
+  98263:
+    filamentdescriptionmessageid: 554518
+    filamentspooluptimeseconds: 15
+    id: 98263
+    marketGroup: 3841
+    mjdshipjumpcap: 1
+    mjfgradius: 6000
+    name: DNNR-01L Lowsec Ice Storm Filament
+    portionSize: 1
+    price: 1000.0
+    published: true
+    volume: 0.1
+  98264:
+    filamentdescriptionmessageid: 554513
+    filamentspooluptimeseconds: 30
+    id: 98264
+    marketGroup: 3841
+    mjdshipjumpcap: 5
+    mjfgradius: 6000
+    name: DNCR-05H Highsec Ice Storm Filament
+    portionSize: 1
+    price: 1000.0
     published: true
     volume: 0.1

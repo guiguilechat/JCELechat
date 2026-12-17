@@ -13,7 +13,7 @@ public class BoosterMaxVelocityPenalty
 
     @Override
     public int getId() {
-        return  1151;
+        return 1151;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BoosterMaxVelocityPenalty
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

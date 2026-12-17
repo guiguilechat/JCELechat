@@ -10,7 +10,7 @@ public class BombDamageResistance
 
     @Override
     public int getId() {
-        return  6185;
+        return 6185;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class BombDamageResistance
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

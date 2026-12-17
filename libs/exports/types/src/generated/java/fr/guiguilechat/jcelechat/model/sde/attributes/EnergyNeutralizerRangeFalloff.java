@@ -13,7 +13,7 @@ public class EnergyNeutralizerRangeFalloff
 
     @Override
     public int getId() {
-        return  2452;
+        return 2452;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EnergyNeutralizerRangeFalloff
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

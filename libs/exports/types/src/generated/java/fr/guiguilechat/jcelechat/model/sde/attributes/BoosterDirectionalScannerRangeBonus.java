@@ -10,7 +10,7 @@ public class BoosterDirectionalScannerRangeBonus
 
     @Override
     public int getId() {
-        return  6497;
+        return 6497;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class BoosterDirectionalScannerRangeBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

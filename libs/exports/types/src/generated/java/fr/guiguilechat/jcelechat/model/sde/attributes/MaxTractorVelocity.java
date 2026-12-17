@@ -13,7 +13,7 @@ public class MaxTractorVelocity
 
     @Override
     public int getId() {
-        return  1045;
+        return 1045;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MaxTractorVelocity
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

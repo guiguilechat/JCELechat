@@ -35,7 +35,7 @@ public abstract class Abstrct
 
         @Override
         public int getCategoryId() {
-            return  29;
+            return 29;
         }
 
         @Override

@@ -13,7 +13,7 @@ public class EntityCapacitorLevelModifierLarge
 
     @Override
     public int getId() {
-        return  1897;
+        return 1897;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityCapacitorLevelModifierLarge
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

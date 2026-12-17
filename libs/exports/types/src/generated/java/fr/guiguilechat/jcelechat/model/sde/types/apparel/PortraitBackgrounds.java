@@ -41,7 +41,7 @@ public class PortraitBackgrounds
 
         @Override
         public int getGroupId() {
-            return  5082;
+            return 5082;
         }
 
         @Override

@@ -13,7 +13,7 @@ public class ReinforcementDuration
 
     @Override
     public int getId() {
-        return  1612;
+        return 1612;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ReinforcementDuration
 
     @Override
     public Number getDefaultValue() {
-        return  172800.0;
+        return 172800.0;
     }
 
     @Override

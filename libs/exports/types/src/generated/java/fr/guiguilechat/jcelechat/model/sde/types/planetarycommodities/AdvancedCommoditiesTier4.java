@@ -45,7 +45,7 @@ public class AdvancedCommoditiesTier4
 
         @Override
         public int getGroupId() {
-            return  1041;
+            return 1041;
         }
 
         @Override

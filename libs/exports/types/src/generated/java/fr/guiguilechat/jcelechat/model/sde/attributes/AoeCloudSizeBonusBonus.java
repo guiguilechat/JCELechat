@@ -13,7 +13,7 @@ public class AoeCloudSizeBonusBonus
 
     @Override
     public int getId() {
-        return  2023;
+        return 2023;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AoeCloudSizeBonusBonus
 
     @Override
     public Number getDefaultValue() {
-        return  1399.0;
+        return 1399.0;
     }
 
     @Override

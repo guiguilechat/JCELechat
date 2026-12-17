@@ -13,7 +13,7 @@ public class ManufacturingTimeResearchSpeed
 
     @Override
     public int getId() {
-        return  385;
+        return 385;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ManufacturingTimeResearchSpeed
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

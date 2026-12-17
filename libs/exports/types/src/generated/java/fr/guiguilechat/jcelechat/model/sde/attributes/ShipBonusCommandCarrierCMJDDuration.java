@@ -10,7 +10,7 @@ public class ShipBonusCommandCarrierCMJDDuration
 
     @Override
     public int getId() {
-        return  6207;
+        return 6207;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ShipBonusCommandCarrierCMJDDuration
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

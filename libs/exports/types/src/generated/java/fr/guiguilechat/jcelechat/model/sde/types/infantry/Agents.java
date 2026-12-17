@@ -41,7 +41,7 @@ public class Agents
 
         @Override
         public int getGroupId() {
-            return  367580;
+            return 367580;
         }
 
         @Override

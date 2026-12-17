@@ -13,7 +13,7 @@ public class ShieldBoostCapacitorBonus
 
     @Override
     public int getId() {
-        return  851;
+        return 851;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShieldBoostCapacitorBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -10,7 +10,7 @@ public class ShipRoleBonusGasHarvesterDuration
 
     @Override
     public int getId() {
-        return  3225;
+        return 3225;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ShipRoleBonusGasHarvesterDuration
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

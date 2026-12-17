@@ -115,47 +115,47 @@ public class ControlPoint
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  482 :
+            case 482:
             {
                 return capacitorcapacity;
             }
-            case  854 :
+            case 854:
             {
                 return disallowassistance;
             }
-            case  113 :
+            case 113:
             {
                 return emdamageresonance;
             }
-            case  562 :
+            case 562:
             {
                 return entityfactionloss;
             }
-            case  481 :
+            case 481:
             {
                 return entitykillbounty;
             }
-            case  111 :
+            case 111:
             {
                 return explosivedamageresonance;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  109 :
+            case 109:
             {
                 return kineticdamageresonance;
             }
-            case  55 :
+            case 55:
             {
                 return rechargerate;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
-            case  110 :
+            case 110:
             {
                 return thermaldamageresonance;
             }
@@ -189,7 +189,7 @@ public class ControlPoint
 
         @Override
         public int getGroupId() {
-            return  4494;
+            return 4494;
         }
 
         @Override

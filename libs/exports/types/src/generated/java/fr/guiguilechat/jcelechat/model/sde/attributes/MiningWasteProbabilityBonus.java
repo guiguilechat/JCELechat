@@ -10,7 +10,7 @@ public class MiningWasteProbabilityBonus
 
     @Override
     public int getId() {
-        return  6053;
+        return 6053;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class MiningWasteProbabilityBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

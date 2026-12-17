@@ -13,7 +13,7 @@ public class MassAddition
 
     @Override
     public int getId() {
-        return  796;
+        return 796;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MassAddition
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

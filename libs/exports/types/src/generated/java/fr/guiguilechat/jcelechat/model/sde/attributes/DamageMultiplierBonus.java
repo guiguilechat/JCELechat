@@ -13,7 +13,7 @@ public class DamageMultiplierBonus
 
     @Override
     public int getId() {
-        return  292;
+        return 292;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DamageMultiplierBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

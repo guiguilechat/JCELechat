@@ -10,7 +10,7 @@ public class RequiresSovHubUpgrade
 
     @Override
     public int getId() {
-        return  5688;
+        return 5688;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class RequiresSovHubUpgrade
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

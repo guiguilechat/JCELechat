@@ -13,7 +13,7 @@ public class BehaviorSensorDampenerFalloff
 
     @Override
     public int getId() {
-        return  2529;
+        return 2529;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorSensorDampenerFalloff
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

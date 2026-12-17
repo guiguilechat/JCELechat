@@ -13,7 +13,7 @@ public class ThermodynamicsHeatDamage
 
     @Override
     public int getId() {
-        return  1229;
+        return 1229;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ThermodynamicsHeatDamage
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class CloudDuration
 
     @Override
     public int getId() {
-        return  545;
+        return 545;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CloudDuration
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

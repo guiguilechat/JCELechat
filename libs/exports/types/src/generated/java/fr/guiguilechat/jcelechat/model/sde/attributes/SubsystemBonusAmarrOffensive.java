@@ -13,7 +13,7 @@ public class SubsystemBonusAmarrOffensive
 
     @Override
     public int getId() {
-        return  1434;
+        return 1434;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SubsystemBonusAmarrOffensive
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

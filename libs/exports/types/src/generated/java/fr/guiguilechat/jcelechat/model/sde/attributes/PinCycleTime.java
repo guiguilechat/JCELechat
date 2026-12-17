@@ -13,7 +13,7 @@ public class PinCycleTime
 
     @Override
     public int getId() {
-        return  1643;
+        return 1643;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class PinCycleTime
 
     @Override
     public Number getDefaultValue() {
-        return  300.0;
+        return 300.0;
     }
 
     @Override

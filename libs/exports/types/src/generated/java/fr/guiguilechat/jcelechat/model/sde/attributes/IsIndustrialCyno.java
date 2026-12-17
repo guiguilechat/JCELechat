@@ -13,7 +13,7 @@ public class IsIndustrialCyno
 
     @Override
     public int getId() {
-        return  2826;
+        return 2826;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class IsIndustrialCyno
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class RepairBonus
 
     @Override
     public int getId() {
-        return  806;
+        return 806;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RepairBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -37,7 +37,7 @@ public abstract class Accessories
 
         @Override
         public int getCategoryId() {
-            return  5;
+            return 5;
         }
 
         @Override

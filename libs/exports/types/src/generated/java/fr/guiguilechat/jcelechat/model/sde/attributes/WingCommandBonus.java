@@ -13,7 +13,7 @@ public class WingCommandBonus
 
     @Override
     public int getId() {
-        return  834;
+        return 834;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class WingCommandBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

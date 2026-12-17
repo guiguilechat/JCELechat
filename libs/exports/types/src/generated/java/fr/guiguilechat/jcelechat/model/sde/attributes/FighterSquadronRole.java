@@ -4,12 +4,12 @@ import fr.guiguilechat.jcelechat.model.sde.IntAttribute;
 
 
 /**
- *  0=None
- *  1=Anti-Fighter
- *  2=General
- *  3=Ewar
- *  4=TorpedoBomber
- *  5=AOEBomber
+ * 0=None
+ * 1=Anti-Fighter
+ * 2=General
+ * 3=Ewar
+ * 4=TorpedoBomber
+ * 5=AOEBomber
  */
 public class FighterSquadronRole
     extends IntAttribute
@@ -18,7 +18,7 @@ public class FighterSquadronRole
 
     @Override
     public int getId() {
-        return  2270;
+        return 2270;
     }
 
     @Override
@@ -28,7 +28,7 @@ public class FighterSquadronRole
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

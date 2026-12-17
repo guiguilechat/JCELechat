@@ -124,51 +124,51 @@ public class StructureFestivalCharges
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  70 :
+            case 70:
             {
                 return agility;
             }
-            case  644 :
+            case 644:
             {
                 return aimedlaunch;
             }
-            case  122 :
+            case 122:
             {
                 return armorpiercingchance;
             }
-            case  108 :
+            case 108:
             {
                 return detonationrange;
             }
-            case  281 :
+            case 281:
             {
                 return explosiondelay;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  137 :
+            case 137:
             {
                 return launchergroup;
             }
-            case  37 :
+            case 37:
             {
                 return maxvelocity;
             }
-            case  1075 :
+            case 1075:
             {
                 return missileneverdoesdamage;
             }
-            case  204 :
+            case 204:
             {
                 return speedmultiplier;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
@@ -202,7 +202,7 @@ public class StructureFestivalCharges
 
         @Override
         public int getGroupId() {
-            return  1976;
+            return 1976;
         }
 
         @Override

@@ -78,10 +78,10 @@ public class EnergizedArmorMembrane
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -143,63 +143,63 @@ public class EnergizedArmorMembrane
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  148 :
+            case 148:
             {
                 return armorhpmultiplier;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  984 :
+            case 984:
             {
                 return emdamageresistancebonus;
             }
-            case  985 :
+            case 985:
             {
                 return explosivedamageresistancebonus;
             }
-            case  986 :
+            case 986:
             {
                 return kineticdamageresistancebonus;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  6312 :
+            case 6312:
             {
                 return rigsetamarrnavymodule;
             }
-            case  6372 :
+            case 6372:
             {
                 return rigsetdarkbloodmodule;
             }
-            case  6314 :
+            case 6314:
             {
                 return rigsetgallentenavymodule;
             }
-            case  6375 :
+            case 6375:
             {
                 return rigsetshadowserpentismodule;
             }
-            case  6373 :
+            case 6373:
             {
                 return rigsettruesanshamodule;
             }
-            case  987 :
+            case 987:
             {
                 return thermaldamageresistancebonus;
             }
@@ -233,7 +233,7 @@ public class EnergizedArmorMembrane
 
         @Override
         public int getGroupId() {
-            return  326;
+            return 326;
         }
 
         @Override

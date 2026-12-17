@@ -41,7 +41,7 @@ public class LensFlares
 
         @Override
         public int getGroupId() {
-            return  1105;
+            return 1105;
         }
 
         @Override

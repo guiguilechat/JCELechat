@@ -13,7 +13,7 @@ public class MaxVelocityMultiplier
 
     @Override
     public int getId() {
-        return  1470;
+        return 1470;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MaxVelocityMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

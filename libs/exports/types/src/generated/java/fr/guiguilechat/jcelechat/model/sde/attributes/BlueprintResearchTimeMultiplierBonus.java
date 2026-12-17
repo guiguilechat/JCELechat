@@ -13,7 +13,7 @@ public class BlueprintResearchTimeMultiplierBonus
 
     @Override
     public int getId() {
-        return  220;
+        return 220;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BlueprintResearchTimeMultiplierBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

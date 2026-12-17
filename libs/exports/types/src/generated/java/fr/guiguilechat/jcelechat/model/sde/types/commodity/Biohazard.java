@@ -41,7 +41,7 @@ public class Biohazard
 
         @Override
         public int getGroupId() {
-            return  284;
+            return 284;
         }
 
         @Override

@@ -14,7 +14,7 @@ public class TradePremium
 
     @Override
     public int getId() {
-        return  443;
+        return 443;
     }
 
     @Override
@@ -24,7 +24,7 @@ public class TradePremium
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

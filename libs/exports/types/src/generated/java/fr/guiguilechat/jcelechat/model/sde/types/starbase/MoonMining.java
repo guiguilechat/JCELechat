@@ -106,35 +106,35 @@ public class MoonMining
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1033 :
+            case 1033:
             {
                 return anchoringrequiressovereignty;
             }
-            case  1032 :
+            case 1032:
             {
                 return anchoringsecuritylevelmax;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  2244 :
+            case 2244:
             {
                 return fighterabilityanticapitalmissileresistance;
             }
-            case  710 :
+            case 710:
             {
                 return harvesterquality;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  484 :
+            case 484:
             {
                 return shielduniformity;
             }
-            case  136 :
+            case 136:
             {
                 return uniformity;
             }
@@ -168,7 +168,7 @@ public class MoonMining
 
         @Override
         public int getGroupId() {
-            return  416;
+            return 416;
         }
 
         @Override

@@ -41,7 +41,7 @@ public class FuelBlock
 
         @Override
         public int getGroupId() {
-            return  1136;
+            return 1136;
         }
 
         @Override

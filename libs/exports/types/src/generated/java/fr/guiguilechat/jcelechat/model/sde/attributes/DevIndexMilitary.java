@@ -13,7 +13,7 @@ public class DevIndexMilitary
 
     @Override
     public int getId() {
-        return  1583;
+        return 1583;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DevIndexMilitary
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

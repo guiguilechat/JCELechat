@@ -18,7 +18,7 @@ public class Lcategories
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261216T110833Z/categories.jsonl";
+        return "https://sde.evetech.net/tranquility/20261217T111834Z/categories.jsonl";
     }
 
     public SDECatalog datasource() {

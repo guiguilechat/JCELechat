@@ -4086,3 +4086,86 @@ types:
     speedfactor: 147.5
     techlevel: 1
     volume: 5.0
+  98717:
+    capacitorcapacitymultiplier: 1.0
+    capacitorneed: 90.0
+    cpu: 25.0
+    cryostormsetmodule: 1
+    duration: 10000.0
+    heatabsorbtionratemodifier: 0.04
+    heatdamage: 5.7
+    hp: 40.0
+    id: 98717
+    marketGroup: 542
+    massaddition: 5000000
+    maxgroupactive: 1
+    maxtypefitted: 1
+    metalevelold: 8.0
+    name: Cryonic 10MN Afterburner
+    overloadspeedfactorbonus: 70
+    portionSize: 1
+    power: 55
+    price: 103248.0
+    published: true
+    requiredskill1: 3450
+    requiredskill1level: 4
+    requiredthermodynamicsskill: 1
+    speedboostfactor: 15000000
+    speedfactor: 128.25
+    techlevel: 1
+    volume: 5.0
+  98722:
+    capacitorcapacitymultiplier: 1.0
+    capacitorneed: 350.0
+    cpu: 50.0
+    cryostormsetmodule: 1
+    duration: 10000.0
+    heatabsorbtionratemodifier: 0.04
+    heatdamage: 4.1
+    hp: 40.0
+    id: 98722
+    marketGroup: 542
+    massaddition: 50000000
+    maxgroupactive: 1
+    maxtypefitted: 1
+    metalevelold: 8.0
+    name: Cryonic 100MN Afterburner
+    overloadspeedfactorbonus: 70
+    portionSize: 1
+    power: 688
+    price: 315952.0
+    published: true
+    requiredskill1: 3450
+    requiredskill1level: 4
+    requiredthermodynamicsskill: 1
+    speedboostfactor: 150000000
+    speedfactor: 128.25
+    techlevel: 1
+    volume: 5.0
+  98816:
+    capacitorcapacitymultiplier: 1.0
+    capacitorneed: 290.0
+    cpu: 55.0
+    duration: 10000.0
+    heatabsorbtionratemodifier: 0.04
+    heatdamage: 4.1
+    hp: 40.0
+    id: 98816
+    marketGroup: 542
+    massaddition: 50000000
+    maxgroupactive: 1
+    metagroupid: 4
+    metalevelold: 8.0
+    name: True Sansha 100MN Afterburner
+    overloadspeedfactorbonus: 50
+    portionSize: 1
+    power: 688
+    published: true
+    requiredskill1: 3450
+    requiredskill1level: 1
+    requiredthermodynamicsskill: 1
+    rigsettruesanshamodule: 1
+    speedboostfactor: 150000000
+    speedfactor: 147.5
+    techlevel: 1
+    volume: 5.0

@@ -10,7 +10,7 @@ public class HydraDroneTrackingBonus
 
     @Override
     public int getId() {
-        return  3028;
+        return 3028;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class HydraDroneTrackingBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

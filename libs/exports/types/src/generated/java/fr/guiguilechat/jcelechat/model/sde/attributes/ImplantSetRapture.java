@@ -13,7 +13,7 @@ public class ImplantSetRapture
 
     @Override
     public int getId() {
-        return  3107;
+        return 3107;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ImplantSetRapture
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

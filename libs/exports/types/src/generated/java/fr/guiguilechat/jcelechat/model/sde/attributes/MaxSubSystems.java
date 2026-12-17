@@ -13,7 +13,7 @@ public class MaxSubSystems
 
     @Override
     public int getId() {
-        return  1367;
+        return 1367;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MaxSubSystems
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

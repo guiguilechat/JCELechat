@@ -205,3 +205,11 @@ types:
     published: true
     techlevel: 2
     volume: 0.01
+  99054:
+    id: 99054
+    marketGroup: 332
+    name: True Sansha Overdrive Injector Blueprint
+    portionSize: 1
+    published: true
+    techlevel: 1
+    volume: 0.01

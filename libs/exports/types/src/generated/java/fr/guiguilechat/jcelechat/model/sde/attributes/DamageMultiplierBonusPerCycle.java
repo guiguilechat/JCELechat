@@ -13,7 +13,7 @@ public class DamageMultiplierBonusPerCycle
 
     @Override
     public int getId() {
-        return  2733;
+        return 2733;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DamageMultiplierBonusPerCycle
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

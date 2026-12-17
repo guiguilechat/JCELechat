@@ -13,7 +13,7 @@ public class ActivationBlockedStrenght
 
     @Override
     public int getId() {
-        return  1350;
+        return 1350;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ActivationBlockedStrenght
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

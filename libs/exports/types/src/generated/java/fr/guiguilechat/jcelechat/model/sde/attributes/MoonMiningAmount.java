@@ -13,7 +13,7 @@ public class MoonMiningAmount
 
     @Override
     public int getId() {
-        return  726;
+        return 726;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MoonMiningAmount
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

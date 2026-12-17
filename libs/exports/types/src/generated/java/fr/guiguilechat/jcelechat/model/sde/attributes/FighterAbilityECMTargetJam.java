@@ -13,7 +13,7 @@ public class FighterAbilityECMTargetJam
 
     @Override
     public int getId() {
-        return  2251;
+        return 2251;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterAbilityECMTargetJam
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

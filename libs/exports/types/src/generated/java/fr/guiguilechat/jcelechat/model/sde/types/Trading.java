@@ -32,7 +32,7 @@ public abstract class Trading
 
         @Override
         public int getCategoryId() {
-            return  10;
+            return 10;
         }
 
         @Override

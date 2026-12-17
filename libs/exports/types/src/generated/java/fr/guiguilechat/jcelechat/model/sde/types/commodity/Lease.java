@@ -41,7 +41,7 @@ public class Lease
 
         @Override
         public int getGroupId() {
-            return  652;
+            return 652;
         }
 
         @Override

@@ -13,7 +13,7 @@ public class EmDamageResonance
 
     @Override
     public int getId() {
-        return  113;
+        return 113;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EmDamageResonance
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

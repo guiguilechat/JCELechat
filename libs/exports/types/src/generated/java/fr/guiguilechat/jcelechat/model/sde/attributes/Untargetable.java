@@ -13,7 +13,7 @@ public class Untargetable
 
     @Override
     public int getId() {
-        return  1158;
+        return 1158;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class Untargetable
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

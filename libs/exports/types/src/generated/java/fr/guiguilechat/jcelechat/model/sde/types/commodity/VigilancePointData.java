@@ -41,7 +41,7 @@ public class VigilancePointData
 
         @Override
         public int getGroupId() {
-            return  5068;
+            return 5068;
         }
 
         @Override

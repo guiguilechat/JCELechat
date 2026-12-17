@@ -13,7 +13,7 @@ public class RefiningYieldMultiplier
 
     @Override
     public int getId() {
-        return  717;
+        return 717;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RefiningYieldMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  0.5;
+        return 0.5;
     }
 
     @Override

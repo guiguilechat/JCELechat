@@ -274,127 +274,127 @@ public class SovereigntyHubSiteDetectionUpgrades
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1755 :
+            case 1755:
             {
                 return distributionid01;
             }
-            case  1695 :
+            case 1695:
             {
                 return distributionidangel01;
             }
-            case  1696 :
+            case 1696:
             {
                 return distributionidangel02;
             }
-            case  1697 :
+            case 1697:
             {
                 return distributionidangel03;
             }
-            case  1698 :
+            case 1698:
             {
                 return distributionidangel04;
             }
-            case  1699 :
+            case 1699:
             {
                 return distributionidangel05;
             }
-            case  1705 :
+            case 1705:
             {
                 return distributionidblood01;
             }
-            case  1706 :
+            case 1706:
             {
                 return distributionidblood02;
             }
-            case  1707 :
+            case 1707:
             {
                 return distributionidblood03;
             }
-            case  1708 :
+            case 1708:
             {
                 return distributionidblood04;
             }
-            case  1709 :
+            case 1709:
             {
                 return distributionidblood05;
             }
-            case  1715 :
+            case 1715:
             {
                 return distributionidgurista01;
             }
-            case  1716 :
+            case 1716:
             {
                 return distributionidgurista02;
             }
-            case  1717 :
+            case 1717:
             {
                 return distributionidgurista03;
             }
-            case  1718 :
+            case 1718:
             {
                 return distributionidgurista04;
             }
-            case  1719 :
+            case 1719:
             {
                 return distributionidgurista05;
             }
-            case  1725 :
+            case 1725:
             {
                 return distributionidroguedrone01;
             }
-            case  1726 :
+            case 1726:
             {
                 return distributionidroguedrone02;
             }
-            case  1727 :
+            case 1727:
             {
                 return distributionidroguedrone03;
             }
-            case  1728 :
+            case 1728:
             {
                 return distributionidroguedrone04;
             }
-            case  1729 :
+            case 1729:
             {
                 return distributionidroguedrone05;
             }
-            case  1735 :
+            case 1735:
             {
                 return distributionidsansha01;
             }
-            case  1736 :
+            case 1736:
             {
                 return distributionidsansha02;
             }
-            case  1737 :
+            case 1737:
             {
                 return distributionidsansha03;
             }
-            case  1738 :
+            case 1738:
             {
                 return distributionidsansha04;
             }
-            case  1739 :
+            case 1739:
             {
                 return distributionidsansha05;
             }
-            case  1745 :
+            case 1745:
             {
                 return distributionidserpentis01;
             }
-            case  1746 :
+            case 1746:
             {
                 return distributionidserpentis02;
             }
-            case  1747 :
+            case 1747:
             {
                 return distributionidserpentis03;
             }
-            case  1748 :
+            case 1748:
             {
                 return distributionidserpentis04;
             }
-            case  1749 :
+            case 1749:
             {
                 return distributionidserpentis05;
             }
@@ -428,7 +428,7 @@ public class SovereigntyHubSiteDetectionUpgrades
 
         @Override
         public int getGroupId() {
-            return  4768;
+            return 4768;
         }
 
         @Override

@@ -47,7 +47,7 @@ public class DecryptorsAmarr
 
         @Override
         public int getGroupId() {
-            return  728;
+            return 728;
         }
 
         @Override

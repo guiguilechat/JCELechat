@@ -13,7 +13,7 @@ public class MaxGroupFitted
 
     @Override
     public int getId() {
-        return  1544;
+        return 1544;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MaxGroupFitted
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

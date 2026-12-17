@@ -13,7 +13,7 @@ public class MiningAmountMultiplier
 
     @Override
     public int getId() {
-        return  207;
+        return 207;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MiningAmountMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

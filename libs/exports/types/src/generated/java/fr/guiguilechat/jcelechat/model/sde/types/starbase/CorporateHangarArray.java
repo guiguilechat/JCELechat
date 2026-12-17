@@ -98,31 +98,31 @@ public class CorporateHangarArray
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  2244 :
+            case 2244:
             {
                 return fighterabilityanticapitalmissileresistance;
             }
-            case  715 :
+            case 715:
             {
                 return maxoperationaldistance;
             }
-            case  716 :
+            case 716:
             {
                 return maxoperationalusers;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  484 :
+            case 484:
             {
                 return shielduniformity;
             }
-            case  136 :
+            case 136:
             {
                 return uniformity;
             }
@@ -156,7 +156,7 @@ public class CorporateHangarArray
 
         @Override
         public int getGroupId() {
-            return  471;
+            return 471;
         }
 
         @Override

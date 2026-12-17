@@ -13,7 +13,7 @@ public class CovertOpsAndReconOpsCloakModuleDelay
 
     @Override
     public int getId() {
-        return  1034;
+        return 1034;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CovertOpsAndReconOpsCloakModuleDelay
 
     @Override
     public Number getDefaultValue() {
-        return  30000.0;
+        return 30000.0;
     }
 
     @Override

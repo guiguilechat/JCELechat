@@ -293,131 +293,131 @@ public class OffensiveSubsystem
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  482 :
+            case 482:
             {
                 return capacitorcapacity;
             }
-            case  48 :
+            case 48:
             {
                 return cpuoutput;
             }
-            case  1271 :
+            case 1271:
             {
                 return dronebandwidth;
             }
-            case  283 :
+            case 283:
             {
                 return dronecapacity;
             }
-            case  1369 :
+            case 1369:
             {
                 return launcherhardpointmodifier;
             }
-            case  235 :
+            case 235:
             {
                 return maxlockedtargetsbonus;
             }
-            case  11 :
+            case 11:
             {
                 return poweroutput;
             }
-            case  2694 :
+            case 2694:
             {
                 return remotearmorrepairerfalloffbonus;
             }
-            case  2695 :
+            case 2695:
             {
                 return remotearmorrepaireroptimalbonus;
             }
-            case  2693 :
+            case 2693:
             {
                 return remoteshieldboosterfalloffbonus;
             }
-            case  2574 :
+            case 2574:
             {
                 return rolebonuscommandburstaoerange;
             }
-            case  1434 :
+            case 1434:
             {
                 return subsystembonusamarroffensive;
             }
-            case  1511 :
+            case 1511:
             {
                 return subsystembonusamarroffensive2;
             }
-            case  1531 :
+            case 1531:
             {
                 return subsystembonusamarroffensive3;
             }
-            case  1444 :
+            case 1444:
             {
                 return subsystembonuscaldarioffensive;
             }
-            case  1510 :
+            case 1510:
             {
                 return subsystembonuscaldarioffensive2;
             }
-            case  1533 :
+            case 1533:
             {
                 return subsystembonuscaldarioffensive3;
             }
-            case  1439 :
+            case 1439:
             {
                 return subsystembonusgallenteoffensive;
             }
-            case  1521 :
+            case 1521:
             {
                 return subsystembonusgallenteoffensive2;
             }
-            case  1532 :
+            case 1532:
             {
                 return subsystembonusgallenteoffensive3;
             }
-            case  1449 :
+            case 1449:
             {
                 return subsystembonusminmataroffensive;
             }
-            case  1522 :
+            case 1522:
             {
                 return subsystembonusminmataroffensive2;
             }
-            case  1534 :
+            case 1534:
             {
                 return subsystembonusminmataroffensive3;
             }
-            case  2692 :
+            case 2692:
             {
                 return subsystemcommandburstfittingreduction;
             }
-            case  2668 :
+            case 2668:
             {
                 return subsystemmetfittingreduction;
             }
-            case  2666 :
+            case 2666:
             {
                 return subsystemmhtfittingreduction;
             }
-            case  2669 :
+            case 2669:
             {
                 return subsystemmmissilefittingreduction;
             }
-            case  2667 :
+            case 2667:
             {
                 return subsystemmptfittingreduction;
             }
-            case  2671 :
+            case 2671:
             {
                 return subsystemmrarfittingreduction;
             }
-            case  2670 :
+            case 2670:
             {
                 return subsystemmrsbfittingreduction;
             }
-            case  1368 :
+            case 1368:
             {
                 return turrethardpointmodifier;
             }
-            case  1883 :
+            case 1883:
             {
                 return warfarelinkcpupenalty;
             }
@@ -451,7 +451,7 @@ public class OffensiveSubsystem
 
         @Override
         public int getGroupId() {
-            return  956;
+            return 956;
         }
 
         @Override

@@ -13,7 +13,7 @@ public class StructureDamageAmount
 
     @Override
     public int getId() {
-        return  83;
+        return 83;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class StructureDamageAmount
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

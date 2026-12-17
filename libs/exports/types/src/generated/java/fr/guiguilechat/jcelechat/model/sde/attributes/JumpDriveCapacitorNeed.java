@@ -13,7 +13,7 @@ public class JumpDriveCapacitorNeed
 
     @Override
     public int getId() {
-        return  898;
+        return 898;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class JumpDriveCapacitorNeed
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

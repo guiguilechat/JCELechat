@@ -259,10 +259,10 @@ public class AssaultFrigate
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -521,215 +521,215 @@ public class AssaultFrigate
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1803 :
+            case 1803:
             {
                 return mwdsignatureradiusbonus;
             }
-            case  6364 :
+            case 6364:
             {
                 return basejumpbridgecapacitorcost;
             }
-            case  1581 :
+            case 1581:
             {
                 return elitebonusassaultships1;
             }
-            case  570 :
+            case 570:
             {
                 return elitebonusbombers;
             }
-            case  597 :
+            case 597:
             {
                 return elitebonusescorts;
             }
-            case  673 :
+            case 673:
             {
                 return elitebonusgunship1;
             }
-            case  675 :
+            case 675:
             {
                 return elitebonusgunship2;
             }
-            case  1555 :
+            case 1555:
             {
                 return fwlpkill;
             }
-            case  1259 :
+            case 1259:
             {
                 return heatattenuationhi;
             }
-            case  1262 :
+            case 1262:
             {
                 return heatattenuationlow;
             }
-            case  1261 :
+            case 1261:
             {
                 return heatattenuationmed;
             }
-            case  14 :
+            case 14:
             {
                 return hislots;
             }
-            case  12 :
+            case 12:
             {
                 return lowslots;
             }
-            case  124 :
+            case 124:
             {
                 return maincolor;
             }
-            case  661 :
+            case 661:
             {
                 return maxdirectionalvelocity;
             }
-            case  129 :
+            case 129:
             {
                 return maxpassengers;
             }
-            case  13 :
+            case 13:
             {
                 return medslots;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  662 :
+            case 662:
             {
                 return mintargetveldmgmultiplier;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  1137 :
+            case 1137:
             {
                 return rigslots;
             }
-            case  1949 :
+            case 1949:
             {
                 return rolebonusoverheatdst;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  79 :
+            case 79:
             {
                 return scanspeed;
             }
-            case  485 :
+            case 485:
             {
                 return shipbonus2af;
             }
-            case  1623 :
+            case 1623:
             {
                 return shipbonus3af;
             }
-            case  1624 :
+            case 1624:
             {
                 return shipbonus3cf;
             }
-            case  464 :
+            case 464:
             {
                 return shipbonusaf;
             }
-            case  2020 :
+            case 2020:
             {
                 return shipbonusat;
             }
-            case  5318 :
+            case 5318:
             {
                 return shipbonusat2;
             }
-            case  5319 :
+            case 5319:
             {
                 return shipbonusat3;
             }
-            case  1576 :
+            case 1576:
             {
                 return shipbonusatf1;
             }
-            case  1577 :
+            case 1577:
             {
                 return shipbonusatf2;
             }
-            case  5603 :
+            case 5603:
             {
                 return shipbonusatf3;
             }
-            case  463 :
+            case 463:
             {
                 return shipbonuscf;
             }
-            case  588 :
+            case 588:
             {
                 return shipbonuscf2;
             }
-            case  462 :
+            case 462:
             {
                 return shipbonusgf;
             }
-            case  586 :
+            case 586:
             {
                 return shipbonusgf2;
             }
-            case  460 :
+            case 460:
             {
                 return shipbonusmf;
             }
-            case  587 :
+            case 587:
             {
                 return shipbonusmf2;
             }
-            case  2762 :
+            case 2762:
             {
                 return shipbonuspf1;
             }
-            case  2763 :
+            case 2763:
             {
                 return shipbonuspf2;
             }
-            case  2298 :
+            case 2298:
             {
                 return shipbonusrole1;
             }
-            case  2299 :
+            case 2299:
             {
                 return shipbonusrole2;
             }
-            case  793 :
+            case 793:
             {
                 return shipbonusrole7;
             }
-            case  511 :
+            case 511:
             {
                 return shipscanresistance;
             }
-            case  1768 :
+            case 1768:
             {
                 return typecolorscheme;
             }
-            case  1132 :
+            case 1132:
             {
                 return upgradecapacity;
             }
-            case  1154 :
+            case 1154:
             {
                 return upgradeslotsleft;
             }
@@ -763,7 +763,7 @@ public class AssaultFrigate
 
         @Override
         public int getGroupId() {
-            return  324;
+            return 324;
         }
 
         @Override

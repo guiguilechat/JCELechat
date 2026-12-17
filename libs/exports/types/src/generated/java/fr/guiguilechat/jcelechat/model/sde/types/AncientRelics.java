@@ -35,7 +35,7 @@ public abstract class AncientRelics
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1955 :
+            case 1955:
             {
                 return industryblueprintrank;
             }
@@ -62,7 +62,7 @@ public abstract class AncientRelics
 
         @Override
         public int getCategoryId() {
-            return  34;
+            return 34;
         }
 
         @Override

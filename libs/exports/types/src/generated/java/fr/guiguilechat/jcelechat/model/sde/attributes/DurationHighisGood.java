@@ -13,7 +13,7 @@ public class DurationHighisGood
 
     @Override
     public int getId() {
-        return  3115;
+        return 3115;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DurationHighisGood
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

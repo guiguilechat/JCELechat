@@ -13,7 +13,7 @@ public class ControlTowerMinimumDistance
 
     @Override
     public int getId() {
-        return  1165;
+        return 1165;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ControlTowerMinimumDistance
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

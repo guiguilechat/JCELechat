@@ -13,7 +13,7 @@ public class BcLargeTurretCap
 
     @Override
     public int getId() {
-        return  1788;
+        return 1788;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BcLargeTurretCap
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class WarfareBuff1Multiplier
 
     @Override
     public int getId() {
-        return  2596;
+        return 2596;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class WarfareBuff1Multiplier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

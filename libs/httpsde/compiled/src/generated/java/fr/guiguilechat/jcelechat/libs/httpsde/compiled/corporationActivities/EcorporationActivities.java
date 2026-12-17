@@ -5,7 +5,7 @@ import fr.guiguilechat.jcelechat.libs.httpsde.compiled.ACataloged;
 public class EcorporationActivities
     extends ACataloged
 {
-    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261216T110833Z/corporationActivities.schema.json";
+    public static final String SCHEMAURL = "https://sde.evetech.net/tranquility/20261217T111834Z/corporationActivities.schema.json";
     /**
      * PK field
      */

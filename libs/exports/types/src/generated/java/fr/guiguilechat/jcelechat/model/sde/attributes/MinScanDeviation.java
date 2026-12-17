@@ -13,7 +13,7 @@ public class MinScanDeviation
 
     @Override
     public int getId() {
-        return  787;
+        return 787;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MinScanDeviation
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

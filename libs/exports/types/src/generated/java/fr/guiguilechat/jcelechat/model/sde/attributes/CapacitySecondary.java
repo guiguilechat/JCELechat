@@ -13,7 +13,7 @@ public class CapacitySecondary
 
     @Override
     public int getId() {
-        return  1233;
+        return 1233;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CapacitySecondary
 
     @Override
     public Number getDefaultValue() {
-        return  10000.0;
+        return 10000.0;
     }
 
     @Override

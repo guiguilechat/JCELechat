@@ -13,7 +13,7 @@ public class SpeedFactor
 
     @Override
     public int getId() {
-        return  20;
+        return 20;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SpeedFactor
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

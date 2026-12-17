@@ -73,10 +73,10 @@ public class CapacitorBoosterCharge
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -90,31 +90,31 @@ public class CapacitorBoosterCharge
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  317 :
+            case 317:
             {
                 return capneedbonus;
             }
-            case  67 :
+            case 67:
             {
                 return capacitorbonus;
             }
-            case  128 :
+            case 128:
             {
                 return chargesize;
             }
-            case  137 :
+            case 137:
             {
                 return launchergroup;
             }
-            case  602 :
+            case 602:
             {
                 return launchergroup2;
             }
-            case  603 :
+            case 603:
             {
                 return launchergroup3;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
@@ -148,7 +148,7 @@ public class CapacitorBoosterCharge
 
         @Override
         public int getGroupId() {
-            return  87;
+            return 87;
         }
 
         @Override

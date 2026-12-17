@@ -13,7 +13,7 @@ public class BehaviorWarpScrambleRange
 
     @Override
     public int getId() {
-        return  2507;
+        return 2507;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorWarpScrambleRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

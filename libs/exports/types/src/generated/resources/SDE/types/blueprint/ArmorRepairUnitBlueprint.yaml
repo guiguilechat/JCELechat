@@ -179,3 +179,19 @@ types:
     published: true
     techlevel: 1
     volume: 0.01
+  98759:
+    id: 98759
+    industryblueprintrank: 6.0
+    name: Cryonic Medium Armor Repairer Blueprint
+    portionSize: 1
+    published: true
+    techlevel: 1
+    volume: 0.01
+  98764:
+    id: 98764
+    industryblueprintrank: 9.0
+    name: Cryonic Large Armor Repairer Blueprint
+    portionSize: 1
+    published: true
+    techlevel: 1
+    volume: 0.01

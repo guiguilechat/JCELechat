@@ -13,7 +13,7 @@ public class FighterAbilityMicroJumpDriveDuration
 
     @Override
     public int getId() {
-        return  2155;
+        return 2155;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterAbilityMicroJumpDriveDuration
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

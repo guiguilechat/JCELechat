@@ -99,7 +99,7 @@ public abstract class Charge
 
         @Override
         public int getCategoryId() {
-            return  8;
+            return 8;
         }
 
         @Override

@@ -13,7 +13,7 @@ public class TargetSwitchDelay
 
     @Override
     public int getId() {
-        return  691;
+        return 691;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class TargetSwitchDelay
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

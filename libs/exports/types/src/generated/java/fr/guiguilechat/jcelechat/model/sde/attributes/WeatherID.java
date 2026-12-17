@@ -13,7 +13,7 @@ public class WeatherID
 
     @Override
     public int getId() {
-        return  2760;
+        return 2760;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class WeatherID
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -41,7 +41,7 @@ public class ESSReserveBankKeys
 
         @Override
         public int getGroupId() {
-            return  4102;
+            return 4102;
         }
 
         @Override

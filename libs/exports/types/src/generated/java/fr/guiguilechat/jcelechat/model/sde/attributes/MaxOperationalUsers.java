@@ -13,7 +13,7 @@ public class MaxOperationalUsers
 
     @Override
     public int getId() {
-        return  716;
+        return 716;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MaxOperationalUsers
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class ScanGravimetricStrength
 
     @Override
     public int getId() {
-        return  211;
+        return 211;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ScanGravimetricStrength
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

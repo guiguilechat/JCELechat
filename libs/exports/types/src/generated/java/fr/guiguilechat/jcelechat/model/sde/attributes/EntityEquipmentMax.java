@@ -13,7 +13,7 @@ public class EntityEquipmentMax
 
     @Override
     public int getId() {
-        return  457;
+        return 457;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityEquipmentMax
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

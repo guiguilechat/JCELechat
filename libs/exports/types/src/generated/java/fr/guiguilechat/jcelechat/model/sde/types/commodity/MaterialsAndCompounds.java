@@ -41,7 +41,7 @@ public class MaterialsAndCompounds
 
         @Override
         public int getGroupId() {
-            return  530;
+            return 530;
         }
 
         @Override

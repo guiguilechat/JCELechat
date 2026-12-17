@@ -62,27 +62,27 @@ public class ExpiredJumpFilaments
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  3025 :
+            case 3025:
             {
                 return activesystemjump;
             }
-            case  3026 :
+            case 3026:
             {
                 return filamentdescriptionmessageid;
             }
-            case  5783 :
+            case 5783:
             {
                 return filamentspooluptimeseconds;
             }
-            case  3096 :
+            case 3096:
             {
                 return locationlistid;
             }
-            case  2832 :
+            case 2832:
             {
                 return mjdshipjumpcap;
             }
-            case  2067 :
+            case 2067:
             {
                 return mjfgradius;
             }
@@ -116,7 +116,7 @@ public class ExpiredJumpFilaments
 
         @Override
         public int getGroupId() {
-            return  4072;
+            return 4072;
         }
 
         @Override

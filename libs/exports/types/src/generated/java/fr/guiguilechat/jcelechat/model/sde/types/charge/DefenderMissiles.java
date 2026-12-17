@@ -164,71 +164,71 @@ public class DefenderMissiles
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  70 :
+            case 70:
             {
                 return agility;
             }
-            case  644 :
+            case 644:
             {
                 return aimedlaunch;
             }
-            case  654 :
+            case 654:
             {
                 return aoecloudsize;
             }
-            case  1353 :
+            case 1353:
             {
                 return aoedamagereductionfactor;
             }
-            case  653 :
+            case 653:
             {
                 return aoevelocity;
             }
-            case  114 :
+            case 114:
             {
                 return emdamage;
             }
-            case  281 :
+            case 281:
             {
                 return explosiondelay;
             }
-            case  116 :
+            case 116:
             {
                 return explosivedamage;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  117 :
+            case 117:
             {
                 return kineticdamage;
             }
-            case  137 :
+            case 137:
             {
                 return launchergroup;
             }
-            case  37 :
+            case 37:
             {
                 return maxvelocity;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
-            case  118 :
+            case 118:
             {
                 return thermaldamage;
             }
@@ -262,7 +262,7 @@ public class DefenderMissiles
 
         @Override
         public int getGroupId() {
-            return  88;
+            return 88;
         }
 
         @Override

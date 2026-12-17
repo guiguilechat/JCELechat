@@ -13,7 +13,7 @@ public class NpcGuidanceDisruptorFalloff
 
     @Override
     public int getId() {
-        return  2513;
+        return 2513;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class NpcGuidanceDisruptorFalloff
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

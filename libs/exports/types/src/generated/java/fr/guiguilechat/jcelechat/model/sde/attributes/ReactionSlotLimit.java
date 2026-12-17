@@ -13,7 +13,7 @@ public class ReactionSlotLimit
 
     @Override
     public int getId() {
-        return  2664;
+        return 2664;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ReactionSlotLimit
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

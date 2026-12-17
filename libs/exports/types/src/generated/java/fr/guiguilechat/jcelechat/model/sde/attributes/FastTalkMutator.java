@@ -13,7 +13,7 @@ public class FastTalkMutator
 
     @Override
     public int getId() {
-        return  415;
+        return 415;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FastTalkMutator
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

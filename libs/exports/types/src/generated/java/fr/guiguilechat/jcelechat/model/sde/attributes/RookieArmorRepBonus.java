@@ -13,7 +13,7 @@ public class RookieArmorRepBonus
 
     @Override
     public int getId() {
-        return  1833;
+        return 1833;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RookieArmorRepBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class DroneShieldBonusBonus
 
     @Override
     public int getId() {
-        return  1220;
+        return 1220;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DroneShieldBonusBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

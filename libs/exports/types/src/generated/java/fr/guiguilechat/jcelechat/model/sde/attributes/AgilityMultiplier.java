@@ -13,7 +13,7 @@ public class AgilityMultiplier
 
     @Override
     public int getId() {
-        return  169;
+        return 169;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AgilityMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

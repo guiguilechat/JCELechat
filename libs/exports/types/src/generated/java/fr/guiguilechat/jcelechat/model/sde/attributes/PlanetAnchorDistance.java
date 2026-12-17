@@ -13,7 +13,7 @@ public class PlanetAnchorDistance
 
     @Override
     public int getId() {
-        return  865;
+        return 865;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class PlanetAnchorDistance
 
     @Override
     public Number getDefaultValue() {
-        return  100000.0;
+        return 100000.0;
     }
 
     @Override

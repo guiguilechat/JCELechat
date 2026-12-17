@@ -103,39 +103,39 @@ public class NeuralEnhancement
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1126 :
+            case 1126:
             {
                 return boosterattributemodifier;
             }
-            case  1125 :
+            case 1125:
             {
                 return boosterchancebonus;
             }
-            case  1047 :
+            case 1047:
             {
                 return cannotbetrainedontrial;
             }
-            case  66 :
+            case 66:
             {
                 return durationbonus;
             }
-            case  979 :
+            case 979:
             {
                 return maxjumpclones;
             }
-            case  1073 :
+            case 1073:
             {
                 return maxjumpclonesbonus;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  280 :
+            case 280:
             {
                 return skilllevel;
             }
@@ -169,7 +169,7 @@ public class NeuralEnhancement
 
         @Override
         public int getGroupId() {
-            return  1220;
+            return 1220;
         }
 
         @Override

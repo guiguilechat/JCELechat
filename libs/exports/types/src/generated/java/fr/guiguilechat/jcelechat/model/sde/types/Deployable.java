@@ -95,31 +95,31 @@ public abstract class Deployable
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  265 :
+            case 265:
             {
                 return armorhp;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  209 :
+            case 209:
             {
                 return scanladarstrength;
             }
-            case  263 :
+            case 263:
             {
                 return shieldcapacity;
             }
-            case  479 :
+            case 479:
             {
                 return shieldrechargerate;
             }
-            case  552 :
+            case 552:
             {
                 return signatureradius;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
@@ -146,7 +146,7 @@ public abstract class Deployable
 
         @Override
         public int getCategoryId() {
-            return  22;
+            return 22;
         }
 
         @Override

@@ -13,7 +13,7 @@ public class OperationalDuration
 
     @Override
     public int getId() {
-        return  719;
+        return 719;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class OperationalDuration
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

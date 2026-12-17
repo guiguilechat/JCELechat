@@ -13,7 +13,7 @@ public class BehaviorTargetPainterRange
 
     @Override
     public int getId() {
-        return  2524;
+        return 2524;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorTargetPainterRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

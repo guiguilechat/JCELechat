@@ -13,7 +13,7 @@ public class RefiningYieldIce
 
     @Override
     public int getId() {
-        return  2448;
+        return 2448;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RefiningYieldIce
 
     @Override
     public Number getDefaultValue() {
-        return  0.5;
+        return 0.5;
     }
 
     @Override

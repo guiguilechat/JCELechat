@@ -10,7 +10,7 @@ public class RemoteRepDurationCapBonus
 
     @Override
     public int getId() {
-        return  3024;
+        return 3024;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class RemoteRepDurationCapBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

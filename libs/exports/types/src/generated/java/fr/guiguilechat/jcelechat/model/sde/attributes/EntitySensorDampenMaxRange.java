@@ -13,7 +13,7 @@ public class EntitySensorDampenMaxRange
 
     @Override
     public int getId() {
-        return  938;
+        return 938;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntitySensorDampenMaxRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

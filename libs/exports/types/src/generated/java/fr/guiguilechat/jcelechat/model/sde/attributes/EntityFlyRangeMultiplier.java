@@ -13,7 +13,7 @@ public class EntityFlyRangeMultiplier
 
     @Override
     public int getId() {
-        return  779;
+        return 779;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityFlyRangeMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

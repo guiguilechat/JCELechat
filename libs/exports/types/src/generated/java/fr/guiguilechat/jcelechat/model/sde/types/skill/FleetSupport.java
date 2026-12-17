@@ -100,39 +100,39 @@ public class FleetSupport
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  670 :
+            case 670:
             {
                 return areaofeffectbonus;
             }
-            case  1047 :
+            case 1047:
             {
                 return cannotbetrainedontrial;
             }
-            case  2572 :
+            case 2572:
             {
                 return commandstrengthbonus;
             }
-            case  66 :
+            case 66:
             {
                 return durationbonus;
             }
-            case  3263 :
+            case 3263:
             {
                 return fleetcompressionlogisticsrangebonus;
             }
-            case  2573 :
+            case 2573:
             {
                 return reloadtimebonus;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  280 :
+            case 280:
             {
                 return skilllevel;
             }
@@ -166,7 +166,7 @@ public class FleetSupport
 
         @Override
         public int getGroupId() {
-            return  258;
+            return 258;
         }
 
         @Override

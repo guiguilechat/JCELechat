@@ -13,7 +13,7 @@ public class BehaviorMiningDischarge
 
     @Override
     public int getId() {
-        return  2674;
+        return 2674;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorMiningDischarge
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

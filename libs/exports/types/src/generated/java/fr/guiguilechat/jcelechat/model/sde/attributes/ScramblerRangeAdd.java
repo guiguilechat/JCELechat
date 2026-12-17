@@ -13,7 +13,7 @@ public class ScramblerRangeAdd
 
     @Override
     public int getId() {
-        return  3257;
+        return 3257;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ScramblerRangeAdd
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

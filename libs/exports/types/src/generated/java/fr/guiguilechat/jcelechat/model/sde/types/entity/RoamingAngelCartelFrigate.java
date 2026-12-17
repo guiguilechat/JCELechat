@@ -252,9 +252,9 @@ public class RoamingAngelCartelFrigate
     @DefaultIntValue(15000)
     public int entityattackrange;
     /**
-     *  0: white (default)
-     *  1: red (hostile NPC)
-     *  2: blue (Neutral NPC)
+     * 0: white (default)
+     * 1: red (hostile NPC)
+     * 2: blue (Neutral NPC)
      */
     @HighIsGood(true)
     @Stackable(true)
@@ -631,303 +631,303 @@ public class RoamingAngelCartelFrigate
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1651 :
+            case 1651:
             {
                 return aichancetonottargetswitch;
             }
-            case  1855 :
+            case 1855:
             {
                 return aiignoredronesbelowsignatureradius;
             }
-            case  1652 :
+            case 1652:
             {
                 return aishoulduseeffectmultiplier;
             }
-            case  1650 :
+            case 1650:
             {
                 return aishouldusesignatureradius;
             }
-            case  1648 :
+            case 1648:
             {
                 return aishouldusetargetswitching;
             }
-            case  1656 :
+            case 1656:
             {
                 return aitankingmodifierdrone;
             }
-            case  267 :
+            case 267:
             {
                 return armoremdamageresonance;
             }
-            case  268 :
+            case 268:
             {
                 return armorexplosivedamageresonance;
             }
-            case  265 :
+            case 265:
             {
                 return armorhp;
             }
-            case  269 :
+            case 269:
             {
                 return armorkineticdamageresonance;
             }
-            case  270 :
+            case 270:
             {
                 return armorthermaldamageresonance;
             }
-            case  524 :
+            case 524:
             {
                 return armoruniformity;
             }
-            case  482 :
+            case 482:
             {
                 return capacitorcapacity;
             }
-            case  64 :
+            case 64:
             {
                 return damagemultiplier;
             }
-            case  854 :
+            case 854:
             {
                 return disallowassistance;
             }
-            case  114 :
+            case 114:
             {
                 return emdamage;
             }
-            case  631 :
+            case 631:
             {
                 return entityarmorrepairamount;
             }
-            case  1009 :
+            case 1009:
             {
                 return entityarmorrepairdelaychancesmall;
             }
-            case  630 :
+            case 630:
             {
                 return entityarmorrepairduration;
             }
-            case  476 :
+            case 476:
             {
                 return entityattackdelaymax;
             }
-            case  475 :
+            case 475:
             {
                 return entityattackdelaymin;
             }
-            case  247 :
+            case 247:
             {
                 return entityattackrange;
             }
-            case  798 :
+            case 798:
             {
                 return entitybracketcolour;
             }
-            case  580 :
+            case 580:
             {
                 return entitychasemaxdelay;
             }
-            case  581 :
+            case 581:
             {
                 return entitychasemaxdelaychance;
             }
-            case  665 :
+            case 665:
             {
                 return entitychasemaxdistance;
             }
-            case  582 :
+            case 582:
             {
                 return entitychasemaxduration;
             }
-            case  583 :
+            case 583:
             {
                 return entitychasemaxdurationchance;
             }
-            case  508 :
+            case 508:
             {
                 return entitycruisespeed;
             }
-            case  497 :
+            case 497:
             {
                 return entitydefenderchance;
             }
-            case  457 :
+            case 457:
             {
                 return entityequipmentmax;
             }
-            case  456 :
+            case 456:
             {
                 return entityequipmentmin;
             }
-            case  562 :
+            case 562:
             {
                 return entityfactionloss;
             }
-            case  416 :
+            case 416:
             {
                 return entityflyrange;
             }
-            case  640 :
+            case 640:
             {
                 return entitygrouprespawnchance;
             }
-            case  481 :
+            case 481:
             {
                 return entitykillbounty;
             }
-            case  1766 :
+            case 1766:
             {
                 return entityoverviewshipgroupid;
             }
-            case  466 :
+            case 466:
             {
                 return entityreactionfactor;
             }
-            case  563 :
+            case 563:
             {
                 return entitysecuritymaxgain;
             }
-            case  252 :
+            case 252:
             {
                 return entitysecuritystatuskillbonus;
             }
-            case  637 :
+            case 637:
             {
                 return entityshieldboostamount;
             }
-            case  1006 :
+            case 1006:
             {
                 return entityshieldboostdelaychancesmall;
             }
-            case  636 :
+            case 636:
             {
                 return entityshieldboostduration;
             }
-            case  116 :
+            case 116:
             {
                 return explosivedamage;
             }
-            case  158 :
+            case 158:
             {
                 return falloff;
             }
-            case  246 :
+            case 246:
             {
                 return gfxboosterid;
             }
-            case  245 :
+            case 245:
             {
                 return gfxturretid;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  117 :
+            case 117:
             {
                 return kineticdamage;
             }
-            case  193 :
+            case 193:
             {
                 return maxattacktargets;
             }
-            case  192 :
+            case 192:
             {
                 return maxlockedtargets;
             }
-            case  54 :
+            case 54:
             {
                 return maxrange;
             }
-            case  37 :
+            case 37:
             {
                 return maxvelocity;
             }
-            case  858 :
+            case 858:
             {
                 return missileentityaoecloudsizemultiplier;
             }
-            case  859 :
+            case 859:
             {
                 return missileentityaoevelocitymultiplier;
             }
-            case  646 :
+            case 646:
             {
                 return missileentityflighttimemultiplier;
             }
-            case  645 :
+            case 645:
             {
                 return missileentityvelocitymultiplier;
             }
-            case  506 :
+            case 506:
             {
                 return missilelaunchduration;
             }
-            case  620 :
+            case 620:
             {
                 return optimalsigradius;
             }
-            case  217 :
+            case 217:
             {
                 return propulsiongraphicid;
             }
-            case  55 :
+            case 55:
             {
                 return rechargerate;
             }
-            case  209 :
+            case 209:
             {
                 return scanladarstrength;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  263 :
+            case 263:
             {
                 return shieldcapacity;
             }
-            case  271 :
+            case 271:
             {
                 return shieldemdamageresonance;
             }
-            case  272 :
+            case 272:
             {
                 return shieldexplosivedamageresonance;
             }
-            case  273 :
+            case 273:
             {
                 return shieldkineticdamageresonance;
             }
-            case  479 :
+            case 479:
             {
                 return shieldrechargerate;
             }
-            case  274 :
+            case 274:
             {
                 return shieldthermaldamageresonance;
             }
-            case  484 :
+            case 484:
             {
                 return shielduniformity;
             }
-            case  552 :
+            case 552:
             {
                 return signatureradius;
             }
-            case  51 :
+            case 51:
             {
                 return speed;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
-            case  118 :
+            case 118:
             {
                 return thermaldamage;
             }
-            case  160 :
+            case 160:
             {
                 return trackingspeed;
             }
@@ -961,7 +961,7 @@ public class RoamingAngelCartelFrigate
 
         @Override
         public int getGroupId() {
-            return  1729;
+            return 1729;
         }
 
         @Override

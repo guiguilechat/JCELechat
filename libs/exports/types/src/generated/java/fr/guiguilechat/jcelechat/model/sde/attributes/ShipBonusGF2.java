@@ -13,7 +13,7 @@ public class ShipBonusGF2
 
     @Override
     public int getId() {
-        return  586;
+        return 586;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShipBonusGF2
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

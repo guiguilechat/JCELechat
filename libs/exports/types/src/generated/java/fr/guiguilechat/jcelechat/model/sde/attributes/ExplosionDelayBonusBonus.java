@@ -13,7 +13,7 @@ public class ExplosionDelayBonusBonus
 
     @Override
     public int getId() {
-        return  2026;
+        return 2026;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ExplosionDelayBonusBonus
 
     @Override
     public Number getDefaultValue() {
-        return  1399.0;
+        return 1399.0;
     }
 
     @Override

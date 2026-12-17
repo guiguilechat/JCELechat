@@ -13,7 +13,7 @@ public class HullEmDamageResonance
 
     @Override
     public int getId() {
-        return  974;
+        return 974;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class HullEmDamageResonance
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

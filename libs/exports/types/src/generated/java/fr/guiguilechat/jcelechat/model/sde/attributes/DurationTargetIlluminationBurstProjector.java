@@ -13,7 +13,7 @@ public class DurationTargetIlluminationBurstProjector
 
     @Override
     public int getId() {
-        return  2400;
+        return 2400;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DurationTargetIlluminationBurstProjector
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

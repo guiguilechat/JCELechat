@@ -13,7 +13,7 @@ public class BoosterMaxCharAgeHours
 
     @Override
     public int getId() {
-        return  1647;
+        return 1647;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BoosterMaxCharAgeHours
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

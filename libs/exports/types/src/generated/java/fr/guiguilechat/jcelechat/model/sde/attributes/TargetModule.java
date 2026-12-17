@@ -13,7 +13,7 @@ public class TargetModule
 
     @Override
     public int getId() {
-        return  61;
+        return 61;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class TargetModule
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

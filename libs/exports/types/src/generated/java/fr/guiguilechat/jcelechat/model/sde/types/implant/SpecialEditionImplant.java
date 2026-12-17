@@ -183,79 +183,79 @@ public class SpecialEditionImplant
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  151 :
+            case 151:
             {
                 return agilitybonus;
             }
-            case  1083 :
+            case 1083:
             {
                 return armorhpbonus2;
             }
-            case  314 :
+            case 314:
             {
                 return caprechargebonus;
             }
-            case  1079 :
+            case 1079:
             {
                 return capacitorcapacitybonus;
             }
-            case  175 :
+            case 175:
             {
                 return charismabonus;
             }
-            case  424 :
+            case 424:
             {
                 return cpuoutputbonus2;
             }
-            case  1916 :
+            case 1916:
             {
                 return followsjumpclones;
             }
-            case  1076 :
+            case 1076:
             {
                 return implantbonusvelocity;
             }
-            case  1799 :
+            case 1799:
             {
                 return implantsetchristmas;
             }
-            case  331 :
+            case 331:
             {
                 return implantness;
             }
-            case  176 :
+            case 176:
             {
                 return intelligencebonus;
             }
-            case  177 :
+            case 177:
             {
                 return memorybonus;
             }
-            case  633 :
+            case 633:
             {
                 return metalevelold;
             }
-            case  1890 :
+            case 1890:
             {
                 return nondestructible;
             }
-            case  178 :
+            case 178:
             {
                 return perceptionbonus;
             }
-            case  313 :
+            case 313:
             {
                 return powerengineeringoutputbonus;
             }
-            case  337 :
+            case 337:
             {
                 return shieldcapacitybonus;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
-            case  179 :
+            case 179:
             {
                 return willpowerbonus;
             }
@@ -289,7 +289,7 @@ public class SpecialEditionImplant
 
         @Override
         public int getGroupId() {
-            return  1730;
+            return 1730;
         }
 
         @Override

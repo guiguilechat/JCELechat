@@ -178,9 +178,9 @@ public class HiddenZenithMinmatarCapital
     @DefaultIntValue(15000)
     public int entityattackrange;
     /**
-     *  0: white (default)
-     *  1: red (hostile NPC)
-     *  2: blue (Neutral NPC)
+     * 0: white (default)
+     * 1: red (hostile NPC)
+     * 2: blue (Neutral NPC)
      */
     @HighIsGood(true)
     @Stackable(true)
@@ -430,203 +430,203 @@ public class HiddenZenithMinmatarCapital
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1651 :
+            case 1651:
             {
                 return aichancetonottargetswitch;
             }
-            case  1855 :
+            case 1855:
             {
                 return aiignoredronesbelowsignatureradius;
             }
-            case  1652 :
+            case 1652:
             {
                 return aishoulduseeffectmultiplier;
             }
-            case  1650 :
+            case 1650:
             {
                 return aishouldusesignatureradius;
             }
-            case  1648 :
+            case 1648:
             {
                 return aishouldusetargetswitching;
             }
-            case  1656 :
+            case 1656:
             {
                 return aitankingmodifierdrone;
             }
-            case  267 :
+            case 267:
             {
                 return armoremdamageresonance;
             }
-            case  268 :
+            case 268:
             {
                 return armorexplosivedamageresonance;
             }
-            case  265 :
+            case 265:
             {
                 return armorhp;
             }
-            case  269 :
+            case 269:
             {
                 return armorkineticdamageresonance;
             }
-            case  270 :
+            case 270:
             {
                 return armorthermaldamageresonance;
             }
-            case  524 :
+            case 524:
             {
                 return armoruniformity;
             }
-            case  482 :
+            case 482:
             {
                 return capacitorcapacity;
             }
-            case  854 :
+            case 854:
             {
                 return disallowassistance;
             }
-            case  247 :
+            case 247:
             {
                 return entityattackrange;
             }
-            case  798 :
+            case 798:
             {
                 return entitybracketcolour;
             }
-            case  665 :
+            case 665:
             {
                 return entitychasemaxdistance;
             }
-            case  508 :
+            case 508:
             {
                 return entitycruisespeed;
             }
-            case  457 :
+            case 457:
             {
                 return entityequipmentmax;
             }
-            case  456 :
+            case 456:
             {
                 return entityequipmentmin;
             }
-            case  416 :
+            case 416:
             {
                 return entityflyrange;
             }
-            case  1766 :
+            case 1766:
             {
                 return entityoverviewshipgroupid;
             }
-            case  637 :
+            case 637:
             {
                 return entityshieldboostamount;
             }
-            case  639 :
+            case 639:
             {
                 return entityshieldboostdelaychance;
             }
-            case  636 :
+            case 636:
             {
                 return entityshieldboostduration;
             }
-            case  2244 :
+            case 2244:
             {
                 return fighterabilityanticapitalmissileresistance;
             }
-            case  246 :
+            case 246:
             {
                 return gfxboosterid;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  1785 :
+            case 1785:
             {
                 return iscapitalsize;
             }
-            case  193 :
+            case 193:
             {
                 return maxattacktargets;
             }
-            case  192 :
+            case 192:
             {
                 return maxlockedtargets;
             }
-            case  37 :
+            case 37:
             {
                 return maxvelocity;
             }
-            case  306 :
+            case 306:
             {
                 return maxvelocitymodifier;
             }
-            case  217 :
+            case 217:
             {
                 return propulsiongraphicid;
             }
-            case  154 :
+            case 154:
             {
                 return proximityrange;
             }
-            case  55 :
+            case 55:
             {
                 return rechargerate;
             }
-            case  211 :
+            case 211:
             {
                 return scangravimetricstrength;
             }
-            case  209 :
+            case 209:
             {
                 return scanladarstrength;
             }
-            case  210 :
+            case 210:
             {
                 return scanmagnetometricstrength;
             }
-            case  208 :
+            case 208:
             {
                 return scanradarstrength;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  263 :
+            case 263:
             {
                 return shieldcapacity;
             }
-            case  271 :
+            case 271:
             {
                 return shieldemdamageresonance;
             }
-            case  272 :
+            case 272:
             {
                 return shieldexplosivedamageresonance;
             }
-            case  273 :
+            case 273:
             {
                 return shieldkineticdamageresonance;
             }
-            case  479 :
+            case 479:
             {
                 return shieldrechargerate;
             }
-            case  274 :
+            case 274:
             {
                 return shieldthermaldamageresonance;
             }
-            case  484 :
+            case 484:
             {
                 return shielduniformity;
             }
-            case  552 :
+            case 552:
             {
                 return signatureradius;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
@@ -660,7 +660,7 @@ public class HiddenZenithMinmatarCapital
 
         @Override
         public int getGroupId() {
-            return  1807;
+            return 1807;
         }
 
         @Override

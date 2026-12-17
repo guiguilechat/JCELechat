@@ -13,7 +13,7 @@ public class WarpAccuracyMaxRange
 
     @Override
     public int getId() {
-        return  1021;
+        return 1021;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class WarpAccuracyMaxRange
 
     @Override
     public Number getDefaultValue() {
-        return  15000.0;
+        return 15000.0;
     }
 
     @Override

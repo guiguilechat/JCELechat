@@ -13,7 +13,7 @@ public class RigDrawbackBonus
 
     @Override
     public int getId() {
-        return  1139;
+        return 1139;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RigDrawbackBonus
 
     @Override
     public Number getDefaultValue() {
-        return  10.0;
+        return 10.0;
     }
 
     @Override

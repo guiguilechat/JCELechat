@@ -172,47 +172,47 @@ public class UpwellJumpBridge
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  5771 :
+            case 5771:
             {
                 return canhavearmorphases;
             }
-            case  5770 :
+            case 5770:
             {
                 return canhaveautorepair;
             }
-            case  2798 :
+            case 2798:
             {
                 return gatemaxjumpmass;
             }
-            case  866 :
+            case 866:
             {
                 return jumpdriveconsumptiontype;
             }
-            case  867 :
+            case 867:
             {
                 return jumpdriverange;
             }
-            case  2793 :
+            case 2793:
             {
                 return jumpportaladditionalconsumption;
             }
-            case  1001 :
+            case 1001:
             {
                 return jumpportalconsumptionmassfactor;
             }
-            case  2792 :
+            case 2792:
             {
                 return prefitserviceslot0;
             }
-            case  6463 :
+            case 6463:
             {
                 return remotecapacitorimpedance;
             }
-            case  79 :
+            case 79:
             {
                 return scanspeed;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
@@ -246,7 +246,7 @@ public class UpwellJumpBridge
 
         @Override
         public int getGroupId() {
-            return  1408;
+            return 1408;
         }
 
         @Override

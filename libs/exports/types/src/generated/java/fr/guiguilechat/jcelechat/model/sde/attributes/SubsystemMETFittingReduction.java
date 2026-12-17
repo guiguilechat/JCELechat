@@ -13,7 +13,7 @@ public class SubsystemMETFittingReduction
 
     @Override
     public int getId() {
-        return  2668;
+        return 2668;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SubsystemMETFittingReduction
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

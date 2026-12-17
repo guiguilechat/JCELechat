@@ -85,31 +85,31 @@ public class CyberLearning
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  175 :
+            case 175:
             {
                 return charismabonus;
             }
-            case  331 :
+            case 331:
             {
                 return implantness;
             }
-            case  176 :
+            case 176:
             {
                 return intelligencebonus;
             }
-            case  177 :
+            case 177:
             {
                 return memorybonus;
             }
-            case  178 :
+            case 178:
             {
                 return perceptionbonus;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
-            case  179 :
+            case 179:
             {
                 return willpowerbonus;
             }
@@ -143,7 +143,7 @@ public class CyberLearning
 
         @Override
         public int getGroupId() {
-            return  745;
+            return 745;
         }
 
         @Override

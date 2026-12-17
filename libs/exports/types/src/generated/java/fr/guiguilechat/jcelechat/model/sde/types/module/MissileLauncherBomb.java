@@ -206,91 +206,91 @@ public class MissileLauncherBomb
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  5599 :
+            case 5599:
             {
                 return allowinfullycorruptedlowsec;
             }
-            case  1298 :
+            case 1298:
             {
                 return canfitshipgroup01;
             }
-            case  604 :
+            case 604:
             {
                 return chargegroup1;
             }
-            case  605 :
+            case 605:
             {
                 return chargegroup2;
             }
-            case  606 :
+            case 606:
             {
                 return chargegroup3;
             }
-            case  56 :
+            case 56:
             {
                 return chargerate;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  801 :
+            case 801:
             {
                 return deadspaceunsafe;
             }
-            case  1074 :
+            case 1074:
             {
                 return disallowinempirespace;
             }
-            case  1014 :
+            case 1014:
             {
                 return disallowrepeatingactivation;
             }
-            case  763 :
+            case 763:
             {
                 return maxgroupactive;
             }
-            case  1544 :
+            case 1544:
             {
                 return maxgroupfitted;
             }
-            case  2608 :
+            case 2608:
             {
                 return minvelocityactivationlimit;
             }
-            case  669 :
+            case 669:
             {
                 return modulereactivationdelay;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  1795 :
+            case 1795:
             {
                 return reloadtime;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  983 :
+            case 983:
             {
                 return signatureradiusadd;
             }
-            case  47 :
+            case 47:
             {
                 return slots;
             }
-            case  51 :
+            case 51:
             {
                 return speed;
             }
-            case  1768 :
+            case 1768:
             {
                 return typecolorscheme;
             }
@@ -324,7 +324,7 @@ public class MissileLauncherBomb
 
         @Override
         public int getGroupId() {
-            return  862;
+            return 862;
         }
 
         @Override

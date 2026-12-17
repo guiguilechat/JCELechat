@@ -13,7 +13,7 @@ public class SkillBonusFighterHangarSize
 
     @Override
     public int getId() {
-        return  2340;
+        return 2340;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SkillBonusFighterHangarSize
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

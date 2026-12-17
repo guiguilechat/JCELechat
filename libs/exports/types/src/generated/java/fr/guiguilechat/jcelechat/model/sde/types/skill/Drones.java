@@ -232,103 +232,103 @@ public class Drones
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  902 :
+            case 902:
             {
                 return accessdifficultybonus;
             }
-            case  335 :
+            case 335:
             {
                 return armorhpbonus;
             }
-            case  1047 :
+            case 1047:
             {
                 return cannotbetrainedontrial;
             }
-            case  39 :
+            case 39:
             {
                 return damagehp;
             }
-            case  292 :
+            case 292:
             {
                 return damagemultiplierbonus;
             }
-            case  459 :
+            case 459:
             {
                 return dronerangebonus;
             }
-            case  327 :
+            case 327:
             {
                 return hullhpbonus;
             }
-            case  353 :
+            case 353:
             {
                 return maxactivedronebonus;
             }
-            case  2603 :
+            case 2603:
             {
                 return maxvelocitybonus;
             }
-            case  434 :
+            case 434:
             {
                 return miningamountbonus;
             }
-            case  829 :
+            case 829:
             {
                 return propulsionskillpropulsionstrengthbonus;
             }
-            case  294 :
+            case 294:
             {
                 return rangeskillbonus;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  184 :
+            case 184:
             {
                 return requiredskill3;
             }
-            case  279 :
+            case 279:
             {
                 return requiredskill3level;
             }
-            case  1285 :
+            case 1285:
             {
                 return requiredskill4;
             }
-            case  1286 :
+            case 1286:
             {
                 return requiredskill4level;
             }
-            case  1289 :
+            case 1289:
             {
                 return requiredskill5;
             }
-            case  1287 :
+            case 1287:
             {
                 return requiredskill5level;
             }
-            case  293 :
+            case 293:
             {
                 return rofbonus;
             }
-            case  337 :
+            case 337:
             {
                 return shieldcapacitybonus;
             }
-            case  2340 :
+            case 2340:
             {
                 return skillbonusfighterhangarsize;
             }
-            case  280 :
+            case 280:
             {
                 return skilllevel;
             }
-            case  3110 :
+            case 3110:
             {
                 return specaccessdifficultybonus;
             }
@@ -362,7 +362,7 @@ public class Drones
 
         @Override
         public int getGroupId() {
-            return  273;
+            return 273;
         }
 
         @Override

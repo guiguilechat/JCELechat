@@ -31,8 +31,8 @@ public class AuditLogSecureContainer
      * 
      * The primary case for this was Station Containers.
      * 
-     *  0 = Cannot be jettisoned.
-     *  1 = Can be jettisoned.
+     * 0 = Cannot be jettisoned.
+     * 1 = Can be jettisoned.
      */
     @HighIsGood(true)
     @Stackable(true)
@@ -72,23 +72,23 @@ public class AuditLogSecureContainer
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1852 :
+            case 1852:
             {
                 return canbejettisoned;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
@@ -122,7 +122,7 @@ public class AuditLogSecureContainer
 
         @Override
         public int getGroupId() {
-            return  448;
+            return 448;
         }
 
         @Override

@@ -13,7 +13,7 @@ public class SignatureRadiusMultiplier
 
     @Override
     public int getId() {
-        return  652;
+        return 652;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SignatureRadiusMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

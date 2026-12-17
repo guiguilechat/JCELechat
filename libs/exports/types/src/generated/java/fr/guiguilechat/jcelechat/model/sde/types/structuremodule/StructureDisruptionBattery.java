@@ -221,99 +221,99 @@ public class StructureDisruptionBattery
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  848 :
+            case 848:
             {
                 return aoecloudsizebonus;
             }
-            case  847 :
+            case 847:
             {
                 return aoevelocitybonus;
             }
-            case  1298 :
+            case 1298:
             {
                 return canfitshipgroup01;
             }
-            case  1299 :
+            case 1299:
             {
                 return canfitshipgroup02;
             }
-            case  1300 :
+            case 1300:
             {
                 return canfitshipgroup03;
             }
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  596 :
+            case 596:
             {
                 return explosiondelaybonus;
             }
-            case  349 :
+            case 349:
             {
                 return falloffbonus;
             }
-            case  2044 :
+            case 2044:
             {
                 return falloffeffectiveness;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  54 :
+            case 54:
             {
                 return maxrange;
             }
-            case  351 :
+            case 351:
             {
                 return maxrangebonus;
             }
-            case  309 :
+            case 309:
             {
                 return maxtargetrangebonus;
             }
-            case  633 :
+            case 633:
             {
                 return metalevelold;
             }
-            case  547 :
+            case 547:
             {
                 return missilevelocitybonus;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  2138 :
+            case 2138:
             {
                 return remoteresistanceid;
             }
-            case  566 :
+            case 566:
             {
                 return scanresolutionbonus;
             }
-            case  554 :
+            case 554:
             {
                 return signatureradiusbonus;
             }
-            case  2334 :
+            case 2334:
             {
                 return structureitemvisualflag;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
-            case  767 :
+            case 767:
             {
                 return trackingspeedbonus;
             }
@@ -347,7 +347,7 @@ public class StructureDisruptionBattery
 
         @Override
         public int getGroupId() {
-            return  1719;
+            return 1719;
         }
 
         @Override

@@ -71,23 +71,23 @@ public class Plagioclase
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  2727 :
+            case 2727:
             {
                 return asteroidmaxradius;
             }
-            case  1981 :
+            case 1981:
             {
                 return asteroidradiusunitsize;
             }
-            case  2711 :
+            case 2711:
             {
                 return orebasictype;
             }
-            case  790 :
+            case 790:
             {
                 return reprocessingskilltype;
             }
-            case  2115 :
+            case 2115:
             {
                 return stasiswebifierresistance;
             }
@@ -121,7 +121,7 @@ public class Plagioclase
 
         @Override
         public int getGroupId() {
-            return  458;
+            return 458;
         }
 
         @Override

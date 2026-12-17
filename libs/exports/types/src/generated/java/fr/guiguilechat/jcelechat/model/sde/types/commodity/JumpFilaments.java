@@ -77,39 +77,39 @@ public class JumpFilaments
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  3025 :
+            case 3025:
             {
                 return activesystemjump;
             }
-            case  3026 :
+            case 3026:
             {
                 return filamentdescriptionmessageid;
             }
-            case  6215 :
+            case 6215:
             {
                 return filamentcharacteragelimit;
             }
-            case  6214 :
+            case 6214:
             {
                 return filamentcharactersplimit;
             }
-            case  6213 :
+            case 6213:
             {
                 return filamenthighseconly;
             }
-            case  5783 :
+            case 5783:
             {
                 return filamentspooluptimeseconds;
             }
-            case  3096 :
+            case 3096:
             {
                 return locationlistid;
             }
-            case  2832 :
+            case 2832:
             {
                 return mjdshipjumpcap;
             }
-            case  2067 :
+            case 2067:
             {
                 return mjfgradius;
             }
@@ -143,7 +143,7 @@ public class JumpFilaments
 
         @Override
         public int getGroupId() {
-            return  4041;
+            return 4041;
         }
 
         @Override

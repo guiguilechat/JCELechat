@@ -10,7 +10,7 @@ public class EliteBonusCommandShips4
 
     @Override
     public int getId() {
-        return  5772;
+        return 5772;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class EliteBonusCommandShips4
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

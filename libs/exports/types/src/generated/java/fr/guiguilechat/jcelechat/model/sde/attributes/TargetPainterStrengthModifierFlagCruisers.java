@@ -13,7 +13,7 @@ public class TargetPainterStrengthModifierFlagCruisers
 
     @Override
     public int getId() {
-        return  2755;
+        return 2755;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class TargetPainterStrengthModifierFlagCruisers
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

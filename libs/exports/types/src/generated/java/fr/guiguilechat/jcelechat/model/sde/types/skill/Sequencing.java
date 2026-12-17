@@ -47,11 +47,11 @@ public class Sequencing
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1047 :
+            case 1047:
             {
                 return cannotbetrainedontrial;
             }
-            case  276 :
+            case 276:
             {
                 return skillpoints;
             }
@@ -85,7 +85,7 @@ public class Sequencing
 
         @Override
         public int getGroupId() {
-            return  4734;
+            return 4734;
         }
 
         @Override

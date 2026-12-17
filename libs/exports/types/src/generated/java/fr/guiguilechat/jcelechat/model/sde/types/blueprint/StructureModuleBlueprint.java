@@ -34,7 +34,7 @@ public class StructureModuleBlueprint
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  2334 :
+            case 2334:
             {
                 return structureitemvisualflag;
             }
@@ -68,7 +68,7 @@ public class StructureModuleBlueprint
 
         @Override
         public int getGroupId() {
-            return  1707;
+            return 1707;
         }
 
         @Override

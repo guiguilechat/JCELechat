@@ -13,7 +13,7 @@ public class EntityCapacitorDrainAmount
 
     @Override
     public int getId() {
-        return  946;
+        return 946;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityCapacitorDrainAmount
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

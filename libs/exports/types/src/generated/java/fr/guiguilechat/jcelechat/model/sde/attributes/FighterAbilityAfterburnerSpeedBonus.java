@@ -13,7 +13,7 @@ public class FighterAbilityAfterburnerSpeedBonus
 
     @Override
     public int getId() {
-        return  2151;
+        return 2151;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterAbilityAfterburnerSpeedBonus
 
     @Override
     public Number getDefaultValue() {
-        return  100.0;
+        return 100.0;
     }
 
     @Override

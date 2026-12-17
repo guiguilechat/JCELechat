@@ -10,7 +10,7 @@ public class FilamentCharacterSPLimit
 
     @Override
     public int getId() {
-        return  6214;
+        return 6214;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class FilamentCharacterSPLimit
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

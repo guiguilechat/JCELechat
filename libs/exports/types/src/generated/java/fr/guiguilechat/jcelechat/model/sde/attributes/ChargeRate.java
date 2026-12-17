@@ -13,7 +13,7 @@ public class ChargeRate
 
     @Override
     public int getId() {
-        return  56;
+        return 56;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ChargeRate
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

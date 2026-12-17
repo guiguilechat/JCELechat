@@ -13,7 +13,7 @@ public class SiegeLocalLogisticsAmountBonus
 
     @Override
     public int getId() {
-        return  2347;
+        return 2347;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SiegeLocalLogisticsAmountBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

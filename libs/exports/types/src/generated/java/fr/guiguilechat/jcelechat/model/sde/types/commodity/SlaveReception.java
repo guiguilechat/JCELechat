@@ -41,7 +41,7 @@ public class SlaveReception
 
         @Override
         public int getGroupId() {
-            return  879;
+            return 879;
         }
 
         @Override

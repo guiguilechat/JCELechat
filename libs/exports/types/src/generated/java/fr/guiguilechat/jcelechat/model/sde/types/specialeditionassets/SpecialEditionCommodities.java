@@ -42,11 +42,11 @@ public class SpecialEditionCommodities
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  2422 :
+            case 2422:
             {
                 return boosterlastinjectiondatetime;
             }
-            case  202 :
+            case 202:
             {
                 return cpumultiplier;
             }
@@ -80,7 +80,7 @@ public class SpecialEditionCommodities
 
         @Override
         public int getGroupId() {
-            return  1194;
+            return 1194;
         }
 
         @Override

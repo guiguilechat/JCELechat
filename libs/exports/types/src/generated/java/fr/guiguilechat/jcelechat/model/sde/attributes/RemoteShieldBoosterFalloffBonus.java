@@ -13,7 +13,7 @@ public class RemoteShieldBoosterFalloffBonus
 
     @Override
     public int getId() {
-        return  2693;
+        return 2693;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RemoteShieldBoosterFalloffBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -110,43 +110,43 @@ public class CyberMissile
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  848 :
+            case 848:
             {
                 return aoecloudsizebonus;
             }
-            case  847 :
+            case 847:
             {
                 return aoevelocitybonus;
             }
-            case  310 :
+            case 310:
             {
                 return cpuneedbonus;
             }
-            case  292 :
+            case 292:
             {
                 return damagemultiplierbonus;
             }
-            case  331 :
+            case 331:
             {
                 return implantness;
             }
-            case  557 :
+            case 557:
             {
                 return maxflighttimebonus;
             }
-            case  547 :
+            case 547:
             {
                 return missilevelocitybonus;
             }
-            case  293 :
+            case 293:
             {
                 return rofbonus;
             }
-            case  20 :
+            case 20:
             {
                 return speedfactor;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
@@ -180,7 +180,7 @@ public class CyberMissile
 
         @Override
         public int getGroupId() {
-            return  746;
+            return 746;
         }
 
         @Override

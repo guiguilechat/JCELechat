@@ -207,3 +207,23 @@ types:
     techlevel: 1
     trackingspeedbonus: 9.5
     volume: 5.0
+  98824:
+    cpu: 8.0
+    falloffbonus: 21.0
+    hp: 40.0
+    id: 98824
+    marketGroup: 707
+    mass: 20.0
+    maxrangebonus: 10.5
+    metagroupid: 4
+    metalevelold: 8.0
+    name: True Sansha Tracking Enhancer
+    portionSize: 1
+    power: 1
+    published: true
+    requiredskill1: 3318
+    requiredskill1level: 1
+    rigsettruesanshamodule: 1
+    techlevel: 1
+    trackingspeedbonus: 10.0
+    volume: 5.0

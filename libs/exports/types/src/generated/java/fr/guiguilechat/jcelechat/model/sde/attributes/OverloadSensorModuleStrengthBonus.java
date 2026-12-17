@@ -13,7 +13,7 @@ public class OverloadSensorModuleStrengthBonus
 
     @Override
     public int getId() {
-        return  1936;
+        return 1936;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class OverloadSensorModuleStrengthBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

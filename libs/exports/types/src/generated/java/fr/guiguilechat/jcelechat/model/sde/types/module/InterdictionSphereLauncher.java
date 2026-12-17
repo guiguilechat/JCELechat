@@ -206,91 +206,91 @@ public class InterdictionSphereLauncher
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  5599 :
+            case 5599:
             {
                 return allowinfullycorruptedlowsec;
             }
-            case  1298 :
+            case 1298:
             {
                 return canfitshipgroup01;
             }
-            case  604 :
+            case 604:
             {
                 return chargegroup1;
             }
-            case  605 :
+            case 605:
             {
                 return chargegroup2;
             }
-            case  56 :
+            case 56:
             {
                 return chargerate;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  1074 :
+            case 1074:
             {
                 return disallowinempirespace;
             }
-            case  5561 :
+            case 5561:
             {
                 return disallowinhazardsystem;
             }
-            case  1014 :
+            case 1014:
             {
                 return disallowrepeatingactivation;
             }
-            case  1180 :
+            case 1180:
             {
                 return heatabsorbtionratemodifier;
             }
-            case  1211 :
+            case 1211:
             {
                 return heatdamage;
             }
-            case  1544 :
+            case 1544:
             {
                 return maxgroupfitted;
             }
-            case  1205 :
+            case 1205:
             {
                 return overloadrofbonus;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  1795 :
+            case 1795:
             {
                 return reloadtime;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  1212 :
+            case 1212:
             {
                 return requiredthermodynamicsskill;
             }
-            case  47 :
+            case 47:
             {
                 return slots;
             }
-            case  51 :
+            case 51:
             {
                 return speed;
             }
@@ -324,7 +324,7 @@ public class InterdictionSphereLauncher
 
         @Override
         public int getGroupId() {
-            return  589;
+            return 589;
         }
 
         @Override

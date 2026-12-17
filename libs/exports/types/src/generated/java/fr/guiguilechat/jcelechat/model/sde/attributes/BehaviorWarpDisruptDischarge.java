@@ -13,7 +13,7 @@ public class BehaviorWarpDisruptDischarge
 
     @Override
     public int getId() {
-        return  2505;
+        return 2505;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorWarpDisruptDischarge
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

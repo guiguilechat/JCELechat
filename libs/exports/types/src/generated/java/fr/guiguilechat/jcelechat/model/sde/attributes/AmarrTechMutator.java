@@ -13,7 +13,7 @@ public class AmarrTechMutator
 
     @Override
     public int getId() {
-        return  370;
+        return 370;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AmarrTechMutator
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class CustomCharismaBonus
 
     @Override
     public int getId() {
-        return  170;
+        return 170;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CustomCharismaBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -417,167 +417,167 @@ public class FlagCruiser
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  2253 :
+            case 2253:
             {
                 return ecmresistance;
             }
-            case  6364 :
+            case 6364:
             {
                 return basejumpbridgecapacitorcost;
             }
-            case  66 :
+            case 66:
             {
                 return durationbonus;
             }
-            case  2752 :
+            case 2752:
             {
                 return elitebonusflagcruisers1;
             }
-            case  2757 :
+            case 2757:
             {
                 return flagcruiserfittingbonuspainterprobes;
             }
-            case  2753 :
+            case 2753:
             {
                 return flagcruiserfittingbonuspropmods;
             }
-            case  1555 :
+            case 1555:
             {
                 return fwlpkill;
             }
-            case  1259 :
+            case 1259:
             {
                 return heatattenuationhi;
             }
-            case  1262 :
+            case 1262:
             {
                 return heatattenuationlow;
             }
-            case  1261 :
+            case 1261:
             {
                 return heatattenuationmed;
             }
-            case  14 :
+            case 14:
             {
                 return hislots;
             }
-            case  12 :
+            case 12:
             {
                 return lowslots;
             }
-            case  124 :
+            case 124:
             {
                 return maincolor;
             }
-            case  13 :
+            case 13:
             {
                 return medslots;
             }
-            case  2610 :
+            case 2610:
             {
                 return pilotsecuritystatus;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  184 :
+            case 184:
             {
                 return requiredskill3;
             }
-            case  279 :
+            case 279:
             {
                 return requiredskill3level;
             }
-            case  1285 :
+            case 1285:
             {
                 return requiredskill4;
             }
-            case  1286 :
+            case 1286:
             {
                 return requiredskill4level;
             }
-            case  1289 :
+            case 1289:
             {
                 return requiredskill5;
             }
-            case  1287 :
+            case 1287:
             {
                 return requiredskill5level;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  1137 :
+            case 1137:
             {
                 return rigslots;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  79 :
+            case 79:
             {
                 return scanspeed;
             }
-            case  478 :
+            case 478:
             {
                 return shipbonusac;
             }
-            case  487 :
+            case 487:
             {
                 return shipbonuscc;
             }
-            case  486 :
+            case 486:
             {
                 return shipbonusgc;
             }
-            case  489 :
+            case 489:
             {
                 return shipbonusmc;
             }
-            case  1573 :
+            case 1573:
             {
                 return specialammoholdcapacity;
             }
-            case  2657 :
+            case 2657:
             {
                 return specialboosterholdcapacity;
             }
-            case  2756 :
+            case 2756:
             {
                 return targetpainterrangemodifierflagcruisers;
             }
-            case  2114 :
+            case 2114:
             {
                 return targetpainterresistance;
             }
-            case  2755 :
+            case 2755:
             {
                 return targetpainterstrengthmodifierflagcruisers;
             }
-            case  1768 :
+            case 1768:
             {
                 return typecolorscheme;
             }
-            case  1132 :
+            case 1132:
             {
                 return upgradecapacity;
             }
-            case  1154 :
+            case 1154:
             {
                 return upgradeslotsleft;
             }
@@ -611,7 +611,7 @@ public class FlagCruiser
 
         @Override
         public int getGroupId() {
-            return  1972;
+            return 1972;
         }
 
         @Override

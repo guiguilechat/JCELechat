@@ -13,7 +13,7 @@ public class DistributionIDSerpentis05
 
     @Override
     public int getId() {
-        return  1749;
+        return 1749;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DistributionIDSerpentis05
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

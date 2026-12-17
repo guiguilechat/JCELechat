@@ -147,63 +147,63 @@ public class RigShield
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6325 :
+            case 6325:
             {
                 return academyitem;
             }
-            case  317 :
+            case 317:
             {
                 return capneedbonus;
             }
-            case  1138 :
+            case 1138:
             {
                 return drawback;
             }
-            case  312 :
+            case 312:
             {
                 return durationskillbonus;
             }
-            case  984 :
+            case 984:
             {
                 return emdamageresistancebonus;
             }
-            case  6326 :
+            case 6326:
             {
                 return equivalentstandarditem;
             }
-            case  985 :
+            case 985:
             {
                 return explosivedamageresistancebonus;
             }
-            case  986 :
+            case 986:
             {
                 return kineticdamageresistancebonus;
             }
-            case  323 :
+            case 323:
             {
                 return powerneedbonus;
             }
-            case  338 :
+            case 338:
             {
                 return rechargeratebonus;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  851 :
+            case 851:
             {
                 return shieldboostcapacitorbonus;
             }
-            case  337 :
+            case 337:
             {
                 return shieldcapacitybonus;
             }
-            case  987 :
+            case 987:
             {
                 return thermaldamageresistancebonus;
             }
-            case  1153 :
+            case 1153:
             {
                 return upgradecost;
             }
@@ -237,7 +237,7 @@ public class RigShield
 
         @Override
         public int getGroupId() {
-            return  774;
+            return 774;
         }
 
         @Override

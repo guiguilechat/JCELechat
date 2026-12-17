@@ -13,7 +13,7 @@ public class ExplosiveDamageResonanceMultiplier
 
     @Override
     public int getId() {
-        return  132;
+        return 132;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ExplosiveDamageResonanceMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

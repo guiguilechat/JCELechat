@@ -25,7 +25,7 @@ public class TypeRef<T extends EveType> {
     @SuppressWarnings("unchecked")
     public T type() {
         if (type == null) {
-            type = ((T) TypeIndex.getType(id));
+            type = (T) TypeIndex.getType(id);
         }
         return type;
     }
@@ -56,7 +56,7 @@ public class TypeRef<T extends EveType> {
      *     the return value of the {@link #toString} method
      */
     protected String makeString() {
-        return (((name()+"(")+ id)+")");
+        return name()+"("+ id +")";
     }
 
     @Override

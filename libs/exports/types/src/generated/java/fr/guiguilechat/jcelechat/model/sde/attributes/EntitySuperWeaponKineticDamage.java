@@ -13,7 +13,7 @@ public class EntitySuperWeaponKineticDamage
 
     @Override
     public int getId() {
-        return  2011;
+        return 2011;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntitySuperWeaponKineticDamage
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

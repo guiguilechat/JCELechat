@@ -13,7 +13,7 @@ public class ShipScanResistance
 
     @Override
     public int getId() {
-        return  511;
+        return 511;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShipScanResistance
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

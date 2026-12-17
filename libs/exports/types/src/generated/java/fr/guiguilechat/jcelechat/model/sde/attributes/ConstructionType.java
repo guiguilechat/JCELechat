@@ -13,7 +13,7 @@ public class ConstructionType
 
     @Override
     public int getId() {
-        return  1771;
+        return 1771;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ConstructionType
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

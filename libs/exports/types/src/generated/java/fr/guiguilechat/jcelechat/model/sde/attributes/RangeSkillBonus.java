@@ -13,7 +13,7 @@ public class RangeSkillBonus
 
     @Override
     public int getId() {
-        return  294;
+        return 294;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RangeSkillBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

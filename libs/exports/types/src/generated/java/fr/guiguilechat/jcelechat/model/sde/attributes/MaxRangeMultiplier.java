@@ -13,7 +13,7 @@ public class MaxRangeMultiplier
 
     @Override
     public int getId() {
-        return  243;
+        return 243;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MaxRangeMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

@@ -34,7 +34,7 @@ public class CapitalConstructionBlueprints
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1955 :
+            case 1955:
             {
                 return industryblueprintrank;
             }
@@ -68,7 +68,7 @@ public class CapitalConstructionBlueprints
 
         @Override
         public int getGroupId() {
-            return  915;
+            return 915;
         }
 
         @Override

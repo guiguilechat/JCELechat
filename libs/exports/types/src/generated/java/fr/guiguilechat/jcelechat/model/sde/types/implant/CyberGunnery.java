@@ -102,39 +102,39 @@ public class CyberGunnery
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  317 :
+            case 317:
             {
                 return capneedbonus;
             }
-            case  310 :
+            case 310:
             {
                 return cpuneedbonus;
             }
-            case  292 :
+            case 292:
             {
                 return damagemultiplierbonus;
             }
-            case  349 :
+            case 349:
             {
                 return falloffbonus;
             }
-            case  331 :
+            case 331:
             {
                 return implantness;
             }
-            case  294 :
+            case 294:
             {
                 return rangeskillbonus;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
-            case  767 :
+            case 767:
             {
                 return trackingspeedbonus;
             }
-            case  441 :
+            case 441:
             {
                 return turretspeebonus;
             }
@@ -168,7 +168,7 @@ public class CyberGunnery
 
         @Override
         public int getGroupId() {
-            return  742;
+            return 742;
         }
 
         @Override

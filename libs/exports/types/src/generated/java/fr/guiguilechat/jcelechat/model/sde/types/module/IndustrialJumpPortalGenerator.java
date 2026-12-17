@@ -206,91 +206,91 @@ public class IndustrialJumpPortalGenerator
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1298 :
+            case 1298:
             {
                 return canfitshipgroup01;
             }
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  854 :
+            case 854:
             {
                 return disallowassistance;
             }
-            case  906 :
+            case 906:
             {
                 return disallowearlydeactivation;
             }
-            case  872 :
+            case 872:
             {
                 return disallowoffensivemodifiers;
             }
-            case  1014 :
+            case 1014:
             {
                 return disallowrepeatingactivation;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  3125 :
+            case 3125:
             {
                 return enableopenjumpportal;
             }
-            case  3126 :
+            case 3126:
             {
                 return enableperformconduitjump;
             }
-            case  3321 :
+            case 3321:
             {
                 return jumpconduitpassengerrequiredattributeid;
             }
-            case  1001 :
+            case 1001:
             {
                 return jumpportalconsumptionmassfactor;
             }
-            case  1002 :
+            case 1002:
             {
                 return jumpportalduration;
             }
-            case  3318 :
+            case 3318:
             {
                 return jumpportalpassengerrequiredattributeid;
             }
-            case  763 :
+            case 763:
             {
                 return maxgroupactive;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  852 :
+            case 852:
             {
                 return siegemodewarpstatus;
             }
-            case  80 :
+            case 80:
             {
                 return speedbonus;
             }
-            case  20 :
+            case 20:
             {
                 return speedfactor;
             }
-            case  2266 :
+            case 2266:
             {
                 return speedfactorfloor;
             }
@@ -324,7 +324,7 @@ public class IndustrialJumpPortalGenerator
 
         @Override
         public int getGroupId() {
-            return  4184;
+            return 4184;
         }
 
         @Override

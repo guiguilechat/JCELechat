@@ -42,11 +42,11 @@ public class LegacyCurrency
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1818 :
+            case 1818:
             {
                 return aurumconversionrate;
             }
-            case  1551 :
+            case 1551:
             {
                 return numdays;
             }
@@ -80,7 +80,7 @@ public class LegacyCurrency
 
         @Override
         public int getGroupId() {
-            return  943;
+            return 943;
         }
 
         @Override

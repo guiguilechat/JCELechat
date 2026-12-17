@@ -152,63 +152,63 @@ public class Shields
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1047 :
+            case 1047:
             {
                 return cannotbetrainedontrial;
             }
-            case  317 :
+            case 317:
             {
                 return capneedbonus;
             }
-            case  66 :
+            case 66:
             {
                 return durationbonus;
             }
-            case  958 :
+            case 958:
             {
                 return hardeningbonus;
             }
-            case  323 :
+            case 323:
             {
                 return powerneedbonus;
             }
-            case  338 :
+            case 338:
             {
                 return rechargeratebonus;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  184 :
+            case 184:
             {
                 return requiredskill3;
             }
-            case  279 :
+            case 279:
             {
                 return requiredskill3level;
             }
-            case  550 :
+            case 550:
             {
                 return resistancebonus;
             }
-            case  851 :
+            case 851:
             {
                 return shieldboostcapacitorbonus;
             }
-            case  337 :
+            case 337:
             {
                 return shieldcapacitybonus;
             }
-            case  280 :
+            case 280:
             {
                 return skilllevel;
             }
-            case  336 :
+            case 336:
             {
                 return uniformitybonus;
             }
@@ -242,7 +242,7 @@ public class Shields
 
         @Override
         public int getGroupId() {
-            return  1209;
+            return 1209;
         }
 
         @Override

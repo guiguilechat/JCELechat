@@ -90,31 +90,31 @@ public class MobileDepot
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  524 :
+            case 524:
             {
                 return armoruniformity;
             }
-            case  633 :
+            case 633:
             {
                 return metalevelold;
             }
-            case  211 :
+            case 211:
             {
                 return scangravimetricstrength;
             }
-            case  210 :
+            case 210:
             {
                 return scanmagnetometricstrength;
             }
-            case  208 :
+            case 208:
             {
                 return scanradarstrength;
             }
-            case  484 :
+            case 484:
             {
                 return shielduniformity;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
@@ -148,7 +148,7 @@ public class MobileDepot
 
         @Override
         public int getGroupId() {
-            return  1246;
+            return 1246;
         }
 
         @Override

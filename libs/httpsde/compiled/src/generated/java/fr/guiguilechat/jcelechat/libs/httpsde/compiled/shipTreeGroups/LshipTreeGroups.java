@@ -18,7 +18,7 @@ public class LshipTreeGroups
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261216T110833Z/shipTreeGroups.jsonl";
+        return "https://sde.evetech.net/tranquility/20261217T111834Z/shipTreeGroups.jsonl";
     }
 
     public SDECatalog datasource() {

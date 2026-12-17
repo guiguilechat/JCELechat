@@ -139,55 +139,55 @@ public class MobileTractorUnit
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  524 :
+            case 524:
             {
                 return armoruniformity;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  192 :
+            case 192:
             {
                 return maxlockedtargets;
             }
-            case  54 :
+            case 54:
             {
                 return maxrange;
             }
-            case  76 :
+            case 76:
             {
                 return maxtargetrange;
             }
-            case  1045 :
+            case 1045:
             {
                 return maxtractorvelocity;
             }
-            case  633 :
+            case 633:
             {
                 return metalevelold;
             }
-            case  3102 :
+            case 3102:
             {
                 return onlytractorcorpses;
             }
-            case  211 :
+            case 211:
             {
                 return scangravimetricstrength;
             }
-            case  210 :
+            case 210:
             {
                 return scanmagnetometricstrength;
             }
-            case  208 :
+            case 208:
             {
                 return scanradarstrength;
             }
-            case  484 :
+            case 484:
             {
                 return shielduniformity;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
@@ -221,7 +221,7 @@ public class MobileTractorUnit
 
         @Override
         public int getGroupId() {
-            return  1250;
+            return 1250;
         }
 
         @Override

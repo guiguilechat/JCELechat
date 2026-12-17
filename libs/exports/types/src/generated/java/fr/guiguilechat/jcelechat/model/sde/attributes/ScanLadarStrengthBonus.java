@@ -13,7 +13,7 @@ public class ScanLadarStrengthBonus
 
     @Override
     public int getId() {
-        return  239;
+        return 239;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ScanLadarStrengthBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

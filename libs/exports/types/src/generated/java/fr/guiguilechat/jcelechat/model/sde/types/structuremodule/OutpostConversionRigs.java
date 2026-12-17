@@ -167,10 +167,10 @@ public class OutpostConversionRigs
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -276,123 +276,123 @@ public class OutpostConversionRigs
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  2775 :
+            case 2775:
             {
                 return attributeadvcompmanufacturetime;
             }
-            case  2776 :
+            case 2776:
             {
                 return attributecapcompmanufacturetime;
             }
-            case  2780 :
+            case 2780:
             {
                 return attributecopytime;
             }
-            case  2594 :
+            case 2594:
             {
                 return attributeengrigmatbonus;
             }
-            case  2777 :
+            case 2777:
             {
                 return attributeequipmentmanufacturetime;
             }
-            case  2783 :
+            case 2783:
             {
                 return attributeinventioncosts;
             }
-            case  2781 :
+            case 2781:
             {
                 return attributeinventiontime;
             }
-            case  2778 :
+            case 2778:
             {
                 return attributemeresearchtime;
             }
-            case  2782 :
+            case 2782:
             {
                 return attributeresearchcosts;
             }
-            case  2773 :
+            case 2773:
             {
                 return attributet1shipmanufacturetime;
             }
-            case  2774 :
+            case 2774:
             {
                 return attributet2shipmanufacturetime;
             }
-            case  2779 :
+            case 2779:
             {
                 return attributeteresearchtime;
             }
-            case  1298 :
+            case 1298:
             {
                 return canfitshipgroup01;
             }
-            case  2772 :
+            case 2772:
             {
                 return conversionrighpcapbonus;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  1544 :
+            case 1544:
             {
                 return maxgroupfitted;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  633 :
+            case 633:
             {
                 return metalevelold;
             }
-            case  717 :
+            case 717:
             {
                 return refiningyieldmultiplier;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  2334 :
+            case 2334:
             {
                 return structureitemvisualflag;
             }
-            case  2434 :
+            case 2434:
             {
                 return structurerigmaxtargetbonus;
             }
-            case  2748 :
+            case 2748:
             {
                 return structurerigmaxtargetrangebonus;
             }
-            case  2437 :
+            case 2437:
             {
                 return structurerigpdcapusebonus;
             }
-            case  2436 :
+            case 2436:
             {
                 return structurerigpdrangebonus;
             }
-            case  2435 :
+            case 2435:
             {
                 return structurerigscanresbonus;
             }
-            case  2339 :
+            case 2339:
             {
                 return structureservicerolebonus;
             }
-            case  1153 :
+            case 1153:
             {
                 return upgradecost;
             }
@@ -426,7 +426,7 @@ public class OutpostConversionRigs
 
         @Override
         public int getGroupId() {
-            return  1984;
+            return 1984;
         }
 
         @Override

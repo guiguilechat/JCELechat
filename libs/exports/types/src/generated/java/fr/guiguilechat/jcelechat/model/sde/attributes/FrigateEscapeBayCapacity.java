@@ -10,7 +10,7 @@ public class FrigateEscapeBayCapacity
 
     @Override
     public int getId() {
-        return  3020;
+        return 3020;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class FrigateEscapeBayCapacity
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

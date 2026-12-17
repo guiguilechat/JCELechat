@@ -13,7 +13,7 @@ public class FighterAbilityMicroJumpDriveSignatureRadiusBonus
 
     @Override
     public int getId() {
-        return  2156;
+        return 2156;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterAbilityMicroJumpDriveSignatureRadiusBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

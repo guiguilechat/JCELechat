@@ -10,7 +10,7 @@ public class UpwellHaulersMediumMissileFittingBonus
 
     @Override
     public int getId() {
-        return  5705;
+        return 5705;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class UpwellHaulersMediumMissileFittingBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

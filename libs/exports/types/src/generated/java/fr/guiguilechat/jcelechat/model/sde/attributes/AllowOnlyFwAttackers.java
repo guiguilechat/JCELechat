@@ -13,7 +13,7 @@ public class AllowOnlyFwAttackers
 
     @Override
     public int getId() {
-        return  5206;
+        return 5206;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AllowOnlyFwAttackers
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

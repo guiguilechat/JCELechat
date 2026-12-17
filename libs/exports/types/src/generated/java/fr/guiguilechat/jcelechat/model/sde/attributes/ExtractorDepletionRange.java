@@ -13,7 +13,7 @@ public class ExtractorDepletionRange
 
     @Override
     public int getId() {
-        return  1644;
+        return 1644;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ExtractorDepletionRange
 
     @Override
     public Number getDefaultValue() {
-        return  10.0;
+        return 10.0;
     }
 
     @Override

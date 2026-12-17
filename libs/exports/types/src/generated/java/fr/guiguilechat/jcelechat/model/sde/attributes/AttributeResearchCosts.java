@@ -13,7 +13,7 @@ public class AttributeResearchCosts
 
     @Override
     public int getId() {
-        return  2782;
+        return 2782;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AttributeResearchCosts
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

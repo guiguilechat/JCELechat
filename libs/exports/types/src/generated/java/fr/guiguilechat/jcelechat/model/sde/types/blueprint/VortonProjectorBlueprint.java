@@ -41,7 +41,7 @@ public class VortonProjectorBlueprint
 
         @Override
         public int getGroupId() {
-            return  4064;
+            return 4064;
         }
 
         @Override

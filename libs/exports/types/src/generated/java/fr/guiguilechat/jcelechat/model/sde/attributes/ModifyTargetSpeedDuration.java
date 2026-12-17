@@ -13,7 +13,7 @@ public class ModifyTargetSpeedDuration
 
     @Override
     public int getId() {
-        return  513;
+        return 513;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ModifyTargetSpeedDuration
 
     @Override
     public Number getDefaultValue() {
-        return  5000.0;
+        return 5000.0;
     }
 
     @Override

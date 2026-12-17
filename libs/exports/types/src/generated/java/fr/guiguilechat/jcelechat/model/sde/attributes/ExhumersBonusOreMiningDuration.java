@@ -10,7 +10,7 @@ public class ExhumersBonusOreMiningDuration
 
     @Override
     public int getId() {
-        return  3193;
+        return 3193;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ExhumersBonusOreMiningDuration
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class GateMaxJumpMass
 
     @Override
     public int getId() {
-        return  2798;
+        return 2798;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class GateMaxJumpMass
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

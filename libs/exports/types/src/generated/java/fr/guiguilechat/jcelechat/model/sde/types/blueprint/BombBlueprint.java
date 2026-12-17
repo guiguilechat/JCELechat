@@ -34,7 +34,7 @@ public class BombBlueprint
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1955 :
+            case 1955:
             {
                 return industryblueprintrank;
             }
@@ -68,7 +68,7 @@ public class BombBlueprint
 
         @Override
         public int getGroupId() {
-            return  172;
+            return 172;
         }
 
         @Override

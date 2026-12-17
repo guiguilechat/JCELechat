@@ -45,7 +45,7 @@ public class BasicCommoditiesTier1
 
         @Override
         public int getGroupId() {
-            return  1042;
+            return 1042;
         }
 
         @Override

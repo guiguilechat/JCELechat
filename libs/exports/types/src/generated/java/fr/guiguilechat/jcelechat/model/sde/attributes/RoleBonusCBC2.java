@@ -10,7 +10,7 @@ public class RoleBonusCBC2
 
     @Override
     public int getId() {
-        return  5045;
+        return 5045;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class RoleBonusCBC2
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

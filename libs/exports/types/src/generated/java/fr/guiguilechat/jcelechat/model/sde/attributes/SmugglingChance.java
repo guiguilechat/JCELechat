@@ -13,7 +13,7 @@ public class SmugglingChance
 
     @Override
     public int getId() {
-        return  445;
+        return 445;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SmugglingChance
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

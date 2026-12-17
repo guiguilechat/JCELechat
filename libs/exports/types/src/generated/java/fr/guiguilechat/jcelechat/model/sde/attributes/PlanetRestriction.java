@@ -13,7 +13,7 @@ public class PlanetRestriction
 
     @Override
     public int getId() {
-        return  1632;
+        return 1632;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class PlanetRestriction
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

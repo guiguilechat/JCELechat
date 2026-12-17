@@ -13,7 +13,7 @@ public class DiplomacyMutator
 
     @Override
     public int getId() {
-        return  414;
+        return 414;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DiplomacyMutator
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

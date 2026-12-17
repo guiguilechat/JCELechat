@@ -13,7 +13,7 @@ public class WebSpeedFactorBonus
 
     @Override
     public int getId() {
-        return  1619;
+        return 1619;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class WebSpeedFactorBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class VirusStrengthBonus
 
     @Override
     public int getId() {
-        return  1918;
+        return 1918;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class VirusStrengthBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

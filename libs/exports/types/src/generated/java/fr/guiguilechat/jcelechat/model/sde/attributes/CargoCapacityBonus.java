@@ -13,7 +13,7 @@ public class CargoCapacityBonus
 
     @Override
     public int getId() {
-        return  614;
+        return 614;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CargoCapacityBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -42,11 +42,11 @@ public class AbyssalFilaments
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  2761 :
+            case 2761:
             {
                 return difficultytier;
             }
-            case  2760 :
+            case 2760:
             {
                 return weatherid;
             }
@@ -80,7 +80,7 @@ public class AbyssalFilaments
 
         @Override
         public int getGroupId() {
-            return  1979;
+            return 1979;
         }
 
         @Override

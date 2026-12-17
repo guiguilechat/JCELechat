@@ -13,7 +13,7 @@ public class MoonRigSpewRadiusBonus
 
     @Override
     public int getId() {
-        return  2709;
+        return 2709;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MoonRigSpewRadiusBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

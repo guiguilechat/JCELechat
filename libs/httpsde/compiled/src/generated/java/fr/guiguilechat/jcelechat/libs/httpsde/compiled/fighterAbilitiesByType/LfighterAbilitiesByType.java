@@ -18,7 +18,7 @@ public class LfighterAbilitiesByType
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261216T110833Z/fighterAbilitiesByType.jsonl";
+        return "https://sde.evetech.net/tranquility/20261217T111834Z/fighterAbilitiesByType.jsonl";
     }
 
     public SDECatalog datasource() {

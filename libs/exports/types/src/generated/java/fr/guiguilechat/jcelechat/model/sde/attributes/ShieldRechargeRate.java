@@ -13,7 +13,7 @@ public class ShieldRechargeRate
 
     @Override
     public int getId() {
-        return  479;
+        return 479;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShieldRechargeRate
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

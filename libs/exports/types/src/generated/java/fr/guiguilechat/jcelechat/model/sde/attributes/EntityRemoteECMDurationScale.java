@@ -13,7 +13,7 @@ public class EntityRemoteECMDurationScale
 
     @Override
     public int getId() {
-        return  1660;
+        return 1660;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityRemoteECMDurationScale
 
     @Override
     public Number getDefaultValue() {
-        return  0.9;
+        return 0.9;
     }
 
     @Override

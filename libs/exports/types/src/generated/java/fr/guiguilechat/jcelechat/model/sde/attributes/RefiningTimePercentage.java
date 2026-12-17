@@ -13,7 +13,7 @@ public class RefiningTimePercentage
 
     @Override
     public int getId() {
-        return  368;
+        return 368;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RefiningTimePercentage
 
     @Override
     public Number getDefaultValue() {
-        return  100.0;
+        return 100.0;
     }
 
     @Override

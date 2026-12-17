@@ -94,35 +94,35 @@ public class AutomatedTargetingSystem
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  235 :
+            case 235:
             {
                 return maxlockedtargetsbonus;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  143 :
+            case 143:
             {
                 return targethostilerange;
             }
@@ -156,7 +156,7 @@ public class AutomatedTargetingSystem
 
         @Override
         public int getGroupId() {
-            return  96;
+            return 96;
         }
 
         @Override

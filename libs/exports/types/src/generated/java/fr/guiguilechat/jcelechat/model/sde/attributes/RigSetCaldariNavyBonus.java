@@ -10,7 +10,7 @@ public class RigSetCaldariNavyBonus
 
     @Override
     public int getId() {
-        return  6317;
+        return 6317;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class RigSetCaldariNavyBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

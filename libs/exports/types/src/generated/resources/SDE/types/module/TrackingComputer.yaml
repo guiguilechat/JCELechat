@@ -304,3 +304,32 @@ types:
     techlevel: 1
     trackingspeedbonus: 15.0
     volume: 5.0
+  98710:
+    capacitorneed: 10.0
+    chargegroup1: 907
+    chargesize: 1
+    cpu: 35.0
+    cryostormsetmodule: 1
+    duration: 10000.0
+    falloffbonus: 14.25
+    heatabsorbtionratemodifier: 0.02
+    heatdamage: 3.3
+    hp: 40.0
+    id: 98710
+    marketGroup: 706
+    maxrangebonus: 7.125
+    maxtypefitted: 1
+    metalevelold: 8.0
+    name: Cryonic Tracking Computer
+    overloadtrackingmodulestrengthbonus: 30
+    portionSize: 1
+    power: 1
+    price: 83760.0
+    published: true
+    reloadtime: 0.01
+    requiredskill1: 3317
+    requiredskill1level: 4
+    requiredthermodynamicsskill: 1
+    techlevel: 1
+    trackingspeedbonus: 14.25
+    volume: 5.0

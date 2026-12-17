@@ -13,7 +13,7 @@ public class OverloadDamageModifier
 
     @Override
     public int getId() {
-        return  1210;
+        return 1210;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class OverloadDamageModifier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

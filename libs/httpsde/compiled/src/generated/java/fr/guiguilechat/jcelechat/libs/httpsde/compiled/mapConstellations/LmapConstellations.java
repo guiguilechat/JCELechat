@@ -18,7 +18,7 @@ public class LmapConstellations
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261216T110833Z/mapConstellations.jsonl";
+        return "https://sde.evetech.net/tranquility/20261217T111834Z/mapConstellations.jsonl";
     }
 
     public SDECatalog datasource() {

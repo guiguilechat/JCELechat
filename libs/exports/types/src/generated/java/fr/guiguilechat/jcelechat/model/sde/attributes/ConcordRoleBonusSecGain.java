@@ -13,7 +13,7 @@ public class ConcordRoleBonusSecGain
 
     @Override
     public int getId() {
-        return  2620;
+        return 2620;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ConcordRoleBonusSecGain
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

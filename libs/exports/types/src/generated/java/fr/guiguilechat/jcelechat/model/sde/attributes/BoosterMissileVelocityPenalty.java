@@ -13,7 +13,7 @@ public class BoosterMissileVelocityPenalty
 
     @Override
     public int getId() {
-        return  1148;
+        return 1148;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BoosterMissileVelocityPenalty
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

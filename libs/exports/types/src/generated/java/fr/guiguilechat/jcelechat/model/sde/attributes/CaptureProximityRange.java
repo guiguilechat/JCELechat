@@ -13,7 +13,7 @@ public class CaptureProximityRange
 
     @Override
     public int getId() {
-        return  1337;
+        return 1337;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CaptureProximityRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

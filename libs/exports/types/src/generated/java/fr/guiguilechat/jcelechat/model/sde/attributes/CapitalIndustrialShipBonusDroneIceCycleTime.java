@@ -10,7 +10,7 @@ public class CapitalIndustrialShipBonusDroneIceCycleTime
 
     @Override
     public int getId() {
-        return  3224;
+        return 3224;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class CapitalIndustrialShipBonusDroneIceCycleTime
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

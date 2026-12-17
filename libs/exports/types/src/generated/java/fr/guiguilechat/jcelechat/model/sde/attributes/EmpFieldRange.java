@@ -13,7 +13,7 @@ public class EmpFieldRange
 
     @Override
     public int getId() {
-        return  99;
+        return 99;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EmpFieldRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

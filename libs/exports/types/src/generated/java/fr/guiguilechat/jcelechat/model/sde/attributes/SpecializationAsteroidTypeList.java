@@ -13,7 +13,7 @@ public class SpecializationAsteroidTypeList
 
     @Override
     public int getId() {
-        return  3148;
+        return 3148;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SpecializationAsteroidTypeList
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

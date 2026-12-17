@@ -13,7 +13,7 @@ public class GfxTurretCount
 
     @Override
     public int getId() {
-        return  2654;
+        return 2654;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class GfxTurretCount
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class AspectRatioWidth
 
     @Override
     public int getId() {
-        return  5759;
+        return 5759;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AspectRatioWidth
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

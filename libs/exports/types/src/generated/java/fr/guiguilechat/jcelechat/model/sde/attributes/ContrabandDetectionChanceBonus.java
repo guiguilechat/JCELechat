@@ -13,7 +13,7 @@ public class ContrabandDetectionChanceBonus
 
     @Override
     public int getId() {
-        return  800;
+        return 800;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ContrabandDetectionChanceBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

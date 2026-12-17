@@ -38,7 +38,7 @@ public abstract class PlanetaryIndustry
 
         @Override
         public int getCategoryId() {
-            return  41;
+            return 41;
         }
 
         @Override

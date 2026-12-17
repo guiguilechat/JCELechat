@@ -13,7 +13,7 @@ public class SiegeRemoteLogisticsRangeBonus
 
     @Override
     public int getId() {
-        return  2348;
+        return 2348;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SiegeRemoteLogisticsRangeBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

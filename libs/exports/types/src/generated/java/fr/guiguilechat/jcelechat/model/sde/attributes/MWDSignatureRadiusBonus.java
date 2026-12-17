@@ -13,7 +13,7 @@ public class MWDSignatureRadiusBonus
 
     @Override
     public int getId() {
-        return  1803;
+        return 1803;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MWDSignatureRadiusBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

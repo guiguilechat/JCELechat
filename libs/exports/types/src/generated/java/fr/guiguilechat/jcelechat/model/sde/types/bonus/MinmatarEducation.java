@@ -66,23 +66,23 @@ public class MinmatarEducation
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  216 :
+            case 216:
             {
                 return capacitorneedmultiplier;
             }
-            case  228 :
+            case 228:
             {
                 return charismaskilltrainingtimemultiplierbonus;
             }
-            case  202 :
+            case 202:
             {
                 return cpumultiplier;
             }
-            case  230 :
+            case 230:
             {
                 return memoryskilltrainingtimemultiplierbonus;
             }
-            case  231 :
+            case 231:
             {
                 return perceptionskilltrainingtimemultiplierbonus;
             }
@@ -116,7 +116,7 @@ public class MinmatarEducation
 
         @Override
         public int getGroupId() {
-            return  198;
+            return 198;
         }
 
         @Override

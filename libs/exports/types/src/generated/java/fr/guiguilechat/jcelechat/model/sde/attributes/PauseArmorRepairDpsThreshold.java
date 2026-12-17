@@ -10,7 +10,7 @@ public class PauseArmorRepairDpsThreshold
 
     @Override
     public int getId() {
-        return  3355;
+        return 3355;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class PauseArmorRepairDpsThreshold
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

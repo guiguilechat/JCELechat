@@ -13,7 +13,7 @@ public class IsPlayerOwnable
 
     @Override
     public int getId() {
-        return  589;
+        return 589;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class IsPlayerOwnable
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

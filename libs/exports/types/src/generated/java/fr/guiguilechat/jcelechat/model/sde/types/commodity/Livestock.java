@@ -41,7 +41,7 @@ public class Livestock
 
         @Override
         public int getGroupId() {
-            return  283;
+            return 283;
         }
 
         @Override

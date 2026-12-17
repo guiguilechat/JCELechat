@@ -13,7 +13,7 @@ public class AimedLaunch
 
     @Override
     public int getId() {
-        return  644;
+        return 644;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AimedLaunch
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

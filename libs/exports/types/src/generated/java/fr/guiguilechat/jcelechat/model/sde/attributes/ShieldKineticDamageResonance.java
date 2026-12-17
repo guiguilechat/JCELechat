@@ -13,7 +13,7 @@ public class ShieldKineticDamageResonance
 
     @Override
     public int getId() {
-        return  273;
+        return 273;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShieldKineticDamageResonance
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

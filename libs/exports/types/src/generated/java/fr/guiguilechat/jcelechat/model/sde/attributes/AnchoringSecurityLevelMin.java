@@ -13,7 +13,7 @@ public class AnchoringSecurityLevelMin
 
     @Override
     public int getId() {
-        return  1946;
+        return 1946;
     }
 
     @Override

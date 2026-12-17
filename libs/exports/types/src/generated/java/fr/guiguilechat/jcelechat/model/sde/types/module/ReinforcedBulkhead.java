@@ -57,10 +57,10 @@ public class ReinforcedBulkhead
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -102,35 +102,35 @@ public class ReinforcedBulkhead
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  169 :
+            case 169:
             {
                 return agilitymultiplier;
             }
-            case  149 :
+            case 149:
             {
                 return cargocapacitymultiplier;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  150 :
+            case 150:
             {
                 return structurehpmultiplier;
             }
@@ -164,7 +164,7 @@ public class ReinforcedBulkhead
 
         @Override
         public int getGroupId() {
-            return  78;
+            return 78;
         }
 
         @Override

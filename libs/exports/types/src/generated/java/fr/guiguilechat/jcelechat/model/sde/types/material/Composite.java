@@ -34,7 +34,7 @@ public class Composite
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  726 :
+            case 726:
             {
                 return moonminingamount;
             }
@@ -68,7 +68,7 @@ public class Composite
 
         @Override
         public int getGroupId() {
-            return  429;
+            return 429;
         }
 
         @Override

@@ -10,7 +10,7 @@ public class OreExecutiveRoleBonusSalvageDroneAdditionalAccessDifficulty
 
     @Override
     public int getId() {
-        return  5954;
+        return 5954;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class OreExecutiveRoleBonusSalvageDroneAdditionalAccessDifficulty
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

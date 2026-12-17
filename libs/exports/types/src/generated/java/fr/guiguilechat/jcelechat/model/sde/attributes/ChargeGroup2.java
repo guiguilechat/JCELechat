@@ -13,7 +13,7 @@ public class ChargeGroup2
 
     @Override
     public int getId() {
-        return  605;
+        return 605;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ChargeGroup2
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

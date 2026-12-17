@@ -29,6 +29,7 @@ import fr.guiguilechat.jcelechat.model.sde.attributes.RequiredSkill1Level;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetAmarrNavyModule;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetDominationAngelModule;
 import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetMinmatarFleetModule;
+import fr.guiguilechat.jcelechat.model.sde.attributes.RigSetTrueSanshaModule;
 import fr.guiguilechat.jcelechat.model.sde.attributes.TechLevel;
 import fr.guiguilechat.jcelechat.model.sde.attributes.TrackingSpeedBonus;
 import fr.guiguilechat.jcelechat.model.sde.types.Module;
@@ -81,10 +82,10 @@ public class TrackingEnhancer
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -125,6 +126,10 @@ public class TrackingEnhancer
     @Stackable(true)
     @DefaultIntValue(0)
     public int rigsetminmatarfleetmodule;
+    @HighIsGood(true)
+    @Stackable(true)
+    @DefaultIntValue(0)
+    public int rigsettruesanshamodule;
     /**
      * Tracking Speed Bonus
      */
@@ -132,65 +137,69 @@ public class TrackingEnhancer
     @Stackable(true)
     @DefaultRealValue(0.0)
     public double trackingspeedbonus;
-    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {TechLevel.INSTANCE, RigSetDominationAngelModule.INSTANCE, RigSetAmarrNavyModule.INSTANCE, Hp.INSTANCE, RigSetMinmatarFleetModule.INSTANCE, Cpu.INSTANCE, RequiredSkill1Level.INSTANCE, AcademyItem.INSTANCE, RequiredSkill1 .INSTANCE, EquivalentStandardItem.INSTANCE, MetaLevelOld.INSTANCE, MetaGroupID.INSTANCE, FalloffBonus.INSTANCE, CapNeedBonus.INSTANCE, Power.INSTANCE, MaxRangeBonus.INSTANCE, TrackingSpeedBonus.INSTANCE })));
+    public static final Set<Attribute> ATTRIBUTES = Collections.unmodifiableSet(new LinkedHashSet<>(Arrays.asList(new Attribute[] {RigSetTrueSanshaModule.INSTANCE, TechLevel.INSTANCE, RigSetDominationAngelModule.INSTANCE, RigSetAmarrNavyModule.INSTANCE, Hp.INSTANCE, RigSetMinmatarFleetModule.INSTANCE, Cpu.INSTANCE, RequiredSkill1Level.INSTANCE, AcademyItem.INSTANCE, RequiredSkill1 .INSTANCE, EquivalentStandardItem.INSTANCE, MetaLevelOld.INSTANCE, MetaGroupID.INSTANCE, FalloffBonus.INSTANCE, CapNeedBonus.INSTANCE, Power.INSTANCE, MaxRangeBonus.INSTANCE, TrackingSpeedBonus.INSTANCE })));
     public static final TrackingEnhancer.MetaGroup METAGROUP = new TrackingEnhancer.MetaGroup();
 
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6325 :
+            case 6325:
             {
                 return academyitem;
             }
-            case  317 :
+            case 317:
             {
                 return capneedbonus;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  6326 :
+            case 6326:
             {
                 return equivalentstandarditem;
             }
-            case  349 :
+            case 349:
             {
                 return falloffbonus;
             }
-            case  351 :
+            case 351:
             {
                 return maxrangebonus;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  6312 :
+            case 6312:
             {
                 return rigsetamarrnavymodule;
             }
-            case  6376 :
+            case 6376:
             {
                 return rigsetdominationangelmodule;
             }
-            case  6315 :
+            case 6315:
             {
                 return rigsetminmatarfleetmodule;
             }
-            case  767 :
+            case 6373:
+            {
+                return rigsettruesanshamodule;
+            }
+            case 767:
             {
                 return trackingspeedbonus;
             }
@@ -224,7 +233,7 @@ public class TrackingEnhancer
 
         @Override
         public int getGroupId() {
-            return  211;
+            return 211;
         }
 
         @Override

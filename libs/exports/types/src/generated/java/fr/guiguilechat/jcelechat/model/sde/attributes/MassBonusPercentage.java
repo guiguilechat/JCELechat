@@ -13,7 +13,7 @@ public class MassBonusPercentage
 
     @Override
     public int getId() {
-        return  1131;
+        return 1131;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MassBonusPercentage
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

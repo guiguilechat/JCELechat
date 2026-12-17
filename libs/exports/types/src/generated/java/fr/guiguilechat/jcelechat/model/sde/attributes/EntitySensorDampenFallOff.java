@@ -13,7 +13,7 @@ public class EntitySensorDampenFallOff
 
     @Override
     public int getId() {
-        return  950;
+        return 950;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntitySensorDampenFallOff
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

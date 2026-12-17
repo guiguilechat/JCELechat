@@ -13,7 +13,7 @@ public class BoosterArmorRepairAmountPenalty
 
     @Override
     public int getId() {
-        return  1142;
+        return 1142;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BoosterArmorRepairAmountPenalty
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

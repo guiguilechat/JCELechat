@@ -94,35 +94,35 @@ public class FestivalLauncher
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  604 :
+            case 604:
             {
                 return chargegroup1;
             }
-            case  56 :
+            case 56:
             {
                 return chargerate;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  1795 :
+            case 1795:
             {
                 return reloadtime;
             }
-            case  47 :
+            case 47:
             {
                 return slots;
             }
-            case  51 :
+            case 51:
             {
                 return speed;
             }
-            case  1768 :
+            case 1768:
             {
                 return typecolorscheme;
             }
@@ -156,7 +156,7 @@ public class FestivalLauncher
 
         @Override
         public int getGroupId() {
-            return  501;
+            return 501;
         }
 
         @Override

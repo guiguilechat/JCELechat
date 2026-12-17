@@ -10,7 +10,7 @@ public class MiningCritBonusYieldBonus
 
     @Override
     public int getId() {
-        return  6050;
+        return 6050;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class MiningCritBonusYieldBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

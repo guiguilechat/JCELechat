@@ -13,7 +13,7 @@ public class JumpHarmonics
 
     @Override
     public int getId() {
-        return  1253;
+        return 1253;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class JumpHarmonics
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -91,7 +91,7 @@ public abstract class Commodity
 
         @Override
         public int getCategoryId() {
-            return  17;
+            return 17;
         }
 
         @Override

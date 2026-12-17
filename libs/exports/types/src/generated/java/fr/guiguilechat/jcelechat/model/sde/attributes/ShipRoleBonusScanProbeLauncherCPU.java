@@ -10,7 +10,7 @@ public class ShipRoleBonusScanProbeLauncherCPU
 
     @Override
     public int getId() {
-        return  5048;
+        return 5048;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ShipRoleBonusScanProbeLauncherCPU
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

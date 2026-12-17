@@ -13,7 +13,7 @@ public class IsRAMcompatible
 
     @Override
     public int getId() {
-        return  998;
+        return 998;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class IsRAMcompatible
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

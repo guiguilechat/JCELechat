@@ -189,10 +189,10 @@ public class SensorDampeningBattery
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -290,123 +290,123 @@ public class SensorDampeningBattery
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1165 :
+            case 1165:
             {
                 return controltowerminimumdistance;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  113 :
+            case 113:
             {
                 return emdamageresonance;
             }
-            case  476 :
+            case 476:
             {
                 return entityattackdelaymax;
             }
-            case  475 :
+            case 475:
             {
                 return entityattackdelaymin;
             }
-            case  416 :
+            case 416:
             {
                 return entityflyrange;
             }
-            case  466 :
+            case 466:
             {
                 return entityreactionfactor;
             }
-            case  111 :
+            case 111:
             {
                 return explosivedamageresonance;
             }
-            case  2044 :
+            case 2044:
             {
                 return falloffeffectiveness;
             }
-            case  2244 :
+            case 2244:
             {
                 return fighterabilityanticapitalmissileresistance;
             }
-            case  156 :
+            case 156:
             {
                 return incapacitationratio;
             }
-            case  109 :
+            case 109:
             {
                 return kineticdamageresonance;
             }
-            case  192 :
+            case 192:
             {
                 return maxlockedtargets;
             }
-            case  54 :
+            case 54:
             {
                 return maxrange;
             }
-            case  76 :
+            case 76:
             {
                 return maxtargetrange;
             }
-            case  309 :
+            case 309:
             {
                 return maxtargetrangebonus;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  1167 :
+            case 1167:
             {
                 return posplayercontrolstructure;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  154 :
+            case 154:
             {
                 return proximityrange;
             }
-            case  2138 :
+            case 2138:
             {
                 return remoteresistanceid;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  566 :
+            case 566:
             {
                 return scanresolutionbonus;
             }
-            case  484 :
+            case 484:
             {
                 return shielduniformity;
             }
-            case  691 :
+            case 691:
             {
                 return targetswitchdelay;
             }
-            case  110 :
+            case 110:
             {
                 return thermaldamageresonance;
             }
-            case  136 :
+            case 136:
             {
                 return uniformity;
             }
@@ -440,7 +440,7 @@ public class SensorDampeningBattery
 
         @Override
         public int getGroupId() {
-            return  440;
+            return 440;
         }
 
         @Override

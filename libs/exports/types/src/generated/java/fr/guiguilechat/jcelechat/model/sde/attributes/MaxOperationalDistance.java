@@ -13,7 +13,7 @@ public class MaxOperationalDistance
 
     @Override
     public int getId() {
-        return  715;
+        return 715;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MaxOperationalDistance
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

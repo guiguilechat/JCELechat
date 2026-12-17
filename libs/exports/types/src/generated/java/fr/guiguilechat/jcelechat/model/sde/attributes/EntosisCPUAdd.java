@@ -13,7 +13,7 @@ public class EntosisCPUAdd
 
     @Override
     public int getId() {
-        return  2041;
+        return 2041;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntosisCPUAdd
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

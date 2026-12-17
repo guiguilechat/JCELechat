@@ -13,7 +13,7 @@ public class VortonArcTargets
 
     @Override
     public int getId() {
-        return  3037;
+        return 3037;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class VortonArcTargets
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

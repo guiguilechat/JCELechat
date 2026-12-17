@@ -13,7 +13,7 @@ public class AttributeInventionCosts
 
     @Override
     public int getId() {
-        return  2783;
+        return 2783;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AttributeInventionCosts
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

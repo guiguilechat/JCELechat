@@ -13,7 +13,7 @@ public class JumpPortalCapacitorNeed
 
     @Override
     public int getId() {
-        return  1005;
+        return 1005;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class JumpPortalCapacitorNeed
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

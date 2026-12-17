@@ -10,7 +10,7 @@ public class ShipBloodRaiderCapitalNosSignatureReductionMultiplyer
 
     @Override
     public int getId() {
-        return  5787;
+        return 5787;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ShipBloodRaiderCapitalNosSignatureReductionMultiplyer
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

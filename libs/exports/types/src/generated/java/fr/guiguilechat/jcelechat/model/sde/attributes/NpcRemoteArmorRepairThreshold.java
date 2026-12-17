@@ -5,8 +5,8 @@ import fr.guiguilechat.jcelechat.model.sde.RealAttribute;
 
 /**
  * How damaged does a teammate's armor need to be before it will be repaired.
- *  0.1 means: Must be below 90% armor to get repairs
- *  0.9 means: Must be below 10% armor to get repairs
+ * 0.1 means: Must be below 90% armor to get repairs
+ * 0.9 means: Must be below 10% armor to get repairs
  */
 public class NpcRemoteArmorRepairThreshold
     extends RealAttribute
@@ -15,7 +15,7 @@ public class NpcRemoteArmorRepairThreshold
 
     @Override
     public int getId() {
-        return  1456;
+        return 1456;
     }
 
     @Override
@@ -25,7 +25,7 @@ public class NpcRemoteArmorRepairThreshold
 
     @Override
     public Number getDefaultValue() {
-        return  0.25;
+        return 0.25;
     }
 
     @Override

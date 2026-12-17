@@ -13,7 +13,7 @@ public class ECMResistance
 
     @Override
     public int getId() {
-        return  2253;
+        return 2253;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ECMResistance
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

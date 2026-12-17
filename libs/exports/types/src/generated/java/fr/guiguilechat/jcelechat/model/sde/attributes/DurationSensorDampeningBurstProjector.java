@@ -13,7 +13,7 @@ public class DurationSensorDampeningBurstProjector
 
     @Override
     public int getId() {
-        return  2399;
+        return 2399;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DurationSensorDampeningBurstProjector
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

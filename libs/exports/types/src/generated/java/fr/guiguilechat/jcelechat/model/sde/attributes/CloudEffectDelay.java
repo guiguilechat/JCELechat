@@ -13,7 +13,7 @@ public class CloudEffectDelay
 
     @Override
     public int getId() {
-        return  544;
+        return 544;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CloudEffectDelay
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

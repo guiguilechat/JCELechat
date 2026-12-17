@@ -140,59 +140,59 @@ public class StructureCompositeReactorRigMTE
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  2713 :
+            case 2713:
             {
                 return refrigtimebonus;
             }
-            case  1300 :
+            case 1300:
             {
                 return canfitshipgroup03;
             }
-            case  1970 :
+            case 1970:
             {
                 return disallowinhighsec;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  2356 :
+            case 2356:
             {
                 return lowsecmodifier;
             }
-            case  1544 :
+            case 1544:
             {
                 return maxgroupfitted;
             }
-            case  2357 :
+            case 2357:
             {
                 return nullsecmodifier;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  2358 :
+            case 2358:
             {
                 return securitymodifier;
             }
-            case  2334 :
+            case 2334:
             {
                 return structureitemvisualflag;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
-            case  1153 :
+            case 1153:
             {
                 return upgradecost;
             }
@@ -226,7 +226,7 @@ public class StructureCompositeReactorRigMTE
 
         @Override
         public int getGroupId() {
-            return  1933;
+            return 1933;
         }
 
         @Override

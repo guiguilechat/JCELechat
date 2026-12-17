@@ -13,7 +13,7 @@ public class MemorySkillTrainingTimeMultiplierBonus
 
     @Override
     public int getId() {
-        return  230;
+        return 230;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MemorySkillTrainingTimeMultiplierBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

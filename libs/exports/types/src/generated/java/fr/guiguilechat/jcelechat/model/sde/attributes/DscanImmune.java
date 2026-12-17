@@ -13,7 +13,7 @@ public class DscanImmune
 
     @Override
     public int getId() {
-        return  1958;
+        return 1958;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DscanImmune
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

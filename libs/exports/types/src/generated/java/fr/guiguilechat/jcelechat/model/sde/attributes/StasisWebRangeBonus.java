@@ -13,7 +13,7 @@ public class StasisWebRangeBonus
 
     @Override
     public int getId() {
-        return  2747;
+        return 2747;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class StasisWebRangeBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

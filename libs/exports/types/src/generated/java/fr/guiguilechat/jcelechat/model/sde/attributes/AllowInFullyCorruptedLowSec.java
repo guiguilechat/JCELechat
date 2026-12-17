@@ -13,7 +13,7 @@ public class AllowInFullyCorruptedLowSec
 
     @Override
     public int getId() {
-        return  5599;
+        return 5599;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AllowInFullyCorruptedLowSec
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

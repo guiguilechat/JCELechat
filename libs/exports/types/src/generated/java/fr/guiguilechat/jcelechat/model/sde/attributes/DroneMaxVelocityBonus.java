@@ -13,7 +13,7 @@ public class DroneMaxVelocityBonus
 
     @Override
     public int getId() {
-        return  591;
+        return 591;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DroneMaxVelocityBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

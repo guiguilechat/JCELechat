@@ -48,7 +48,7 @@ public abstract class Infantry
 
         @Override
         public int getCategoryId() {
-            return  350001;
+            return 350001;
         }
 
         @Override

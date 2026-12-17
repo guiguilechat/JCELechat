@@ -13,7 +13,7 @@ public class RoleBonus
 
     @Override
     public int getId() {
-        return  2091;
+        return 2091;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RoleBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

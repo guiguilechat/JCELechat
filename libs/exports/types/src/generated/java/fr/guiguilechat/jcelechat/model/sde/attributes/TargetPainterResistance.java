@@ -13,7 +13,7 @@ public class TargetPainterResistance
 
     @Override
     public int getId() {
-        return  2114;
+        return 2114;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class TargetPainterResistance
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

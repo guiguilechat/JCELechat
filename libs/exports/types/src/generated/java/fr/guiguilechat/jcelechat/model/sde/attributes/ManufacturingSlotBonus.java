@@ -13,7 +13,7 @@ public class ManufacturingSlotBonus
 
     @Override
     public int getId() {
-        return  450;
+        return 450;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ManufacturingSlotBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

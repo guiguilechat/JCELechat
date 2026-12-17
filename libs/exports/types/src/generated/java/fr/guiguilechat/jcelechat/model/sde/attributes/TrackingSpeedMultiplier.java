@@ -13,7 +13,7 @@ public class TrackingSpeedMultiplier
 
     @Override
     public int getId() {
-        return  244;
+        return 244;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class TrackingSpeedMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

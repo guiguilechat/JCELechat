@@ -13,7 +13,7 @@ public class DamageHP
 
     @Override
     public int getId() {
-        return  39;
+        return 39;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DamageHP
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

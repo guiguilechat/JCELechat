@@ -13,7 +13,7 @@ public class PowerToSpeed
 
     @Override
     public int getId() {
-        return  19;
+        return 19;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class PowerToSpeed
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

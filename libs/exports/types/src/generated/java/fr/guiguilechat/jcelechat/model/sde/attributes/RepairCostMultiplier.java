@@ -13,7 +13,7 @@ public class RepairCostMultiplier
 
     @Override
     public int getId() {
-        return  187;
+        return 187;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RepairCostMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

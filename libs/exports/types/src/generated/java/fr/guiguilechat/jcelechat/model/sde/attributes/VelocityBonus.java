@@ -13,7 +13,7 @@ public class VelocityBonus
 
     @Override
     public int getId() {
-        return  315;
+        return 315;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class VelocityBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

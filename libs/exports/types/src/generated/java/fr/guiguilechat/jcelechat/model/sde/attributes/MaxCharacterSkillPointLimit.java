@@ -13,7 +13,7 @@ public class MaxCharacterSkillPointLimit
 
     @Override
     public int getId() {
-        return  2459;
+        return 2459;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MaxCharacterSkillPointLimit
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

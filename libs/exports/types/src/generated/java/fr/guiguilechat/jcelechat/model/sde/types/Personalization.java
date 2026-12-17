@@ -34,7 +34,7 @@ public abstract class Personalization
 
         @Override
         public int getCategoryId() {
-            return  2118;
+            return 2118;
         }
 
         @Override

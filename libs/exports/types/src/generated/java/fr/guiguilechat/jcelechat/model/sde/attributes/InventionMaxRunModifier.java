@@ -13,7 +13,7 @@ public class InventionMaxRunModifier
 
     @Override
     public int getId() {
-        return  1124;
+        return 1124;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class InventionMaxRunModifier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

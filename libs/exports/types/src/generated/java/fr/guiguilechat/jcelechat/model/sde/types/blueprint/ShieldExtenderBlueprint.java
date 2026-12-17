@@ -44,11 +44,11 @@ public class ShieldExtenderBlueprint
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1955 :
+            case 1955:
             {
                 return industryblueprintrank;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
@@ -82,7 +82,7 @@ public class ShieldExtenderBlueprint
 
         @Override
         public int getGroupId() {
-            return  118;
+            return 118;
         }
 
         @Override

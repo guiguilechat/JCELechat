@@ -13,7 +13,7 @@ public class MaxLaborotorySlots
 
     @Override
     public int getId() {
-        return  467;
+        return 467;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MaxLaborotorySlots
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

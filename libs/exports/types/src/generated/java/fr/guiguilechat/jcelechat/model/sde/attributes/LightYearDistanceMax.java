@@ -10,7 +10,7 @@ public class LightYearDistanceMax
 
     @Override
     public int getId() {
-        return  3097;
+        return 3097;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class LightYearDistanceMax
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

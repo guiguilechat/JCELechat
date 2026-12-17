@@ -13,7 +13,7 @@ public class BehaviorSiegeTurretDamageModifier
 
     @Override
     public int getId() {
-        return  2649;
+        return 2649;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorSiegeTurretDamageModifier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -10,7 +10,7 @@ public class BoosterMinerMaxRangeBonus
 
     @Override
     public int getId() {
-        return  6098;
+        return 6098;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class BoosterMinerMaxRangeBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

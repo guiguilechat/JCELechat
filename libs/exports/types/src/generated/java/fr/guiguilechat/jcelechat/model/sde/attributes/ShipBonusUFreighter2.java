@@ -10,7 +10,7 @@ public class ShipBonusUFreighter2
 
     @Override
     public int getId() {
-        return  5650;
+        return 5650;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ShipBonusUFreighter2
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

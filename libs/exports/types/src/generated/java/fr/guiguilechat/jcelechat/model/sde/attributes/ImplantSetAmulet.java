@@ -13,7 +13,7 @@ public class ImplantSetAmulet
 
     @Override
     public int getId() {
-        return  864;
+        return 864;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ImplantSetAmulet
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

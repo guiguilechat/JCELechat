@@ -64,23 +64,23 @@ public abstract class SovereigntyStructures
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  211 :
+            case 211:
             {
                 return scangravimetricstrength;
             }
-            case  209 :
+            case 209:
             {
                 return scanladarstrength;
             }
-            case  210 :
+            case 210:
             {
                 return scanmagnetometricstrength;
             }
-            case  208 :
+            case 208:
             {
                 return scanradarstrength;
             }
-            case  552 :
+            case 552:
             {
                 return signatureradius;
             }
@@ -107,7 +107,7 @@ public abstract class SovereigntyStructures
 
         @Override
         public int getCategoryId() {
-            return  40;
+            return 40;
         }
 
         @Override

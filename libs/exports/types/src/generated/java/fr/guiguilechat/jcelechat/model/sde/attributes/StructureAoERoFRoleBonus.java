@@ -13,7 +13,7 @@ public class StructureAoERoFRoleBonus
 
     @Override
     public int getId() {
-        return  2749;
+        return 2749;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class StructureAoERoFRoleBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

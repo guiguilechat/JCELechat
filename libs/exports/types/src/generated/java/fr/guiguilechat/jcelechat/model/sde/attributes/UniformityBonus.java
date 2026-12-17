@@ -13,7 +13,7 @@ public class UniformityBonus
 
     @Override
     public int getId() {
-        return  336;
+        return 336;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class UniformityBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

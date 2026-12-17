@@ -13,7 +13,7 @@ public class MissileVelocityBonusBonus
 
     @Override
     public int getId() {
-        return  2025;
+        return 2025;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MissileVelocityBonusBonus
 
     @Override
     public Number getDefaultValue() {
-        return  1399.0;
+        return 1399.0;
     }
 
     @Override

@@ -41,7 +41,7 @@ public class MutaplasmidBlueprint
 
         @Override
         public int getGroupId() {
-            return  4820;
+            return 4820;
         }
 
         @Override

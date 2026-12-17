@@ -13,7 +13,7 @@ public class EliteBonusReconShip3
 
     @Override
     public int getId() {
-        return  1537;
+        return 1537;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EliteBonusReconShip3
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

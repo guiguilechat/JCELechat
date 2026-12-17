@@ -13,7 +13,7 @@ public class MaxRange
 
     @Override
     public int getId() {
-        return  54;
+        return 54;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MaxRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

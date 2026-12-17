@@ -924,471 +924,471 @@ public class Booster
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1803 :
+            case 1803:
             {
                 return mwdsignatureradiusbonus;
             }
-            case  2806 :
+            case 2806:
             {
                 return nondiminishingskillinjectoruses;
             }
-            case  624 :
+            case 624:
             {
                 return warpsbonus;
             }
-            case  902 :
+            case 902:
             {
                 return accessdifficultybonus;
             }
-            case  151 :
+            case 151:
             {
                 return agilitybonus;
             }
-            case  848 :
+            case 848:
             {
                 return aoecloudsizebonus;
             }
-            case  847 :
+            case 847:
             {
                 return aoevelocitybonus;
             }
-            case  895 :
+            case 895:
             {
                 return armordamageamountbonus;
             }
-            case  3429 :
+            case 3429:
             {
                 return armordamageresistancebonus;
             }
-            case  335 :
+            case 335:
             {
                 return armorhpbonus;
             }
-            case  1083 :
+            case 1083:
             {
                 return armorhpbonus2;
             }
-            case  2457 :
+            case 2457:
             {
                 return armorrepairbonus;
             }
-            case  1147 :
+            case 1147:
             {
                 return boosteraoevelocitypenalty;
             }
-            case  1141 :
+            case 1141:
             {
                 return boosterarmorhppenalty;
             }
-            case  1142 :
+            case 1142:
             {
                 return boosterarmorrepairamountpenalty;
             }
-            case  1150 :
+            case 1150:
             {
                 return boostercapacitorcapacitypenalty;
             }
-            case  6497 :
+            case 6497:
             {
                 return boosterdirectionalscannerrangebonus;
             }
-            case  330 :
+            case 330:
             {
                 return boosterduration;
             }
-            case  1089 :
+            case 1089:
             {
                 return boostereffectchance1;
             }
-            case  1090 :
+            case 1090:
             {
                 return boostereffectchance2;
             }
-            case  1091 :
+            case 1091:
             {
                 return boostereffectchance3;
             }
-            case  1092 :
+            case 1092:
             {
                 return boostereffectchance4;
             }
-            case  1093 :
+            case 1093:
             {
                 return boostereffectchance5;
             }
-            case  6092 :
+            case 6092:
             {
                 return boosterhackingviruscoherencemodifier;
             }
-            case  2422 :
+            case 2422:
             {
                 return boosterlastinjectiondatetime;
             }
-            case  1647 :
+            case 1647:
             {
                 return boostermaxcharagehours;
             }
-            case  1151 :
+            case 1151:
             {
                 return boostermaxvelocitypenalty;
             }
-            case  6098 :
+            case 6098:
             {
                 return boosterminermaxrangebonus;
             }
-            case  6090 :
+            case 6090:
             {
                 return boosterminingcriticalhitchancebonus;
             }
-            case  6099 :
+            case 6099:
             {
                 return boostermininglasericegasharvesterdurationreductionandcapacitor;
             }
-            case  1149 :
+            case 1149:
             {
                 return boostermissileaoecloudpenalty;
             }
-            case  6125 :
+            case 6125:
             {
                 return boostermissiledamagebonuspostpercent;
             }
-            case  1148 :
+            case 1148:
             {
                 return boostermissilevelocitypenalty;
             }
-            case  6498 :
+            case 6498:
             {
                 return boosteroverheatmicrowarpscrambenefits;
             }
-            case  616 :
+            case 616:
             {
                 return boostershieldboostamountpenalty;
             }
-            case  1143 :
+            case 1143:
             {
                 return boostershieldcapacitypenalty;
             }
-            case  1146 :
+            case 1146:
             {
                 return boosterturretfalloffpenalty;
             }
-            case  1144 :
+            case 1144:
             {
                 return boosterturretoptimalrangepenalty;
             }
-            case  1145 :
+            case 1145:
             {
                 return boosterturrettrackingpenalty;
             }
-            case  1087 :
+            case 1087:
             {
                 return boosterness;
             }
-            case  317 :
+            case 317:
             {
                 return capneedbonus;
             }
-            case  314 :
+            case 314:
             {
                 return caprechargebonus;
             }
-            case  1079 :
+            case 1079:
             {
                 return capacitorcapacitybonus;
             }
-            case  188 :
+            case 188:
             {
                 return cargoscanresistance;
             }
-            case  175 :
+            case 175:
             {
                 return charismabonus;
             }
-            case  452 :
+            case 452:
             {
                 return copyspeedbonus;
             }
-            case  424 :
+            case 424:
             {
                 return cpuoutputbonus2;
             }
-            case  6269 :
+            case 6269:
             {
                 return dscanrangebonus;
             }
-            case  64 :
+            case 64:
             {
                 return damagemultiplier;
             }
-            case  292 :
+            case 292:
             {
                 return damagemultiplierbonus;
             }
-            case  591 :
+            case 591:
             {
                 return dronemaxvelocitybonus;
             }
-            case  459 :
+            case 459:
             {
                 return dronerangebonus;
             }
-            case  3353 :
+            case 3353:
             {
                 return dronetrackingbonus;
             }
-            case  66 :
+            case 66:
             {
                 return durationbonus;
             }
-            case  312 :
+            case 312:
             {
                 return durationskillbonus;
             }
-            case  2267 :
+            case 2267:
             {
                 return energywarfareresistancebonus;
             }
-            case  349 :
+            case 349:
             {
                 return falloffbonus;
             }
-            case  1916 :
+            case 1916:
             {
                 return followsjumpclones;
             }
-            case  3258 :
+            case 3258:
             {
                 return hulldamageresistancebonus;
             }
-            case  327 :
+            case 327:
             {
                 return hullhpbonus;
             }
-            case  780 :
+            case 780:
             {
                 return iceharvestcyclebonus;
             }
-            case  176 :
+            case 176:
             {
                 return intelligencebonus;
             }
-            case  440 :
+            case 440:
             {
                 return manufacturingtimebonus;
             }
-            case  557 :
+            case 557:
             {
                 return maxflighttimebonus;
             }
-            case  351 :
+            case 351:
             {
                 return maxrangebonus;
             }
-            case  1156 :
+            case 1156:
             {
                 return maxscandeviationmodifier;
             }
-            case  309 :
+            case 309:
             {
                 return maxtargetrangebonus;
             }
-            case  2603 :
+            case 2603:
             {
                 return maxvelocitybonus;
             }
-            case  177 :
+            case 177:
             {
                 return memorybonus;
             }
-            case  633 :
+            case 633:
             {
                 return metalevelold;
             }
-            case  468 :
+            case 468:
             {
                 return mineralneedresearchbonus;
             }
-            case  434 :
+            case 434:
             {
                 return miningamountbonus;
             }
-            case  6053 :
+            case 6053:
             {
                 return miningwasteprobabilitybonus;
             }
-            case  213 :
+            case 213:
             {
                 return missiledamagemultiplierbonus;
             }
-            case  1890 :
+            case 1890:
             {
                 return nondestructible;
             }
-            case  994 :
+            case 994:
             {
                 return passiveemdamageresistancebonus;
             }
-            case  995 :
+            case 995:
             {
                 return passiveexplosivedamageresistancebonus;
             }
-            case  996 :
+            case 996:
             {
                 return passivekineticdamageresistancebonus;
             }
-            case  997 :
+            case 997:
             {
                 return passivethermicdamageresistancebonus;
             }
-            case  178 :
+            case 178:
             {
                 return perceptionbonus;
             }
-            case  313 :
+            case 313:
             {
                 return powerengineeringoutputbonus;
             }
-            case  294 :
+            case 294:
             {
                 return rangeskillbonus;
             }
-            case  379 :
+            case 379:
             {
                 return refiningyieldmutator;
             }
-            case  2573 :
+            case 2573:
             {
                 return reloadtimebonus;
             }
-            case  3024 :
+            case 3024:
             {
                 return remoterepdurationcapbonus;
             }
-            case  293 :
+            case 293:
             {
                 return rofbonus;
             }
-            case  1027 :
+            case 1027:
             {
                 return scangravimetricstrengthpercent;
             }
-            case  1028 :
+            case 1028:
             {
                 return scanladarstrengthpercent;
             }
-            case  1029 :
+            case 1029:
             {
                 return scanmagnetometricstrengthpercent;
             }
-            case  1030 :
+            case 1030:
             {
                 return scanradarstrengthpercent;
             }
-            case  566 :
+            case 566:
             {
                 return scanresolutionbonus;
             }
-            case  832 :
+            case 832:
             {
                 return scanskilltargetpaintstrengthbonus;
             }
-            case  846 :
+            case 846:
             {
                 return scanstrengthbonus;
             }
-            case  3257 :
+            case 3257:
             {
                 return scramblerrangeadd;
             }
-            case  2351 :
+            case 2351:
             {
                 return sensordampenerresistancebonus;
             }
-            case  548 :
+            case 548:
             {
                 return shieldboostmultiplier;
             }
-            case  337 :
+            case 337:
             {
                 return shieldcapacitybonus;
             }
-            case  554 :
+            case 554:
             {
                 return signatureradiusbonus;
             }
-            case  973 :
+            case 973:
             {
                 return signatureradiusbonuspercent;
             }
-            case  362 :
+            case 362:
             {
                 return socialbonus;
             }
-            case  438 :
+            case 438:
             {
                 return socialmutator;
             }
-            case  318 :
+            case 318:
             {
                 return speedfbonus;
             }
-            case  20 :
+            case 20:
             {
                 return speedfactor;
             }
-            case  3134 :
+            case 3134:
             {
                 return stabilizecloakdurationbonus;
             }
-            case  3206 :
+            case 3206:
             {
                 return stasiswebrangeadd;
             }
-            case  2747 :
+            case 2747:
             {
                 return stasiswebrangebonus;
             }
-            case  3422 :
+            case 3422:
             {
                 return stasiswebifierresistancebonus;
             }
-            case  1229 :
+            case 1229:
             {
                 return thermodynamicsheatdamage;
             }
-            case  767 :
+            case 767:
             {
                 return trackingspeedbonus;
             }
-            case  441 :
+            case 441:
             {
                 return turretspeebonus;
             }
-            case  315 :
+            case 315:
             {
                 return velocitybonus;
             }
-            case  1915 :
+            case 1915:
             {
                 return viruscoherencebonus;
             }
-            case  1918 :
+            case 1918:
             {
                 return virusstrengthbonus;
             }
-            case  1327 :
+            case 1327:
             {
                 return warpscramblerangebonus;
             }
-            case  3035 :
+            case 3035:
             {
                 return warpscramblestrengthbonus;
             }
-            case  2353 :
+            case 2353:
             {
                 return weapondisruptionresistancebonus;
             }
-            case  179 :
+            case 179:
             {
                 return willpowerbonus;
             }
@@ -1422,7 +1422,7 @@ public class Booster
 
         @Override
         public int getGroupId() {
-            return  303;
+            return 303;
         }
 
         @Override

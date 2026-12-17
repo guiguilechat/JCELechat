@@ -13,7 +13,7 @@ public class RequiredSkill4
 
     @Override
     public int getId() {
-        return  1285;
+        return 1285;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RequiredSkill4
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

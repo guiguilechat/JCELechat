@@ -13,7 +13,7 @@ public class ControlTowerHybridDamageBonus
 
     @Override
     public int getId() {
-        return  766;
+        return 766;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ControlTowerHybridDamageBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

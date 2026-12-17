@@ -13,7 +13,7 @@ public class SiegeTorpedoVelocityBonus
 
     @Override
     public int getId() {
-        return  2304;
+        return 2304;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SiegeTorpedoVelocityBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

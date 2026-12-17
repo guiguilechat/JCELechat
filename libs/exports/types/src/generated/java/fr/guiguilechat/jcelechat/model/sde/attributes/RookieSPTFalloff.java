@@ -13,7 +13,7 @@ public class RookieSPTFalloff
 
     @Override
     public int getId() {
-        return  1868;
+        return 1868;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RookieSPTFalloff
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

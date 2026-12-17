@@ -13,7 +13,7 @@ public class MaximumRangeCap
 
     @Override
     public int getId() {
-        return  797;
+        return 797;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MaximumRangeCap
 
     @Override
     public Number getDefaultValue() {
-        return  300000.0;
+        return 300000.0;
     }
 
     @Override

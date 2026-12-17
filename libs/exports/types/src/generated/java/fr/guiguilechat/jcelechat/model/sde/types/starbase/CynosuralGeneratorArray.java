@@ -178,71 +178,71 @@ public class CynosuralGeneratorArray
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1032 :
+            case 1032:
             {
                 return anchoringsecuritylevelmax;
             }
-            case  1165 :
+            case 1165:
             {
                 return controltowerminimumdistance;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  113 :
+            case 113:
             {
                 return emdamageresonance;
             }
-            case  111 :
+            case 111:
             {
                 return explosivedamageresonance;
             }
-            case  2244 :
+            case 2244:
             {
                 return fighterabilityanticapitalmissileresistance;
             }
-            case  156 :
+            case 156:
             {
                 return incapacitationratio;
             }
-            case  1253 :
+            case 1253:
             {
                 return jumpharmonics;
             }
-            case  109 :
+            case 109:
             {
                 return kineticdamageresonance;
             }
-            case  1195 :
+            case 1195:
             {
                 return posanchoredpersolarsystemamount;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  1595 :
+            case 1595:
             {
                 return requiresihubupgrade;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  484 :
+            case 484:
             {
                 return shielduniformity;
             }
-            case  110 :
+            case 110:
             {
                 return thermaldamageresonance;
             }
-            case  136 :
+            case 136:
             {
                 return uniformity;
             }
@@ -276,7 +276,7 @@ public class CynosuralGeneratorArray
 
         @Override
         public int getGroupId() {
-            return  838;
+            return 838;
         }
 
         @Override

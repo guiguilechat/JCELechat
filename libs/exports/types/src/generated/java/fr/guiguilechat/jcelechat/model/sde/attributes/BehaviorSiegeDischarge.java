@@ -13,7 +13,7 @@ public class BehaviorSiegeDischarge
 
     @Override
     public int getId() {
-        return  2637;
+        return 2637;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorSiegeDischarge
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

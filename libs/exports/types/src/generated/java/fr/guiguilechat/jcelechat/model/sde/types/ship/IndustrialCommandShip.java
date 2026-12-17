@@ -491,219 +491,219 @@ public class IndustrialCommandShip
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  2464 :
+            case 2464:
             {
                 return affectedbyindustrialinvulnmodule;
             }
-            case  1891 :
+            case 1891:
             {
                 return allowedincapindustrialmaintenancebay;
             }
-            case  6364 :
+            case 6364:
             {
                 return basejumpbridgecapacitorcost;
             }
-            case  912 :
+            case 912:
             {
                 return fleethangarcapacity;
             }
-            case  1555 :
+            case 1555:
             {
                 return fwlpkill;
             }
-            case  1556 :
+            case 1556:
             {
                 return generalminingholdcapacity;
             }
-            case  911 :
+            case 911:
             {
                 return hasfleethangars;
             }
-            case  907 :
+            case 907:
             {
                 return hasshipmaintenancebay;
             }
-            case  1259 :
+            case 1259:
             {
                 return heatattenuationhi;
             }
-            case  1262 :
+            case 1262:
             {
                 return heatattenuationlow;
             }
-            case  1261 :
+            case 1261:
             {
                 return heatattenuationmed;
             }
-            case  14 :
+            case 14:
             {
                 return hislots;
             }
-            case  2580 :
+            case 2580:
             {
                 return industrialbonusdronedamage;
             }
-            case  3203 :
+            case 3203:
             {
                 return industrialcommandbonusdronedamage;
             }
-            case  3235 :
+            case 3235:
             {
                 return industrialcommandbonusdronehitpoints;
             }
-            case  3222 :
+            case 3222:
             {
                 return industrialcommandbonusdroneiceharvestingcycletime;
             }
-            case  3221 :
+            case 3221:
             {
                 return industrialcommandbonusdroneoreminingyield;
             }
-            case  3204 :
+            case 3204:
             {
                 return industrialcommandbonusfuelconsuptioncompactindustrialcore;
             }
-            case  3212 :
+            case 3212:
             {
                 return industrialcommandbonusgeneralminingholdcapacity;
             }
-            case  3205 :
+            case 3205:
             {
                 return industrialcommandbonusminingforemanburstrange;
             }
-            case  3211 :
+            case 3211:
             {
                 return industrialcommandbonusshipcargocapacity;
             }
-            case  5978 :
+            case 5978:
             {
                 return integratedminingscanner;
             }
-            case  5682 :
+            case 5682:
             {
                 return iscarrierjumpconduitpassenger;
             }
-            case  3324 :
+            case 3324:
             {
                 return isindustrialjumpconduitpassenger;
             }
-            case  3325 :
+            case 3325:
             {
                 return isindustrialjumpportalpassenger;
             }
-            case  1971 :
+            case 1971:
             {
                 return jumpfatiguemultiplier;
             }
-            case  12 :
+            case 12:
             {
                 return lowslots;
             }
-            case  124 :
+            case 124:
             {
                 return maincolor;
             }
-            case  435 :
+            case 435:
             {
                 return maxgangmodules;
             }
-            case  715 :
+            case 715:
             {
                 return maxoperationaldistance;
             }
-            case  716 :
+            case 716:
             {
                 return maxoperationalusers;
             }
-            case  129 :
+            case 129:
             {
                 return maxpassengers;
             }
-            case  351 :
+            case 351:
             {
                 return maxrangebonus;
             }
-            case  13 :
+            case 13:
             {
                 return medslots;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  1137 :
+            case 1137:
             {
                 return rigslots;
             }
-            case  2064 :
+            case 2064:
             {
                 return rolebonuscd;
             }
-            case  2574 :
+            case 2574:
             {
                 return rolebonuscommandburstaoerange;
             }
-            case  1359 :
+            case 1359:
             {
                 return rolebonussurveyscannerrange;
             }
-            case  1355 :
+            case 1355:
             {
                 return rolebonustractorbeamrange;
             }
-            case  1357 :
+            case 1357:
             {
                 return rolebonustractorbeamvelocity;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  79 :
+            case 79:
             {
                 return scanspeed;
             }
-            case  1356 :
+            case 1356:
             {
                 return shipbonusics1;
             }
-            case  1358 :
+            case 1358:
             {
                 return shipbonusics2;
             }
-            case  2474 :
+            case 2474:
             {
                 return shipbonusics3;
             }
-            case  2577 :
+            case 2577:
             {
                 return shipbonusics5;
             }
-            case  908 :
+            case 908:
             {
                 return shipmaintenancebaycapacity;
             }
-            case  1549 :
+            case 1549:
             {
                 return specialfuelbaycapacity;
             }
-            case  1768 :
+            case 1768:
             {
                 return typecolorscheme;
             }
-            case  1132 :
+            case 1132:
             {
                 return upgradecapacity;
             }
-            case  1154 :
+            case 1154:
             {
                 return upgradeslotsleft;
             }
@@ -737,7 +737,7 @@ public class IndustrialCommandShip
 
         @Override
         public int getGroupId() {
-            return  941;
+            return 941;
         }
 
         @Override

@@ -10,7 +10,7 @@ public class MiningScannerUpgrade
 
     @Override
     public int getId() {
-        return  5979;
+        return 5979;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class MiningScannerUpgrade
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

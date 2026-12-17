@@ -13,7 +13,7 @@ public class HeatGenerationMultiplier
 
     @Override
     public int getId() {
-        return  1224;
+        return 1224;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class HeatGenerationMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

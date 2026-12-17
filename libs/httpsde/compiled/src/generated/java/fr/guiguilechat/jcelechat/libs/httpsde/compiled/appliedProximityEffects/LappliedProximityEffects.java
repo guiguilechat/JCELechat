@@ -18,7 +18,7 @@ public class LappliedProximityEffects
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261216T110833Z/appliedProximityEffects.jsonl";
+        return "https://sde.evetech.net/tranquility/20261217T111834Z/appliedProximityEffects.jsonl";
     }
 
     public SDECatalog datasource() {

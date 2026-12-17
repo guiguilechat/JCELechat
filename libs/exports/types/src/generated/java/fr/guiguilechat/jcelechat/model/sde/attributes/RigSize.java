@@ -13,7 +13,7 @@ public class RigSize
 
     @Override
     public int getId() {
-        return  1547;
+        return 1547;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RigSize
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

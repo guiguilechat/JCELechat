@@ -10,7 +10,7 @@ public class RigShieldArmorHullHitpointsPenalty
 
     @Override
     public int getId() {
-        return  6399;
+        return 6399;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class RigShieldArmorHullHitpointsPenalty
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class EntityAttackRange
 
     @Override
     public int getId() {
-        return  247;
+        return 247;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityAttackRange
 
     @Override
     public Number getDefaultValue() {
-        return  15000.0;
+        return 15000.0;
     }
 
     @Override

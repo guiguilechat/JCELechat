@@ -13,7 +13,7 @@ public class ImplantSetSerpentis2
 
     @Override
     public int getId() {
-        return  803;
+        return 803;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ImplantSetSerpentis2
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

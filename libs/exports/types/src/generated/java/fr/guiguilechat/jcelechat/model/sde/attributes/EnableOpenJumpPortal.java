@@ -13,7 +13,7 @@ public class EnableOpenJumpPortal
 
     @Override
     public int getId() {
-        return  3125;
+        return 3125;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EnableOpenJumpPortal
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

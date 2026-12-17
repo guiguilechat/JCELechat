@@ -13,7 +13,7 @@ public class StructureItemVisualFlag
 
     @Override
     public int getId() {
-        return  2334;
+        return 2334;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class StructureItemVisualFlag
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

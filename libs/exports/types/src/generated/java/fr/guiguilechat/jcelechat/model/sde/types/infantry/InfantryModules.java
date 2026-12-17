@@ -41,7 +41,7 @@ public class InfantryModules
 
         @Override
         public int getGroupId() {
-            return  351121;
+            return 351121;
         }
 
         @Override

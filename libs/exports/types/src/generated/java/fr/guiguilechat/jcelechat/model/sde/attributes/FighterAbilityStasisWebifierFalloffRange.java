@@ -13,7 +13,7 @@ public class FighterAbilityStasisWebifierFalloffRange
 
     @Override
     public int getId() {
-        return  2187;
+        return 2187;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterAbilityStasisWebifierFalloffRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

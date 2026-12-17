@@ -13,7 +13,7 @@ public class ManufactureSlotLimit
 
     @Override
     public int getId() {
-        return  196;
+        return 196;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ManufactureSlotLimit
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

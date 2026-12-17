@@ -120,47 +120,47 @@ public class Social
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  627 :
+            case 627:
             {
                 return bountyskillbonus;
             }
-            case  1047 :
+            case 1047:
             {
                 return cannotbetrainedontrial;
             }
-            case  412 :
+            case 412:
             {
                 return connectionbonusmutator;
             }
-            case  413 :
+            case 413:
             {
                 return criminalconnectionsmutator;
             }
-            case  414 :
+            case 414:
             {
                 return diplomacymutator;
             }
-            case  415 :
+            case 415:
             {
                 return fasttalkmutator;
             }
-            case  437 :
+            case 437:
             {
                 return negotiationbonus;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  280 :
+            case 280:
             {
                 return skilllevel;
             }
-            case  438 :
+            case 438:
             {
                 return socialmutator;
             }
@@ -194,7 +194,7 @@ public class Social
 
         @Override
         public int getGroupId() {
-            return  278;
+            return 278;
         }
 
         @Override

@@ -13,7 +13,7 @@ public class EntityDefenderChance
 
     @Override
     public int getId() {
-        return  497;
+        return 497;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityDefenderChance
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

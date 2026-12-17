@@ -13,7 +13,7 @@ public class EntitySuperWeaponThermalDamage
 
     @Override
     public int getId() {
-        return  2012;
+        return 2012;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntitySuperWeaponThermalDamage
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

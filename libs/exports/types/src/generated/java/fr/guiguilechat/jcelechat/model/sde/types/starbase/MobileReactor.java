@@ -122,43 +122,43 @@ public class MobileReactor
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1032 :
+            case 1032:
             {
                 return anchoringsecuritylevelmax;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  2244 :
+            case 2244:
             {
                 return fighterabilityanticapitalmissileresistance;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  842 :
+            case 842:
             {
                 return reactiongroup1;
             }
-            case  843 :
+            case 843:
             {
                 return reactiongroup2;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  484 :
+            case 484:
             {
                 return shielduniformity;
             }
-            case  136 :
+            case 136:
             {
                 return uniformity;
             }
@@ -192,7 +192,7 @@ public class MobileReactor
 
         @Override
         public int getGroupId() {
-            return  438;
+            return 438;
         }
 
         @Override

@@ -40,7 +40,7 @@ public class System
 
         @Override
         public int getGroupId() {
-            return  0;
+            return 0;
         }
 
         @Override

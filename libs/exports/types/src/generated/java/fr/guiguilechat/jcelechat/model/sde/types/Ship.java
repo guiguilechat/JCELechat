@@ -569,251 +569,251 @@ public abstract class Ship
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  70 :
+            case 70:
             {
                 return agility;
             }
-            case  267 :
+            case 267:
             {
                 return armoremdamageresonance;
             }
-            case  268 :
+            case 268:
             {
                 return armorexplosivedamageresonance;
             }
-            case  265 :
+            case 265:
             {
                 return armorhp;
             }
-            case  269 :
+            case 269:
             {
                 return armorkineticdamageresonance;
             }
-            case  270 :
+            case 270:
             {
                 return armorthermaldamageresonance;
             }
-            case  524 :
+            case 524:
             {
                 return armoruniformity;
             }
-            case  1281 :
+            case 1281:
             {
                 return basewarpspeed;
             }
-            case  482 :
+            case 482:
             {
                 return capacitorcapacity;
             }
-            case  188 :
+            case 188:
             {
                 return cargoscanresistance;
             }
-            case  49 :
+            case 49:
             {
                 return cpuload;
             }
-            case  48 :
+            case 48:
             {
                 return cpuoutput;
             }
-            case  3 :
+            case 3:
             {
                 return damage;
             }
-            case  1271 :
+            case 1271:
             {
                 return dronebandwidth;
             }
-            case  283 :
+            case 283:
             {
                 return dronecapacity;
             }
-            case  113 :
+            case 113:
             {
                 return emdamageresonance;
             }
-            case  2045 :
+            case 2045:
             {
                 return energywarfareresistance;
             }
-            case  111 :
+            case 111:
             {
                 return explosivedamageresonance;
             }
-            case  246 :
+            case 246:
             {
                 return gfxboosterid;
             }
-            case  1178 :
+            case 1178:
             {
                 return heatcapacityhi;
             }
-            case  1200 :
+            case 1200:
             {
                 return heatcapacitylow;
             }
-            case  1199 :
+            case 1199:
             {
                 return heatcapacitymed;
             }
-            case  1179 :
+            case 1179:
             {
                 return heatdissipationratehi;
             }
-            case  1198 :
+            case 1198:
             {
                 return heatdissipationratelow;
             }
-            case  1196 :
+            case 1196:
             {
                 return heatdissipationratemed;
             }
-            case  1224 :
+            case 1224:
             {
                 return heatgenerationmultiplier;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  109 :
+            case 109:
             {
                 return kineticdamageresonance;
             }
-            case  101 :
+            case 101:
             {
                 return launcherslotsleft;
             }
-            case  5796 :
+            case 5796:
             {
                 return maxdirectionalscanrange;
             }
-            case  192 :
+            case 192:
             {
                 return maxlockedtargets;
             }
-            case  76 :
+            case 76:
             {
                 return maxtargetrange;
             }
-            case  37 :
+            case 37:
             {
                 return maxvelocity;
             }
-            case  633 :
+            case 633:
             {
                 return metalevelold;
             }
-            case  15 :
+            case 15:
             {
                 return powerload;
             }
-            case  11 :
+            case 11:
             {
                 return poweroutput;
             }
-            case  19 :
+            case 19:
             {
                 return powertospeed;
             }
-            case  217 :
+            case 217:
             {
                 return propulsiongraphicid;
             }
-            case  55 :
+            case 55:
             {
                 return rechargerate;
             }
-            case  211 :
+            case 211:
             {
                 return scangravimetricstrength;
             }
-            case  209 :
+            case 209:
             {
                 return scanladarstrength;
             }
-            case  210 :
+            case 210:
             {
                 return scanmagnetometricstrength;
             }
-            case  208 :
+            case 208:
             {
                 return scanradarstrength;
             }
-            case  2112 :
+            case 2112:
             {
                 return sensordampenerresistance;
             }
-            case  263 :
+            case 263:
             {
                 return shieldcapacity;
             }
-            case  271 :
+            case 271:
             {
                 return shieldemdamageresonance;
             }
-            case  272 :
+            case 272:
             {
                 return shieldexplosivedamageresonance;
             }
-            case  273 :
+            case 273:
             {
                 return shieldkineticdamageresonance;
             }
-            case  479 :
+            case 479:
             {
                 return shieldrechargerate;
             }
-            case  274 :
+            case 274:
             {
                 return shieldthermaldamageresonance;
             }
-            case  484 :
+            case 484:
             {
                 return shielduniformity;
             }
-            case  552 :
+            case 552:
             {
                 return signatureradius;
             }
-            case  2115 :
+            case 2115:
             {
                 return stasiswebifierresistance;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
-            case  110 :
+            case 110:
             {
                 return thermaldamageresonance;
             }
-            case  102 :
+            case 102:
             {
                 return turretslotsleft;
             }
-            case  136 :
+            case 136:
             {
                 return uniformity;
             }
-            case  153 :
+            case 153:
             {
                 return warpcapacitorneed;
             }
-            case  21 :
+            case 21:
             {
                 return warpfactor;
             }
-            case  600 :
+            case 600:
             {
                 return warpspeedmultiplier;
             }
-            case  2113 :
+            case 2113:
             {
                 return weapondisruptionresistance;
             }
@@ -840,7 +840,7 @@ public abstract class Ship
 
         @Override
         public int getCategoryId() {
-            return  6;
+            return 6;
         }
 
         @Override

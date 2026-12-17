@@ -13,7 +13,7 @@ public class ArmorDamageAmountBonus
 
     @Override
     public int getId() {
-        return  895;
+        return 895;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ArmorDamageAmountBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

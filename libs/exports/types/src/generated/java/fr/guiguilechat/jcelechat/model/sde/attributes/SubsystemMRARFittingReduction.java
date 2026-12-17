@@ -13,7 +13,7 @@ public class SubsystemMRARFittingReduction
 
     @Override
     public int getId() {
-        return  2671;
+        return 2671;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SubsystemMRARFittingReduction
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class ManufactureTimePerLevel
 
     @Override
     public int getId() {
-        return  1982;
+        return 1982;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ManufactureTimePerLevel
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

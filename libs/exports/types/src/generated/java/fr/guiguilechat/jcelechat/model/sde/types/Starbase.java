@@ -169,63 +169,63 @@ public abstract class Starbase
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  556 :
+            case 556:
             {
                 return anchoringdelay;
             }
-            case  265 :
+            case 265:
             {
                 return armorhp;
             }
-            case  524 :
+            case 524:
             {
                 return armoruniformity;
             }
-            case  872 :
+            case 872:
             {
                 return disallowoffensivemodifiers;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  677 :
+            case 677:
             {
                 return onliningdelay;
             }
-            case  211 :
+            case 211:
             {
                 return scangravimetricstrength;
             }
-            case  209 :
+            case 209:
             {
                 return scanladarstrength;
             }
-            case  210 :
+            case 210:
             {
                 return scanmagnetometricstrength;
             }
-            case  208 :
+            case 208:
             {
                 return scanradarstrength;
             }
-            case  263 :
+            case 263:
             {
                 return shieldcapacity;
             }
-            case  479 :
+            case 479:
             {
                 return shieldrechargerate;
             }
-            case  552 :
+            case 552:
             {
                 return signatureradius;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
-            case  676 :
+            case 676:
             {
                 return unanchoringdelay;
             }
@@ -252,7 +252,7 @@ public abstract class Starbase
 
         @Override
         public int getCategoryId() {
-            return  23;
+            return 23;
         }
 
         @Override

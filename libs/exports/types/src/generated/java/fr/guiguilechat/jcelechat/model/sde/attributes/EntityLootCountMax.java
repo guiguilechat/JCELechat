@@ -13,7 +13,7 @@ public class EntityLootCountMax
 
     @Override
     public int getId() {
-        return  251;
+        return 251;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityLootCountMax
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

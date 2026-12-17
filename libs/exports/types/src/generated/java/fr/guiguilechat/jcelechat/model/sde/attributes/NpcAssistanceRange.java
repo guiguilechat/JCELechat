@@ -13,7 +13,7 @@ public class NpcAssistanceRange
 
     @Override
     public int getId() {
-        return  1464;
+        return 1464;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class NpcAssistanceRange
 
     @Override
     public Number getDefaultValue() {
-        return  5000.0;
+        return 5000.0;
     }
 
     @Override

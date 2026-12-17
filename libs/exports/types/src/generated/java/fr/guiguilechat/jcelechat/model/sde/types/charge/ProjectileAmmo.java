@@ -99,10 +99,10 @@ public class ProjectileAmmo
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -145,59 +145,59 @@ public class ProjectileAmmo
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6325 :
+            case 6325:
             {
                 return academyitem;
             }
-            case  128 :
+            case 128:
             {
                 return chargesize;
             }
-            case  114 :
+            case 114:
             {
                 return emdamage;
             }
-            case  779 :
+            case 779:
             {
                 return entityflyrangemultiplier;
             }
-            case  6326 :
+            case 6326:
             {
                 return equivalentstandarditem;
             }
-            case  116 :
+            case 116:
             {
                 return explosivedamage;
             }
-            case  117 :
+            case 117:
             {
                 return kineticdamage;
             }
-            case  137 :
+            case 137:
             {
                 return launchergroup;
             }
-            case  124 :
+            case 124:
             {
                 return maincolor;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
-            case  118 :
+            case 118:
             {
                 return thermaldamage;
             }
-            case  244 :
+            case 244:
             {
                 return trackingspeedmultiplier;
             }
-            case  120 :
+            case 120:
             {
                 return weaponrangemultiplier;
             }
@@ -231,7 +231,7 @@ public class ProjectileAmmo
 
         @Override
         public int getGroupId() {
-            return  83;
+            return 83;
         }
 
         @Override

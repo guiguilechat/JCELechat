@@ -98,31 +98,31 @@ public class Silo
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  629 :
+            case 629:
             {
                 return cargogroup;
             }
-            case  1846 :
+            case 1846:
             {
                 return cargogroup2;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  2244 :
+            case 2244:
             {
                 return fighterabilityanticapitalmissileresistance;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  484 :
+            case 484:
             {
                 return shielduniformity;
             }
-            case  136 :
+            case 136:
             {
                 return uniformity;
             }
@@ -156,7 +156,7 @@ public class Silo
 
         @Override
         public int getGroupId() {
-            return  404;
+            return 404;
         }
 
         @Override

@@ -13,7 +13,7 @@ public class CommandBonusEffectiveAdd
 
     @Override
     public int getId() {
-        return  1238;
+        return 1238;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CommandBonusEffectiveAdd
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

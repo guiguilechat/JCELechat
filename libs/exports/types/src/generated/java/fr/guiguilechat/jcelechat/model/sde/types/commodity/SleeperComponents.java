@@ -41,7 +41,7 @@ public class SleeperComponents
 
         @Override
         public int getGroupId() {
-            return  880;
+            return 880;
         }
 
         @Override

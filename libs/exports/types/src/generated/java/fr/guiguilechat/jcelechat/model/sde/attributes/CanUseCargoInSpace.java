@@ -13,7 +13,7 @@ public class CanUseCargoInSpace
 
     @Override
     public int getId() {
-        return  849;
+        return 849;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CanUseCargoInSpace
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

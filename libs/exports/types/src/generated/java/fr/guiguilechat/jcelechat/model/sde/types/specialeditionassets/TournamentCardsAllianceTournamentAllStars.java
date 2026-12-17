@@ -41,7 +41,7 @@ public class TournamentCardsAllianceTournamentAllStars
 
         @Override
         public int getGroupId() {
-            return  1225;
+            return 1225;
         }
 
         @Override

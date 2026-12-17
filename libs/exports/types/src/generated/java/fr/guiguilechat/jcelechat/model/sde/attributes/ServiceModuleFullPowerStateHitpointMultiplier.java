@@ -13,7 +13,7 @@ public class ServiceModuleFullPowerStateHitpointMultiplier
 
     @Override
     public int getId() {
-        return  2744;
+        return 2744;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ServiceModuleFullPowerStateHitpointMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

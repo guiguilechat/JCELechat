@@ -13,7 +13,7 @@ public class RookieSHTDamageBonus
 
     @Override
     public int getId() {
-        return  1830;
+        return 1830;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class RookieSHTDamageBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

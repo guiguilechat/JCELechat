@@ -13,7 +13,7 @@ public class StructureUniformity
 
     @Override
     public int getId() {
-        return  525;
+        return 525;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class StructureUniformity
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

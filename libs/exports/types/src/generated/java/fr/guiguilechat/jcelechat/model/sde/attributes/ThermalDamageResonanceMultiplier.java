@@ -13,7 +13,7 @@ public class ThermalDamageResonanceMultiplier
 
     @Override
     public int getId() {
-        return  130;
+        return 130;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ThermalDamageResonanceMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

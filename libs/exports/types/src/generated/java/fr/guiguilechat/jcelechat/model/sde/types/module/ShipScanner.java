@@ -110,43 +110,43 @@ public class ShipScanner
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  1014 :
+            case 1014:
             {
                 return disallowrepeatingactivation;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  510 :
+            case 510:
             {
                 return shipscanfalloff;
             }
-            case  125 :
+            case 125:
             {
                 return shipscanrange;
             }
-            case  47 :
+            case 47:
             {
                 return slots;
             }
@@ -180,7 +180,7 @@ public class ShipScanner
 
         @Override
         public int getGroupId() {
-            return  48;
+            return 48;
         }
 
         @Override

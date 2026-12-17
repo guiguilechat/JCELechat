@@ -13,7 +13,7 @@ public class BaseShieldDamage
 
     @Override
     public int getId() {
-        return  612;
+        return 612;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BaseShieldDamage
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

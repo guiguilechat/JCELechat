@@ -13,7 +13,7 @@ public class StructureServiceRoleBonus
 
     @Override
     public int getId() {
-        return  2339;
+        return 2339;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class StructureServiceRoleBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

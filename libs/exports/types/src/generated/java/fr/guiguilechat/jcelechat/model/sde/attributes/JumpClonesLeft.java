@@ -13,7 +13,7 @@ public class JumpClonesLeft
 
     @Override
     public int getId() {
-        return  1336;
+        return 1336;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class JumpClonesLeft
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

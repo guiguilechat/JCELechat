@@ -13,7 +13,7 @@ public class ResistanceMultiplier
 
     @Override
     public int getId() {
-        return  2746;
+        return 2746;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ResistanceMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

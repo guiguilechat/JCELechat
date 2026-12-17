@@ -10,7 +10,7 @@ public class MiningBargeBonusIceHarvestingRange
 
     @Override
     public int getId() {
-        return  3185;
+        return 3185;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class MiningBargeBonusIceHarvestingRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

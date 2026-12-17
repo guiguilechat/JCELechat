@@ -10,7 +10,7 @@ public class MiningCritChanceBonus
 
     @Override
     public int getId() {
-        return  6049;
+        return 6049;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class MiningCritChanceBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

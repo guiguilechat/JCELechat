@@ -276,111 +276,111 @@ public class StructureSupportFighter
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  2158 :
+            case 2158:
             {
                 return fighterabilityafterburnerduration;
             }
-            case  2151 :
+            case 2151:
             {
                 return fighterabilityafterburnerspeedbonus;
             }
-            case  2220 :
+            case 2220:
             {
                 return fighterabilityecmduration;
             }
-            case  2222 :
+            case 2222:
             {
                 return fighterabilityecmrangefalloff;
             }
-            case  2221 :
+            case 2221:
             {
                 return fighterabilityecmrangeoptimal;
             }
-            case  2246 :
+            case 2246:
             {
                 return fighterabilityecmstrengthgravimetric;
             }
-            case  2247 :
+            case 2247:
             {
                 return fighterabilityecmstrengthladar;
             }
-            case  2248 :
+            case 2248:
             {
                 return fighterabilityecmstrengthmagnetometric;
             }
-            case  2249 :
+            case 2249:
             {
                 return fighterabilityecmstrengthradar;
             }
-            case  2251 :
+            case 2251:
             {
                 return fighterabilityecmtargetjam;
             }
-            case  2250 :
+            case 2250:
             {
                 return fighterabilityecmtargetsuccess;
             }
-            case  2211 :
+            case 2211:
             {
                 return fighterabilityenergyneutralizeramount;
             }
-            case  2208 :
+            case 2208:
             {
                 return fighterabilityenergyneutralizerduration;
             }
-            case  2210 :
+            case 2210:
             {
                 return fighterabilityenergyneutralizerfalloffrange;
             }
-            case  2209 :
+            case 2209:
             {
                 return fighterabilityenergyneutralizeroptimalrange;
             }
-            case  2183 :
+            case 2183:
             {
                 return fighterabilitystasiswebifierduration;
             }
-            case  2187 :
+            case 2187:
             {
                 return fighterabilitystasiswebifierfalloffrange;
             }
-            case  2186 :
+            case 2186:
             {
                 return fighterabilitystasiswebifieroptimalrange;
             }
-            case  2188 :
+            case 2188:
             {
                 return fighterabilitystasiswebifierresistanceid;
             }
-            case  2184 :
+            case 2184:
             {
                 return fighterabilitystasiswebifierspeedpenalty;
             }
-            case  2185 :
+            case 2185:
             {
                 return fighterabilitystasiswebifierspeedpenaltyinterim;
             }
-            case  2203 :
+            case 2203:
             {
                 return fighterabilitywarpdisruptionduration;
             }
-            case  2205 :
+            case 2205:
             {
                 return fighterabilitywarpdisruptionpointstrength;
             }
-            case  2206 :
+            case 2206:
             {
                 return fighterabilitywarpdisruptionpointstrengthinterim;
             }
-            case  2204 :
+            case 2204:
             {
                 return fighterabilitywarpdisruptionrange;
             }
-            case  2741 :
+            case 2741:
             {
                 return fightersquadronisstandupsupport;
             }
-            case  2334 :
+            case 2334:
             {
                 return structureitemvisualflag;
             }
@@ -414,7 +414,7 @@ public class StructureSupportFighter
 
         @Override
         public int getGroupId() {
-            return  4778;
+            return 4778;
         }
 
         @Override

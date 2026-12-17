@@ -13,7 +13,7 @@ public class WarpScrambleDuration
 
     @Override
     public int getId() {
-        return  505;
+        return 505;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class WarpScrambleDuration
 
     @Override
     public Number getDefaultValue() {
-        return  8000.0;
+        return 8000.0;
     }
 
     @Override

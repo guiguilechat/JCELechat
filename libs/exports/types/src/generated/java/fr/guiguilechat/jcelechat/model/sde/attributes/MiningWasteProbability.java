@@ -13,7 +13,7 @@ public class MiningWasteProbability
 
     @Override
     public int getId() {
-        return  3154;
+        return 3154;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MiningWasteProbability
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

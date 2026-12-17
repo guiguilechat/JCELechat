@@ -257,10 +257,10 @@ public class ElectronicAttackShip
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -449,179 +449,179 @@ public class ElectronicAttackShip
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1803 :
+            case 1803:
             {
                 return mwdsignatureradiusbonus;
             }
-            case  6364 :
+            case 6364:
             {
                 return basejumpbridgecapacitorcost;
             }
-            case  1249 :
+            case 1249:
             {
                 return elitebonuselectronicattackship1;
             }
-            case  1250 :
+            case 1250:
             {
                 return elitebonuselectronicattackship2;
             }
-            case  2069 :
+            case 2069:
             {
                 return elitebonuselectronicattackship3;
             }
-            case  673 :
+            case 673:
             {
                 return elitebonusgunship1;
             }
-            case  675 :
+            case 675:
             {
                 return elitebonusgunship2;
             }
-            case  571 :
+            case 571:
             {
                 return elitebonusgunships;
             }
-            case  1555 :
+            case 1555:
             {
                 return fwlpkill;
             }
-            case  1259 :
+            case 1259:
             {
                 return heatattenuationhi;
             }
-            case  1262 :
+            case 1262:
             {
                 return heatattenuationlow;
             }
-            case  1261 :
+            case 1261:
             {
                 return heatattenuationmed;
             }
-            case  14 :
+            case 14:
             {
                 return hislots;
             }
-            case  12 :
+            case 12:
             {
                 return lowslots;
             }
-            case  124 :
+            case 124:
             {
                 return maincolor;
             }
-            case  661 :
+            case 661:
             {
                 return maxdirectionalvelocity;
             }
-            case  129 :
+            case 129:
             {
                 return maxpassengers;
             }
-            case  13 :
+            case 13:
             {
                 return medslots;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  662 :
+            case 662:
             {
                 return mintargetveldmgmultiplier;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  184 :
+            case 184:
             {
                 return requiredskill3;
             }
-            case  279 :
+            case 279:
             {
                 return requiredskill3level;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  1137 :
+            case 1137:
             {
                 return rigslots;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  79 :
+            case 79:
             {
                 return scanspeed;
             }
-            case  485 :
+            case 485:
             {
                 return shipbonus2af;
             }
-            case  464 :
+            case 464:
             {
                 return shipbonusaf;
             }
-            case  463 :
+            case 463:
             {
                 return shipbonuscf;
             }
-            case  588 :
+            case 588:
             {
                 return shipbonuscf2;
             }
-            case  462 :
+            case 462:
             {
                 return shipbonusgf;
             }
-            case  586 :
+            case 586:
             {
                 return shipbonusgf2;
             }
-            case  460 :
+            case 460:
             {
                 return shipbonusmf;
             }
-            case  587 :
+            case 587:
             {
                 return shipbonusmf2;
             }
-            case  793 :
+            case 793:
             {
                 return shipbonusrole7;
             }
-            case  1688 :
+            case 1688:
             {
                 return shipbonusrole8;
             }
-            case  511 :
+            case 511:
             {
                 return shipscanresistance;
             }
-            case  1768 :
+            case 1768:
             {
                 return typecolorscheme;
             }
-            case  1132 :
+            case 1132:
             {
                 return upgradecapacity;
             }
-            case  1154 :
+            case 1154:
             {
                 return upgradeslotsleft;
             }
@@ -655,7 +655,7 @@ public class ElectronicAttackShip
 
         @Override
         public int getGroupId() {
-            return  893;
+            return 893;
         }
 
         @Override

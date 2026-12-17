@@ -13,7 +13,7 @@ public class IsTitanJumpPortalPassenger
 
     @Override
     public int getId() {
-        return  3319;
+        return 3319;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class IsTitanJumpPortalPassenger
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

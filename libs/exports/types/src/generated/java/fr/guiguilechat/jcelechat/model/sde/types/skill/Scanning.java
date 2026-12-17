@@ -103,39 +103,39 @@ public class Scanning
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1772 :
+            case 1772:
             {
                 return accessdifficultybonusabsolutepercent;
             }
-            case  66 :
+            case 66:
             {
                 return durationbonus;
             }
-            case  1156 :
+            case 1156:
             {
                 return maxscandeviationmodifier;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  846 :
+            case 846:
             {
                 return scanstrengthbonus;
             }
-            case  308 :
+            case 308:
             {
                 return scanspeedbonus;
             }
-            case  280 :
+            case 280:
             {
                 return skilllevel;
             }
-            case  1915 :
+            case 1915:
             {
                 return viruscoherencebonus;
             }
@@ -169,7 +169,7 @@ public class Scanning
 
         @Override
         public int getGroupId() {
-            return  1217;
+            return 1217;
         }
 
         @Override

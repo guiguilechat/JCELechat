@@ -13,7 +13,7 @@ public class SovBillSystemCostDEPRECATED
 
     @Override
     public int getId() {
-        return  1603;
+        return 1603;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SovBillSystemCostDEPRECATED
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

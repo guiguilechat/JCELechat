@@ -38,7 +38,7 @@ public abstract class InfrastructureUpgrades
 
         @Override
         public int getCategoryId() {
-            return  39;
+            return 39;
         }
 
         @Override

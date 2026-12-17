@@ -13,7 +13,7 @@ public class IsSkillIObsolete
 
     @Override
     public int getId() {
-        return  2450;
+        return 2450;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class IsSkillIObsolete
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

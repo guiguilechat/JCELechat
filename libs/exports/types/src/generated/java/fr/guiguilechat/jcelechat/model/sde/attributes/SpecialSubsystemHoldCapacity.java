@@ -13,7 +13,7 @@ public class SpecialSubsystemHoldCapacity
 
     @Override
     public int getId() {
-        return  2675;
+        return 2675;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SpecialSubsystemHoldCapacity
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

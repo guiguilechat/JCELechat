@@ -13,7 +13,7 @@ public class DistributionIDAngel01
 
     @Override
     public int getId() {
-        return  1695;
+        return 1695;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DistributionIDAngel01
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

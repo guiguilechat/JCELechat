@@ -13,7 +13,7 @@ public class PowerOutputMultiplier
 
     @Override
     public int getId() {
-        return  145;
+        return 145;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class PowerOutputMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

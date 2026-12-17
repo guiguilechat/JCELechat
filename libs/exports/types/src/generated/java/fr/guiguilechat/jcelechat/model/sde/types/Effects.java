@@ -34,7 +34,7 @@ public abstract class Effects
 
         @Override
         public int getCategoryId() {
-            return  53;
+            return 53;
         }
 
         @Override

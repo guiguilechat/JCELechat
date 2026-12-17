@@ -10,7 +10,7 @@ public class RigSignatureRadiusBonus
 
     @Override
     public int getId() {
-        return  6398;
+        return 6398;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class RigSignatureRadiusBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -294,135 +294,135 @@ public class CynosuralFieldGenerator
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1163 :
+            case 1163:
             {
                 return cancloak;
             }
-            case  1298 :
+            case 1298:
             {
                 return canfitshipgroup01;
             }
-            case  1299 :
+            case 1299:
             {
                 return canfitshipgroup02;
             }
-            case  1300 :
+            case 1300:
             {
                 return canfitshipgroup03;
             }
-            case  1301 :
+            case 1301:
             {
                 return canfitshipgroup04;
             }
-            case  1872 :
+            case 1872:
             {
                 return canfitshipgroup05;
             }
-            case  1879 :
+            case 1879:
             {
                 return canfitshipgroup06;
             }
-            case  1302 :
+            case 1302:
             {
                 return canfitshiptype1;
             }
-            case  1303 :
+            case 1303:
             {
                 return canfitshiptype2;
             }
-            case  1304 :
+            case 1304:
             {
                 return canfitshiptype3;
             }
-            case  714 :
+            case 714:
             {
                 return consumptionquantity;
             }
-            case  713 :
+            case 713:
             {
                 return consumptiontype;
             }
-            case  1870 :
+            case 1870:
             {
                 return covertcloakcpuadd;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  2455 :
+            case 2455:
             {
                 return cynosuralfieldspawnradius;
             }
-            case  801 :
+            case 801:
             {
                 return deadspaceunsafe;
             }
-            case  1245 :
+            case 1245:
             {
                 return disallowactivateonwarp;
             }
-            case  2354 :
+            case 2354:
             {
                 return disallowdocking;
             }
-            case  906 :
+            case 906:
             {
                 return disallowearlydeactivation;
             }
-            case  2343 :
+            case 2343:
             {
                 return disallowtethering;
             }
-            case  73 :
+            case 73:
             {
                 return duration;
             }
-            case  1252 :
+            case 1252:
             {
                 return iscovert;
             }
-            case  2826 :
+            case 2826:
             {
                 return isindustrialcyno;
             }
-            case  763 :
+            case 763:
             {
                 return maxgroupactive;
             }
-            case  1334 :
+            case 1334:
             {
                 return maxvelocityactivationlimit;
             }
-            case  1333 :
+            case 1333:
             {
                 return maxvelocitylimited;
             }
-            case  669 :
+            case 669:
             {
                 return modulereactivationdelay;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  852 :
+            case 852:
             {
                 return siegemodewarpstatus;
             }
-            case  20 :
+            case 20:
             {
                 return speedfactor;
             }
-            case  2266 :
+            case 2266:
             {
                 return speedfactorfloor;
             }
@@ -456,7 +456,7 @@ public class CynosuralFieldGenerator
 
         @Override
         public int getGroupId() {
-            return  658;
+            return 658;
         }
 
         @Override

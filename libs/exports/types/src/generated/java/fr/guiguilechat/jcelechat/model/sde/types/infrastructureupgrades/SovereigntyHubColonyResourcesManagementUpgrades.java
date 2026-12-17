@@ -41,7 +41,7 @@ public class SovereigntyHubColonyResourcesManagementUpgrades
 
         @Override
         public int getGroupId() {
-            return  4838;
+            return 4838;
         }
 
         @Override

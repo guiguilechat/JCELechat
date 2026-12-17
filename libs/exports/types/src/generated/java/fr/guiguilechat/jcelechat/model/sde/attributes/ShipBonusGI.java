@@ -13,7 +13,7 @@ public class ShipBonusGI
 
     @Override
     public int getId() {
-        return  496;
+        return 496;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShipBonusGI
 
     @Override
     public Number getDefaultValue() {
-        return  5.0;
+        return 5.0;
     }
 
     @Override

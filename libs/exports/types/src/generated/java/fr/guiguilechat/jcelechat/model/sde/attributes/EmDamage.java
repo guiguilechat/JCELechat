@@ -13,7 +13,7 @@ public class EmDamage
 
     @Override
     public int getId() {
-        return  114;
+        return 114;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EmDamage
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

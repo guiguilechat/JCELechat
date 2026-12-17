@@ -13,7 +13,7 @@ public class WarpSpeedMultiplier
 
     @Override
     public int getId() {
-        return  600;
+        return 600;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class WarpSpeedMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  3.0;
+        return 3.0;
     }
 
     @Override

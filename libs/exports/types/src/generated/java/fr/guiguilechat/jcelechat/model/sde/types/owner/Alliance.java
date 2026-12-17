@@ -41,7 +41,7 @@ public class Alliance
 
         @Override
         public int getGroupId() {
-            return  32;
+            return 32;
         }
 
         @Override

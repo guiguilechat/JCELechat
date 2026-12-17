@@ -13,7 +13,7 @@ public class BoosterDuration
 
     @Override
     public int getId() {
-        return  330;
+        return 330;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BoosterDuration
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

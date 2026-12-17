@@ -13,7 +13,7 @@ public class IsCovert
 
     @Override
     public int getId() {
-        return  1252;
+        return 1252;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class IsCovert
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

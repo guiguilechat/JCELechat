@@ -10,7 +10,7 @@ public class DebuffLanceDamageResistance
 
     @Override
     public int getId() {
-        return  6363;
+        return 6363;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class DebuffLanceDamageResistance
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

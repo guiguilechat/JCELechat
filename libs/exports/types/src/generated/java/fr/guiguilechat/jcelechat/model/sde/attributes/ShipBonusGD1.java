@@ -13,7 +13,7 @@ public class ShipBonusGD1
 
     @Override
     public int getId() {
-        return  738;
+        return 738;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShipBonusGD1
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

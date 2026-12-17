@@ -13,7 +13,7 @@ public class VirusCoherenceBonus
 
     @Override
     public int getId() {
-        return  1915;
+        return 1915;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class VirusCoherenceBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

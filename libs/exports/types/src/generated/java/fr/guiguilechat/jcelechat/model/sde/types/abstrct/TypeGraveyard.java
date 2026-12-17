@@ -123,51 +123,51 @@ public class TypeGraveyard
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1047 :
+            case 1047:
             {
                 return cannotbetrainedontrial;
             }
-            case  292 :
+            case 292:
             {
                 return damagemultiplierbonus;
             }
-            case  1955 :
+            case 1955:
             {
                 return industryblueprintrank;
             }
-            case  180 :
+            case 180:
             {
                 return primaryattribute;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  181 :
+            case 181:
             {
                 return secondaryattribute;
             }
-            case  280 :
+            case 280:
             {
                 return skilllevel;
             }
-            case  275 :
+            case 275:
             {
                 return skilltimeconstant;
             }
-            case  441 :
+            case 441:
             {
                 return turretspeebonus;
             }
@@ -201,7 +201,7 @@ public class TypeGraveyard
 
         @Override
         public int getGroupId() {
-            return  4071;
+            return 4071;
         }
 
         @Override

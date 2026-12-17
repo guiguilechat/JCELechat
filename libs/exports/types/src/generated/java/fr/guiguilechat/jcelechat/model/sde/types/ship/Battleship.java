@@ -261,10 +261,10 @@ public class Battleship
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -521,227 +521,227 @@ public class Battleship
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6203 :
+            case 6203:
             {
                 return angelcartelprojectilereloadingspeed;
             }
-            case  6364 :
+            case 6364:
             {
                 return basejumpbridgecapacitorcost;
             }
-            case  3268 :
+            case 3268:
             {
                 return battleshipbulkheadhpmodifierbonus;
             }
-            case  3267 :
+            case 3267:
             {
                 return battleshipextenderhpbonus;
             }
-            case  3266 :
+            case 3266:
             {
                 return battleshipplatehpbonus;
             }
-            case  3020 :
+            case 3020:
             {
                 return frigateescapebaycapacity;
             }
-            case  1555 :
+            case 1555:
             {
                 return fwlpkill;
             }
-            case  907 :
+            case 907:
             {
                 return hasshipmaintenancebay;
             }
-            case  1259 :
+            case 1259:
             {
                 return heatattenuationhi;
             }
-            case  1262 :
+            case 1262:
             {
                 return heatattenuationlow;
             }
-            case  1261 :
+            case 1261:
             {
                 return heatattenuationmed;
             }
-            case  14 :
+            case 14:
             {
                 return hislots;
             }
-            case  12 :
+            case 12:
             {
                 return lowslots;
             }
-            case  124 :
+            case 124:
             {
                 return maincolor;
             }
-            case  661 :
+            case 661:
             {
                 return maxdirectionalvelocity;
             }
-            case  715 :
+            case 715:
             {
                 return maxoperationaldistance;
             }
-            case  716 :
+            case 716:
             {
                 return maxoperationalusers;
             }
-            case  129 :
+            case 129:
             {
                 return maxpassengers;
             }
-            case  13 :
+            case 13:
             {
                 return medslots;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  662 :
+            case 662:
             {
                 return mintargetveldmgmultiplier;
             }
-            case  1945 :
+            case 1945:
             {
                 return nosoverride;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  1137 :
+            case 1137:
             {
                 return rigslots;
             }
-            case  1831 :
+            case 1831:
             {
                 return rookiedronebonus;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  79 :
+            case 79:
             {
                 return scanspeed;
             }
-            case  501 :
+            case 501:
             {
                 return shipbonus2cb;
             }
-            case  492 :
+            case 492:
             {
                 return shipbonusab;
             }
-            case  585 :
+            case 585:
             {
                 return shipbonusab2;
             }
-            case  5960 :
+            case 5960:
             {
                 return shipbonusab3;
             }
-            case  491 :
+            case 491:
             {
                 return shipbonuscb;
             }
-            case  598 :
+            case 598:
             {
                 return shipbonuscb3;
             }
-            case  500 :
+            case 500:
             {
                 return shipbonusgb;
             }
-            case  561 :
+            case 561:
             {
                 return shipbonusgb2;
             }
-            case  5240 :
+            case 5240:
             {
                 return shipbonusgb3;
             }
-            case  490 :
+            case 490:
             {
                 return shipbonusmb;
             }
-            case  518 :
+            case 518:
             {
                 return shipbonusmb2;
             }
-            case  2766 :
+            case 2766:
             {
                 return shipbonuspbs1;
             }
-            case  2767 :
+            case 2767:
             {
                 return shipbonuspbs2;
             }
-            case  2298 :
+            case 2298:
             {
                 return shipbonusrole1;
             }
-            case  2299 :
+            case 2299:
             {
                 return shipbonusrole2;
             }
-            case  793 :
+            case 793:
             {
                 return shipbonusrole7;
             }
-            case  1688 :
+            case 1688:
             {
                 return shipbonusrole8;
             }
-            case  3045 :
+            case 3045:
             {
                 return shipbonusub1;
             }
-            case  3046 :
+            case 3046:
             {
                 return shipbonusub2;
             }
-            case  908 :
+            case 908:
             {
                 return shipmaintenancebaycapacity;
             }
-            case  2789 :
+            case 2789:
             {
                 return shiprolebonuswarpspeed;
             }
-            case  1768 :
+            case 1768:
             {
                 return typecolorscheme;
             }
-            case  1132 :
+            case 1132:
             {
                 return upgradecapacity;
             }
-            case  1154 :
+            case 1154:
             {
                 return upgradeslotsleft;
             }
-            case  1918 :
+            case 1918:
             {
                 return virusstrengthbonus;
             }
@@ -775,7 +775,7 @@ public class Battleship
 
         @Override
         public int getGroupId() {
-            return  27;
+            return 27;
         }
 
         @Override

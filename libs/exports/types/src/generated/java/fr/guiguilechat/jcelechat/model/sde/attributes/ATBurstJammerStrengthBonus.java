@@ -10,7 +10,7 @@ public class ATBurstJammerStrengthBonus
 
     @Override
     public int getId() {
-        return  5734;
+        return 5734;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ATBurstJammerStrengthBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

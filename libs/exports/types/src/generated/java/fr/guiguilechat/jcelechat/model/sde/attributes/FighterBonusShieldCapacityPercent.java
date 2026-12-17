@@ -13,7 +13,7 @@ public class FighterBonusShieldCapacityPercent
 
     @Override
     public int getId() {
-        return  2335;
+        return 2335;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterBonusShieldCapacityPercent
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -160,10 +160,10 @@ public class InterdictionNullifier
      * Authoring has been moved to FSD.
      * meta group of type
      * 
-     *  3: Story-line (Cosmos)
-     *  4: Faction
-     *  5: Officer (rare asteroid NPCs)
-     *  6: Deadspace
+     * 3: Story-line (Cosmos)
+     * 4: Faction
+     * 5: Officer (rare asteroid NPCs)
+     * 6: Deadspace
      * 
      * 
      */
@@ -219,95 +219,95 @@ public class InterdictionNullifier
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  3123 :
+            case 3123:
             {
                 return canactivateingatecloak;
             }
-            case  1298 :
+            case 1298:
             {
                 return canfitshipgroup01;
             }
-            case  1299 :
+            case 1299:
             {
                 return canfitshipgroup02;
             }
-            case  1300 :
+            case 1300:
             {
                 return canfitshipgroup03;
             }
-            case  1301 :
+            case 1301:
             {
                 return canfitshipgroup04;
             }
-            case  1872 :
+            case 1872:
             {
                 return canfitshipgroup05;
             }
-            case  1880 :
+            case 1880:
             {
                 return canfitshipgroup07;
             }
-            case  1881 :
+            case 1881:
             {
                 return canfitshipgroup08;
             }
-            case  1302 :
+            case 1302:
             {
                 return canfitshiptype1;
             }
-            case  6 :
+            case 6:
             {
                 return capacitorneed;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  1014 :
+            case 1014:
             {
                 return disallowrepeatingactivation;
             }
-            case  3124 :
+            case 3124:
             {
                 return dronebandwidthpercentage;
             }
-            case  3115 :
+            case 3115:
             {
                 return durationhighisgood;
             }
-            case  1544 :
+            case 1544:
             {
                 return maxgroupfitted;
             }
-            case  309 :
+            case 309:
             {
                 return maxtargetrangebonus;
             }
-            case  1692 :
+            case 1692:
             {
                 return metagroupid;
             }
-            case  669 :
+            case 669:
             {
                 return modulereactivationdelay;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  565 :
+            case 565:
             {
                 return scanresolutionmultiplier;
             }
-            case  3120 :
+            case 3120:
             {
                 return warpbubbleimmunebonus;
             }
@@ -341,7 +341,7 @@ public class InterdictionNullifier
 
         @Override
         public int getGroupId() {
-            return  4117;
+            return 4117;
         }
 
         @Override

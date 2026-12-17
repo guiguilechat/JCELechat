@@ -139,59 +139,59 @@ public class SecureCargoContainer
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  556 :
+            case 556:
             {
                 return anchoringdelay;
             }
-            case  265 :
+            case 265:
             {
                 return armorhp;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  263 :
+            case 263:
             {
                 return shieldcapacity;
             }
-            case  271 :
+            case 271:
             {
                 return shieldemdamageresonance;
             }
-            case  272 :
+            case 272:
             {
                 return shieldexplosivedamageresonance;
             }
-            case  273 :
+            case 273:
             {
                 return shieldkineticdamageresonance;
             }
-            case  479 :
+            case 479:
             {
                 return shieldrechargerate;
             }
-            case  274 :
+            case 274:
             {
                 return shieldthermaldamageresonance;
             }
-            case  552 :
+            case 552:
             {
                 return signatureradius;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
-            case  676 :
+            case 676:
             {
                 return unanchoringdelay;
             }
@@ -225,7 +225,7 @@ public class SecureCargoContainer
 
         @Override
         public int getGroupId() {
-            return  340;
+            return 340;
         }
 
         @Override

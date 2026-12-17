@@ -13,7 +13,7 @@ public class DisallowEarlyDeactivation
 
     @Override
     public int getId() {
-        return  906;
+        return 906;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DisallowEarlyDeactivation
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -10,7 +10,7 @@ public class GallenteIndustrialBonusIceHoldCapacity
 
     @Override
     public int getId() {
-        return  3157;
+        return 3157;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class GallenteIndustrialBonusIceHoldCapacity
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

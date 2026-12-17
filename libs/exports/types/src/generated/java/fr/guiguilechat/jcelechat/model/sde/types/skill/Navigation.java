@@ -170,75 +170,75 @@ public class Navigation
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  151 :
+            case 151:
             {
                 return agilitybonus;
             }
-            case  1047 :
+            case 1047:
             {
                 return cannotbetrainedontrial;
             }
-            case  317 :
+            case 317:
             {
                 return capneedbonus;
             }
-            case  5683 :
+            case 5683:
             {
                 return capitalmjdcapreductionbonus;
             }
-            case  6350 :
+            case 6350:
             {
                 return conduitpassengerbonusmodaddskill;
             }
-            case  1775 :
+            case 1775:
             {
                 return consumptionquantitybonuspercent;
             }
-            case  1296 :
+            case 1296:
             {
                 return consumptionquantitybonuspercentage;
             }
-            case  66 :
+            case 66:
             {
                 return durationbonus;
             }
-            case  899 :
+            case 899:
             {
                 return jumpdrivecapacitorneedbonus;
             }
-            case  870 :
+            case 870:
             {
                 return jumpdriverangebonus;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  184 :
+            case 184:
             {
                 return requiredskill3;
             }
-            case  279 :
+            case 279:
             {
                 return requiredskill3level;
             }
-            case  280 :
+            case 280:
             {
                 return skilllevel;
             }
-            case  318 :
+            case 318:
             {
                 return speedfbonus;
             }
-            case  315 :
+            case 315:
             {
                 return velocitybonus;
             }
-            case  319 :
+            case 319:
             {
                 return warpcapacitorneedbonus;
             }
@@ -272,7 +272,7 @@ public class Navigation
 
         @Override
         public int getGroupId() {
-            return  275;
+            return 275;
         }
 
         @Override

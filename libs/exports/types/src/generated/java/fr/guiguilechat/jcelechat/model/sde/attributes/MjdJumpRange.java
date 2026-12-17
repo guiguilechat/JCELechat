@@ -13,7 +13,7 @@ public class MjdJumpRange
 
     @Override
     public int getId() {
-        return  2066;
+        return 2066;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MjdJumpRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

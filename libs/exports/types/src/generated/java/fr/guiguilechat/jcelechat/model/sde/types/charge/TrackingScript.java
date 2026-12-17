@@ -128,55 +128,55 @@ public class TrackingScript
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6325 :
+            case 6325:
             {
                 return academyitem;
             }
-            case  2023 :
+            case 2023:
             {
                 return aoecloudsizebonusbonus;
             }
-            case  2024 :
+            case 2024:
             {
                 return aoevelocitybonusbonus;
             }
-            case  128 :
+            case 128:
             {
                 return chargesize;
             }
-            case  6326 :
+            case 6326:
             {
                 return equivalentstandarditem;
             }
-            case  1332 :
+            case 1332:
             {
                 return falloffbonusbonus;
             }
-            case  137 :
+            case 137:
             {
                 return launchergroup;
             }
-            case  602 :
+            case 602:
             {
                 return launchergroup2;
             }
-            case  603 :
+            case 603:
             {
                 return launchergroup3;
             }
-            case  124 :
+            case 124:
             {
                 return maincolor;
             }
-            case  1315 :
+            case 1315:
             {
                 return maxrangebonusbonus;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
-            case  1316 :
+            case 1316:
             {
                 return trackingspeedbonusbonus;
             }
@@ -210,7 +210,7 @@ public class TrackingScript
 
         @Override
         public int getGroupId() {
-            return  907;
+            return 907;
         }
 
         @Override

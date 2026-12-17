@@ -139,59 +139,59 @@ public class RigArmor
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6325 :
+            case 6325:
             {
                 return academyitem;
             }
-            case  335 :
+            case 335:
             {
                 return armorhpbonus;
             }
-            case  317 :
+            case 317:
             {
                 return capneedbonus;
             }
-            case  1138 :
+            case 1138:
             {
                 return drawback;
             }
-            case  312 :
+            case 312:
             {
                 return durationskillbonus;
             }
-            case  984 :
+            case 984:
             {
                 return emdamageresistancebonus;
             }
-            case  6326 :
+            case 6326:
             {
                 return equivalentstandarditem;
             }
-            case  985 :
+            case 985:
             {
                 return explosivedamageresistancebonus;
             }
-            case  327 :
+            case 327:
             {
                 return hullhpbonus;
             }
-            case  986 :
+            case 986:
             {
                 return kineticdamageresistancebonus;
             }
-            case  806 :
+            case 806:
             {
                 return repairbonus;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  987 :
+            case 987:
             {
                 return thermaldamageresistancebonus;
             }
-            case  1153 :
+            case 1153:
             {
                 return upgradecost;
             }
@@ -225,7 +225,7 @@ public class RigArmor
 
         @Override
         public int getGroupId() {
-            return  773;
+            return 773;
         }
 
         @Override

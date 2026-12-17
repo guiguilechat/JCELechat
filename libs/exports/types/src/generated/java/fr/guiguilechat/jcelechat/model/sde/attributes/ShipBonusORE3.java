@@ -13,7 +13,7 @@ public class ShipBonusORE3
 
     @Override
     public int getId() {
-        return  926;
+        return 926;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShipBonusORE3
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

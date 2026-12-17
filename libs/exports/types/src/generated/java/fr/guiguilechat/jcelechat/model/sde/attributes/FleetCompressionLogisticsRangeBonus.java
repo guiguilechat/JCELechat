@@ -10,7 +10,7 @@ public class FleetCompressionLogisticsRangeBonus
 
     @Override
     public int getId() {
-        return  3263;
+        return 3263;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class FleetCompressionLogisticsRangeBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

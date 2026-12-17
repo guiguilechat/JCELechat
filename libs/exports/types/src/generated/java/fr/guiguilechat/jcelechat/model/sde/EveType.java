@@ -35,7 +35,7 @@ public abstract class EveType {
      */
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  4 :
+            case 4:
             {
                 return mass;
             }

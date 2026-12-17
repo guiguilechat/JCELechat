@@ -91,35 +91,35 @@ public class ScanningUpgrade
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6325 :
+            case 6325:
             {
                 return academyitem;
             }
-            case  50 :
+            case 50:
             {
                 return cpu;
             }
-            case  6326 :
+            case 6326:
             {
                 return equivalentstandarditem;
             }
-            case  1905 :
+            case 1905:
             {
                 return maxscandeviationmodifiermodule;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  1907 :
+            case 1907:
             {
                 return scanstrengthbonusmodule;
             }
@@ -153,7 +153,7 @@ public class ScanningUpgrade
 
         @Override
         public int getGroupId() {
-            return  1223;
+            return 1223;
         }
 
         @Override

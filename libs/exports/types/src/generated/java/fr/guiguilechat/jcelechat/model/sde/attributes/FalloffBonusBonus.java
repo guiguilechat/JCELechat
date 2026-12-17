@@ -13,7 +13,7 @@ public class FalloffBonusBonus
 
     @Override
     public int getId() {
-        return  1332;
+        return 1332;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FalloffBonusBonus
 
     @Override
     public Number getDefaultValue() {
-        return  1399.0;
+        return 1399.0;
     }
 
     @Override

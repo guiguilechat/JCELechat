@@ -13,7 +13,7 @@ public class BehaviorMicroJumpAttackJumpDistance
 
     @Override
     public int getId() {
-        return  2818;
+        return 2818;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorMicroJumpAttackJumpDistance
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -58,19 +58,19 @@ public class BloodlineBonus
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  205 :
+            case 205:
             {
                 return accuracymultiplier;
             }
-            case  203 :
+            case 203:
             {
                 return miningdurationmultiplier;
             }
-            case  187 :
+            case 187:
             {
                 return repaircostmultiplier;
             }
-            case  204 :
+            case 204:
             {
                 return speedmultiplier;
             }
@@ -104,7 +104,7 @@ public class BloodlineBonus
 
         @Override
         public int getGroupId() {
-            return  190;
+            return 190;
         }
 
         @Override

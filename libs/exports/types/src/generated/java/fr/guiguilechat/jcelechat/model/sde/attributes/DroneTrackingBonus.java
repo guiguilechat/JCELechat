@@ -10,7 +10,7 @@ public class DroneTrackingBonus
 
     @Override
     public int getId() {
-        return  3353;
+        return 3353;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class DroneTrackingBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

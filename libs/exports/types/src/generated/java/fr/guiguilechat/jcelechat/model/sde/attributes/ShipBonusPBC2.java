@@ -13,7 +13,7 @@ public class ShipBonusPBC2
 
     @Override
     public int getId() {
-        return  2802;
+        return 2802;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShipBonusPBC2
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

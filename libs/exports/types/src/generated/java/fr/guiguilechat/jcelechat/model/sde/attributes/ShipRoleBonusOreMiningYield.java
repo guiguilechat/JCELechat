@@ -10,7 +10,7 @@ public class ShipRoleBonusOreMiningYield
 
     @Override
     public int getId() {
-        return  3177;
+        return 3177;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ShipRoleBonusOreMiningYield
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

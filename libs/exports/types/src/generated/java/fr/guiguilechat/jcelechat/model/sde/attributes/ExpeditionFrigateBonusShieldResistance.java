@@ -10,7 +10,7 @@ public class ExpeditionFrigateBonusShieldResistance
 
     @Override
     public int getId() {
-        return  3192;
+        return 3192;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ExpeditionFrigateBonusShieldResistance
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

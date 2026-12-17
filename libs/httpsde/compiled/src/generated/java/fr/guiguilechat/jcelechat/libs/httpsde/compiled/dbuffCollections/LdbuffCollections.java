@@ -18,7 +18,7 @@ public class LdbuffCollections
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261216T110833Z/dbuffCollections.jsonl";
+        return "https://sde.evetech.net/tranquility/20261217T111834Z/dbuffCollections.jsonl";
     }
 
     public SDECatalog datasource() {

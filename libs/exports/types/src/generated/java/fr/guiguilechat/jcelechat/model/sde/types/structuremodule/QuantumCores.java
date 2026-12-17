@@ -41,7 +41,7 @@ public class QuantumCores
 
         @Override
         public int getGroupId() {
-            return  4086;
+            return 4086;
         }
 
         @Override

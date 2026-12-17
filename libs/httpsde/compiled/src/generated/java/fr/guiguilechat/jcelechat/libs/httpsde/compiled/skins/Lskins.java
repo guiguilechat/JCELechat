@@ -18,7 +18,7 @@ public class Lskins
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261216T110833Z/skins.jsonl";
+        return "https://sde.evetech.net/tranquility/20261217T111834Z/skins.jsonl";
     }
 
     public SDECatalog datasource() {

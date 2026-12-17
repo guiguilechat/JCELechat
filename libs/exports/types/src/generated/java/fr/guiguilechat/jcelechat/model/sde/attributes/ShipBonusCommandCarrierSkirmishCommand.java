@@ -10,7 +10,7 @@ public class ShipBonusCommandCarrierSkirmishCommand
 
     @Override
     public int getId() {
-        return  6194;
+        return 6194;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ShipBonusCommandCarrierSkirmishCommand
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class PassiveExplosiveDamageResonanceMultiplier
 
     @Override
     public int getId() {
-        return  967;
+        return 967;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class PassiveExplosiveDamageResonanceMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

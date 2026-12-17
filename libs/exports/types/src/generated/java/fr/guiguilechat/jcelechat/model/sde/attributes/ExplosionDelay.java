@@ -13,7 +13,7 @@ public class ExplosionDelay
 
     @Override
     public int getId() {
-        return  281;
+        return 281;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ExplosionDelay
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

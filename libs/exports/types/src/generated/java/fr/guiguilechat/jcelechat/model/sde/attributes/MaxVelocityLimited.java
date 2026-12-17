@@ -13,7 +13,7 @@ public class MaxVelocityLimited
 
     @Override
     public int getId() {
-        return  1333;
+        return 1333;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MaxVelocityLimited
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

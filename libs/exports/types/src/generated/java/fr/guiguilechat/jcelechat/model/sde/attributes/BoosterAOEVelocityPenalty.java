@@ -13,7 +13,7 @@ public class BoosterAOEVelocityPenalty
 
     @Override
     public int getId() {
-        return  1147;
+        return 1147;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BoosterAOEVelocityPenalty
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

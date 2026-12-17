@@ -13,7 +13,7 @@ public class BehaviorWarpScrambleDuration
 
     @Override
     public int getId() {
-        return  2506;
+        return 2506;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorWarpScrambleDuration
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

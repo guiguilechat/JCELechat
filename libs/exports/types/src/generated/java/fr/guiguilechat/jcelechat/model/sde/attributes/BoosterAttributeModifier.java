@@ -13,7 +13,7 @@ public class BoosterAttributeModifier
 
     @Override
     public int getId() {
-        return  1126;
+        return 1126;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BoosterAttributeModifier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

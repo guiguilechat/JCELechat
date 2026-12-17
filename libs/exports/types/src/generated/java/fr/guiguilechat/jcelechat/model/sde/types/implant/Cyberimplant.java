@@ -668,335 +668,335 @@ public class Cyberimplant
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  3017 :
+            case 3017:
             {
                 return implantsetnirvana;
             }
-            case  3107 :
+            case 3107:
             {
                 return implantsetrapture;
             }
-            case  624 :
+            case 624:
             {
                 return warpsbonus;
             }
-            case  151 :
+            case 151:
             {
                 return agilitybonus;
             }
-            case  335 :
+            case 335:
             {
                 return armorhpbonus;
             }
-            case  2457 :
+            case 2457:
             {
                 return armorrepairbonus;
             }
-            case  1126 :
+            case 1126:
             {
                 return boosterattributemodifier;
             }
-            case  314 :
+            case 314:
             {
                 return caprechargebonus;
             }
-            case  175 :
+            case 175:
             {
                 return charismabonus;
             }
-            case  424 :
+            case 424:
             {
                 return cpuoutputbonus2;
             }
-            case  2823 :
+            case 2823:
             {
                 return damagemultiplierbonusmaxmodifier;
             }
-            case  2824 :
+            case 2824:
             {
                 return damagemultiplierbonuspercyclemodifier;
             }
-            case  1048 :
+            case 1048:
             {
                 return disallowoffensivemodifierbonus;
             }
-            case  1854 :
+            case 1854:
             {
                 return doesnotemergencywarp;
             }
-            case  66 :
+            case 66:
             {
                 return durationbonus;
             }
-            case  1916 :
+            case 1916:
             {
                 return followsjumpclones;
             }
-            case  3029 :
+            case 3029:
             {
                 return hydradronerangebonus;
             }
-            case  3028 :
+            case 3028:
             {
                 return hydradronetrackingbonus;
             }
-            case  3031 :
+            case 3031:
             {
                 return hydramissileexplosionvelocitybonus;
             }
-            case  3030 :
+            case 3030:
             {
                 return hydramissileflighttimebonus;
             }
-            case  864 :
+            case 864:
             {
                 return implantsetamulet;
             }
-            case  799 :
+            case 799:
             {
                 return implantsetbloodraider;
             }
-            case  1552 :
+            case 1552:
             {
                 return implantsetcaldarinavy;
             }
-            case  1553 :
+            case 1553:
             {
                 return implantsetfederationnavy;
             }
-            case  838 :
+            case 838:
             {
                 return implantsetguristas;
             }
-            case  5799 :
+            case 5799:
             {
                 return implantsethackingviruscoherencemodifier;
             }
-            case  5798 :
+            case 5798:
             {
                 return implantsethackingviruscoherenceomegasetbonus;
             }
-            case  5800 :
+            case 5800:
             {
                 return implantsethackingviruscoherenceomegasetbonusfake;
             }
-            case  863 :
+            case 863:
             {
                 return implantsethalo;
             }
-            case  3027 :
+            case 3027:
             {
                 return implantsethydra;
             }
-            case  1550 :
+            case 1550:
             {
                 return implantsetimperialnavy;
             }
-            case  1571 :
+            case 1571:
             {
                 return implantsetlgcaldarinavy;
             }
-            case  1570 :
+            case 1570:
             {
                 return implantsetlgfederationnavy;
             }
-            case  1569 :
+            case 1569:
             {
                 return implantsetlgimperialnavy;
             }
-            case  1572 :
+            case 1572:
             {
                 return implantsetlgrepublicfleet;
             }
-            case  1293 :
+            case 1293:
             {
                 return implantsetmordus;
             }
-            case  1292 :
+            case 1292:
             {
                 return implantsetore;
             }
-            case  1554 :
+            case 1554:
             {
                 return implantsetrepublicfleet;
             }
-            case  3023 :
+            case 3023:
             {
                 return implantsetsavior;
             }
-            case  802 :
+            case 802:
             {
                 return implantsetserpentis;
             }
-            case  803 :
+            case 803:
             {
                 return implantsetserpentis2;
             }
-            case  1284 :
+            case 1284:
             {
                 return implantsetsisters;
             }
-            case  1291 :
+            case 1291:
             {
                 return implantsetsyndicate;
             }
-            case  1282 :
+            case 1282:
             {
                 return implantsetthukker;
             }
-            case  1932 :
+            case 1932:
             {
                 return implantsetwarpspeed;
             }
-            case  331 :
+            case 331:
             {
                 return implantness;
             }
-            case  176 :
+            case 176:
             {
                 return intelligencebonus;
             }
-            case  870 :
+            case 870:
             {
                 return jumpdriverangebonus;
             }
-            case  351 :
+            case 351:
             {
                 return maxrangebonus;
             }
-            case  309 :
+            case 309:
             {
                 return maxtargetrangebonus;
             }
-            case  177 :
+            case 177:
             {
                 return memorybonus;
             }
-            case  633 :
+            case 633:
             {
                 return metalevelold;
             }
-            case  1890 :
+            case 1890:
             {
                 return nondestructible;
             }
-            case  994 :
+            case 994:
             {
                 return passiveemdamageresistancebonus;
             }
-            case  995 :
+            case 995:
             {
                 return passiveexplosivedamageresistancebonus;
             }
-            case  996 :
+            case 996:
             {
                 return passivekineticdamageresistancebonus;
             }
-            case  997 :
+            case 997:
             {
                 return passivethermicdamageresistancebonus;
             }
-            case  178 :
+            case 178:
             {
                 return perceptionbonus;
             }
-            case  313 :
+            case 313:
             {
                 return powerengineeringoutputbonus;
             }
-            case  294 :
+            case 294:
             {
                 return rangeskillbonus;
             }
-            case  3024 :
+            case 3024:
             {
                 return remoterepdurationcapbonus;
             }
-            case  806 :
+            case 806:
             {
                 return repairbonus;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  1567 :
+            case 1567:
             {
                 return scangravimetricstrengthmodifier;
             }
-            case  1027 :
+            case 1027:
             {
                 return scangravimetricstrengthpercent;
             }
-            case  1566 :
+            case 1566:
             {
                 return scanladarstrengthmodifier;
             }
-            case  1028 :
+            case 1028:
             {
                 return scanladarstrengthpercent;
             }
-            case  1568 :
+            case 1568:
             {
                 return scanmagnetometricstrengthmodifier;
             }
-            case  1029 :
+            case 1029:
             {
                 return scanmagnetometricstrengthpercent;
             }
-            case  1565 :
+            case 1565:
             {
                 return scanradarstrengthmodifier;
             }
-            case  1030 :
+            case 1030:
             {
                 return scanradarstrengthpercent;
             }
-            case  846 :
+            case 846:
             {
                 return scanstrengthbonus;
             }
-            case  2825 :
+            case 2825:
             {
                 return setbonusmimesis;
             }
-            case  548 :
+            case 548:
             {
                 return shieldboostmultiplier;
             }
-            case  337 :
+            case 337:
             {
                 return shieldcapacitybonus;
             }
-            case  3015 :
+            case 3015:
             {
                 return shieldhpbonus;
             }
-            case  554 :
+            case 554:
             {
                 return signatureradiusbonus;
             }
-            case  447 :
+            case 447:
             {
                 return smugglingchancebonus;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
-            case  244 :
+            case 244:
             {
                 return trackingspeedmultiplier;
             }
-            case  315 :
+            case 315:
             {
                 return velocitybonus;
             }
-            case  179 :
+            case 179:
             {
                 return willpowerbonus;
             }
@@ -1030,7 +1030,7 @@ public class Cyberimplant
 
         @Override
         public int getGroupId() {
-            return  300;
+            return 300;
         }
 
         @Override

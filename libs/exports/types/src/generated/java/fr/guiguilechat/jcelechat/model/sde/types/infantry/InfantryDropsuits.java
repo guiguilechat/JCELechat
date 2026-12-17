@@ -41,7 +41,7 @@ public class InfantryDropsuits
 
         @Override
         public int getGroupId() {
-            return  351064;
+            return 351064;
         }
 
         @Override

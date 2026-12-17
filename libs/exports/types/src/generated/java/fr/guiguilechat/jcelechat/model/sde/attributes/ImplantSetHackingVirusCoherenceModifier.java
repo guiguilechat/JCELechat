@@ -10,7 +10,7 @@ public class ImplantSetHackingVirusCoherenceModifier
 
     @Override
     public int getId() {
-        return  5799;
+        return 5799;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ImplantSetHackingVirusCoherenceModifier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

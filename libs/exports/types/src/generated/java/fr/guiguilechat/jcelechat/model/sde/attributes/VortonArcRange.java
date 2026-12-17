@@ -13,7 +13,7 @@ public class VortonArcRange
 
     @Override
     public int getId() {
-        return  3036;
+        return 3036;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class VortonArcRange
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

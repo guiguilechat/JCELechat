@@ -13,7 +13,7 @@ public class HeavyDroneDamagePercent
 
     @Override
     public int getId() {
-        return  426;
+        return 426;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class HeavyDroneDamagePercent
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

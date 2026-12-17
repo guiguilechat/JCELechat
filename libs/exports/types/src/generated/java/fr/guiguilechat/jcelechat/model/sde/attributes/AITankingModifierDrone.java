@@ -13,7 +13,7 @@ public class AITankingModifierDrone
 
     @Override
     public int getId() {
-        return  1656;
+        return 1656;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AITankingModifierDrone
 
     @Override
     public Number getDefaultValue() {
-        return  0.7;
+        return 0.7;
     }
 
     @Override

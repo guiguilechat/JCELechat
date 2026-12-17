@@ -31,7 +31,7 @@ public abstract class Placeables
 
         @Override
         public int getCategoryId() {
-            return  49;
+            return 49;
         }
 
         @Override

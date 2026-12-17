@@ -47,7 +47,7 @@ public class DecryptorsGallente
 
         @Override
         public int getGroupId() {
-            return  730;
+            return 730;
         }
 
         @Override

@@ -13,7 +13,7 @@ public class CanCloak
 
     @Override
     public int getId() {
-        return  1163;
+        return 1163;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CanCloak
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

@@ -10,7 +10,7 @@ public class ShipBonusSiegeSpeedMultiplier
 
     @Override
     public int getId() {
-        return  5767;
+        return 5767;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ShipBonusSiegeSpeedMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

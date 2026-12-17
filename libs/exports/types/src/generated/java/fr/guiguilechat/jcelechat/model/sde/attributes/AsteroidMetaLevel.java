@@ -4,12 +4,12 @@ import fr.guiguilechat.jcelechat.model.sde.IntAttribute;
 
 
 /**
- *  0: Mission/NPE Ore
- *  1: Standard Ore/Ice
- *  2: +5% Ore
- *  3: +10% Ore
- *  4: High Quality Ice or Extracted Ore
- *  5: Jackpot Moon Ore
+ * 0: Mission/NPE Ore
+ * 1: Standard Ore/Ice
+ * 2: +5% Ore
+ * 3: +10% Ore
+ * 4: High Quality Ice or Extracted Ore
+ * 5: Jackpot Moon Ore
  */
 public class AsteroidMetaLevel
     extends IntAttribute
@@ -18,7 +18,7 @@ public class AsteroidMetaLevel
 
     @Override
     public int getId() {
-        return  2699;
+        return 2699;
     }
 
     @Override
@@ -28,7 +28,7 @@ public class AsteroidMetaLevel
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

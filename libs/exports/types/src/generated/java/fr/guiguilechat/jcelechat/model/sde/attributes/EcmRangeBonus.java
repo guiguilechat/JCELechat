@@ -13,7 +13,7 @@ public class EcmRangeBonus
 
     @Override
     public int getId() {
-        return  1536;
+        return 1536;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EcmRangeBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

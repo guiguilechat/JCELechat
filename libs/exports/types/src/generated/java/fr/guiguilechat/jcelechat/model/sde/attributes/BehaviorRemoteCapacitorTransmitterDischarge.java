@@ -10,7 +10,7 @@ public class BehaviorRemoteCapacitorTransmitterDischarge
 
     @Override
     public int getId() {
-        return  5660;
+        return 5660;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class BehaviorRemoteCapacitorTransmitterDischarge
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

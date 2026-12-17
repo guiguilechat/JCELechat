@@ -13,7 +13,7 @@ public class MjdCapitalShipJumpCap
 
     @Override
     public int getId() {
-        return  5686;
+        return 5686;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MjdCapitalShipJumpCap
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

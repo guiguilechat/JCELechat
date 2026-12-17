@@ -13,7 +13,7 @@ public class ImplantSetBloodraider
 
     @Override
     public int getId() {
-        return  799;
+        return 799;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ImplantSetBloodraider
 
     @Override
     public Number getDefaultValue() {
-        return  2.0;
+        return 2.0;
     }
 
     @Override

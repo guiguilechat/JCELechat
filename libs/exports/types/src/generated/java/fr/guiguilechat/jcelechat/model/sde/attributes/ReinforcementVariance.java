@@ -13,7 +13,7 @@ public class ReinforcementVariance
 
     @Override
     public int getId() {
-        return  1613;
+        return 1613;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ReinforcementVariance
 
     @Override
     public Number getDefaultValue() {
-        return  10800.0;
+        return 10800.0;
     }
 
     @Override

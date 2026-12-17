@@ -13,7 +13,7 @@ public class ImplantSetLGFederationNavy
 
     @Override
     public int getId() {
-        return  1570;
+        return 1570;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ImplantSetLGFederationNavy
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

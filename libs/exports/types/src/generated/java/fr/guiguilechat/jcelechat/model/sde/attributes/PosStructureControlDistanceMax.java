@@ -13,7 +13,7 @@ public class PosStructureControlDistanceMax
 
     @Override
     public int getId() {
-        return  1214;
+        return 1214;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class PosStructureControlDistanceMax
 
     @Override
     public Number getDefaultValue() {
-        return  15000.0;
+        return 15000.0;
     }
 
     @Override

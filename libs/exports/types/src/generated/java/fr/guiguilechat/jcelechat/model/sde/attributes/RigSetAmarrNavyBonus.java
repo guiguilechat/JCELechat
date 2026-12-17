@@ -10,7 +10,7 @@ public class RigSetAmarrNavyBonus
 
     @Override
     public int getId() {
-        return  6316;
+        return 6316;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class RigSetAmarrNavyBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

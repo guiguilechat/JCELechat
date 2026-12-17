@@ -63,6 +63,15 @@ types:
     published: true
     techlevel: 2
     volume: 0.01
+  31943:
+    id: 31943
+    industryblueprintrank: 6.0
+    name: Federation Navy Omnidirectional Tracking Link Blueprint
+    portionSize: 1
+    price: 99000.0
+    published: true
+    techlevel: 1
+    volume: 0.01
   33823:
     id: 33823
     industryblueprintrank: 3.0

@@ -13,7 +13,7 @@ public class FighterAbilityKamikazeRange
 
     @Override
     public int getId() {
-        return  2330;
+        return 2330;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterAbilityKamikazeRange
 
     @Override
     public Number getDefaultValue() {
-        return  500.0;
+        return 500.0;
     }
 
     @Override

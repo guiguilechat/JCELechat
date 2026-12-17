@@ -18,7 +18,7 @@ public class L_sde
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261216T110833Z/_sde.jsonl";
+        return "https://sde.evetech.net/tranquility/20261217T111834Z/_sde.jsonl";
     }
 
     public SDECatalog datasource() {

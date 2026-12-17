@@ -34,7 +34,7 @@ public class FueledShieldBoosterBlueprint
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1955 :
+            case 1955:
             {
                 return industryblueprintrank;
             }
@@ -68,7 +68,7 @@ public class FueledShieldBoosterBlueprint
 
         @Override
         public int getGroupId() {
-            return  1157;
+            return 1157;
         }
 
         @Override

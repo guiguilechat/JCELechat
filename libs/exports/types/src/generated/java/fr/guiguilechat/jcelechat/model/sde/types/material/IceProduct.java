@@ -41,7 +41,7 @@ public class IceProduct
 
         @Override
         public int getGroupId() {
-            return  423;
+            return 423;
         }
 
         @Override

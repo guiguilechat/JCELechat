@@ -13,7 +13,7 @@ public class BarterDiscount
 
     @Override
     public int getId() {
-        return  442;
+        return 442;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BarterDiscount
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

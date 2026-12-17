@@ -13,7 +13,7 @@ public class TitanConstructionTime
 
     @Override
     public int getId() {
-        return  394;
+        return 394;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class TitanConstructionTime
 
     @Override
     public Number getDefaultValue() {
-        return  100.0;
+        return 100.0;
     }
 
     @Override

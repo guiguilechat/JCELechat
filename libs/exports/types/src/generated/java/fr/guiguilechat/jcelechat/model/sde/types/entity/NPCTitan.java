@@ -50,15 +50,15 @@ public class NPCTitan
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  2244 :
+            case 2244:
             {
                 return fighterabilityanticapitalmissileresistance;
             }
-            case  2433 :
+            case 2433:
             {
                 return fighterabilitykamikazeresistance;
             }
-            case  1785 :
+            case 1785:
             {
                 return iscapitalsize;
             }
@@ -92,7 +92,7 @@ public class NPCTitan
 
         @Override
         public int getGroupId() {
-            return  1878;
+            return 1878;
         }
 
         @Override

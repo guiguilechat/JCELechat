@@ -13,7 +13,7 @@ public class StrEngTimeBonus
 
     @Override
     public int getId() {
-        return  2602;
+        return 2602;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class StrEngTimeBonus
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

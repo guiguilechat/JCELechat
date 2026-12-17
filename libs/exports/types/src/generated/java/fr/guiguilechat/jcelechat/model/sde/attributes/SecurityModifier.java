@@ -13,7 +13,7 @@ public class SecurityModifier
 
     @Override
     public int getId() {
-        return  2358;
+        return 2358;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SecurityModifier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

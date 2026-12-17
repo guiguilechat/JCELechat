@@ -253,115 +253,115 @@ public class BombECM
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  70 :
+            case 70:
             {
                 return agility;
             }
-            case  644 :
+            case 644:
             {
                 return aimedlaunch;
             }
-            case  5599 :
+            case 5599:
             {
                 return allowinfullycorruptedlowsec;
             }
-            case  654 :
+            case 654:
             {
                 return aoecloudsize;
             }
-            case  265 :
+            case 265:
             {
                 return armorhp;
             }
-            case  108 :
+            case 108:
             {
                 return detonationrange;
             }
-            case  1074 :
+            case 1074:
             {
                 return disallowinempirespace;
             }
-            case  114 :
+            case 114:
             {
                 return emdamage;
             }
-            case  99 :
+            case 99:
             {
                 return empfieldrange;
             }
-            case  281 :
+            case 281:
             {
                 return explosiondelay;
             }
-            case  107 :
+            case 107:
             {
                 return explosionrange;
             }
-            case  116 :
+            case 116:
             {
                 return explosivedamage;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  117 :
+            case 117:
             {
                 return kineticdamage;
             }
-            case  137 :
+            case 137:
             {
                 return launchergroup;
             }
-            case  37 :
+            case 37:
             {
                 return maxvelocity;
             }
-            case  633 :
+            case 633:
             {
                 return metalevelold;
             }
-            case  2138 :
+            case 2138:
             {
                 return remoteresistanceid;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  238 :
+            case 238:
             {
                 return scangravimetricstrengthbonus;
             }
-            case  239 :
+            case 239:
             {
                 return scanladarstrengthbonus;
             }
-            case  240 :
+            case 240:
             {
                 return scanmagnetometricstrengthbonus;
             }
-            case  241 :
+            case 241:
             {
                 return scanradarstrengthbonus;
             }
-            case  552 :
+            case 552:
             {
                 return signatureradius;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
-            case  118 :
+            case 118:
             {
                 return thermaldamage;
             }
@@ -395,7 +395,7 @@ public class BombECM
 
         @Override
         public int getGroupId() {
-            return  863;
+            return 863;
         }
 
         @Override

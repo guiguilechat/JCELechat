@@ -43,11 +43,11 @@ public class IndustrialCommandShipBlueprint
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1955 :
+            case 1955:
             {
                 return industryblueprintrank;
             }
-            case  1954 :
+            case 1954:
             {
                 return industryjobcostmultiplier;
             }
@@ -81,7 +81,7 @@ public class IndustrialCommandShipBlueprint
 
         @Override
         public int getGroupId() {
-            return  945;
+            return 945;
         }
 
         @Override

@@ -41,7 +41,7 @@ public class PhobiaHandicap
 
         @Override
         public int getGroupId() {
-            return  193;
+            return 193;
         }
 
         @Override

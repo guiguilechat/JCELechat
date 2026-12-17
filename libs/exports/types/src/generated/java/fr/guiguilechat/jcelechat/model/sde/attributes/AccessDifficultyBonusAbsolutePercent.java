@@ -13,7 +13,7 @@ public class AccessDifficultyBonusAbsolutePercent
 
     @Override
     public int getId() {
-        return  1772;
+        return 1772;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class AccessDifficultyBonusAbsolutePercent
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

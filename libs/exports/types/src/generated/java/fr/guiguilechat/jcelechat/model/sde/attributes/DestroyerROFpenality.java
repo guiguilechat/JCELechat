@@ -13,7 +13,7 @@ public class DestroyerROFpenality
 
     @Override
     public int getId() {
-        return  727;
+        return 727;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DestroyerROFpenality
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

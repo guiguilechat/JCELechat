@@ -18,7 +18,7 @@ public class L_schemaChangelog
     }
 
     protected String fetchURL() {
-        return "https://sde.evetech.net/tranquility/20261216T110833Z/_schemaChangelog.jsonl";
+        return "https://sde.evetech.net/tranquility/20261217T111834Z/_schemaChangelog.jsonl";
     }
 
     public SDECatalog datasource() {

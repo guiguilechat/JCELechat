@@ -47,7 +47,7 @@ public class DecryptorsCaldari
 
         @Override
         public int getGroupId() {
-            return  731;
+            return 731;
         }
 
         @Override

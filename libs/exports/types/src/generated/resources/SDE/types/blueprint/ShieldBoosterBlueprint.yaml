@@ -182,3 +182,27 @@ types:
     published: true
     techlevel: 1
     volume: 0.01
+  98760:
+    id: 98760
+    industryblueprintrank: 3.0
+    name: Cryonic Medium Shield Booster Blueprint
+    portionSize: 1
+    published: true
+    techlevel: 1
+    volume: 0.01
+  98761:
+    id: 98761
+    industryblueprintrank: 6.0
+    name: Cryonic Large Shield Booster Blueprint
+    portionSize: 1
+    published: true
+    techlevel: 1
+    volume: 0.01
+  98765:
+    id: 98765
+    industryblueprintrank: 9.0
+    name: Cryonic X-Large Shield Booster Blueprint
+    portionSize: 1
+    published: true
+    techlevel: 1
+    volume: 0.01

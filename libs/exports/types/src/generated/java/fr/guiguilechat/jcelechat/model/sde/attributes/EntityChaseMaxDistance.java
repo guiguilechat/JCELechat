@@ -13,7 +13,7 @@ public class EntityChaseMaxDistance
 
     @Override
     public int getId() {
-        return  665;
+        return 665;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityChaseMaxDistance
 
     @Override
     public Number getDefaultValue() {
-        return  2500.0;
+        return 2500.0;
     }
 
     @Override

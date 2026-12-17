@@ -13,7 +13,7 @@ public class ATFrigDmgBonus
 
     @Override
     public int getId() {
-        return  5727;
+        return 5727;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ATFrigDmgBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class PinExtractionQuantity
 
     @Override
     public int getId() {
-        return  1642;
+        return 1642;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class PinExtractionQuantity
 
     @Override
     public Number getDefaultValue() {
-        return  100.0;
+        return 100.0;
     }
 
     @Override

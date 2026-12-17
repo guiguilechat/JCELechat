@@ -13,7 +13,7 @@ public class Power
 
     @Override
     public int getId() {
-        return  30;
+        return 30;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class Power
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

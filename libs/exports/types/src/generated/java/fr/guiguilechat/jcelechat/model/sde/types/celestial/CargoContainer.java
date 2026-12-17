@@ -50,15 +50,15 @@ public class CargoContainer
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  552 :
+            case 552:
             {
                 return signatureradius;
             }
-            case  525 :
+            case 525:
             {
                 return structureuniformity;
             }
@@ -92,7 +92,7 @@ public class CargoContainer
 
         @Override
         public int getGroupId() {
-            return  12;
+            return 12;
         }
 
         @Override

@@ -14,7 +14,7 @@ public class MetaLevelOld
 
     @Override
     public int getId() {
-        return  633;
+        return 633;
     }
 
     @Override
@@ -24,7 +24,7 @@ public class MetaLevelOld
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

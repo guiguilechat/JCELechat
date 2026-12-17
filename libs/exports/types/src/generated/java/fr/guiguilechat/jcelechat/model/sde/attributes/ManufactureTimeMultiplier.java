@@ -13,7 +13,7 @@ public class ManufactureTimeMultiplier
 
     @Override
     public int getId() {
-        return  219;
+        return 219;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ManufactureTimeMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

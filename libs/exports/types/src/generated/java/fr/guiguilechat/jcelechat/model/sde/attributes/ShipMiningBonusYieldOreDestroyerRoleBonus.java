@@ -13,7 +13,7 @@ public class ShipMiningBonusYieldOreDestroyerRoleBonus
 
     @Override
     public int getId() {
-        return  5986;
+        return 5986;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShipMiningBonusYieldOreDestroyerRoleBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

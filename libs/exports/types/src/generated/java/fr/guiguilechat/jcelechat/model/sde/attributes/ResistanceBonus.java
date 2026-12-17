@@ -13,7 +13,7 @@ public class ResistanceBonus
 
     @Override
     public int getId() {
-        return  550;
+        return 550;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ResistanceBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

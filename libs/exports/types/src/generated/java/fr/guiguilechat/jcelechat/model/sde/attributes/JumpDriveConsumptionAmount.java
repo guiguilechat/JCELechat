@@ -13,7 +13,7 @@ public class JumpDriveConsumptionAmount
 
     @Override
     public int getId() {
-        return  868;
+        return 868;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class JumpDriveConsumptionAmount
 
     @Override
     public Number getDefaultValue() {
-        return  2000.0;
+        return 2000.0;
     }
 
     @Override

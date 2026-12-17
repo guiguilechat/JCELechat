@@ -13,7 +13,7 @@ public class WarpBubbleImmuneModifier
 
     @Override
     public int getId() {
-        return  1539;
+        return 1539;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class WarpBubbleImmuneModifier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

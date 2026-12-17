@@ -10,7 +10,7 @@ public class ShipRoleBonusIceHarvesterActivationCost
 
     @Override
     public int getId() {
-        return  3229;
+        return 3229;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ShipRoleBonusIceHarvesterActivationCost
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

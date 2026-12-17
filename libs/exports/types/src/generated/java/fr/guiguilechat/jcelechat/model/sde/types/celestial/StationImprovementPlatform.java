@@ -83,31 +83,31 @@ public class StationImprovementPlatform
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  556 :
+            case 556:
             {
                 return anchoringdelay;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  1806 :
+            case 1806:
             {
                 return requiressovereigntydisplayonly;
             }
-            case  1939 :
+            case 1939:
             {
                 return stationorerefiningbonus;
             }
-            case  472 :
+            case 472:
             {
                 return stationtypeid;
             }
@@ -141,7 +141,7 @@ public class StationImprovementPlatform
 
         @Override
         public int getGroupId() {
-            return  836;
+            return 836;
         }
 
         @Override

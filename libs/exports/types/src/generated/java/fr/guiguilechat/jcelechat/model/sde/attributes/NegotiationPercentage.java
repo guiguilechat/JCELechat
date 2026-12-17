@@ -13,7 +13,7 @@ public class NegotiationPercentage
 
     @Override
     public int getId() {
-        return  355;
+        return 355;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class NegotiationPercentage
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class EntityTargetPaintMaxRange
 
     @Override
     public int getId() {
-        return  941;
+        return 941;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityTargetPaintMaxRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

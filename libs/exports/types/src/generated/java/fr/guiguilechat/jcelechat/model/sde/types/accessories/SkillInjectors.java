@@ -42,11 +42,11 @@ public class SkillInjectors
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  2461 :
+            case 2461:
             {
                 return containedskillpoints;
             }
-            case  2459 :
+            case 2459:
             {
                 return maxcharacterskillpointlimit;
             }
@@ -80,7 +80,7 @@ public class SkillInjectors
 
         @Override
         public int getGroupId() {
-            return  1739;
+            return 1739;
         }
 
         @Override

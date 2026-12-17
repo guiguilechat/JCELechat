@@ -10,7 +10,7 @@ public class ProximityDbuffEffectTacticalDestroyerHP
 
     @Override
     public int getId() {
-        return  6270;
+        return 6270;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ProximityDbuffEffectTacticalDestroyerHP
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

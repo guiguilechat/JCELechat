@@ -13,7 +13,7 @@ public class SubsystemBonusAmarrPropulsion2
 
     @Override
     public int getId() {
-        return  1512;
+        return 1512;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SubsystemBonusAmarrPropulsion2
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

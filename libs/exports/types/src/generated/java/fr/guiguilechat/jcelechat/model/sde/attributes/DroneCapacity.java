@@ -13,7 +13,7 @@ public class DroneCapacity
 
     @Override
     public int getId() {
-        return  283;
+        return 283;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DroneCapacity
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

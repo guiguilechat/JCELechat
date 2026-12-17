@@ -63,27 +63,27 @@ public class TriglavianSpaceFilaments
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  3026 :
+            case 3026:
             {
                 return filamentdescriptionmessageid;
             }
-            case  5783 :
+            case 5783:
             {
                 return filamentspooluptimeseconds;
             }
-            case  3097 :
+            case 3097:
             {
                 return lightyeardistancemax;
             }
-            case  3096 :
+            case 3096:
             {
                 return locationlistid;
             }
-            case  2832 :
+            case 2832:
             {
                 return mjdshipjumpcap;
             }
-            case  2067 :
+            case 2067:
             {
                 return mjfgradius;
             }
@@ -117,7 +117,7 @@ public class TriglavianSpaceFilaments
 
         @Override
         public int getGroupId() {
-            return  4087;
+            return 4087;
         }
 
         @Override

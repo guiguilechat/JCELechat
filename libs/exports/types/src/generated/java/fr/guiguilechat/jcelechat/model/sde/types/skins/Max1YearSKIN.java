@@ -41,7 +41,7 @@ public class Max1YearSKIN
 
         @Override
         public int getGroupId() {
-            return  1955;
+            return 1955;
         }
 
         @Override

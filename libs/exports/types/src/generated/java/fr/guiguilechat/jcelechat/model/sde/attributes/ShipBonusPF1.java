@@ -13,7 +13,7 @@ public class ShipBonusPF1
 
     @Override
     public int getId() {
-        return  2762;
+        return 2762;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShipBonusPF1
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

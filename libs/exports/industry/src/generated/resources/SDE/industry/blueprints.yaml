@@ -114111,6 +114111,98 @@
     - id: 26261
       level: 4
     time: 21000
+31931:
+  copying:
+    time: 1440
+  id: 31931
+  manufacturing:
+    materials:
+    - id: 34
+      quantity: 3383
+    - id: 35
+      quantity: 2769
+    - id: 36
+      quantity: 181
+    products:
+    - id: 31930
+      probability: 1.0
+      quantity: 1
+    time: 1800
+  maxCopyRuns: 100
+  research_material:
+    time: 630
+  research_time:
+    time: 630
+31933:
+  copying:
+    time: 1440
+  id: 31933
+  manufacturing:
+    materials:
+    - id: 34
+      quantity: 3383
+    - id: 35
+      quantity: 2769
+    - id: 36
+      quantity: 181
+    products:
+    - id: 31932
+      probability: 1.0
+      quantity: 1
+    time: 1800
+  maxCopyRuns: 100
+  research_material:
+    time: 630
+  research_time:
+    time: 630
+31943:
+  copying:
+    time: 1440
+  id: 31943
+  manufacturing:
+    materials:
+    - id: 34
+      quantity: 444
+    - id: 35
+      quantity: 111
+    - id: 40
+      quantity: 2
+    products:
+    - id: 31942
+      probability: 1.0
+      quantity: 1
+    time: 1800
+  maxCopyRuns: 100
+  research_material:
+    time: 630
+  research_time:
+    time: 630
+31945:
+  copying:
+    time: 1440
+  id: 31945
+  manufacturing:
+    materials:
+    - id: 34
+      quantity: 840
+    - id: 35
+      quantity: 183
+    - id: 36
+      quantity: 470
+    - id: 37
+      quantity: 4
+    - id: 40
+      quantity: 4
+    products:
+    - id: 31944
+      probability: 1.0
+      quantity: 1
+    time: 1800
+  maxCopyRuns: 100
+  research_material:
+    time: 630
+  research_time:
+    time: 630
 32026:
   copying:
     time: 1200
@@ -185592,6 +185684,500 @@
     time: 4200
   research_time:
     time: 4200
+98749:
+  id: 98749
+  manufacturing:
+    materials:
+    - id: 25597
+      quantity: 75
+    - id: 25599
+      quantity: 60
+    - id: 25600
+      quantity: 30
+    - id: 25601
+      quantity: 25
+    - id: 25603
+      quantity: 30
+    - id: 25604
+      quantity: 25
+    - id: 25605
+      quantity: 30
+    - id: 25606
+      quantity: 30
+    - id: 30019
+      quantity: 300
+    - id: 30021
+      quantity: 500
+    - id: 30024
+      quantity: 300
+    - id: 30252
+      quantity: 100
+    - id: 30254
+      quantity: 500
+    - id: 30304
+      quantity: 500
+    - id: 30305
+      quantity: 500
+    products:
+    - id: 98723
+      probability: 1.0
+      quantity: 1
+    skills:
+    - id: 3380
+      level: 1
+    - id: 96100
+      level: 1
+    time: 3000
+  maxCopyRuns: 100
+98750:
+  id: 98750
+  manufacturing:
+    materials:
+    - id: 25597
+      quantity: 375
+    - id: 25599
+      quantity: 300
+    - id: 25600
+      quantity: 150
+    - id: 25601
+      quantity: 125
+    - id: 25603
+      quantity: 150
+    - id: 25604
+      quantity: 125
+    - id: 25605
+      quantity: 150
+    - id: 25606
+      quantity: 150
+    - id: 30019
+      quantity: 1500
+    - id: 30021
+      quantity: 2500
+    - id: 30024
+      quantity: 1500
+    - id: 30252
+      quantity: 500
+    - id: 30254
+      quantity: 2500
+    - id: 30304
+      quantity: 2500
+    - id: 30305
+      quantity: 2500
+    products:
+    - id: 98724
+      probability: 1.0
+      quantity: 1
+    skills:
+    - id: 3380
+      level: 1
+    - id: 96100
+      level: 1
+    time: 4500
+  maxCopyRuns: 100
+98751:
+  id: 98751
+  manufacturing:
+    materials:
+    - id: 98723
+      quantity: 1
+    products:
+    - id: 98725
+      probability: 1.0
+      quantity: 1
+    skills:
+    - id: 3380
+      level: 1
+    - id: 96100
+      level: 1
+    time: 6000
+  maxCopyRuns: 1
+98752:
+  id: 98752
+  manufacturing:
+    materials:
+    - id: 98724
+      quantity: 1
+    products:
+    - id: 98726
+      probability: 1.0
+      quantity: 1
+    skills:
+    - id: 3380
+      level: 1
+    - id: 96100
+      level: 1
+    time: 9000
+  maxCopyRuns: 1
+98753:
+  id: 98753
+  manufacturing:
+    materials:
+    - id: 34
+      quantity: 8071
+    - id: 35
+      quantity: 7488
+    - id: 36
+      quantity: 219
+    - id: 37
+      quantity: 2
+    - id: 2295
+      quantity: 1
+    products:
+    - id: 98707
+      probability: 1.0
+      quantity: 1
+    skills:
+    - id: 3380
+      level: 1
+    time: 1800
+  maxCopyRuns: 100
+98754:
+  id: 98754
+  manufacturing:
+    materials:
+    - id: 34
+      quantity: 13467
+    - id: 35
+      quantity: 8383
+    - id: 36
+      quantity: 570
+    - id: 37
+      quantity: 18
+    - id: 38
+      quantity: 3
+    - id: 39
+      quantity: 16
+    - id: 11277
+      quantity: 1
+    products:
+    - id: 98708
+      probability: 1.0
+      quantity: 1
+    skills:
+    - id: 3380
+      level: 1
+    time: 900
+  maxCopyRuns: 100
+98755:
+  id: 98755
+  manufacturing:
+    materials:
+    - id: 34
+      quantity: 840
+    - id: 35
+      quantity: 183
+    - id: 36
+      quantity: 470
+    - id: 37
+      quantity: 4
+    - id: 40
+      quantity: 4
+    - id: 12709
+      quantity: 1
+    products:
+    - id: 98709
+      probability: 1.0
+      quantity: 1
+    skills:
+    - id: 3380
+      level: 1
+    time: 1800
+  maxCopyRuns: 100
+98756:
+  id: 98756
+  manufacturing:
+    materials:
+    - id: 34
+      quantity: 949
+    - id: 40
+      quantity: 2
+    - id: 1977
+      quantity: 1
+    products:
+    - id: 98710
+      probability: 1.0
+      quantity: 1
+    skills:
+    - id: 3380
+      level: 1
+    time: 1800
+  maxCopyRuns: 100
+98757:
+  id: 98757
+  manufacturing:
+    materials:
+    - id: 34
+      quantity: 949
+    - id: 40
+      quantity: 2
+    - id: 35788
+      quantity: 1
+    products:
+    - id: 98711
+      probability: 1.0
+      quantity: 1
+    skills:
+    - id: 3380
+      level: 1
+    time: 1800
+  maxCopyRuns: 100
+98758:
+  id: 98758
+  manufacturing:
+    materials:
+    - id: 34
+      quantity: 862
+    - id: 35
+      quantity: 792
+    - id: 36
+      quantity: 529
+    - id: 526
+      quantity: 1
+    products:
+    - id: 98712
+      probability: 1.0
+      quantity: 1
+    skills:
+    - id: 3380
+      level: 1
+    time: 1800
+  maxCopyRuns: 100
+98759:
+  id: 98759
+  manufacturing:
+    materials:
+    - id: 34
+      quantity: 2271
+    - id: 35
+      quantity: 1063
+    - id: 36
+      quantity: 906
+    - id: 37
+      quantity: 1
+    - id: 38
+      quantity: 4
+    - id: 3528
+      quantity: 1
+    products:
+    - id: 98713
+      probability: 1.0
+      quantity: 1
+    skills:
+    - id: 3380
+      level: 1
+    time: 1800
+  maxCopyRuns: 100
+98760:
+  id: 98760
+  manufacturing:
+    materials:
+    - id: 35
+      quantity: 1327
+    - id: 36
+      quantity: 481
+    - id: 37
+      quantity: 113
+    - id: 10836
+      quantity: 1
+    products:
+    - id: 98714
+      probability: 1.0
+      quantity: 1
+    skills:
+    - id: 3380
+      level: 1
+    time: 900
+  maxCopyRuns: 100
+98761:
+  id: 98761
+  manufacturing:
+    materials:
+    - id: 36
+      quantity: 1327
+    - id: 37
+      quantity: 481
+    - id: 38
+      quantity: 113
+    - id: 10838
+      quantity: 1
+    products:
+    - id: 98715
+      probability: 1.0
+      quantity: 1
+    skills:
+    - id: 3380
+      level: 1
+    time: 1800
+  maxCopyRuns: 100
+98762:
+  id: 98762
+  manufacturing:
+    materials:
+    - id: 34
+      quantity: 242
+    - id: 35
+      quantity: 148
+    - id: 36
+      quantity: 569
+    - id: 39
+      quantity: 2
+    - id: 40
+      quantity: 2
+    - id: 577
+      quantity: 1
+    products:
+    - id: 98716
+      probability: 1.0
+      quantity: 1
+    skills:
+    - id: 3380
+      level: 1
+    time: 1800
+  maxCopyRuns: 100
+98763:
+  id: 98763
+  manufacturing:
+    materials:
+    - id: 34
+      quantity: 3818
+    - id: 35
+      quantity: 3477
+    - id: 36
+      quantity: 3
+    - id: 37
+      quantity: 2
+    - id: 12056
+      quantity: 1
+    products:
+    - id: 98717
+      probability: 1.0
+      quantity: 1
+    skills:
+    - id: 3380
+      level: 1
+    time: 1800
+  maxCopyRuns: 100
+98764:
+  id: 98764
+  manufacturing:
+    materials:
+    - id: 34
+      quantity: 4662
+    - id: 35
+      quantity: 1857
+    - id: 36
+      quantity: 1027
+    - id: 37
+      quantity: 44
+    - id: 38
+      quantity: 51
+    - id: 3538
+      quantity: 1
+    products:
+    - id: 98718
+      probability: 1.0
+      quantity: 1
+    skills:
+    - id: 3380
+      level: 1
+    time: 2700
+  maxCopyRuns: 100
+98765:
+  id: 98765
+  manufacturing:
+    materials:
+    - id: 37
+      quantity: 1327
+    - id: 38
+      quantity: 481
+    - id: 39
+      quantity: 228
+    - id: 10840
+      quantity: 1
+    products:
+    - id: 98719
+      probability: 1.0
+      quantity: 1
+    skills:
+    - id: 3380
+      level: 1
+    time: 2700
+  maxCopyRuns: 100
+98766:
+  id: 98766
+  manufacturing:
+    materials:
+    - id: 34
+      quantity: 1677
+    - id: 35
+      quantity: 561
+    - id: 36
+      quantity: 488
+    - id: 37
+      quantity: 404
+    - id: 38
+      quantity: 6
+    - id: 3576
+      quantity: 1
+    products:
+    - id: 98720
+      probability: 1.0
+      quantity: 1
+    skills:
+    - id: 3380
+      level: 1
+    time: 2700
+  maxCopyRuns: 100
+98767:
+  id: 98767
+  manufacturing:
+    materials:
+    - id: 34
+      quantity: 5030
+    - id: 35
+      quantity: 78
+    - id: 37
+      quantity: 2
+    - id: 1973
+      quantity: 1
+    products:
+    - id: 98721
+      probability: 1.0
+      quantity: 1
+    skills:
+    - id: 3380
+      level: 1
+    time: 1800
+  maxCopyRuns: 100
+98768:
+  id: 98768
+  manufacturing:
+    materials:
+    - id: 34
+      quantity: 19884
+    - id: 35
+      quantity: 8922
+    - id: 36
+      quantity: 1113
+    - id: 37
+      quantity: 49
+    - id: 38
+      quantity: 24
+    - id: 39
+      quantity: 4
+    - id: 40
+      quantity: 2
+    - id: 12066
+      quantity: 1
+    products:
+    - id: 98722
+      probability: 1.0
+      quantity: 1
+    skills:
+    - id: 3380
+      level: 1
+    time: 2700
+  maxCopyRuns: 100
 98846:
   copying:
     time: 1440
@@ -185617,3 +186203,167 @@
     time: 630
   research_time:
     time: 630
+99051:
+  id: 99051
+  manufacturing:
+    materials:
+    - id: 34
+      quantity: 916
+    - id: 35
+      quantity: 64
+    - id: 36
+      quantity: 29
+    - id: 38
+      quantity: 4
+    products:
+    - id: 98826
+      probability: 1.0
+      quantity: 1
+    skills:
+    - id: 3380
+      level: 1
+    time: 900
+  maxCopyRuns: 100
+99052:
+  id: 99052
+  manufacturing:
+    materials:
+    - id: 34
+      quantity: 1890
+    - id: 35
+      quantity: 456
+    - id: 36
+      quantity: 179
+    - id: 37
+      quantity: 6
+    products:
+    - id: 98827
+      probability: 1.0
+      quantity: 1
+    skills:
+    - id: 3380
+      level: 1
+    time: 900
+  maxCopyRuns: 100
+99053:
+  id: 99053
+  manufacturing:
+    materials:
+    - id: 34
+      quantity: 3383
+    - id: 35
+      quantity: 2769
+    - id: 36
+      quantity: 181
+    products:
+    - id: 98828
+      probability: 1.0
+      quantity: 1
+    skills:
+    - id: 3380
+      level: 1
+    time: 1800
+  maxCopyRuns: 100
+99054:
+  id: 99054
+  manufacturing:
+    materials:
+    - id: 34
+      quantity: 234
+    - id: 35
+      quantity: 3413
+    products:
+    - id: 98825
+      probability: 1.0
+      quantity: 1
+    skills:
+    - id: 3380
+      level: 1
+    time: 900
+  maxCopyRuns: 100
+99055:
+  id: 99055
+  manufacturing:
+    materials:
+    - id: 34
+      quantity: 538
+    - id: 35
+      quantity: 88
+    - id: 36
+      quantity: 369
+    - id: 37
+      quantity: 1
+    - id: 38
+      quantity: 4
+    products:
+    - id: 98824
+      probability: 1.0
+      quantity: 1
+    skills:
+    - id: 3380
+      level: 1
+    time: 900
+  maxCopyRuns: 100
+99056:
+  id: 99056
+  manufacturing:
+    materials:
+    - id: 34
+      quantity: 19884
+    - id: 35
+      quantity: 8922
+    - id: 36
+      quantity: 1113
+    - id: 37
+      quantity: 49
+    - id: 38
+      quantity: 24
+    - id: 39
+      quantity: 4
+    - id: 40
+      quantity: 2
+    products:
+    - id: 98816
+      probability: 1.0
+      quantity: 1
+    skills:
+    - id: 3380
+      level: 1
+    time: 2700
+  maxCopyRuns: 100
+99057:
+  id: 99057
+  manufacturing:
+    materials:
+    - id: 34
+      quantity: 8071
+    - id: 35
+      quantity: 7488
+    - id: 36
+      quantity: 219
+    - id: 37
+      quantity: 2
+    products:
+    - id: 98823
+      probability: 1.0
+      quantity: 1
+    skills:
+    - id: 3380
+      level: 1
+    time: 1800
+  maxCopyRuns: 100
+99058:
+  id: 99058
+  manufacturing:
+    materials:
+    - id: 2109
+      quantity: 1
+    products:
+    - id: 98831
+      probability: 1.0
+      quantity: 1
+    skills:
+    - id: 3380
+      level: 1
+    time: 900
+  maxCopyRuns: 100

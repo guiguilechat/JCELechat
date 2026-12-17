@@ -13,7 +13,7 @@ public class EntityArmorRepairAmountPerSecond
 
     @Override
     public int getId() {
-        return  1892;
+        return 1892;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityArmorRepairAmountPerSecond
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

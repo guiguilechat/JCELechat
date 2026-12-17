@@ -47,7 +47,7 @@ public class GenericDecryptor
 
         @Override
         public int getGroupId() {
-            return  1304;
+            return 1304;
         }
 
         @Override

@@ -13,7 +13,7 @@ public class PropulsionSkillPropulsionStrengthBonus
 
     @Override
     public int getId() {
-        return  829;
+        return 829;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class PropulsionSkillPropulsionStrengthBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -10,7 +10,7 @@ public class UpwellFreightercloakCPUPenalty
 
     @Override
     public int getId() {
-        return  5651;
+        return 5651;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class UpwellFreightercloakCPUPenalty
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class ShieldCapacityBonus
 
     @Override
     public int getId() {
-        return  337;
+        return 337;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShieldCapacityBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

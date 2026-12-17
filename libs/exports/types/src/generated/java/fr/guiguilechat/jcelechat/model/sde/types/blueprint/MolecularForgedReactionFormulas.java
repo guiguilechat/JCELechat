@@ -41,7 +41,7 @@ public class MolecularForgedReactionFormulas
 
         @Override
         public int getGroupId() {
-            return  4097;
+            return 4097;
         }
 
         @Override

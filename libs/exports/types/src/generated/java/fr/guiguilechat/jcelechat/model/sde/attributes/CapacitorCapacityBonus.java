@@ -13,7 +13,7 @@ public class CapacitorCapacityBonus
 
     @Override
     public int getId() {
-        return  1079;
+        return 1079;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CapacitorCapacityBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

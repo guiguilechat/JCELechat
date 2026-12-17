@@ -13,7 +13,7 @@ public class EntitySecurityMaxGain
 
     @Override
     public int getId() {
-        return  563;
+        return 563;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntitySecurityMaxGain
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

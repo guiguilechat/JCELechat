@@ -13,7 +13,7 @@ public class EntityFlyRange
 
     @Override
     public int getId() {
-        return  416;
+        return 416;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityFlyRange
 
     @Override
     public Number getDefaultValue() {
-        return  500.0;
+        return 500.0;
     }
 
     @Override

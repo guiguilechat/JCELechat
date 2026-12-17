@@ -138,3 +138,20 @@ types:
     requiredskill1level: 5
     techlevel: 1
     volume: 5.0
+  98825:
+    cargocapacitymultiplier: 0.95
+    hp: 40.0
+    id: 98825
+    implantbonusvelocity: 12.5
+    marketGroup: 1087
+    mass: 50.0
+    metagroupid: 4
+    metalevelold: 8.0
+    name: True Sansha Overdrive Injector
+    portionSize: 1
+    published: true
+    requiredskill1: 3394
+    requiredskill1level: 1
+    rigsettruesanshamodule: 1
+    techlevel: 1
+    volume: 5.0

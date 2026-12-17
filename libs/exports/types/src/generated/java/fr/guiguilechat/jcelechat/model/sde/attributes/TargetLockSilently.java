@@ -13,7 +13,7 @@ public class TargetLockSilently
 
     @Override
     public int getId() {
-        return  3176;
+        return 3176;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class TargetLockSilently
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

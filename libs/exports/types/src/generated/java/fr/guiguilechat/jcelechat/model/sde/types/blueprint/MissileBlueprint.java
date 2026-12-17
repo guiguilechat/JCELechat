@@ -52,15 +52,15 @@ public class MissileBlueprint
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1955 :
+            case 1955:
             {
                 return industryblueprintrank;
             }
-            case  2334 :
+            case 2334:
             {
                 return structureitemvisualflag;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
@@ -94,7 +94,7 @@ public class MissileBlueprint
 
         @Override
         public int getGroupId() {
-            return  166;
+            return 166;
         }
 
         @Override

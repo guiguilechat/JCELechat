@@ -130,55 +130,55 @@ public class InformationCommandBurstCharges
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  137 :
+            case 137:
             {
                 return launchergroup;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  2468 :
+            case 2468:
             {
                 return warfarebuff1id;
             }
-            case  2596 :
+            case 2596:
             {
                 return warfarebuff1multiplier;
             }
-            case  2470 :
+            case 2470:
             {
                 return warfarebuff2id;
             }
-            case  2597 :
+            case 2597:
             {
                 return warfarebuff2multiplier;
             }
-            case  2472 :
+            case 2472:
             {
                 return warfarebuff3id;
             }
-            case  2598 :
+            case 2598:
             {
                 return warfarebuff3multiplier;
             }
-            case  2536 :
+            case 2536:
             {
                 return warfarebuff4id;
             }
-            case  2599 :
+            case 2599:
             {
                 return warfarebuff4multiplier;
             }
@@ -212,7 +212,7 @@ public class InformationCommandBurstCharges
 
         @Override
         public int getGroupId() {
-            return  1773;
+            return 1773;
         }
 
         @Override

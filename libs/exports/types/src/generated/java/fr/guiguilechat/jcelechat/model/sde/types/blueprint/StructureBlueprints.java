@@ -41,7 +41,7 @@ public class StructureBlueprints
 
         @Override
         public int getGroupId() {
-            return  1462;
+            return 1462;
         }
 
         @Override

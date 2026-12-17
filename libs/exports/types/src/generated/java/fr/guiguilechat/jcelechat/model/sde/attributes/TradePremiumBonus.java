@@ -13,7 +13,7 @@ public class TradePremiumBonus
 
     @Override
     public int getId() {
-        return  446;
+        return 446;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class TradePremiumBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

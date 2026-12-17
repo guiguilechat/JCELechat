@@ -13,7 +13,7 @@ public class ImplantSetNirvana
 
     @Override
     public int getId() {
-        return  3017;
+        return 3017;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ImplantSetNirvana
 
     @Override
     public Number getDefaultValue() {
-        return  1.0;
+        return 1.0;
     }
 
     @Override

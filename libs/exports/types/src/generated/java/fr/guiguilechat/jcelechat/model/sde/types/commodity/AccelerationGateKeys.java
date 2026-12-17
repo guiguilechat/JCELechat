@@ -41,7 +41,7 @@ public class AccelerationGateKeys
 
         @Override
         public int getGroupId() {
-            return  474;
+            return 474;
         }
 
         @Override

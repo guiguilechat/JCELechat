@@ -42,11 +42,11 @@ public class CompressedGas
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6108 :
+            case 6108:
             {
                 return ignoreminingcrits;
             }
-            case  3236 :
+            case 3236:
             {
                 return ignoreminingwaste;
             }
@@ -80,7 +80,7 @@ public class CompressedGas
 
         @Override
         public int getGroupId() {
-            return  4168;
+            return 4168;
         }
 
         @Override

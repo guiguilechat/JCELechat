@@ -13,7 +13,7 @@ public class ScanResolutionMultiplier
 
     @Override
     public int getId() {
-        return  565;
+        return 565;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ScanResolutionMultiplier
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

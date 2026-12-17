@@ -10,7 +10,7 @@ public class AnhingaLargeMissileCpuFittingBonus
 
     @Override
     public int getId() {
-        return  6055;
+        return 6055;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class AnhingaLargeMissileCpuFittingBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

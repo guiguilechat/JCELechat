@@ -13,7 +13,7 @@ public class BoosterChanceBonus
 
     @Override
     public int getId() {
-        return  1125;
+        return 1125;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BoosterChanceBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

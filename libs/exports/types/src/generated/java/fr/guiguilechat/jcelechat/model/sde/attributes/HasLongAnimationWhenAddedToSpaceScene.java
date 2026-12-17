@@ -13,7 +13,7 @@ public class HasLongAnimationWhenAddedToSpaceScene
 
     @Override
     public int getId() {
-        return  2827;
+        return 2827;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class HasLongAnimationWhenAddedToSpaceScene
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

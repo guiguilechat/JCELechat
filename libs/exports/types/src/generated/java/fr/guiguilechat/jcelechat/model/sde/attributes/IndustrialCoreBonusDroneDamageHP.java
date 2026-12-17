@@ -13,7 +13,7 @@ public class IndustrialCoreBonusDroneDamageHP
 
     @Override
     public int getId() {
-        return  2583;
+        return 2583;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class IndustrialCoreBonusDroneDamageHP
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class ShipMaintenanceBayCapacity
 
     @Override
     public int getId() {
-        return  908;
+        return 908;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ShipMaintenanceBayCapacity
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

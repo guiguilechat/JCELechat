@@ -91,35 +91,35 @@ public class GuidanceDisruptionScript
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  2023 :
+            case 2023:
             {
                 return aoecloudsizebonusbonus;
             }
-            case  2024 :
+            case 2024:
             {
                 return aoevelocitybonusbonus;
             }
-            case  128 :
+            case 128:
             {
                 return chargesize;
             }
-            case  2026 :
+            case 2026:
             {
                 return explosiondelaybonusbonus;
             }
-            case  137 :
+            case 137:
             {
                 return launchergroup;
             }
-            case  124 :
+            case 124:
             {
                 return maincolor;
             }
-            case  2025 :
+            case 2025:
             {
                 return missilevelocitybonusbonus;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
@@ -153,7 +153,7 @@ public class GuidanceDisruptionScript
 
         @Override
         public int getGroupId() {
-            return  1569;
+            return 1569;
         }
 
         @Override

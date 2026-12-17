@@ -10,7 +10,7 @@ public class ShipBonusGasCloudScoopCPUreductionSOEECSrole
 
     @Override
     public int getId() {
-        return  5945;
+        return 5945;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class ShipBonusGasCloudScoopCPUreductionSOEECSrole
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

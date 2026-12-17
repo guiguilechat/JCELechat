@@ -13,7 +13,7 @@ public class EntityLootValueMin
 
     @Override
     public int getId() {
-        return  248;
+        return 248;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class EntityLootValueMin
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

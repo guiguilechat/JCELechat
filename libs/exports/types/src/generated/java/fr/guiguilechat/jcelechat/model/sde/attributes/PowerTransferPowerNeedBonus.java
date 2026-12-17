@@ -13,7 +13,7 @@ public class PowerTransferPowerNeedBonus
 
     @Override
     public int getId() {
-        return  1218;
+        return 1218;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class PowerTransferPowerNeedBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

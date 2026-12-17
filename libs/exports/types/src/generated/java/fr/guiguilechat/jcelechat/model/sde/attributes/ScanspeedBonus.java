@@ -13,7 +13,7 @@ public class ScanspeedBonus
 
     @Override
     public int getId() {
-        return  308;
+        return 308;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class ScanspeedBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

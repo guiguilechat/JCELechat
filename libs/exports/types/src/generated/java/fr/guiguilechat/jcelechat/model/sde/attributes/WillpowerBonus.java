@@ -13,7 +13,7 @@ public class WillpowerBonus
 
     @Override
     public int getId() {
-        return  179;
+        return 179;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class WillpowerBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

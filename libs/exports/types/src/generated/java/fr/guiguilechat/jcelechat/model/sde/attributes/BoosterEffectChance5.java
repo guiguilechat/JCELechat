@@ -13,7 +13,7 @@ public class BoosterEffectChance5
 
     @Override
     public int getId() {
-        return  1093;
+        return 1093;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BoosterEffectChance5
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

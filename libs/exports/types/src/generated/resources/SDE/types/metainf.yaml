@@ -14691,10 +14691,14 @@ id2group:
   31926: module/ShieldExtender
   31928: module/ShieldExtender
   31930: module/ShieldExtender
+  31931: blueprint/ShieldExtenderBlueprint
   31932: module/ShieldExtender
+  31933: blueprint/ShieldExtenderBlueprint
   31936: module/AuxiliaryPowerCore
   31942: module/DroneTrackingModules
+  31943: blueprint/DroneUpgradeBlueprint
   31944: module/TargetPainter
+  31945: blueprint/TargetPainterBlueprint
   31946: module/RemoteCapacitorTransmitter
   31948: module/RemoteCapacitorTransmitter
   31950: module/RemoteCapacitorTransmitter
@@ -32701,30 +32705,14 @@ id2group:
   90662: specialeditionassets/SpecialEditionCommodities
   90663: specialeditionassets/SpecialEditionCommodities
   90664: specialeditionassets/SpecialEditionCommodities
-  90697: commodity/JumpFilaments
-  90698: commodity/JumpFilaments
-  90699: commodity/JumpFilaments
-  90700: commodity/JumpFilaments
-  90701: commodity/JumpFilaments
-  90702: commodity/JumpFilaments
-  90703: commodity/JumpFilaments
-  90704: commodity/JumpFilaments
-  90705: commodity/JumpFilaments
   90721: personalization/ShipSKINDesignElement
   90722: personalization/ShipSKINDesignElement
   90727: skill/ResourceProcessing
   90728: skill/ResourceProcessing
   90733: charge/MiningForemanBurstCharges
   90734: blueprint/CommandBurstChargeBlueprint
-  90736: specialeditionassets/SpecialEditionCommodities
   90739: specialeditionassets/SpecialEditionCommodities
   90740: specialeditionassets/SpecialEditionCommodities
-  90741: specialeditionassets/SpecialEditionCommodities
-  90742: specialeditionassets/SpecialEditionCommodities
-  90743: specialeditionassets/SpecialEditionCommodities
-  90744: specialeditionassets/SpecialEditionCommodities
-  90745: specialeditionassets/SpecialEditionCommodities
-  90746: specialeditionassets/SpecialEditionCommodities
   90811: entity/InterBusYoiulLADs
   90813: skins/PermanentSKIN
   90815: entity/InterBusYoiulLADs
@@ -32746,21 +32734,9 @@ id2group:
   90886: entity/MissionContainer
   90892: specialeditionassets/SpecialEditionCommodities
   90893: specialeditionassets/SpecialEditionCommodities
-  90894: commodity/VerityCryoTech
-  90895: commodity/VerityCryoTech
-  90896: commodity/VerityCryoTech
   91017: skill/Social
-  91019: commodity/VerityCryoTech
-  91020: commodity/VerityCryoTech
-  91021: commodity/VerityCryoTech
   91023: specialeditionassets/SpecialEditionCommodities
   91043: entity/MissionContainer
-  91082: commodity/VerityCryoTech
-  91083: commodity/VerityCryoTech
-  91084: commodity/VerityCryoTech
-  91085: specialeditionassets/SpecialEditionCommodities
-  91086: specialeditionassets/SpecialEditionCommodities
-  91087: specialeditionassets/SpecialEditionCommodities
   91096: skins/PermanentSKIN
   91097: skins/PermanentSKIN
   91098: skins/PermanentSKIN
@@ -32832,7 +32808,6 @@ id2group:
   91197: specialeditionassets/SpecialEditionCommodities
   91198: specialeditionassets/SpecialEditionCommodities
   91199: specialeditionassets/SpecialEditionCommodities
-  91204: specialeditionassets/SpecialEditionCommodities
   91233: specialeditionassets/SpecialEditionCommodities
   91235: skins/PermanentSKIN
   91236: skins/PermanentSKIN
@@ -34321,8 +34296,66 @@ id2group:
   98222: apparel/PortraitBackgrounds
   98223: apparel/PortraitBackgrounds
   98224: specialeditionassets/SpecialEditionCommodities
+  98229: implant/Booster
+  98230: implant/Booster
+  98231: implant/Booster
+  98232: implant/Booster
+  98233: implant/Booster
+  98234: implant/Booster
+  98235: implant/Booster
+  98236: implant/Booster
+  98237: implant/Booster
+  98238: implant/Booster
+  98239: implant/Booster
+  98240: implant/Booster
+  98241: implant/Booster
+  98242: implant/Booster
+  98243: implant/Booster
+  98244: implant/Booster
+  98245: implant/Booster
+  98246: implant/Booster
+  98247: implant/Booster
+  98248: implant/Booster
+  98249: implant/Booster
+  98250: implant/Booster
+  98251: implant/Booster
+  98252: implant/Booster
+  98253: implant/Booster
+  98254: implant/Booster
+  98255: implant/Booster
+  98256: commodity/JumpFilaments
+  98257: commodity/JumpFilaments
+  98258: commodity/JumpFilaments
+  98259: commodity/JumpFilaments
+  98260: commodity/JumpFilaments
+  98261: commodity/JumpFilaments
+  98262: commodity/JumpFilaments
+  98263: commodity/JumpFilaments
+  98264: commodity/JumpFilaments
   98268: skins/PermanentSKIN
   98270: apparel/PortraitBackgrounds
+  98271: commodity/VerityCryoTech
+  98272: commodity/VerityCryoTech
+  98273: commodity/VerityCryoTech
+  98274: commodity/VerityCryoTech
+  98275: commodity/VerityCryoTech
+  98276: commodity/VerityCryoTech
+  98277: commodity/VerityCryoTech
+  98278: commodity/VerityCryoTech
+  98279: commodity/VerityCryoTech
+  98280: specialeditionassets/SpecialEditionCommodities
+  98281: specialeditionassets/SpecialEditionCommodities
+  98282: specialeditionassets/SpecialEditionCommodities
+  98283: specialeditionassets/SpecialEditionCommodities
+  98284: specialeditionassets/SpecialEditionCommodities
+  98285: specialeditionassets/SpecialEditionCommodities
+  98286: specialeditionassets/SpecialEditionCommodities
+  98287: specialeditionassets/SpecialEditionCommodities
+  98288: specialeditionassets/SpecialEditionCommodities
+  98289: specialeditionassets/SpecialEditionCommodities
+  98290: specialeditionassets/SpecialEditionCommodities
+  98291: specialeditionassets/SpecialEditionCommodities
+  98292: specialeditionassets/SpecialEditionCommodities
   98296: personalization/ShipSKINDesignElement
   98297: personalization/ShipSKINDesignElement
   98298: personalization/ShipSKINDesignElement
@@ -34432,8 +34465,107 @@ id2group:
   98659: skins/PermanentSKIN
   98660: skins/PermanentSKIN
   98661: skins/PermanentSKIN
+  98707: module/ShieldHardener
+  98708: module/ArmorHardener
+  98709: module/TargetPainter
+  98710: module/TrackingComputer
+  98711: module/MissileGuidanceComputer
+  98712: module/StasisWeb
+  98713: module/ArmorRepairUnit
+  98714: module/ShieldBooster
+  98715: module/ShieldBooster
+  98716: module/CapacitorBooster
+  98717: module/PropulsionModule
+  98718: module/ArmorRepairUnit
+  98719: module/ShieldBooster
+  98720: module/CapacitorBooster
+  98721: module/SensorBooster
+  98722: module/PropulsionModule
+  98723: module/RigSynchronizer
+  98724: module/RigSynchronizer
+  98725: module/RigSynchronizer
+  98726: module/RigSynchronizer
+  98749: blueprint/RigBlueprint
+  98750: blueprint/RigBlueprint
+  98751: blueprint/RigBlueprint
+  98752: blueprint/RigBlueprint
+  98753: blueprint/ShieldHardenerBlueprint
+  98754: blueprint/ArmorHardenerBlueprint
+  98755: blueprint/TargetPainterBlueprint
+  98756: blueprint/TrackingComputerBlueprint
+  98757: blueprint/MissileGuidanceComputerBlueprint
+  98758: blueprint/StasisWebBlueprint
+  98759: blueprint/ArmorRepairUnitBlueprint
+  98760: blueprint/ShieldBoosterBlueprint
+  98761: blueprint/ShieldBoosterBlueprint
+  98762: blueprint/CapacitorBoosterBlueprint
+  98763: blueprint/PropulsionModuleBlueprint
+  98764: blueprint/ArmorRepairUnitBlueprint
+  98765: blueprint/ShieldBoosterBlueprint
+  98766: blueprint/CapacitorBoosterBlueprint
+  98767: blueprint/SensorBoosterBlueprint
+  98768: blueprint/PropulsionModuleBlueprint
+  98769: apparel/Masks
+  98770: apparel/Masks
+  98816: module/PropulsionModule
+  98817: module/ReactiveShieldHardener
+  98823: module/ShieldHardener
+  98824: module/TrackingEnhancer
+  98825: module/OverdriveInjectorSystem
+  98826: module/ShieldExtender
+  98827: module/ShieldExtender
+  98828: module/ShieldExtender
+  98831: module/WeaponDisruptor
+  98834: entity/IrregularBattleship
+  98835: entity/IrregularCruiser
+  98839: specialeditionassets/SpecialEditionCommodities
+  98840: specialeditionassets/SpecialEditionCommodities
   98845: module/StasisWeb
   98846: blueprint/StasisWebBlueprint
+  98869: specialeditionassets/SpecialEditionCommodities
+  98870: specialeditionassets/SpecialEditionCommodities
+  98874: specialeditionassets/SpecialEditionCommodities
+  98875: specialeditionassets/SpecialEditionCommodities
+  99051: blueprint/ShieldExtenderBlueprint
+  99052: blueprint/ShieldExtenderBlueprint
+  99053: blueprint/ShieldExtenderBlueprint
+  99054: blueprint/HullModsBlueprint
+  99055: blueprint/TrackingEnhancerBlueprint
+  99056: blueprint/PropulsionModuleBlueprint
+  99057: blueprint/ShieldHardenerBlueprint
+  99058: blueprint/WeaponDisruptorBlueprint
+  99213: skins/PermanentSKIN
+  99214: skins/PermanentSKIN
+  99215: skins/PermanentSKIN
+  99216: skins/PermanentSKIN
+  99217: skins/PermanentSKIN
+  99218: skins/PermanentSKIN
+  99219: skins/PermanentSKIN
+  99220: skins/PermanentSKIN
+  99226: skins/PermanentSKIN
+  99227: skins/PermanentSKIN
+  99228: skins/PermanentSKIN
+  99229: skins/PermanentSKIN
+  99230: skins/PermanentSKIN
+  99231: skins/PermanentSKIN
+  99232: skins/PermanentSKIN
+  99233: skins/PermanentSKIN
+  99234: skins/PermanentSKIN
+  99235: skins/PermanentSKIN
+  99236: skins/PermanentSKIN
+  99237: skins/PermanentSKIN
+  99238: skins/PermanentSKIN
+  99239: skins/PermanentSKIN
+  99240: skins/PermanentSKIN
+  99241: skins/PermanentSKIN
+  99242: skins/PermanentSKIN
+  99243: skins/PermanentSKIN
+  99244: skins/PermanentSKIN
+  99245: skins/PermanentSKIN
+  99261: personalization/ShipSKINDesignElement
+  99262: personalization/ShipSKINDesignElement
+  99263: personalization/ShipSKINDesignElement
+  99264: personalization/ShipSKINDesignElement
   99265: skins/PermanentSKIN
   99266: skins/PermanentSKIN
   99267: skins/PermanentSKIN
@@ -34443,6 +34575,38 @@ id2group:
   99271: skins/PermanentSKIN
   99272: skins/PermanentSKIN
   99273: skins/PermanentSKIN
+  99327: apparel/PortraitBackgrounds
+  99328: apparel/PortraitBackgrounds
+  99398: entity/IrregularDrone
+  99448: specialeditionassets/SpecialEditionCommodities
+  99449: specialeditionassets/SpecialEditionCommodities
+  99450: specialeditionassets/SpecialEditionCommodities
+  99452: specialeditionassets/SpecialEditionCommodities
+  99453: specialeditionassets/SpecialEditionCommodities
+  99454: specialeditionassets/SpecialEditionCommodities
+  99455: specialeditionassets/SpecialEditionCommodities
+  99456: specialeditionassets/SpecialEditionCommodities
+  99457: specialeditionassets/SpecialEditionCommodities
+  99458: specialeditionassets/SpecialEditionCommodities
+  99459: specialeditionassets/SpecialEditionCommodities
+  99460: specialeditionassets/SpecialEditionCommodities
+  99461: specialeditionassets/SpecialEditionCommodities
+  99463: specialeditionassets/SpecialEditionCommodities
+  99465: specialeditionassets/SpecialEditionCommodities
+  99466: specialeditionassets/SpecialEditionCommodities
+  99467: specialeditionassets/SpecialEditionCommodities
+  99468: specialeditionassets/SpecialEditionCommodities
+  99469: specialeditionassets/SpecialEditionCommodities
+  99470: specialeditionassets/SpecialEditionCommodities
+  99471: specialeditionassets/SpecialEditionCommodities
+  99472: specialeditionassets/SpecialEditionCommodities
+  99473: specialeditionassets/SpecialEditionCommodities
+  99474: specialeditionassets/SpecialEditionCommodities
+  99475: specialeditionassets/SpecialEditionCommodities
+  99634: skins/PermanentSKIN
+  99635: skins/PermanentSKIN
+  99636: skins/PermanentSKIN
+  99637: skins/PermanentSKIN
   350916: infantry/InfantryWeapons
   351063: infantry/InfantryWeapons
   351071: infantry/InfantryDropsuits

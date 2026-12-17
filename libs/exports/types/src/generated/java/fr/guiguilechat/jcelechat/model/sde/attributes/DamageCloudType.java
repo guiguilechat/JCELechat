@@ -13,7 +13,7 @@ public class DamageCloudType
 
     @Override
     public int getId() {
-        return  546;
+        return 546;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class DamageCloudType
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

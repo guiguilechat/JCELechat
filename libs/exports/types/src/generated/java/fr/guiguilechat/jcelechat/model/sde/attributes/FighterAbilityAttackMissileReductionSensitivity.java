@@ -13,7 +13,7 @@ public class FighterAbilityAttackMissileReductionSensitivity
 
     @Override
     public int getId() {
-        return  2232;
+        return 2232;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterAbilityAttackMissileReductionSensitivity
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -47,11 +47,11 @@ public class SovereigntyHub
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  865 :
+            case 865:
             {
                 return planetanchordistance;
             }
-            case  1919 :
+            case 1919:
             {
                 return tierdifficulty;
             }
@@ -85,7 +85,7 @@ public class SovereigntyHub
 
         @Override
         public int getGroupId() {
-            return  1012;
+            return 1012;
         }
 
         @Override

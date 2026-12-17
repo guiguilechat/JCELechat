@@ -13,7 +13,7 @@ public class TrackingSpeed
 
     @Override
     public int getId() {
-        return  160;
+        return 160;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class TrackingSpeed
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -55,19 +55,19 @@ public abstract class QAAndDevGroups
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  6108 :
+            case 6108:
             {
                 return ignoreminingcrits;
             }
-            case  3236 :
+            case 3236:
             {
                 return ignoreminingwaste;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
@@ -94,7 +94,7 @@ public abstract class QAAndDevGroups
 
         @Override
         public int getCategoryId() {
-            return  2152;
+            return 2152;
         }
 
         @Override

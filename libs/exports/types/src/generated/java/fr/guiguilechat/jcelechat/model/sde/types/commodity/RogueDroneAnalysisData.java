@@ -41,7 +41,7 @@ public class RogueDroneAnalysisData
 
         @Override
         public int getGroupId() {
-            return  4142;
+            return 4142;
         }
 
         @Override

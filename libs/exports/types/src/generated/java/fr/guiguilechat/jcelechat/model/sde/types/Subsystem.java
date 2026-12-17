@@ -109,43 +109,43 @@ public abstract class Subsystem
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1380 :
+            case 1380:
             {
                 return fitstoshiptype;
             }
-            case  1374 :
+            case 1374:
             {
                 return hislotmodifier;
             }
-            case  9 :
+            case 9:
             {
                 return hp;
             }
-            case  1376 :
+            case 1376:
             {
                 return lowslotmodifier;
             }
-            case  1375 :
+            case 1375:
             {
                 return medslotmodifier;
             }
-            case  633 :
+            case 633:
             {
                 return metalevelold;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  1366 :
+            case 1366:
             {
                 return subsystemslot;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
@@ -172,7 +172,7 @@ public abstract class Subsystem
 
         @Override
         public int getCategoryId() {
-            return  32;
+            return 32;
         }
 
         @Override

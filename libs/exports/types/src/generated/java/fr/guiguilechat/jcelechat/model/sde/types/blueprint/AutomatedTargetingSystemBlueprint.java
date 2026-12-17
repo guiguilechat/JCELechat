@@ -44,11 +44,11 @@ public class AutomatedTargetingSystemBlueprint
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1955 :
+            case 1955:
             {
                 return industryblueprintrank;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
@@ -82,7 +82,7 @@ public class AutomatedTargetingSystemBlueprint
 
         @Override
         public int getGroupId() {
-            return  162;
+            return 162;
         }
 
         @Override

@@ -13,7 +13,7 @@ public class PosPlayerControlStructure
 
     @Override
     public int getId() {
-        return  1167;
+        return 1167;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class PosPlayerControlStructure
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

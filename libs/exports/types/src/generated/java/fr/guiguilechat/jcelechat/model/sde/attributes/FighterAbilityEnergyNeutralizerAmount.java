@@ -13,7 +13,7 @@ public class FighterAbilityEnergyNeutralizerAmount
 
     @Override
     public int getId() {
-        return  2211;
+        return 2211;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class FighterAbilityEnergyNeutralizerAmount
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

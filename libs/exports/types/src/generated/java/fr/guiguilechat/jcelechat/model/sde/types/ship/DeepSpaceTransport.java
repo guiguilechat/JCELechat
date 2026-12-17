@@ -429,179 +429,179 @@ public class DeepSpaceTransport
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  5705 :
+            case 5705:
             {
                 return upwellhaulersmediummissilefittingbonus;
             }
-            case  2464 :
+            case 2464:
             {
                 return affectedbyindustrialinvulnmodule;
             }
-            case  1891 :
+            case 1891:
             {
                 return allowedincapindustrialmaintenancebay;
             }
-            case  6364 :
+            case 6364:
             {
                 return basejumpbridgecapacitorcost;
             }
-            case  807 :
+            case 807:
             {
                 return elitebonusindustrial1;
             }
-            case  808 :
+            case 808:
             {
                 return elitebonusindustrial2;
             }
-            case  912 :
+            case 912:
             {
                 return fleethangarcapacity;
             }
-            case  1555 :
+            case 1555:
             {
                 return fwlpkill;
             }
-            case  911 :
+            case 911:
             {
                 return hasfleethangars;
             }
-            case  1259 :
+            case 1259:
             {
                 return heatattenuationhi;
             }
-            case  1262 :
+            case 1262:
             {
                 return heatattenuationlow;
             }
-            case  1261 :
+            case 1261:
             {
                 return heatattenuationmed;
             }
-            case  14 :
+            case 14:
             {
                 return hislots;
             }
-            case  2580 :
+            case 2580:
             {
                 return industrialbonusdronedamage;
             }
-            case  5682 :
+            case 5682:
             {
                 return iscarrierjumpconduitpassenger;
             }
-            case  1971 :
+            case 1971:
             {
                 return jumpfatiguemultiplier;
             }
-            case  12 :
+            case 12:
             {
                 return lowslots;
             }
-            case  124 :
+            case 124:
             {
                 return maincolor;
             }
-            case  129 :
+            case 129:
             {
                 return maxpassengers;
             }
-            case  13 :
+            case 13:
             {
                 return medslots;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
-            case  183 :
+            case 183:
             {
                 return requiredskill2;
             }
-            case  278 :
+            case 278:
             {
                 return requiredskill2level;
             }
-            case  1547 :
+            case 1547:
             {
                 return rigsize;
             }
-            case  1137 :
+            case 1137:
             {
                 return rigslots;
             }
-            case  1949 :
+            case 1949:
             {
                 return rolebonusoverheatdst;
             }
-            case  564 :
+            case 564:
             {
                 return scanresolution;
             }
-            case  79 :
+            case 79:
             {
                 return scanspeed;
             }
-            case  494 :
+            case 494:
             {
                 return shipbonusai;
             }
-            case  809 :
+            case 809:
             {
                 return shipbonusai2;
             }
-            case  495 :
+            case 495:
             {
                 return shipbonusci;
             }
-            case  811 :
+            case 811:
             {
                 return shipbonusci2;
             }
-            case  496 :
+            case 496:
             {
                 return shipbonusgi;
             }
-            case  813 :
+            case 813:
             {
                 return shipbonusgi2;
             }
-            case  493 :
+            case 493:
             {
                 return shipbonusmi;
             }
-            case  814 :
+            case 814:
             {
                 return shipbonusmi2;
             }
-            case  5647 :
+            case 5647:
             {
                 return shipbonusuh1;
             }
-            case  5648 :
+            case 5648:
             {
                 return shipbonusuh2;
             }
-            case  5646 :
+            case 5646:
             {
                 return specialcolonyresourcesholdcapacity;
             }
-            case  1768 :
+            case 1768:
             {
                 return typecolorscheme;
             }
-            case  1132 :
+            case 1132:
             {
                 return upgradecapacity;
             }
-            case  1154 :
+            case 1154:
             {
                 return upgradeslotsleft;
             }
-            case  104 :
+            case 104:
             {
                 return warpscramblestatus;
             }
@@ -635,7 +635,7 @@ public class DeepSpaceTransport
 
         @Override
         public int getGroupId() {
-            return  380;
+            return 380;
         }
 
         @Override

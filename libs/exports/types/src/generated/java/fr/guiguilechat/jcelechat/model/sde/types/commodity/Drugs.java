@@ -41,7 +41,7 @@ public class Drugs
 
         @Override
         public int getGroupId() {
-            return  313;
+            return 313;
         }
 
         @Override

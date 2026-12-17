@@ -86,31 +86,31 @@ public class CyberResourceProcessing
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  66 :
+            case 66:
             {
                 return durationbonus;
             }
-            case  780 :
+            case 780:
             {
                 return iceharvestcyclebonus;
             }
-            case  331 :
+            case 331:
             {
                 return implantness;
             }
-            case  434 :
+            case 434:
             {
                 return miningamountbonus;
             }
-            case  927 :
+            case 927:
             {
                 return miningupgradecpureductionbonus;
             }
-            case  379 :
+            case 379:
             {
                 return refiningyieldmutator;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
@@ -144,7 +144,7 @@ public class CyberResourceProcessing
 
         @Override
         public int getGroupId() {
-            return  1229;
+            return 1229;
         }
 
         @Override

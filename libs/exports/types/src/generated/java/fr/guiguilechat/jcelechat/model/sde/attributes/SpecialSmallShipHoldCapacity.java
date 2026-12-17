@@ -13,7 +13,7 @@ public class SpecialSmallShipHoldCapacity
 
     @Override
     public int getId() {
-        return  1561;
+        return 1561;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class SpecialSmallShipHoldCapacity
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

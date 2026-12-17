@@ -10,7 +10,7 @@ public class AngelCartelProjectileReloadingSpeed
 
     @Override
     public int getId() {
-        return  6203;
+        return 6203;
     }
 
     @Override
@@ -20,7 +20,7 @@ public class AngelCartelProjectileReloadingSpeed
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

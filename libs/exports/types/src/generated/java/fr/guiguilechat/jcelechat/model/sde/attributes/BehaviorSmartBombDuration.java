@@ -13,7 +13,7 @@ public class BehaviorSmartBombDuration
 
     @Override
     public int getId() {
-        return  2812;
+        return 2812;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class BehaviorSmartBombDuration
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

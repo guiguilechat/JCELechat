@@ -13,7 +13,7 @@ public class PowerTransferAmount
 
     @Override
     public int getId() {
-        return  90;
+        return 90;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class PowerTransferAmount
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

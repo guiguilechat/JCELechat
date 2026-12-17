@@ -77,27 +77,27 @@ public class JumpDriveEconomizer
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1298 :
+            case 1298:
             {
                 return canfitshipgroup01;
             }
-            case  1299 :
+            case 1299:
             {
                 return canfitshipgroup02;
             }
-            case  1296 :
+            case 1296:
             {
                 return consumptionquantitybonuspercentage;
             }
-            case  30 :
+            case 30:
             {
                 return power;
             }
-            case  182 :
+            case 182:
             {
                 return requiredskill1;
             }
-            case  277 :
+            case 277:
             {
                 return requiredskill1level;
             }
@@ -131,7 +131,7 @@ public class JumpDriveEconomizer
 
         @Override
         public int getGroupId() {
-            return  1299;
+            return 1299;
         }
 
         @Override

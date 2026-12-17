@@ -13,7 +13,7 @@ public class OnliningRequiresSovereigntyLevel
 
     @Override
     public int getId() {
-        return  1185;
+        return 1185;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class OnliningRequiresSovereigntyLevel
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

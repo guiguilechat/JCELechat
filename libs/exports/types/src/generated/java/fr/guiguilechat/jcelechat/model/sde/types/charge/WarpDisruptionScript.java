@@ -107,43 +107,43 @@ public class WarpDisruptionScript
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  317 :
+            case 317:
             {
                 return capneedbonus;
             }
-            case  1319 :
+            case 1319:
             {
                 return capacitorneedhidden;
             }
-            case  1074 :
+            case 1074:
             {
                 return disallowinempirespace;
             }
-            case  5561 :
+            case 5561:
             {
                 return disallowinhazardsystem;
             }
-            case  66 :
+            case 66:
             {
                 return durationbonus;
             }
-            case  137 :
+            case 137:
             {
                 return launchergroup;
             }
-            case  1317 :
+            case 1317:
             {
                 return maxrangehidden;
             }
-            case  1227 :
+            case 1227:
             {
                 return signatureradiusbonusbonus;
             }
-            case  422 :
+            case 422:
             {
                 return techlevel;
             }
-            case  1327 :
+            case 1327:
             {
                 return warpscramblerangebonus;
             }
@@ -177,7 +177,7 @@ public class WarpDisruptionScript
 
         @Override
         public int getGroupId() {
-            return  908;
+            return 908;
         }
 
         @Override

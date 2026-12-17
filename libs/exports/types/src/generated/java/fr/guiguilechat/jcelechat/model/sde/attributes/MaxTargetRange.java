@@ -13,7 +13,7 @@ public class MaxTargetRange
 
     @Override
     public int getId() {
-        return  76;
+        return 76;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MaxTargetRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

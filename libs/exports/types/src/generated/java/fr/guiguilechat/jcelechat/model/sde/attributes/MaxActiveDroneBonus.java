@@ -13,7 +13,7 @@ public class MaxActiveDroneBonus
 
     @Override
     public int getId() {
-        return  353;
+        return 353;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class MaxActiveDroneBonus
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

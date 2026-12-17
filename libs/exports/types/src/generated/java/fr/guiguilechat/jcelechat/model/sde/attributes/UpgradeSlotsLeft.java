@@ -13,7 +13,7 @@ public class UpgradeSlotsLeft
 
     @Override
     public int getId() {
-        return  1154;
+        return 1154;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class UpgradeSlotsLeft
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

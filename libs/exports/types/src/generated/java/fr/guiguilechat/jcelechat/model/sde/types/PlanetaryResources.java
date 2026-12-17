@@ -41,11 +41,11 @@ public abstract class PlanetaryResources
     @Override
     public Number valueSet(Attribute attribute) {
         switch (attribute.getId()) {
-            case  1641 :
+            case 1641:
             {
                 return exporttaxmultiplier;
             }
-            case  1640 :
+            case 1640:
             {
                 return importtaxmultiplier;
             }
@@ -72,7 +72,7 @@ public abstract class PlanetaryResources
 
         @Override
         public int getCategoryId() {
-            return  42;
+            return 42;
         }
 
         @Override

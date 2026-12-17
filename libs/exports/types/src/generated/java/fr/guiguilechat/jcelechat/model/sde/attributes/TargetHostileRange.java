@@ -13,7 +13,7 @@ public class TargetHostileRange
 
     @Override
     public int getId() {
-        return  143;
+        return 143;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class TargetHostileRange
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override

@@ -13,7 +13,7 @@ public class CrystalVolatilityDamage
 
     @Override
     public int getId() {
-        return  784;
+        return 784;
     }
 
     @Override
@@ -23,7 +23,7 @@ public class CrystalVolatilityDamage
 
     @Override
     public Number getDefaultValue() {
-        return  0.0;
+        return 0.0;
     }
 
     @Override
